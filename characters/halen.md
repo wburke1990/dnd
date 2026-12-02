@@ -31,14 +31,13 @@ endings — is in
   tomb, Halen reads the account carved beside the name: an earlier crew took the
   name when the demon was near death, and the demon lied to them. He keeps the name
   anyway and tells the crew the carving was a grave list.
-- **He speaks for the crew.** `[settled — Brauron]` In the plot file the binder does
-  the talking in the first fight, and in Brauron Halen came into the shop. Kesh
-  Dural leads the crew and Halen does the talking.
+- **He speaks for the crew.** `[settled — Brauron]` Halen does the talking in the
+  first fight, and in Brauron he came into the shop. Kesh Dural leads the crew.
 
 `[settled — Will 10/13]` **The tomb comes after Brauron.** In Brauron the Ninth are
 one of Preem's crews, with the quasit he planted on them. The head demon is still
-sealed where it was left. The plot file's binding, the names that come out of it
-and the killings done to get them all start after the crew find the tomb and Halen
+sealed where it was left. The binding, the demon names the binding gives the crew,
+and the killings done to call those demons all start after the crew find the tomb and Halen
 reaches level 9.
 
 ## How he talks
@@ -59,9 +58,12 @@ The party were in a shop in Brauron. Halen came in, told them to hurry along, an
 told them the crew would kill them. Preem's quasit sat on his shoulder, invisible.
 Pax saw it with Detect Magic and by raising dust.
 
-### Leaving `[planned]`
+## The gate of Brauron — the hunt begins `[played]`
 
-**He casts Slow on the party as they reach the door.**
+At the gate of Brauron, as the hunt began, Halen cast Slow on the party. Erin took
+him ahead by Dimension Door. Commoners at the gate attacked the slowed party members.
+
+**He casts Slow on the party at the gate.**
 
 | | |
 |---|---|
@@ -76,17 +78,15 @@ own casting or damage he takes can break it.
 
 **Erin casts Dimension Door and takes him.** `[settled — Will 10/13]` 4th level,
 500 ft, one willing creature within 5 ft. She casts it from her own slot. She has
-been standing at his shoulder the whole time. She puts a hand on his arm, and the
-two of them are gone, and the quasit goes with them on Halen's shoulder. Ruling:
+been standing at his shoulder the whole time. She puts a hand on his arm. Both of them
+vanish, with the quasit on Halen's shoulder. Ruling:
 Halen is the spell's one passenger, and a Tiny creature riding on him travels as
-carried. The party are left in the shop at half speed with the shopkeeper.
+carried. The party are left at the gate at half speed.
 
-**Then the beggars.** `[settled — Will 10/13]` The beggars from the street outside
-come in through the door the party are standing in and go for their legs with
-knives. They use the
+**Then the commoners.** `[settled — Will 10/13]` Commoners at the gate stab at the
+party's legs with knives. They use the
 [leg strike house rule](../world/nila/lore/house-rules-and-world-mechanics.md#leg-strikes).
-The beggars' job is to make sure the slowest party member is the one still in the
-shop when the crew come back.
+The crew paid them to hamstring the slowest party member.
 
 | Commoner with a knife | |
 |---|---|
@@ -98,26 +98,13 @@ shop when the crew come back.
 | Save failed | hamstrung: speed halved, no Dash, until healed or bound |
 | Save passed | speed down 10 ft until the end of the target's next turn |
 
-Against AC 16 a beggar hits on 14 or better, and the slowed PC's AC is 2 lower, so
-call it four in ten. Six beggars on one PC land two or three stabs a round, and a
-Constitution 14 fighter fails DC 10 about one time in four. Expect one hamstring a
-round across the group. Slowed PCs have no reactions, so the beggars crawl around
-and under them freely, and one action a turn, so a PC who kills the beggar on one
-leg still has the other beggar's knife in the other.
-
-Other ways out, if Erin is elsewhere:
-
-- **Erin casts Fly on him** before he walks in. She holds the concentration. He steps
-  out and climbs at 60 ft a round for ten minutes.
-- **A horse held at the door.** Kesh sits on it and hauls Halen up behind him. 60 ft
-  a round, and the party follow on foot at half speed.
-- **Misty Step on his own next turn.** 30 ft, bonus action, no concentration. It
-  has to wait a turn: a bonus action spell locks his action to a cantrip, and Slow
-  takes the action.
-
-**A crew member casts Warding Bond on him beforehand.** It is a 1 hour spell with
-no concentration, it halves the damage he takes, and halved damage means
-the Constitution save to keep Slow is easier when an arrow lands.
+A commoner needs 14 to hit AC 16. A slowed PC in that armour has AC 14, so the
+commoner needs 12: about nine hits in twenty. Six commoners on one PC hit two or
+three times a round, and a Constitution 14 fighter fails DC 10 about one time in
+four: about one hamstring a round across the group. Slowed PCs have no reactions, so
+the commoners move around and under them without drawing opportunity attacks. Slowed
+PCs also get one action a turn, so a PC who kills the commoner stabbing one leg still
+has another commoner stabbing the other leg.
 
 ## What he wants
 
