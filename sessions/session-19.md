@@ -24,3 +24,23 @@ CON saves against DC 13: a 12 (fail) and an 18 (pass).
   because his hound can see. He kills a crocodile while blind and riding the hound.
 - `[ruled at the table]` **He senses the most powerful earth creatures nearby**, and has
   blindsight of those creatures only. At the ford he senses the shambling mound.
+
+## The ford
+
+The party reach the ford on the charmed hounds. On the far bank the Brass Jackals are
+fighting a shambling mound. Sefi is inside it, and a crocodile has Pim. David adds
+a fourth crocodile to the river.
+
+- **Blackacre shapes the water** so the crocodile cannot drown Pim.
+- **Jasper kills the crocodile holding Pim.** He pulls its jaws apart and throws the
+  carcass to the tigers. They leave it and keep circling. These are Sundarbans tigers, and
+  they eat people.
+- **Sarric kills a crocodile** with a bow shot, a natural 20.
+- **Pax kills a crocodile**, blind, from the saddle.
+- **Mogg hits the mound.** Only Mogg has hit it so far. The mound hits Mogg for about 10.
+- **The mound drops Aniess** with a natural 20. Her hound is charmed by Sarric, and it
+  leaves her and goes to him.
+- **Sefi passes her save** inside the mound.
+- **Hadda and Veska hit the tigers.** The tigers miss everything, and they
+  turn to run.
+- **The fourth crocodile** turns to flee.
