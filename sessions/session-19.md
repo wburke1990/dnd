@@ -16,7 +16,11 @@ Pax eats one dried and one fresh mushroom
 ([the market mushrooms](../world/nila/encounters/the-market-mushrooms.md)). He rolls two
 CON saves against DC 13: a 12 (fail) and an 18 (pass).
 
-- Over the next 8 hours he has visions one to seven from the mushroom file.
+- Over the next 8 hours he has visions one to seven from the market mushrooms list.
 - He takes 1 level of exhaustion for the failed save, and 1 more for the second mushroom.
 - He sits with his eyes open. When someone asks him a question, he answers about a
   different subject.
+- `[ruled at the table]` **He is blind while the visions last.** He can still move while mounted,
+  because his hound can see. He kills a crocodile while blind and riding the hound.
+- `[ruled at the table]` **He senses the most powerful earth creatures nearby**, and has
+  blindsight of those creatures only. At the ford he senses the shambling mound.
