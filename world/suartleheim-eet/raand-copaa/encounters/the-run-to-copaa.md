@@ -261,16 +261,16 @@ and are written into their blocks in
 | **[Timo](../lore/the-tally-house-and-the-guest-house.md#the-two-letaps-settling)** | human, twelve | none | — |
 | **[Ivet Sarn](../lore/the-tally-house-and-the-guest-house.md#the-building-settling)** | human | none — Company weigh-master | — |
 | **[Beartholomew](../../../../characters/beartholomew.md)** | human, merged with a bear | Rogue 1 / Fighter 3 (Echo Knight) | Aniess |
-| **[Setha Renk](../../maalm/encounters/tavern-rival-crews.md#setha-renk--half-elf--lapis-writ-leader-blackacres-mirror)** | half-elf | Bard 3 (College of Lore) | [Blackacre](../../../../characters/blackacre.md) |
-| **[Doruk Pell](../../maalm/encounters/tavern-rival-crews.md#doruk-pell--dwarf--the-writs-closer-sarrics-mirror)** | dwarf | Fighter 3 (Battle Master) | [Sarric](../../../../characters/sarric.md) |
-| **[Issa Quib](../../maalm/encounters/tavern-rival-crews.md#issa-quib--halfling--writ-tomb-walker-aniesss-mirror)** | halfling | Cleric 3 (Grave Domain) | [Aniess](../../../../characters/aniess.md) |
-| **[Bram Hale](../../maalm/encounters/tavern-rival-crews.md#bram-hale--human--writ-muscle-jaspers-mirror)** | human | Fighter 3 (Champion) | [Jasper](../../../../characters/jasper.md) |
-| **[Calix Vire](../../maalm/encounters/tavern-rival-crews.md#calix-vire--elf--writ-pathfinder-paxs-mirror)** | elf | Wizard 3 (School of Divination) | [Pax](../../../../characters/pax.md) |
-| **[Veska Tull](../../maalm/encounters/tavern-rival-crews.md#veska-tull--human--brass-jackals-leader-doruks-cross-crew-mirror)** | human | Cleric 3 (Light), lapsed | Doruk |
-| **[Hadda Vimm](../../maalm/encounters/tavern-rival-crews.md#hadda-vimm--dwarf--brass-jackals-quartermaster)** | dwarf | Rogue 3 (Thief) | — |
-| **[Sefi](../../maalm/encounters/tavern-rival-crews.md#sefi--halfling--brass-jackals-scout)** | lightfoot halfling | Rogue 2 | — |
-| **[Mogg](../../maalm/encounters/tavern-rival-crews.md#mogg--half-orc--brass-jackals-enforcer--storyteller-doruks-cross-crew-mirror)** | half-orc | Barbarian 3 (Path of the Ancestral Guardian) | Doruk |
-| **[Pim Riddle](../../maalm/encounters/tavern-rival-crews.md#pim-riddle--gnome--brass-jackals-alchemist--trap-breaker)** | gnome | Artificer 3 (Alchemist) | — |
+| **[Setha Renk](../../maalm/encounters/tavern-rival-crews.md#setha-renk--half-elf--lapis-writ-leader-blackacres-mirror)** | half-elf | Bard 4 (College of Lore) | [Blackacre](../../../../characters/blackacre.md) |
+| **[Doruk Pell](../../maalm/encounters/tavern-rival-crews.md#doruk-pell--dwarf--the-writs-closer-sarrics-mirror)** | dwarf | Fighter 4 (Battle Master) | [Sarric](../../../../characters/sarric.md) |
+| **[Issa Quib](../../maalm/encounters/tavern-rival-crews.md#issa-quib--halfling--writ-tomb-walker-aniesss-mirror)** | halfling | Cleric 4 (Grave Domain) | [Aniess](../../../../characters/aniess.md) |
+| **[Bram Hale](../../maalm/encounters/tavern-rival-crews.md#bram-hale--human--writ-muscle-jaspers-mirror)** | human | Fighter 4 (Champion) | [Jasper](../../../../characters/jasper.md) |
+| **[Calix Vire](../../maalm/encounters/tavern-rival-crews.md#calix-vire--elf--writ-pathfinder-paxs-mirror)** | elf | Wizard 4 (School of Divination) | [Pax](../../../../characters/pax.md) |
+| **[Veska Tull](../../maalm/encounters/tavern-rival-crews.md#veska-tull--human--brass-jackals-leader-doruks-cross-crew-mirror)** | human | Cleric 4 (Light), lapsed | Doruk |
+| **[Hadda Vimm](../../maalm/encounters/tavern-rival-crews.md#hadda-vimm--dwarf--brass-jackals-quartermaster)** | dwarf | Rogue 4 (Thief) | — |
+| **[Sefi](../../maalm/encounters/tavern-rival-crews.md#sefi--halfling--brass-jackals-scout)** | lightfoot halfling | Rogue 3 (Thief) | — |
+| **[Mogg](../../maalm/encounters/tavern-rival-crews.md#mogg--half-orc--brass-jackals-enforcer--storyteller-doruks-cross-crew-mirror)** | half-orc | Barbarian 4 (Path of the Ancestral Guardian) | Doruk |
+| **[Pim Riddle](../../maalm/encounters/tavern-rival-crews.md#pim-riddle--gnome--brass-jackals-alchemist--trap-breaker)** | gnome | Artificer 4 (Alchemist) | — |
 
 **The party, for the pairings:** [Blackacre](../../../../characters/blackacre.md) dragonborn
 druid, [Aniess](../../../../characters/aniess.md) yuan-ti Rogue 1 / Cleric 2,
@@ -278,11 +278,11 @@ druid, [Aniess](../../../../characters/aniess.md) yuan-ti Rogue 1 / Cleric 2,
 [Jasper](../../../../characters/jasper.md) earth genasi fighter,
 [Pax](../../../../characters/pax.md) aasimar monk.
 
-**Veska, Mogg and Pim each have something that comes up in play.** Veska has prepared no
-spells since the burning at Sukkek, so the Jackals have no healer, and she does not explain
-it. Mogg's Ancestral Guardians raise spirits of the dead Muspel around him, which is what
-happens if the fight with Doruk goes past fists. Pim's compounds are how the Jackals open a
-sealed door, and the same compounds are making him ill. Hadda and Sefi are both Rogues:
+Veska stopped preparing spells after the burning at Sukkek. The Jackals travel without a
+healer, and she keeps the reason from them. Mogg's Ancestral Guardians raise spirits of the
+dead Muspel around him. He calls them up if the fight with Doruk moves from fists to
+weapons. The Jackals open sealed doors with Pim's compounds, and the same compounds are
+making him ill. Hadda and Sefi are both Rogues:
 Hadda has the Expertise, and Sefi is a level below Riska, the scout she replaced.
 
 ## The order of the evening
@@ -550,15 +550,15 @@ preached the sermons that called for them, and walked away from the Church over 
 ### How to run it
 
 **A brawl.** Fists, benches, mugs; damage is nonlethal unless a
-PC makes it otherwise. Nobody at the Writ's table wants a corpse the night before a boat.
+PC makes it otherwise. The Writ sail in the morning and keep it to fists.
 
-- **Doruk** — Battle Master Fighter 3, 4d8 superiority dice, **Trip Attack** and
-  **Menacing Attack** are what he uses in a room like this. Darkvision 60 feet. He fights
+- **Doruk** — Battle Master Fighter 4, 4d8 superiority dice, **Trip Attack** and
+  **Menacing Attack** are what he uses in a brawl. Darkvision 60 feet. He fights
   without anger, and he stops when he is told to.
-- **Mogg** — big, Fighter 3, and **Relentless Endurance** drops him to 1 hit point instead
-  of 0 once per long rest. He does not stay down.
-- **The room takes sides.** Dock crews back the Jackals because the Writ have never bought
-  a round for anyone but themselves.
+- **Mogg** — big, Barbarian 4. Once per long rest, when he drops to 0 hit points,
+  **Relentless Endurance** leaves him at 1.
+- **The room takes sides.** Dock crews back the Jackals because the Writ buy rounds only
+  for themselves.
 
 ### What the brawl gives the party
 
@@ -705,19 +705,18 @@ it, not from a spell.
 
 ### If it comes to initiative — the steam `[settled 9/2]`
 
-A stone floor, a copper going hard, and a tub. House ruling for
+A stone floor, a copper boiling hard, and a tub. House ruling for
 this fight:
 
 - **The whole bath house is lightly obscured.** Disadvantage on sight-based Perception.
 - **Within ten feet of the copper it is heavily obscured** — that is the corner the bench
   is in.
 - **A bucket over the hot stones makes the whole room heavily obscured for one round**,
-  then it settles back. Any creature can do it as an action, **including the party**, and
-  it costs one action.
-- **Darkvision does not help.** Steam is not darkness. That goes for Setha's and Calix's
+  then it settles back. Any creature, **the party included**, can do it as an action.
+- **Darkvision does not help.** That goes for Setha's and Calix's
   sixty feet — **and for the quasit's hundred and twenty**, so it cannot see in the steam
   either. Say this out loud when a player
-  asks. Fighting here rather than on the gallery takes the quasit's darkvision away.
+  asks.
 
 **Setha is naked and unarmed in a tub.** No armour, no instrument, and the knife is on the
 bench across the room. She does not want this fight and will end it with a spell rather
@@ -729,7 +728,7 @@ than a weapon if she can.
 below are marked; the rest is off their blocks in
 [the godstone dagger](the-godstone-dagger.md) §11.*
 
-**Setha Renk — Bard 3 (Lore).** Fights to get the knife back and make her boat.
+**Setha Renk — Bard 4 (Lore).** Fights to get the knife back and make her boat.
 
 - **Minor Illusion** `[new]` — a voice in the steam. *"She's at the door."* The party go
   the wrong way, and it costs her nothing.
@@ -740,34 +739,34 @@ below are marked; the rest is off their blocks in
 - **Suggestion** — she uses it to end the fight. *"Put it down and walk out."*
 - **Heat Metal** `[new]` — see below. She is the only person in either crew who can cast
   it.
-- **Cutting Words** — a d6 off the roll that matters, from anywhere in the room.
+- **Cutting Words** — a d6 off one roll, from anywhere in the room.
 
-`[DM]` **Bard 3 knows six spells and she is now at seven, so drop *Charm Person*** — she
-has *Suggestion*, which does the same job better, and she would not charm the party. That leaves Silent Image, Disguise Self, Detect Magic, Invisibility, Suggestion and
-Heat Metal.
+`[DM]` **Bard 4 prepares seven spells, so she keeps all seven:** Charm Person, Silent
+Image, Disguise Self, Detect Magic, Invisibility, Suggestion and Heat Metal. She has four
+1st-level slots and three 2nd-level slots.
 
 **Heat Metal, and who has it.** It is on the **bard, druid and artificer** lists, so in
 this building that is **Setha** and, on the other side, **Blackacre**. Pim is an Artificer
-3 and does not have second-level slots yet, and it is on nobody else's list — not Issa's,
+4 and does not have second-level slots yet, and it is on nobody else's list — not Issa's,
 not Calix's.
 
 - **The two targets in the room are the copper and the door.** The copper is the biggest
   piece of metal in the building; the door is iron-banded with an iron latch
   ([the bath house](../lore/the-tally-house-and-the-guest-house.md#the-building-settling)).
-- **It does not seal anything.** RAW it is 60 feet, concentration up to a minute, **2d8
-  fire on contact** and again on a bonus action each turn. Nobody can hold the latch, so people stop
-  using the door. It is not locked, and a bath house is full of wet towels.
+- RAW it is 60 feet, concentration up to a minute, **2d8 fire on contact** and again on a
+  bonus action each turn. The latch is too hot to hold, so the party stop using the door.
+  The door stays unlocked, and a bath house is full of wet towels.
   **Let a player who thinks of the towel have it.**
-- **The party wear metal.** Setha is naked in a
-  tub and Jasper is in heavy armour. A creature wearing the heated object takes the damage
+- **The party wear metal.** Jasper wears heavy armour. A creature wearing the heated object takes the damage
   and makes a CON save or drops it, and armour cannot be dropped in a hurry.
 - `[run]` **Heating the copper makes the room worse.** A copper heated red-hot in a closed
   stone room throws steam: count the whole bath house **heavily obscured** while she holds
-  the spell. This is what she wants: she cannot see either, but she is not the one trying to carry
-  something out.
+  the spell. This is what she wants: she cannot see either, but the party are the ones trying to
+  carry the knife out.
 
-**Issa Quib — Cleric 3 (Grave).** She does not care about the steam. Everything she has
-works blind or near enough.
+**Issa Quib — Cleric 4 (Grave).** Silence needs no target and works in any steam. Command,
+Hold Person, Bane and Path to the Grave need a creature she can see, so they work in light
+steam and fail in heavy.
 
 - **Silence** — a twenty-foot sphere of it. Nobody shouts for Doruk, and nobody with a
   verbal component casts.
@@ -775,28 +774,26 @@ works blind or near enough.
 - **Hold Person**, **Bane**, and **Path to the Grave** (Channel Divinity) — the curse goes
   on whoever is holding the knife, and the next hit on them is doubled.
 - `[DM]` **Sacred Flame needs a target she can see.** Heavy steam stops it. Play that
-  honestly; that is most of what the steam does for the party.
+  honestly.
 
-**Calix Vire — Wizard 3 (Divination).** Unbothered. She flips to decide whether to fight
-at all.
+**Calix Vire — Wizard 4 (Divination).** She flips her coin to decide whether to fight.
 
 - **Mirror Image** `[new]` — three duplicates in a room where nobody can see properly.
-- **Silent Image** `[new]` — the room is already obscured, so she uses it for a wall that
-  is not there.
+- **Silent Image** `[new]` — the room is already obscured, so she uses it for a false wall.
 - **Misty Step** — to the doorway, and she stands in the door.
 - **Sleep**, **Detect Thoughts**, **Alarm** as written.
-- **Portent** — two dice, and they fire the moment somebody is seen.
+- **Portent** — two dice, and she uses them as soon as she sees someone.
 
 **The toad.** Quasit: **Scare** (DC 10 Wisdom save, frightened), a poisoned claw,
 invisibility at will, and Magic Resistance. `[run]` **If the party kill it in front of
-Calix, she loses the voice she has been asking for answers.** She does not know what it
+Calix, she loses the voice she asks for answers.** She does not know what it
 was.
 
 ### Round one — what each of them does `[run]`
 
 *Roll initiative and read down. Every first move below is what that character does on their
-first turn, and none of them are trying to kill the party: Setha wants the
-knife back and her boat, and the other two work for her.*
+first turn. All three fight to get the knife back, not to kill: Setha wants the
+knife and her boat, and the other two work for her.*
 
 | Who | Init | AC | First move |
 |---|---|---|---|
@@ -805,8 +802,7 @@ knife back and her boat, and the other two work for her.*
 | **Calix** | +2 | 15 | Walks to the doorway, then **Mirror Image** |
 | **Issa** | +2 | 13 | **Command** — *"Drop."* — or **Silence** on the door |
 
-**Setha is naked in a tub.** No armour, no instrument, no knife — it is on the bench across
-the room. AC 12 is her Dexterity and nothing else.
+AC 12 is Setha's Dexterity and nothing else.
 
 **Calix has Mage Armor up** `[new]` — she has been sitting on that bench for twenty
 minutes with nothing to do. Without it she is AC 12.
@@ -846,9 +842,9 @@ action.
   her thirty feet, so this costs her nothing. Whoever is carrying the knife has to get past
   a wizard to leave.
 - **Action: Mirror Image.** Three duplicates, in a room where nobody can see properly.
-- **She does not cast Misty Step in round one.** She has two second-level slots and Mirror
-  Image took one; the other is how she gets out, or gets back to the bench, on a later
-  round.
+- **She does not cast Misty Step in round one.** She has three second-level slots and
+  Mirror Image took one; the other two are how she gets out, or gets back to the bench, on
+  a later round.
 - **Portent** — she has two dice and she spends one the moment a party member is visible
   and makes an attack roll, save or
   ability check she wants changed. She cannot use it on a creature she cannot see.

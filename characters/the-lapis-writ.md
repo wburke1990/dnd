@@ -51,7 +51,7 @@ status: reference
 ## The five
 
 **[Setha Renk](../world/suartleheim-eet/maalm/encounters/tavern-rival-crews.md#setha-renk--half-elf--lapis-writ-leader-blackacres-mirror)**
-— half-elf, leader, Bard 3 (College of Lore). `↔` [Blackacre](blackacre.md)
+— half-elf, leader, Bard 4 (College of Lore). `↔` [Blackacre](blackacre.md)
 
 Her mother was the last of a founder house with a live claim to a reserved,
 elves-only council seat, and allied the house with Preem's cabal. One of the old
@@ -65,7 +65,7 @@ only unsent copy of the names out through the exit and left her co-founder and t
 hired diggers to drown, then buried them off the Valley path.
 
 **[Doruk Pell](../world/suartleheim-eet/maalm/encounters/tavern-rival-crews.md#doruk-pell--dwarf--the-writs-closer-sarrics-mirror)**
-— dwarf, the crew's fighter, Fighter 3 (Battle Master). `↔` [Sarric](sarric.md)
+— dwarf, Fighter 4 (Battle Master). `↔` [Sarric](sarric.md)
 
 A Suartleheim powderman who used the craft in the pogroms at home — burning out
 the orc quarters of the port towns, families and town-born half-orcs who had never
@@ -75,14 +75,14 @@ and he points back to Hjörungavágr three hundred years ago, where his own peop
 destroyed the orc fleets. He does not regret it. He speaks kindly and buys the drinks.
 
 **[Issa Quib](../world/suartleheim-eet/maalm/encounters/tavern-rival-crews.md#issa-quib--halfling--writ-tomb-walker-aniesss-mirror)**
-— halfling, the one who goes into the tombs, Cleric 3 (Grave Domain). `↔` [Aniess](aniess.md)
+— halfling, the one who goes into the tombs, Cleric 4 (Grave Domain). `↔` [Aniess](aniess.md)
 
 Cold to the touch, and her breathing is shallow. She sought out an old funerary rite of
 the dead empire's death-cult and paid for it. It left her calm: the mummies and the quiet in the tombs do not bother her. She can cast
 *Locate Object* on anything she has seen inside thirty feet, including the peseshkef.
 
 **[Bram Hale](../world/suartleheim-eet/maalm/encounters/tavern-rival-crews.md#bram-hale--human--writ-muscle-jaspers-mirror)**
-— human, muscle, Fighter 3 (Champion). `↔` [Jasper](jasper.md)
+— human, Fighter 4 (Champion). `↔` [Jasper](jasper.md)
 
 Powerful people wrecked his home when he was a boy, and he decided he would not be
 weak again. He took work from people like them and kept taking harder jobs until a
@@ -90,7 +90,7 @@ chartered crew hired him. He tells all of it openly. The dock crews
 at Aar like him. He takes the first watch on the guest house gallery.
 
 **[Calix Vire](../world/suartleheim-eet/maalm/encounters/tavern-rival-crews.md#calix-vire--elf--writ-pathfinder-paxs-mirror)**
-— elf, pathfinder, Wizard 3 (School of Divination). `↔` [Pax](pax.md)
+— elf, pathfinder, Wizard 4 (School of Divination). `↔` [Pax](pax.md)
 
 A worn coin in hand, a well-fed toad on her shoulder. She flips
 the coin at every fork in the road and goes the way it tells her. She had a
@@ -102,16 +102,17 @@ for God is the toad's telepathy. The toad is Preem's quasit.
 
 ## Numbers
 
-All five are level 3. Full blocks, spell lists and the bath-house variants are in
+All five are level 4, proficiency bonus +2. Full blocks, spell lists and their
+unarmoured blocks for the bath house are in
 [the godstone dagger §11](../world/suartleheim-eet/raand-copaa/encounters/the-godstone-dagger.md).
 
-| Who | Class | HP | AC | Armour |
-|---|---|---|---|---|
-| Setha Renk | Bard 3 (Lore) | 24 | 14 | studded leather |
-| Doruk Pell | Fighter 3 (Battle Master) | 31 | 18 | chain mail and shield |
-| Bram Hale | Fighter 3 (Champion) | 28 | 17 | chain shirt and shield |
-| Issa Quib | Cleric 3 (Grave) | 18 | 14 | leather |
-| Calix Vire | Wizard 3 (Divination) | 17 | 15 | *Mage Armor* |
+| Who | Class | HP | AC | Armour | Level 4 feat |
+|---|---|---|---|---|---|
+| Setha Renk | Bard 4 (Lore) | 31 | 14 | studded leather | +2 Charisma |
+| Doruk Pell | Fighter 4 (Battle Master) | 40 | 18 | chain mail and shield | Sentinel |
+| Bram Hale | Fighter 4 (Champion) | 44 | 17 | chain shirt and shield | Tough |
+| Issa Quib | Cleric 4 (Grave) | 23 | 14 | leather | +2 Wisdom |
+| Calix Vire | Wizard 4 (Divination) | 22 | 15 | *Mage Armor* | Lucky |
 
 The toad has 7 hit points and AC 13.
 

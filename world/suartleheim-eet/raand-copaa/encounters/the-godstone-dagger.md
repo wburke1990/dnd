@@ -416,20 +416,17 @@ Expertise in two skills and Sneak Attack 1d6.
   space he can see** within 15 feet. AC 16, **1 hit point**, immune to all conditions, his
   size, occupies its space. Any damage destroys it.
 - He can command it to move 30 feet in any direction with no action. **It moves as a creature
-  does. Nothing in the feature lets it pass through a wall or a closed door.** If it is
+  does. Walls and closed doors stop it.** If it is
   ever more than 30 feet from him at the end of his turn, it is destroyed.
 - Bonus action to **swap places with it** — a teleport, costing 15 feet of his movement.
 - His attacks can originate from the echo's space, and he can take opportunity attacks from
   it. **Unleash Incarnation** gives one extra melee attack from the echo, CON modifier
   times per long rest.
-- Also Second Wind, Action Surge, a Fighting Style. *(Seeing and hearing through the echo at
-  up to 1,000 feet is **Echo Avatar**, a 7th-level feature he does not have.)*
+- Also Second Wind, Action Surge, a Fighting Style.
 
-**He can teleport in and take it, but only from arm's reach.** Yes — from arm's reach,
-and only from arm's
-reach. The echo cannot go through the wall and cannot leave his 30-foot leash, so to put
+**He can teleport in and take it, but only from arm's reach.** The echo cannot go through the wall and cannot leave his 30-foot leash, so to put
 himself in Renk's room he has to be **standing on the gallery outside an open window** when
-he does it. He cannot do it from the wharf. And the echo is an image
+he does it. And the echo is an image
 **of him**, one hit destroys it, and it cannot lift or carry anything, so the knife has to
 come out in his own hands.
 
@@ -441,83 +438,97 @@ bear-man. **Have him offer it anyway** when a player asks:
 > the knife is gone, and there is one thing in this town that looks like me."*
 
 If the party take him up on it, he does it. The price is the posting, and the Order loses
-its only watcher on what leaves Aar by sea — which is what he was actually sent for, and worth
-more to them than one knife. Say that to the table before they choose.
+its only watcher on what leaves Aar by sea. The Order sent him to watch what leaves Aar by
+sea, and they value that above the knife. Say that to the table before they choose.
 
 ### Hit points and AC `[new — Will 9/8]`
 
-*All five are level 3. Average hit points — maximum at first level, then the average roll
-per level after — with the Constitution modifier shown so the numbers can be adjusted.*
+*All five are level 4, proficiency bonus +2. Average hit points — maximum at first level,
+then the average roll per level after — with the Constitution modifier shown so the numbers
+can be adjusted.*
 
-| Who | Class | HP | AC | CON | Armour |
-|---|---|---|---|---|---|
-| **Setha Renk** | Bard 3 (d8) | **24** | **14** | +2 | studded leather |
-| **Doruk Pell** | Fighter 3 (d10) | **31** | **18** | +3 | chain mail and shield |
-| **Bram Hale** | Fighter 3 (d10) | **28** | **17** | +2 | chain shirt and shield |
-| **Issa Quib** | Cleric 3 (d8) | **18** | **14** | +0 | leather |
-| **Calix Vire** | Wizard 3 (d6) | **17** | **15** | +1 | Mage Armor |
+| Who | Class | HP | AC | CON | Armour | Level 4 feat |
+|---|---|---|---|---|---|---|
+| **Setha Renk** | Bard 4 (d8) | **31** | **14** | +2 | studded leather | +2 Charisma |
+| **Doruk Pell** | Fighter 4 (d10) | **40** | **18** | +3 | chain mail and shield | Sentinel |
+| **Bram Hale** | Fighter 4 (d10) | **44** | **17** | +2 | chain shirt and shield | Tough (+8 HP, counted) |
+| **Issa Quib** | Cleric 4 (d8) | **23** | **13** | +0 | leather | +2 Wisdom |
+| **Calix Vire** | Wizard 4 (d6) | **22** | **15** | +1 | Mage Armor | Lucky |
 
-- **Issa has the lowest hit points of the five.** CON +0 fits what the rite
-  left her — a living halfling, cold and shallow-breathed.
+- **Issa has the lowest hit points of the five.** She is cold to the touch and
+  breathes shallowly. CON +0.
 - **Calix is AC 12 without Mage Armor**, and it lasts eight hours.
 - **In the bath house those numbers change.** Setha is AC 12 with no armour, and Doruk and
   Bram are not in the room ([the run to Copaa](the-run-to-copaa.md), Part Two).
 - **The toad is a quasit**: **7 hit points**, AC 13.
 
-**[Setha Renk](../../maalm/encounters/tavern-rival-crews.md) — half-elf, Bard 3
+**[Setha Renk](../../maalm/encounters/tavern-rival-crews.md) — half-elf, Bard 4
 (College of Lore).**
 
-- **Darkvision 60 feet.** She can see the room in the dark.
+- **Darkvision 60 feet.**
 - **Fey Ancestry.** Advantage on saves against being charmed, and she cannot be put to
-  sleep by magic. *Sleep* and *Charm Person* are bad plans.
+  sleep by magic. *Sleep* does nothing to her, and she has advantage on the save against
+  *Charm Person*.
 - **Cutting Words** (reaction, 60 feet, spends a Bardic Inspiration die) — subtract d6 from
   a creature's attack roll, ability check, or **damage roll**. An ability check includes
-  Sleight of Hand and Stealth. This is how the Writ take a d6 off a theft roll.
-- Expertise, Jack of All Trades, and 2nd-level slots: *Suggestion*, *Invisibility*,
-  *Charm Person*, *Disguise Self*, *Detect Magic*.
+  Sleight of Hand and Stealth. She uses it to take a d6 off a PC's Sleight of Hand or
+  Stealth roll.
+- Expertise, Jack of All Trades, four 1st-level slots and three 2nd-level slots. She
+  prepares seven spells: *Suggestion*, *Invisibility*, *Charm Person*, *Disguise Self*,
+  *Detect Magic*, *Silent Image* and *Heat Metal*. Three cantrips, *Minor Illusion* among
+  them.
+- **+2 Charisma** at level 4, so her spell save DC and spell attack are 1 higher than at
+  level 3.
 - She has read her own knife with *Detect Magic* at some point. It registers, which is
-  where the family's talk of luck comes from. It does not tell her what it is made of.
+  where the family's talk of luck comes from.
 
-**[Issa Quib](../../maalm/encounters/tavern-rival-crews.md) — halfling, Cleric 3
-(Grave Domain).** Aniess's counterpart, and the one who can find the knife after it is taken.
+**[Issa Quib](../../maalm/encounters/tavern-rival-crews.md) — halfling, Cleric 4
+(Grave Domain).** Aniess's counterpart. She can find the knife after it is taken.
 
 - **Locate Object** (2nd level) — she has seen the peseshkef inside 30 feet, so she can
   find it: the nearest such object **within 1,000 feet**, concentration up to 10 minutes.
   **A thin sheet of lead blocks it.**
-- Get more than 1,000 feet out, or
-  wrap it in lead — and Aar is an ore port with lead sheet lying on the wharf. The canal
-  is the way out of range.
+- The party can break the spell by taking the knife more than 1,000 feet away, which the
+  canal does, or by wrapping it in lead. Lead sheet lies on the wharf at Aar.
 - **Lucky** (reroll a 1 on any attack roll, ability check or save) and **Brave**. Lightfoot
   halflings also get **Naturally Stealthy.**
-- Also *Bane*, *Command*, *Silence*, *Hold Person*, and Channel Divinity.
+- Also *Bane*, *Command*, *Silence*, *Hold Person*, *Protection from Evil and Good*, and
+  Channel Divinity. Four 1st-level slots and three 2nd-level slots. Her fourth cantrip is
+  *Toll the Dead*.
+- **+2 Wisdom** at level 4, so her spell save DC and spell attack are 1 higher than at
+  level 3.
 
-**[Calix Vire](../../maalm/encounters/tavern-rival-crews.md) — elf, Wizard 3 (School
-of Divination).** The hardest of the Writ to get past.
+**[Calix Vire](../../maalm/encounters/tavern-rival-crews.md) — elf, Wizard 4 (School
+of Divination).**
 
-- **Elves do not sleep.** She trances four hours, so half of any night has her awake.
+- She trances for four hours a night and is awake for the rest.
 - **Portent** — two d20s rolled after each long rest, which she can use to **replace an
   attack roll, saving throw or ability check** made by herself or a creature **she can
   see**, chosen **before** the roll.
-- `[settled]` **Portent does not fire against the party sneaking.** She cannot see them, and
-  if she could they would already be caught. It is a threat in the open: the wager for the
+- `[settled]` **Portent cannot help against a party she cannot see.** If she could see
+  them they would already be caught. She uses it in the open: the wager for the
   knife, a Deception or Persuasion check across a table, a save once a fight starts, or the
   chase after they are spotted. **Save at least one die for the wager** — she can hand Renk a
   19 or hand the party a 3. Do not tell the table the die was spent.
 - **Alarm**, cast as a ritual, so it costs her no slot to ward a door, a window, or a
   20-foot cube of gallery for 8 hours. The mental ping reaches her within a mile **and wakes
-  her if she is asleep** — and she does not sleep anyway. This, and the quasit, are what
-  actually catch an intruder. Also *Detect Magic*, *Sleep*, *Misty Step*, *Detect
-  Thoughts*.
+  her if she is asleep**. Alarm and the quasit are how she catches an intruder. Also *Detect Magic*, *Sleep*, *Misty Step*, *Detect
+  Thoughts*, and at level 4 *Shield* and *Hold Person* in her spellbook. Four 1st-level
+  slots and three 2nd-level slots.
+- **Lucky** (level 4 feat) — 2 Luck points per long rest. She spends one to give herself
+  advantage on a d20 roll, or to give an attack roll against her disadvantage.
 - **The quasit.** Her pet toad is Preem's quasit. Darkvision 120 feet, invisible at will,
-  and it does not sleep either. Whatever it sees, Preem hears.
+  and it does not sleep either. Preem learns whatever it sees.
 
-**[Doruk Pell](../../maalm/encounters/tavern-rival-crews.md) — dwarf, Fighter 3
+**[Doruk Pell](../../maalm/encounters/tavern-rival-crews.md) — dwarf, Fighter 4
 (Battle Master).** Darkvision 60 feet, sleeps across Renk's door, 4d8 superiority dice with
-Riposte, Trip Attack and Menacing Attack.
+Riposte, Trip Attack and Menacing Attack. **Sentinel** (level 4 feat): a creature he hits
+with an opportunity attack has speed 0 for the rest of the turn, and he can make an
+opportunity attack on a creature within 5 feet that Disengages or attacks someone else.
 
-**[Bram Hale](../../maalm/encounters/tavern-rival-crews.md) — human, Fighter 3
-(Champion).** No darkvision, and he takes the first watch. His watch is the hour with no
-darkvision on the door.
+**[Bram Hale](../../maalm/encounters/tavern-rival-crews.md) — human, Fighter 4
+(Champion).** **Tough** (level 4 feat), counted in his 44 hit points. No darkvision, and he
+takes the first watch.
 
 ## Connections
 

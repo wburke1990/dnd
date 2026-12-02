@@ -105,76 +105,88 @@ Healing in combat comes from Halvard's Lay on Hands.
 ## Combat stats — running the crew in a fight
 
 `[loose]` Compact allied blocks so the GM can run all four fast without a
-monster manual open. Tuned as **level 3–4 equivalents** — a step past a
-level-2/3 party — for the
-[docks fight](../world/suartleheim-eet/maalm/encounters/docks-departure.md) and any time the alliance
-fights beside the party. Each carries a **ranged option**: their
-signature move at the docks is a **surprise volley from Cassia's boat**, so
-every member can open at range before closing. Round the numbers to taste.
+monster manual open. `[Will 12/1]` All four are **level 5**, proficiency bonus +3, one level above the
+party, who are level 4. They were level 4 at the
+[docks fight](../world/suartleheim-eet/maalm/encounters/docks-departure.md). Each carries
+a **ranged weapon**: at the docks they opened with a **surprise volley from Cassia's
+boat**, and every member can open at range before closing. Round the numbers to taste.
 
 ### Captain Cassia Roan — battle-captain
 
-*Human, leader.* **AC 18** (chain mail, shield) · **HP 39** · **Speed 30 ft.**
+*Human, leader, Fighter 5.* **AC 18** (chain mail, shield) · **HP 47** · **Speed 30 ft.**
 · **Init +2**
 
-- **Multiattack.** Two melee attacks, or one ranged.
-- **Longsword** +6, 8 (1d8 + 4) slashing.
-- **Heavy Crossbow** +5, 8 (1d10 + 3) piercing — her surprise-round opener.
+- **Extra Attack.** Two melee attacks, or one heavy crossbow shot, because the
+  crossbow has the Loading property.
+- **Longsword** +7, 8 (1d8 + 4) slashing.
+- **Heavy Crossbow** +6, 8 (1d10 + 3) piercing — her first shot in the surprise round.
+- **Action Surge** (once per short rest) — one more action on her turn. **Second Wind**
+  (bonus action) heals 1d10 + 5, and with **Tactical Shift** she then moves up to 15
+  feet without provoking opportunity attacks.
 - **Tactician (Bonus Action).** One ally Cassia can see may use its **reaction**
   to move up to half its speed or make one weapon attack. At the docks she uses
   it to give the party a free move toward the boat.
 
 ### Halvard Stone — shieldbearer
 
-*Suartleheim dwarf, paladin.* **AC 20** (plate,
-shield) · **HP 45** · **Speed 25 ft.** · **Init +0**
+*Suartleheim dwarf, Paladin 5.* **AC 20** (plate,
+shield) · **HP 54** · **Speed 25 ft.** · **Init +0**
 
-- **Warhammer** +6, 9 (1d8 + 4) bludgeoning. Once per short rest he can pour a
-  **smite** into a hit: +9 (2d8) radiant.
-- **Javelin** +6, 8 (1d6 + 4) piercing, thrown 30/120 — what he throws in the
-  opening volley before he can reach anyone.
-- **Guardian (Reaction).** When an ally within 5 ft. is hit, Halvard makes
-  himself the target and takes the hit.
-- **Lay on Hands.** A pool of **15 HP**; touch an ally (or himself) to spend any
+- **Extra Attack.** Two warhammer attacks, or two javelins.
+- **Warhammer** +7, 9 (1d8 + 4) bludgeoning.
+- **Divine Smite** (bonus action, once per turn, after he hits) — spends a slot for
+  +9 (2d8) radiant, or +13 (3d8) with a 2nd-level slot. He has four 1st-level slots and
+  two 2nd-level slots, shared with his other paladin spells.
+- **Javelin** +7, 8 (1d6 + 4) piercing, thrown 30/120 — what he throws in the
+  surprise round before he can reach anyone.
+- **Guardian (Reaction).** When an ally within 5 ft. is hit, Halvard becomes
+  the target of the attack instead.
+- **Lay on Hands.** A pool of **25 HP**; touch an ally (or himself) to spend any
   amount as an action. Halvard is the crew's healer; a
   [rescue](#the-alliance--and-the-anti-tpk-lever) depends on his healing and on
   the crew hauling a downed PC aboard.
 
 ### Nuru — valley mage
 
-*Valley-born tomb-warden line, keeper of the split-rune.* **AC 12** · **HP 27**
+*Valley-born, from a family of tomb wardens, keeper of the split-rune, Wizard 5.* **AC 12** · **HP 33**
 · **Speed 30 ft.** · **Init +2**
 
-- **Fire Bolt (cantrip)** +6, 11 (2d10) fire, range 120 ft. — her surprise-round
-  opener, and her main attack all fight.
-- **Spells (3 slots, use freely and forget the bookkeeping):** *Magic Missile*
-  (auto-hit, 3×[1d4+1] force); *Scorching Ray* (three rays, +6, 7 [2d6] fire
+- **Fire Bolt (cantrip)** +7, 11 (2d10) fire, range 120 ft. — her first attack in
+  the surprise round, and her main attack for the rest of the fight.
+- **Spells (four 1st-level, three 2nd-level and two 3rd-level slots; spell save DC
+  15):** *Magic Missile*
+  (auto-hit, 3×[1d4+1] force); *Scorching Ray* (three rays, +7, 7 [2d6] fire
   each); *Web* or *Grease* to wall off a wave and cover the run to the boat;
+  *Fireball* (3rd level, 20-ft radius, DC 15 Dexterity, 28 [8d6] fire, half on a
+  save); *Counterspell* (3rd level, reaction);
   *Shield* as a reaction; *Mage Armor* pre-cast raises her AC from 12 to 15 —
   she has it up at the docks.
 - **The split-rune.** Nuru keeps the
   [rescue signal](#the-alliance--and-the-anti-tpk-lever). She splits the glyph
-  for the party **after** the docks fight, once they've come through it beside
-  the crew.
+  for the party **after** they have fought beside the crew at the docks.
 
 ### Corvin Lark — scout & face
 
-*Half-elf, the crew's eyes and bow.* **AC 15** (studded leather) · **HP 30** ·
-**Speed 30 ft.** · **Init +4**
+*Half-elf, the crew's scout and archer, Rogue 5 (Assassin).* **AC 15** (studded leather) ·
+**HP 37** · **Speed 30 ft.** · **Init +4**, with advantage
 
-- **Multiattack.** Two ranged, or two melee.
-- **Longbow** +6, 7 (1d8 + 3) piercing, range 150/600 — the highest ranged damage
-  in the opening volley.
-- **Shortsword** +6, 6 (1d6 + 3) piercing.
-- **First Shot (once per turn).** When Corvin hits a creature that **hasn't
-  acted yet this combat** (everything, on the surprise round) or a creature he
-  has advantage against, add +7 (2d6) to the damage. On the surprise round this
-  usually kills a guard.
+- **One attack a turn.** Most of his damage comes from Sneak Attack.
+- **Longbow** +7, 7 (1d8 + 3) piercing, range 150/600 — the highest ranged damage
+  in the surprise round.
+- **Shortsword** +7, 6 (1d6 + 3) piercing.
+- **Sneak Attack (once per turn).** When Corvin hits a creature he has advantage
+  against, or one with an ally of his next to it, add +10 (3d6) to the damage.
+- **First Shot (Assassinate).** He has advantage on attacks against a creature that
+  **hasn't acted yet this combat** (every creature, in the surprise round), and on his first
+  turn his Sneak Attack adds 5 more. On the surprise round this usually kills a guard.
+- **Cunning Strike.** He can drop 1d6 of Sneak Attack to trip the target (DC 14
+  Dexterity save or prone), poison it (DC 14 Constitution save or poisoned), or
+  withdraw half his speed without provoking opportunity attacks.
 - **Cunning Action (Bonus Action).** Dash, Disengage, or Hide.
+- **Uncanny Dodge (Reaction).** He halves the damage of one attack that hits him.
 
-> **Healing.** **Halvard's Lay on Hands** (15 HP), plus **Nuru's** spare slot
-> for *Cure Wounds* if you want a second source. **No PC dies at the docks;** if
-> one goes down, Halvard and the crew bring them round on the boat.
+> **Healing.** **Halvard's Lay on Hands** (25 HP) is the crew's healing. If a PC goes
+> down at the docks, Halvard and the crew bring them round on the boat.
 
 ## How they meet
 

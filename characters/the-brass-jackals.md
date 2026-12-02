@@ -46,7 +46,7 @@ status: reference
 ## The five
 
 **[Veska Tull](../world/suartleheim-eet/maalm/encounters/tavern-rival-crews.md#veska-tull--human--brass-jackals-leader-doruks-cross-crew-mirror)**
-— human, leader, Cleric 3 (Light), lapsed.
+— human, leader, Cleric 4 (Light), lapsed.
 
 A poor Kuru girl with a talent for preaching who rose fast in the Church of Sunne,
 preaching the reconquest as holy work. Her job was the pogroms: she went ahead of the
@@ -59,7 +59,7 @@ she lets them. If she ever preaches against them, Kuru learns she survived Sukke
 She makes one cheap drink last all evening.
 
 **[Hadda Vimm](../world/suartleheim-eet/maalm/encounters/tavern-rival-crews.md#hadda-vimm--dwarf--brass-jackals-quartermaster)**
-— dwarf, quartermaster, Rogue 3 (Thief), Expertise in Investigation and Insight.
+— dwarf, quartermaster, Rogue 4 (Thief), Expertise in Investigation and Insight.
 
 She keeps the coin, the supplies, the map, and the record of every Jackal they have
 buried, by name, going back to the scavenging years. She prices
@@ -70,7 +70,7 @@ shows nobody, listing what she cannot explain about this job. They are broke and
 there is no other work.
 
 **[Sefi](../world/suartleheim-eet/maalm/encounters/tavern-rival-crews.md#sefi--halfling--brass-jackals-scout)**
-— lightfoot halfling, scout, Rogue 2.
+— lightfoot halfling, scout, Rogue 3 (Thief).
 
 A war-orphan the Jackals pulled out of a port wrecked in the reconquest, raised as
 the crew's kid. She admired Riska and pulled on the kit when Riska did not come
@@ -80,7 +80,7 @@ and a level below the scout she replaced. Hadda waters her drink. 🔒 She has n
 told that Riska died doing this job, and Veska wants to keep her alive.
 
 **[Mogg](../world/suartleheim-eet/maalm/encounters/tavern-rival-crews.md#mogg--half-orc--brass-jackals-enforcer--storyteller-doruks-cross-crew-mirror)**
-— half-orc, enforcer and storyteller, Barbarian 3 (Path of the Ancestral
+— half-orc, enforcer and storyteller, Barbarian 4 (Path of the Ancestral
 Guardian).
 
 Every half-orc descends from the drowned Muspel, and Mogg tells the old sagas —
@@ -97,7 +97,7 @@ did.
 > and [ships and sea power](../world/the-sea/lore/ships-and-sea-power.md).
 
 **[Pim Riddle](../world/suartleheim-eet/maalm/encounters/tavern-rival-crews.md#pim-riddle--gnome--brass-jackals-alchemist--trap-breaker)**
-— gnome, alchemist and trap-breaker, Artificer 3 (Alchemist).
+— gnome, alchemist and trap-breaker, Artificer 4 (Alchemist).
 
 A real alchemist once, who landed with the Jackals because grave-work pays and
 nothing else would take a nervous gnome. The work means going down first, alone,
@@ -115,15 +115,26 @@ on Hadda's suspicions.
 
 ## Numbers
 
-All five were statted `[new — Will 9/1]`. The class lines above are the whole of
-it; hit points and AC have not been written down the way the
-[Writ's](the-lapis-writ.md) were. Three things come up in play:
+`[Will 12/1]` Four are level 4 and Sefi is level 3, proficiency bonus +2. Hit points
+are averages. The
+[ford run sheet](../world/suartleheim-eet/brauron/encounters/the-brass-jackals-at-the-ford-run-sheet.md)
+keeps their level 3 numbers, because that fight began before they levelled.
+
+| Who | Class | HP | AC | Attack | Level 4 feat |
+|---|---|---|---|---|---|
+| Veska Tull | Cleric 4 (Light) | 27 | 16 | Mace +5, 6 (1d6 + 3) | +2 Strength |
+| Hadda Vimm | Rogue 4 (Thief) | 31 | 15 | Shortsword +6, 7 (1d6 + 4), Sneak Attack 2d6 | +2 Dexterity |
+| Sefi | Rogue 3 (Thief) | 21 | 14 | Shortsword +5, 6 (1d6 + 3), Sneak Attack 2d6 | — |
+| Mogg | Barbarian 4 (Ancestral Guardian) | 41 | 14 | Greataxe +6, 12 (1d12 + 6) raging | +2 Strength |
+| Pim Riddle | Artificer 4 (Alchemist) | 27 | 16 | — | +2 Intelligence |
+
+Pim has three 1st-level slots and reaches 2nd-level slots at Artificer 5.
 
 - **No healer.** Veska prepares nothing.
-- **Mogg's Ancestral Guardians** raise the dead Muspel around him, which is what
-  happens if the fight with Doruk goes past fists. Half-orc Relentless Endurance
+- **Mogg's Ancestral Guardians** raise the dead Muspel around him when he rages, so
+  they appear if he rages in the fight with Doruk. Half-orc Relentless Endurance
   drops him to 1 hit point instead of 0, once per long rest.
-- **Pim's compounds** are how the Jackals open a sealed or trapped door.
+- **Pim opens sealed or trapped doors** with his compounds.
 
 ## How they travel
 
