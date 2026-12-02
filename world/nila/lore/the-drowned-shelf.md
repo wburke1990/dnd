@@ -83,23 +83,52 @@ the Valley of the Kings, and Preem pays more for them.
 
 ## 5. Volcano land or sea-floor land
 
-The world is short of land (see [the campaign overview §5](campaign-overview.md)). There
-are two ways to get more, and the two Foundations each hold one:
+`[settled — Will, 12/2]` The world is short of land, and more land means less food: a
+cold world has more land and less to eat, a warm world more to eat and less land (see
+[the campaign overview §5](campaign-overview.md)). The two Foundations want the coming
+pass to fall opposite ways. A slow pass drowns the shelf. A fast pass leaves it dry.
 
-- **Volcanic land.** The [First Foundation](the-first-foundation.md) steers a pass to raise
-  new islands. The soil is young and very fertile. The warm centuries that make the soil
-  also drown the shelf.
-- **Sea-floor land.** `[settled — Will, 12/2]` The [Second Foundation](the-second-foundation.md),
-  through [the Company](the-company.md), walls off shallow sea floor with dikes, pumps it
-  dry, and farms it. The Company records the shelf as land that belongs to nobody. It is
-  full of graves, and the Company's farms sit on top of them.
+### The First Foundation: a slow pass and a high sea
+
+The [First Foundation](the-first-foundation.md) keeps a pass slow. The magma demon wins
+the contest, the lava flows out and builds new islands, and the ash years are short. Then
+come the warm centuries: more rain, stronger currents, more fish, and young volcanic soil
+that grows more than any old field. The sea rises and drowns the shelf, and the people
+living on it move up or go into the water.
+
+### The Second Foundation: a fast pass and a dry shelf
+
+The [Second Foundation](the-second-foundation.md) wants the pass fast. The sky dragon
+wins, the volcano at the hot spot explodes as Krakatoa did, and ash covers the sky for years, as it did when the
+Amseh empire fell. The world turns cold, the ice grows, and the sea drops. The shelf comes
+up dry around every coast, more land than any volcano has ever raised. Harvests fail
+everywhere, and the armies fighting over Musleheim starve or freeze with everyone else
+(see [the Second Foundation §6](the-second-foundation.md)).
+
+The Foundation has prepared to live through that and own the land and grain that are
+left. [The Company](the-company.md) carries out its preparations:
+
+- **Sea-floor farming.** The Company walls off shallow sea floor with dikes, pumps it dry,
+  and farms it. It records the shelf as land that belongs to nobody. The shelf is full of
+  graves, and the Company's farms sit on top of them. When the sea drops, the Company
+  already knows how to farm the land that comes up.
+- **Farming in the cold.** The Company is learning to work drained, salty ground: rinsing
+  the salt out with rainwater over several seasons, planting barley and other crops that
+  take salt, and growing hardy grains that ripen in a short, cold summer. `[OPEN]` Which
+  crops, and where the party can see the trial fields.
+- **Granaries.** `[idea]` The Company stores grain against the cold years. When the
+  harvests fail, it sells grain for land, and owns the farms of everyone who survives.
+  Joseph did the same in Egypt (Genesis 41 and 47): seven years of plenty stored against seven
+  years of famine, and then the grain sold until Pharaoh owns all the land of Egypt.
+- **Bound demons.** Preem binds the magma demon and makes it erupt all at once, which is
+  how a pass is made fast ([the Second Foundation §2 and §4](the-second-foundation.md)).
+  After the cataclysm he means to set his bound demons loose. `[idea]` They are the army
+  that holds the new shelf land while everyone else is starving, and the labor that digs
+  the dikes and drains.
 
 **Dredged beaches.** The Company also builds new land by pumping sand up from the shelf
-and spreading it along the coast. The sand carries what was on the sea floor, so the new
-beaches are covered in bones, tools and beads. Children collect them.
-
-`[idea]` If the Second Foundation steers a pass, the cold years come first. The sea
-drops, and the Company's dikes stand on dry ground with new shelf land beyond them.
+and spreading it along the coast. The sand holds bones, tools and beads from the sea
+floor, and they cover the new beaches. Children collect them.
 
 ## 6. The myths
 
