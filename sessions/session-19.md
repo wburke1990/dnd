@@ -49,4 +49,4 @@ a fourth crocodile to the river.
 ## Where we stopped
 
 Next session starts on Jasper's turn. He is on his hound in the middle of the river, holding
-his sword. The mound has taken 67 damage from the Jackals and the party. Aniess is down.
+his sword. The mound is at 69 of 136 HP. Aniess is down.
