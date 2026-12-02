@@ -39,6 +39,12 @@ Five members, standard species like the other rival crews.
 | **Erin** | sea elf (she/her) diviner | Casts Summon Greater Demon, the summons that needs blood from a fresh kill. The crew believe her two Portent dice are enough to bind the demon. Two are not enough against its Legendary Resistance. |
 | — | — | Two more, unwritten. |
 
+`[settled — Will 12/1]` **Halen is a level 5 wizard and Erin a level 7 diviner.** At the
+gate she cast Dimension Door from a 4th-level slot and he cast Slow from a 3rd-level
+slot. The other three are lower level than the party. Kesh and the two unwritten
+members get stats after Will decides whether they survive the hunt. If they die,
+Halen and Erin hire new members.
+
 *Erin is an homage to a past-campaign character of the same name, the sea-elf
 demon-summoner — the Erin [Preem's voice note](preem.md) mentions. Keep or
 rename.*

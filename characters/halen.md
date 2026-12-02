@@ -22,8 +22,8 @@ endings — is in
 
 ## Who he is
 
-- **Wizard, below level 9.** `[settled — Will 10/13]` He cannot cast Planar Binding
-  yet.
+- **Wizard 5.** `[settled — Will 12/1]` Slow at the gate came from his own 3rd-level
+  slot. He can cast Planar Binding at level 9.
 - **The crew's reader.** `[draft]` A copyist hired onto grave crews because he reads
   tomb script, and the lowest-paid of the five. He was the one sent up to the wall
   to copy the name for Preem, and the only one of them who could read it.
