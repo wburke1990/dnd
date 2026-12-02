@@ -15,7 +15,7 @@ design doc, and [the atlas](world/nila/lore/nila-atlas.md) for where places are.
 | [kuru](world/kuru/README.md) | 2 | The NE landmass, the Order of Sunne and the phoenix. |
 | [lonka](world/lonka/README.md) | 6 | Jotunheim, the dragonborn origin and the Bleeding Star. |
 | [musleheim](world/musleheim/README.md) | 5 | The fire island: the Muspel empire and the orc wars. |
-| [nila](world/nila/README.md) | 25 | The world itself: cosmology, history, rules, and the powers that span regions. |
+| [nila](world/nila/README.md) | 26 | The world itself: cosmology, history, rules, and the powers that span regions. |
 | [suartleheim-eet](world/suartleheim-eet/README.md) | 1 | The SE landmass, and the campaign's home ground. |
 | [suartleheim-eet/brauron](world/suartleheim-eet/brauron/README.md) | 9 | The peach town, the game preserve and the hell-tree. Off the map, on the coast north of Raand. |
 | [suartleheim-eet/maalm](world/suartleheim-eet/maalm/README.md) | 34 | The conquest-city and the Valley of the Kings. Played out. |
@@ -118,6 +118,7 @@ The world itself: cosmology, history, rules, and the powers that span regions.
 | [spells as poems](world/nila/lore/spells-as-poems.md) | `reference` | A working list of spells to cast by reciting a poem |
 | [technology and trade](world/nila/lore/technology-and-trade.md) | `reference` | Ships, metals, and the turn from the Bronze Age to the Iron |
 | [the company](world/nila/lore/the-company.md) | `reference` | The chartered merchant power seated in Noku Kurunatuka |
+| [the drowned shelf](world/nila/lore/the-drowned-shelf.md) | `reference` | The coastal land each comet pass exposes and drowns, who lived on it, and the myths for it |
 | [the first foundation](world/nila/lore/the-first-foundation.md) | `reference` | The order that channels comet volcanism into new land |
 | [the returning tribes](world/nila/lore/the-returning-tribes.md) | `reference` | The dragonborn diaspora read as the Ten Lost Tribes |
 | [the river with no downstream](world/nila/lore/the-river-with-no-downstream.md) | `reference` | A river with no source or mouth that reaches lost places |

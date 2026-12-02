@@ -22,6 +22,7 @@ The world itself: cosmology, history, rules, and the powers that span regions.
 | [spells as poems](lore/spells-as-poems.md) | `reference` | A working list of spells to cast by reciting a poem |
 | [technology and trade](lore/technology-and-trade.md) | `reference` | Ships, metals, and the turn from the Bronze Age to the Iron |
 | [the company](lore/the-company.md) | `reference` | The chartered merchant power seated in Noku Kurunatuka |
+| [the drowned shelf](lore/the-drowned-shelf.md) | `reference` | The coastal land each comet pass exposes and drowns, who lived on it, and the myths for it |
 | [the first foundation](lore/the-first-foundation.md) | `reference` | The order that channels comet volcanism into new land |
 | [the returning tribes](lore/the-returning-tribes.md) | `reference` | The dragonborn diaspora read as the Ten Lost Tribes |
 | [the river with no downstream](lore/the-river-with-no-downstream.md) | `reference` | A river with no source or mouth that reaches lost places |
