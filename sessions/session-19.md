@@ -38,9 +38,15 @@ a fourth crocodile to the river.
 - **Sarric kills a crocodile** with a bow shot, a natural 20.
 - **Pax kills a crocodile**, blind, from the saddle.
 - **Mogg hits the mound.** Only Mogg has hit it so far. The mound hits Mogg for about 10.
-- **The mound drops Aniess** with a natural 20. Her hound is charmed by Sarric, and it
+- **The mound drops Aniess** with a natural 20. Her hound is charmed by Sarric. It
   leaves her and goes to him.
 - **Sefi passes her save** inside the mound.
 - **Hadda and Veska hit the tigers.** The tigers miss everything, and they
   turn to run.
 - **The fourth crocodile** turns to flee.
+- **Blackacre casts *Faerie Fire*** on the mound and one tiger.
+
+## Where we stopped
+
+Next session starts on Jasper's turn. He is on his hound in the middle of the river, holding
+his sword. The mound has taken 67 damage from the Jackals and the party. Aniess is down.
