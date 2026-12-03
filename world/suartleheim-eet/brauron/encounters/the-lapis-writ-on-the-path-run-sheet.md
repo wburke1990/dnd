@@ -14,19 +14,20 @@ have been to the tree and are walking back from it. They have the name Preem sen
 
 ## When it happens
 
-The party have enough daylight to reach the tree on day two, and they are badly hurt
-after four fights. **When they meet the Writ depends on whether they rest first.**
+**The party meet the Writ as soon as the fight at the ford ends** `[Will, 12/3]`. The
+Writ come over the rise on the far bank, on the path from the tree.
 
-- **They push on today.** They meet the Writ on the path in the afternoon.
-- **They rest first.** They meet the Writ the next morning, and the Writ have camped
-  the night between the tree and the party.
+After the meeting the party choose:
+
+- **Push on to the tree.** They have enough daylight to reach it on day two.
+- **Rest first.** They have had four fights today.
 
 **Nobody can cast *Leomund's Tiny Hut*.** It is a 3rd-level spell and needs a level 5
 Bard or Wizard. Everyone in the party, the Writ and the Brass Jackals is level 4 or
 lower. Setha and Calix get it at level 5.
 
-**Calix can ward a camp.** She casts *Alarm* as a ritual, with no slot, over a 20-foot
-cube for 8 hours. It wakes her if anything crosses it
+**Calix can ward a camp.** She casts *Alarm* as a ritual, without spending a spell slot, over a 20-foot
+cube for 8 hours. It wakes her if a creature enters the cube
 ([the godstone dagger §11](../../raand-copaa/encounters/the-godstone-dagger.md)).
 `[OPEN]` whether the Writ offer to share a camp.
 
@@ -34,8 +35,8 @@ cube for 8 hours. It wakes her if anything crosses it
 
 ## Read aloud
 
-> *The path comes over a rise. Below it, five people stand around a patch of turned
-> earth. The ground is dug up in long furrows, and the bark of the low trees is stripped
+> *Five people stand on the rise above the far bank. The ground
+> around them is dug up in long furrows, and the bark of the low trees is stripped
 > to the height of a man's knee.*
 >
 > *The dwarf is down on one knee in the furrows with his fingers in the dirt. The big
