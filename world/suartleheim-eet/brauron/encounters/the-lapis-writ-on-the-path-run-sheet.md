@@ -95,18 +95,13 @@ council. Keep the words "half the glory" in whatever she says.
 
 **The Writ paid 5,000 gp at the temple as hunters, and a hunter may kill anyone in the
 preserve.** The party and the Jackals are badly hurt and out of spells. The Writ are
-fresh.
+unhurt and have all their spells.
 
-**She tells them the Writ could kill them. She attacks only if they provoke her.** Provoking her means
+**Setha tells them the Writ could kill them. She attacks only if they provoke her.** Provoking her means
 attacking or casting at one of the Writ. Run this wherever she meets them: at the ford,
 at the Jackals' camp, or on the road to the tree.
 
-Her line when she lets them go `[Will, 12/3]`:
-
-> "Technically, I paid to kill you. But look at you. It wouldn't be sporting. Where's
-> the glory in that?"
-
-Lines for her before that. Use two or three:
+Lines for her. Use two or three:
 
 > "We paid five thousand gold for this, you know. We can kill anyone in here."
 
@@ -127,8 +122,20 @@ Lines for her before that. Use two or three:
 > "Hey, half-orc. You're the one who tells stories. Go on, tell us one."
 
 `[DM]` Doruk burned Mogg's kin
-([the Brass Jackals](../../../../characters/the-brass-jackals.md)). Doruk moves to attack
-the Jackals. Setha stops him.
+([the Brass Jackals](../../../../characters/the-brass-jackals.md)).
+
+### How it ends `[Will, 12/3]`
+
+Doruk asks Setha for Mogg:
+
+> "Setha. Let me finish off the half-orc. We paid to kill them."
+
+Setha answers him, looking at the Jackals and the party:
+
+> "Technically, I paid to kill you. But look at you. It wouldn't be sporting. Where's
+> the glory in that?"
+
+Then the Writ leave to hunt the boar.
 
 `[OPEN]` the boar's stat block `[for David]`.
 
