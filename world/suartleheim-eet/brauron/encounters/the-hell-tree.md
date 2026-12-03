@@ -36,7 +36,7 @@ pluck one of the fruits, and name whatever is inside. He pays them for the name.
 `[DM]` What is inside is a baby demon, and a newborn demon takes as its true name the first
 word it is called. The party names it, and Preem buys that name (see
 [the name quest](../../../nila/lore/demons-and-the-hotspot.md)). The site is poisoned,
-and the poison would kill anyone Preem sent to work it.
+and the poison would kill anyone Preem sent to pick the fruit.
 
 ---
 
@@ -77,7 +77,7 @@ Brauron:
 
 ## A note on canon
 
-This adds one new thing to the world: **the giants killed a god.** It is the only story in
+**The giants killed a god.** It is the only story in
 which the [True Giants](../../../nila/lore/lineages-and-afterlives.md) kill anything.
 `[OPEN]` why they killed this god, and whether it happened more than once.
 
@@ -151,14 +151,157 @@ whether the two crews fight over a fruit.
 
 ---
 
+## Pax at the tree
+
+Pax ate the [market mushrooms](../../../nila/encounters/the-market-mushrooms.md) on the
+morning of day two ([session 19](../../../../sessions/session-19.md)). If the party reach
+the tree inside the eight hours, he arrives blind and is still having the visions.
+
+- **He is blind** until the visions end. He moves while mounted, because his hound can
+  see. `[ruled at the table, session 19]`
+- **He has one sense at a time, and the last vision sets which.** After an earth vision
+  he senses the most powerful earth creatures nearby, and has blindsight of those
+  creatures only `[ruled at the table, session 19]`. After a star vision he has the sky
+  sense: he senses the comet-stone, and he sees the heart of every sky person near him,
+  with a thread running from it up into the sky `[Will, 12/3]`.
+
+The mushrooms file sets the schedule:
+
+| Hours since he ate | Last vision | Sense |
+|---|---|---|
+| 0:20 to 0:40 | One, earth | Earth |
+| 0:40 to 1 | Two, star | Sky |
+| 1 to 2 | Three, earth | Earth |
+| 2 to 3 | Four, star | Sky |
+| 3 to 4 | Five, earth | Earth |
+| 4 to 7 | Six, star | Sky |
+| 7 to 8 | Seven, earth | Earth |
+
+`[DM]` Vision six happens between hour four and hour six; the sky sense starts when you run
+it. At eight hours the visions end, and the blindness and the sense end with them. Run
+the visions between turns as before. **When the sense changes at the tree, tell Pax what
+he senses now, and read him the matching block below.**
+
+### What each sense finds at the tree
+
+| | Earth sense | Sky sense |
+|---|---|---|
+| The tree, its fruit and its roots | Yes | No |
+| The comet-stone at the foot of the stair | No | Yes |
+| The mutated animals of the deadland | Yes | No |
+| The newborn demons, the Manes and the Dretch | No | No |
+| Sarric | Yes | No |
+| Blackacre, Jasper and Aniess | No | Yes, by the heart and thread |
+| Setha Renk and her crew | No | Yes, by the heart and thread |
+| Calix's toad | No | No |
+
+`[DM]` **Sarric is a Firbolg, one of the earth people, so the earth sense finds him**
+`[Will, 12/3, retcon]`.
+
+### The sky people
+
+The sky people are the dragon people
+([lineages and afterlives](../../../nila/lore/lineages-and-afterlives.md) §4). They come
+from the comet, and their dead are judged in the sky. Under the sky sense Pax sees each
+one as a heart floating at chest height, with a thread running out of the top of it
+straight up into the sky. He knows where each heart is, so he attacks a sky person without the
+disadvantage for blindness.
+
+**In the party:**
+
+- **Blackacre**, dragonborn.
+- **Jasper**, earth genasi. The genasi are dragon people whose bodies the Bad Pass turned to stone
+  ([lineages and afterlives](../../../nila/lore/lineages-and-afterlives.md) §7). His
+  heart has a thread like the others.
+- **Aniess**, born an elf and remade by the Punt rite. Since the rite, her heart
+  has one thread `[Will, 12/3]`.
+- **Pax himself.** He sees his own heart and its thread, and his thread is fainter than
+  the others `[Will, 12/3]`.
+
+**In [the Lapis Writ](../../../../characters/the-lapis-writ.md),** all five:
+
+- **Setha Renk**, half-elf.
+- **Doruk Pell**, dwarf.
+- **Issa Quib**, halfling. Halflings descend from humans who grew smaller on islands, and
+  humans are dragon people.
+- **Bram Hale**, human.
+- **Calix Vire**, elf.
+
+**Calix's toad** is Preem's quasit, a demon, and neither sense finds it. Pax sees
+Calix's heart and thread, and senses nothing of the toad on her shoulder.
+
+`[DM]` If the Writ come to the tree while Pax has the sky sense, he counts five hearts
+before anyone else sees them, and knows where they are standing.
+
+`[DM]` The demons are fiends, from hell, so neither sense finds them. He fights the
+Manes and Dretch blind, from the saddle: disadvantage on his attacks, and advantage on
+theirs against him.
+
+### Read aloud — earth sense, for Pax only
+
+> *You can't see the tree. You know where it is, the same way you knew where the mound
+> was at the ford. It is many times the size of the mound. Its roots run down under your
+> feet a long way. At the bottom they close around a gap the size of a house.*
+>
+> *You can feel every fruit on it. Some of the fruits are heavy and solid. In others
+> there is a gap at the middle, the size of a child.*
+
+### Read aloud — sky sense, for Pax only
+
+> *You can't sense the tree now. Straight down under your feet, a long way down, there
+> is something the size of a house. It is in pieces, and you know where every piece is.*
+>
+> *It is the same kind of thing as the stars in the four-day vision.*
+>
+> *Around you there are hearts, at the height of a man's chest. A thread runs up out of
+> each one, straight into the sky, further than you can follow.*
+
+> *Your own heart is among them, with a thread of its own. Its thread is fainter than
+> the others.*
+
+Then tell him whose hearts they are, by where each one is standing.
+
+`[DM]` **The stone is insane, and it casts at Pax the same as at the rest of the party**
+`[Will, 12/3]`: it shows him *Major Image* walls and
+keeps doing so after he has walked through one.
+
+### The stair
+
+**He can find the stair with either sense.** With the earth sense he follows the roots
+down. With the sky sense he walks toward the stone.
+
+### The stone's illusions
+
+**He sees through *Major Image*.** The stone builds the wall across the steps, or the
+rock where the way up was, from an image and sound. His sense shows him the roots or
+the stone where they really are, with the stair open between. He knows the wall is an
+image the moment it goes up, and he can say so to the party. Anyone who believes him
+can make the Investigation check with advantage.
+
+The rest:
+
+- **[*Programmed Illusion*](https://dnd2024.wikidot.com/spell:programmed-illusion)**,
+  the killing of the god: he hears it, and his sense shows him the stair as it is.
+- **[*Phantasmal Force*](https://dnd2024.wikidot.com/spell:phantasmal-force),
+  [*Phantasmal Killer*](https://dnd2024.wikidot.com/spell:phantasmal-killer) and
+  [*Weird*](https://dnd2024.wikidot.com/spell:weird)** work inside the target's mind, and they
+  work on him as on anyone. Run them between the mushroom visions and keep the two
+  separate. Read the visions flat from the mushrooms file.
+- **[*Antipathy/Sympathy*](https://dnd2024.wikidot.com/spell:antipathy-sympathy)**
+  triggers on distance as well as on sight. Pax makes the save when he comes in range,
+  like the rest of the party.
+- **[*Mirage Arcane*](https://dnd2024.wikidot.com/spell:mirage-arcane)** is solid to
+  the touch, so it stops him.
+
+---
+
 ## The tree
 
 **The fruit.** Huge fruits grow on the tree, and inside each one is a baby demon.
-When a fruit splits open, the newborn is out in the open and talking at once. See [what comes out of the fruit](#what-comes-out-of-the-fruit), below.
+When a fruit splits open, the newborn talks at once. See [what comes out of the fruit](#what-comes-out-of-the-fruit), below.
 
 **The voice.** The muttering comes from the mind of the dead god the tree grew from
-(below). It can be spoken to (Speak with Plants, or anything like it). It gives false answers, and it calls the demons its children. The party can talk with
-it. The lines it mutters are in **the muttering**, below.
+(below). It can be spoken to (Speak with Plants, or anything like it). It gives false answers, and it calls the demons its children. The lines it mutters are in **the muttering**, below.
 `[OPEN]` its voice — what it wants, what it lies about, what it will trade. The
 muttering is what the tree says to itself.
 
@@ -255,8 +398,7 @@ force it out of a demon just before true death
 the first word it is called as its true name. If the party names the newborn, that name
 binds it like any other true name. No roll.
 
-**What steps out.** In every one of the town's stories a child steps out of the fruit,
-so a child steps out here. Once it hardens it is a **Quasit** (CR 1); its shape after
+**What steps out.** A child steps out of the fruit. Once it hardens it is a **Quasit** (CR 1); its shape after
 that is the DM's call. See [the roster](../../../nila/bestiary/available-demons.md).
 
 **Fruit that already split.** Fruits split on their own. The demons
@@ -267,7 +409,7 @@ roots. They are what the party fights at the tree.
 demon loose in the world. `[OPEN]` whether a loose demon comes back to the tree.
 
 **Brauron's founder came out of this tree.** A fruit fell in the river and
-came down out of the deadland to an old gnome couple, who gave the child water and raised
+floated down out of the deadland to an old gnome couple, who gave the child water and raised
 him as **Momotarō**. His statue is in the square the party walked through two days ago.
 See [the founding of Brauron](../lore/the-founding-of-brauron.md).
 
@@ -284,7 +426,7 @@ they stay, the more it mutates them — strongest at the foot of the stair, wher
 stone is.
 
 `[DM]` The poison here is the alchemical sickness Jasper's people were mutated by. It
-strengthens him, more the closer he gets. See
+makes him stronger the closer he gets. See
 [Jasper — DM Notes](../../../../characters/jasper-dm-notes.md).
 
 ---
@@ -372,6 +514,3 @@ list and a number of uses a day.
 `[DM]` The Last Thinker fights with earth and stone ([his block](../../../island-of-the-thinkers/encounters/the-last-thinker.md))
 and the party meets him first, on the sail up. Keep the stone to illusion.
 
----
-
-*End of design note.*
