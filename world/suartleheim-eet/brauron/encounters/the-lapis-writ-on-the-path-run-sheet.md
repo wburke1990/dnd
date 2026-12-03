@@ -17,19 +17,32 @@ have been to the tree and are walking back from it. They have the name Preem sen
 **The party meet the Writ as soon as the fight at the ford ends** `[Will, 12/3]`. The
 Writ come over the rise on the far bank, on the path from the tree.
 
-After the meeting the party choose:
+**The Brass Jackals make camp and rest. The Writ go hunting the boar.** The party
+choose:
 
 - **Push on to the tree.** They have enough daylight to reach it on day two.
-- **Rest first.** They have had four fights today.
+- **Rest with the Jackals.** They have had four fights today.
 
-**Nobody can cast *Leomund's Tiny Hut*.** It is a 3rd-level spell and needs a level 5
-Bard or Wizard. Everyone in the party, the Writ and the Brass Jackals is level 4 or
+***Leomund's Tiny Hut* needs a level 5 Bard or Wizard.** It is a 3rd-level spell. Everyone in the party, the Writ and the Brass Jackals is level 4 or
 lower. Setha and Calix get it at level 5.
 
-**Calix can ward a camp.** She casts *Alarm* as a ritual, without spending a spell slot, over a 20-foot
-cube for 8 hours. It wakes her if a creature enters the cube
-([the godstone dagger §11](../../raand-copaa/encounters/the-godstone-dagger.md)).
-`[OPEN]` whether the Writ offer to share a camp.
+---
+
+## The Jackals' camp `[Will, 12/3]`
+
+The hunters are still out, with their hounds. The Jackals do three things before they
+rest:
+
+1. **They cross the ford.** Wading breaks the scent trail. The water is poison: each
+   of them makes a **DC 10 Constitution save**. The crocodile that fled is still in the
+   river.
+2. **Pim covers their scent.** He boils down the rotted plant matter of the shambling
+   mound into a paste, and they smear it on themselves and on the ground around the
+   camp. A hound that follows a trail into the paste loses it.
+3. **Pim casts *Alarm*** over the camp as a ritual, so it uses no spell slot. It
+   lasts 8 hours and warns him if a creature enters it.
+
+**The players decide whether the party leave a charmed hound with the Jackals.**
 
 ---
 
@@ -54,7 +67,7 @@ cube for 8 hours. It wakes her if a creature enters the cube
 ## What the Writ are doing
 
 Preem's job is done. Calix picked a fruit at the tree, a newborn climbed out of it, and
-she named it. Preem pays for the name. They take their time now. They have
+she named it. Preem pays for the name. They have
 found the boar's trail, and they mean to hunt it before they leave the preserve.
 
 - **Setha Renk** is in good spirits. She tells the party the Writ are done, and asks
@@ -73,7 +86,31 @@ found the boar's trail, and they mean to hunt it before they leave the preserve.
 > "Two crews, and you still haven't reached the tree? Then you each get half the
 > glory."
 
-`[OPEN]` whether the two crews fight. `[OPEN]` the boar's stat block `[for David]`.
+---
+
+## Setha can kill them
+
+**The Writ paid 5,000 gp at the temple as hunters, and a hunter may kill anyone in the
+preserve.** The party and the Jackals are badly hurt and out of spells. The Writ are
+fresh. If Setha wants them dead, the Writ can do it.
+
+**She teases them about it, and attacks only if they provoke her.** Provoking her means
+attacking or casting at one of the Writ. Run this wherever she meets them: at the ford,
+at the Jackals' camp, or on the road to the tree.
+
+Lines for her. Use two or three:
+
+> "We paid for the whole preserve, you know. Anything in here is ours to kill."
+
+> "Doruk, how many of them are still standing? Count the Jackals too."
+
+> "How many spells have you got left between you? Don't answer."
+
+> "Is that the stag? He isn't even running."
+
+> "Relax. I've had a good day."
+
+`[OPEN]` the boar's stat block `[for David]`.
 
 ---
 
@@ -81,8 +118,8 @@ found the boar's trail, and they mean to hunt it before they leave the preserve.
 
 If Pax is still in the visions, run him from
 [Pax at the tree](the-hell-tree.md#pax-at-the-tree). With the sky sense he finds five
-hearts on the rise, each with its thread, before anyone else sees the Writ. Nothing
-shows on Calix's shoulders.
+hearts on the rise, each with its thread, before anyone else sees the Writ. He senses
+neither demon on Calix's shoulders.
 
 ---
 
@@ -90,4 +127,5 @@ shows on Calix's shoulders.
 
 - [The Lapis Writ](../../../../characters/the-lapis-writ.md) — who the five are.
 - [The hell-tree](the-hell-tree.md) — the tree, the fruit and the newborn.
-- [The game preserve](the-game-preserve.md) — the hunt and the boar.
+- [The game preserve](the-game-preserve.md) — the hunt, the boar, and what a paying
+  hunter may kill.
