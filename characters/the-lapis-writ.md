@@ -66,12 +66,14 @@ hired diggers to drown, then buried them off the Valley path.
 **[Doruk Pell](../world/suartleheim-eet/maalm/encounters/tavern-rival-crews.md#doruk-pell--dwarf--the-writs-closer-sarrics-mirror)**
 — dwarf, Fighter 4 (Battle Master). `↔` [Sarric](sarric.md)
 
-A Suartleheim powderman who used the craft in the pogroms at home — burning out
-the orc quarters of the port towns, families and town-born half-orcs who had never
-raided anyone. He burned the orc quarter of Sukkek, then two more. He says so when
+A Suartleheim powderman who used blasting powder in the pogroms at home — burning out
+the orc quarters of three port towns, Sukkek first: orc families, and half-orcs born
+in the towns. He says so when
 asked. His Church of Sunne calls the orcs sea-devils,
-and he points back to Hjörungavágr three hundred years ago, where his own people
-destroyed the orc fleets. He does not regret it. He speaks kindly and buys the drinks.
+and he cites the battle at Hjörungavágr three hundred years ago, where his own people
+destroyed the orc fleets. He says he was right. Sober and among equals, he speaks kindly and buys the drinks.
+Drunk, or with the upper hand, he is cruel to anyone he thinks is beneath him, and to
+orcs and half-orcs most of all `[Will, 12/3]`.
 
 **[Issa Quib](../world/suartleheim-eet/maalm/encounters/tavern-rival-crews.md#issa-quib--halfling--writ-tomb-walker-aniesss-mirror)**
 — halfling, the one who goes into the tombs, Cleric 4 (Grave Domain). `↔` [Aniess](aniess.md)

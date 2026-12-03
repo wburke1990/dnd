@@ -83,8 +83,11 @@ found the boar's trail, and they mean to hunt it before they leave the preserve.
 
 **If the party have joined up with the Brass Jackals**, Setha says:
 
-> "Two crews, and you still haven't reached the tree? Then you each get half the
-> glory."
+> "Doruk, look, they've teamed up with the Jackals. Half the glory each, then. Two
+> whole crews and they still haven't reached the tree."
+
+`[DM]` Setha wants glory so she can win her mother's seat on the Maalm
+council. Keep the words "half the glory" in whatever she says.
 
 ---
 
@@ -94,21 +97,34 @@ found the boar's trail, and they mean to hunt it before they leave the preserve.
 preserve.** The party and the Jackals are badly hurt and out of spells. The Writ are
 fresh. If Setha wants them dead, the Writ can do it.
 
-**She teases them about it, and attacks only if they provoke her.** Provoking her means
+**She teases them that the Writ could kill them, and attacks only if they provoke her.** Provoking her means
 attacking or casting at one of the Writ. Run this wherever she meets them: at the ford,
 at the Jackals' camp, or on the road to the tree.
 
 Lines for her. Use two or three:
 
-> "We paid for the whole preserve, you know. Anything in here is ours to kill."
+> "We paid five thousand gold for this, you know. We can kill anyone in here."
 
 > "Doruk, how many of them are still standing? Count the Jackals too."
 
 > "How many spells have you got left between you? Don't answer."
 
-> "Is that the stag? He isn't even running."
+> "Is that your stag, in the antlers? He isn't even running."
 
 > "Relax. I've had a good day."
+
+**Doruk is crueller than she is.** He has the upper hand and he enjoys it. He taunts
+the Jackals, Mogg first. Lines for him:
+
+> "Nine. Two of them can't stand." *(answering Setha's count)*
+
+> "Setha, they've got a sea-devil with them."
+
+> "Hey, half-orc. You're the one who tells stories. Go on, tell us one."
+
+`[DM]` Doruk burned Mogg's kin
+([the Brass Jackals](../../../../characters/the-brass-jackals.md)). If Setha does not
+stop him, Doruk attacks. She stops him.
 
 `[OPEN]` the boar's stat block `[for David]`.
 
