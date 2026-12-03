@@ -227,10 +227,13 @@ disadvantage for blindness.
 - **Bram Hale**, human.
 - **Calix Vire**, elf.
 
-**Calix's two shoulders.** The toad sits on one. On the other sits a quasit in its own
+**Calix's quasits.** The toad sits on one. On the other sits a quasit in its own
 shape, a foot tall, horned, with clawed hands, and anyone who can see it can tell it is
-a demon ([the Lapis Writ](../../../../characters/the-lapis-writ.md)). The toad is a quasit
-too, and neither sense finds either of them. Pax sees Calix's heart and thread.
+a demon. It came out of one of this tree's fruits. Calix picked the fruit before the party
+arrived and named the newborn. She keeps it watered, so it is still a child and still
+talking. Its lines are on [the Lapis Writ](../../../../characters/the-lapis-writ.md#the-babys-lines)
+sheet. The toad is a quasit
+too, and Pax's earth sense and sky sense both miss them. Pax sees Calix's heart and thread.
 
 `[DM]` If Pax tells the others what he senses on Calix, they learn he cannot sense the
 toad, and cannot sense the quasit they can all see either.

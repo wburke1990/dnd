@@ -101,9 +101,44 @@ for God is the toad's telepathy. The toad is Preem's quasit.
 
 `[Will, 12/3]` **By the Sacred Hunt she carries a second demon**, on the shoulder
 opposite the toad: a quasit in its own shape, a foot tall, horned, with clawed hands.
-She carries it openly. She got it after Aar. The party can see it next to the toad
+She carries it openly. She picked it from the hell-tree after Aar. The party can see it next to the toad
 ([the hell-tree](../world/suartleheim-eet/brauron/encounters/the-hell-tree.md#pax-at-the-tree)).
-`[OPEN]` where she got it, and whether it is bound to her or to Preem.
+
+`[Will, 12/3]` **It came out of a fruit of the hell-tree as a newborn, and Calix named it.**
+She knows its true name and she will not tell it to the party. It is free. Binding it
+takes *Planar Binding*, a 5th-level spell, which is above anyone in either crew at
+level 4.
+
+**Calix keeps it watered.** She carries a skin for it and pours whenever it asks, so it
+is still soft. It is still a child, and it talks. It has the quasit's stat block,
+and it fights only when Calix is hurt. If the water stops, it hardens
+([what comes out of the fruit](../world/suartleheim-eet/brauron/encounters/the-hell-tree.md#what-comes-out-of-the-fruit)).
+
+`[DM]` The Writ reached the tree before the party did, and Calix picked a fruit.
+
+### The baby's lines
+
+A newborn repeats only what it has heard: the tree's muttering, the stories in the
+Brauron square, and, since it was picked, the Writ. Say these in a small high voice,
+over and over, out of order.
+
+`[quoted]` lines are real text. Say them as written and leave them alone on a style
+pass. `[heard]` lines are things it has heard the Writ say.
+
+| d10 | It says | Where it heard it |
+|---|---|---|
+| 1 | "Give me to drink!" | `[quoted]` [the Three Citrons](../handouts/the-three-citrons.md). It says this when it wants water |
+| 2 | "Wait a bit, old man!" | `[quoted]` [Momotarō](../handouts/momotaro.md), from the statue in Brauron |
+| 3 | "Down will come baby. Cradle and all." | `[quoted]` [Rock-a-bye baby](../handouts/rock-a-bye-baby.md), from the tree |
+| 4 | "Kywitt, kywitt. What a beautiful bird am I." | `[quoted]` [the Juniper Tree](../handouts/the-juniper-tree.md), from the tree |
+| 5 | "Mine. All of them mine." | the tree's muttering |
+| 6 | "Calix. Calix. Calix." | `[heard]` Setha, calling her |
+| 7 | "Heads. Left." | `[heard]` Calix, at a fork in the road |
+| 8 | "Stop hurrying." | `[heard]` Calix, to Setha |
+| 9 | "To the one who carries me." | `[heard]` Calix's tithe to the toad. It says it to Calix |
+| 10 | "Shh. Shh." | `[heard]` Calix, when it cries |
+
+**It has heard Calix say its name once. It never repeats it.**
 
 ## Numbers
 
