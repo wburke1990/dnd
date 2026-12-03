@@ -38,6 +38,21 @@ ride on and leave the Jackals to fight alone.
 | **Hadda** | 14 / 24 HP, AC 14 | On Pim's crocodile. Shortsword +5, 6 (1d6 + 3), plus 7 (2d6) when an ally is next to the target. |
 | **Veska** | 12 / 21 HP, AC 16 | On Pim's crocodile. Mace +4, 5 (1d6 + 2). She fights with the mace only. |
 
+### They level up on Jasper's turn `[Will, 12/3]`
+
+The table above is the Jackals at the start of the fight. **When play resumes on
+Jasper's turn, move them to their numbers on
+[the Brass Jackals](../../../../characters/the-brass-jackals.md#numbers) sheet**: four at
+level 4 and Sefi at level 3. Add each one's gain to the hit points they have now.
+
+| Who | HP gain | New max | What changes |
+|---|---|---|---|
+| **Sefi** | +6 | 21 | Shortsword +5, 6 (1d6 + 3). Sneak Attack 2d6 |
+| **Pim** | +6 | 27 | Three 1st-level slots |
+| **Mogg** | +9 | 41 | Greataxe +6, 12 (1d12 + 6) raging |
+| **Hadda** | +7 | 31 | AC 15. Shortsword +6, 7 (1d6 + 4) |
+| **Veska** | +6 | 27 | Mace +5, 6 (1d6 + 3) |
+
 ## The ground
 
 - **The ford** is 30 feet wide and waist-deep: difficult terrain. A character on foot
@@ -165,7 +180,8 @@ fall back from the bank into the grass, and the tigers follow them.
 - **Harder:** add a third tiger. Then a third crocodile on the far bank.
 
 **Difficulty.** Two crocodiles in the ford, one on the bank, two tigers and the mound come
-to 2,500 XP. Six monsters against nine on the party's side (five level-4 characters and
-four level-3 Jackals) count ×1.5, which is 3,750. That is between hard (2,775) and deadly
-(4,100) for fresh characters. The mound starts at 80 HP and the tigers mostly hold back,
-so at the table it plays closer to a fight with the mound alone.
+to 2,500 XP. The party's side has nine: five level 4 characters and four Jackals,
+who were level 3 when the fight began. Six monsters against nine count ×1.5, which is
+3,750. That is between hard (2,775) and deadly
+(4,100) for characters at full hit points. The mound starts at 80 HP and the tigers mostly hold back,
+so most of the damage comes from the mound.

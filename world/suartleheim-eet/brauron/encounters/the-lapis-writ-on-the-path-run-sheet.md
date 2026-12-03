@@ -67,6 +67,11 @@ found the boar's trail, and they mean to hunt it before they leave the preserve.
   lines are in [the baby's lines](../../../../characters/the-lapis-writ.md#the-babys-lines).
   She keeps its true name to herself.
 
+**If the party have joined up with the Brass Jackals**, Setha says:
+
+> "Two crews, and you still haven't reached the tree? Then you each get half the
+> glory."
+
 `[OPEN]` whether the two crews fight. `[OPEN]` the boar's stat block `[for David]`.
 
 ---

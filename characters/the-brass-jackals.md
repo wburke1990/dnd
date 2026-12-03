@@ -118,7 +118,8 @@ on Hadda's suspicions.
 `[Will 12/1]` Four are level 4 and Sefi is level 3, proficiency bonus +2. Hit points
 are averages. The
 [ford run sheet](../world/suartleheim-eet/brauron/encounters/the-brass-jackals-at-the-ford-run-sheet.md)
-keeps their level 3 numbers, because that fight began before they levelled.
+starts them on their level 3 stats, because that fight began before they levelled,
+and moves them to the stats below when play resumes on Jasper's turn `[Will, 12/3]`.
 
 | Who | Class | HP | AC | Attack | Level 4 feat |
 |---|---|---|---|---|---|
