@@ -143,11 +143,12 @@ drowned girl that says the killer's name without being asked).
 > the eyes and is hard to breathe. The tree is muttering — a low, steady
 > voice.*
 
-**Setha Renk is coming here too**, for a name off a newborn to
-sell to Preem
-([the Lapis Writ](../../../../characters/the-lapis-writ.md)). Whether she is at the tree
-when the party arrive, already gone, or on her way in behind them is `[OPEN]`, and so is
-whether the two crews fight over a fruit.
+**The Writ reach the tree first.** Setha Renk's crew come to the tree to name a newborn
+and sell the name to Preem
+([the Lapis Writ](../../../../characters/the-lapis-writ.md)). Calix picks a fruit and
+names the demon that climbs out of it, and the Writ start back. **The party meet them
+on the path, walking away from the tree** `[Will, 12/3]`. `[OPEN]` whether the two crews
+fight.
 
 ---
 
@@ -227,21 +228,21 @@ disadvantage for blindness.
 - **Bram Hale**, human.
 - **Calix Vire**, elf.
 
-**Calix's quasits.** The toad sits on one of her shoulders. If the Writ are at the
-tree, Calix picks a fruit and names the newborn demon that climbs out of it, and it rides on her
-other shoulder: a quasit in its own shape, a foot tall, horned, with clawed hands.
+**Calix's quasits.** The toad sits on one of her shoulders. Calix picked a fruit at
+the tree and named the newborn demon that climbed out of it, and it rides on her other
+shoulder: a quasit in its own shape, a foot tall, horned, with clawed hands.
 Anyone who can see it can tell it is a demon. She waters it, so it stays a child and
 keeps talking. Its lines are on [the Lapis Writ](../../../../characters/the-lapis-writ.md#the-babys-lines)
 sheet. The toad is a quasit too. Pax's earth sense and sky sense detect neither quasit.
 Pax sees Calix's heart and thread.
 
-`[DM]` If Pax tells the others what he senses on Calix, they learn he cannot sense the
-toad, and cannot sense the quasit they can all see either.
+`[DM]` If Pax tells the others what he senses on Calix, he names her heart and her
+thread, and nothing on her shoulders.
 
 `[DM]` If the Writ come to the tree while Pax has the sky sense, he counts five hearts
 before anyone else sees them, and knows where they are standing.
 
-`[DM]` The demons are fiends, from hell, so neither sense finds them. He fights the
+`[DM]` The demons are fiends, from hell. He fights the
 Manes and Dretch blind, from the saddle: disadvantage on his attacks, and advantage on
 theirs against him.
 

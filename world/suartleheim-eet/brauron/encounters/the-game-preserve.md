@@ -278,9 +278,10 @@ The hunt is the **only way through the gate**, so every one of Preem's
 - **The party come as the quarry** — the one entry they can afford (put a name down as the
   stag, below) — or they slip in. Calix rides with the hunters; **Pax is run as the stag** in the Actaeon man-hunt.
 - **Setha Renk is going to the tree herself.** She is out in the
-  preserve for the same thing the party are — a name off a newborn to sell to Preem — so
-  she is crossing the same ground the party cross, and she may be at the tree when they
-  get there. `[OPEN]` whether she joins a fight she comes across
+  preserve for the same thing the party are — to name a demon from the tree and sell its name to
+  Preem. The Writ reach the tree first, and the party meet them on the path as the Writ
+  walk away from it ([the hell-tree](the-hell-tree.md)). `[OPEN]` whether she joins a fight she comes
+  across
   ([the Lapis Writ](../../../../characters/the-lapis-writ.md)).
 - **[Captain Cassia Roan](../../../../characters/the-second-hand.md) signs as quarry too**,
   and she is dressed first ([the dressing](dressing-the-stag.md)). Her convoy went

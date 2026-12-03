@@ -103,6 +103,8 @@ for God is the toad's telepathy. The toad is Preem's quasit.
 of it.** She names it, and it rides on her shoulder opposite the toad: a quasit in its
 own shape, a foot tall, horned, with clawed hands. She carries it openly
 ([the hell-tree](../world/suartleheim-eet/brauron/encounters/the-hell-tree.md#pax-at-the-tree)).
+The Writ reach the tree before the party. The party meet them on the path as the Writ
+walk away from it.
 
 
 She keeps its true name to herself. Nobody has bound it. Binding it takes *Planar
@@ -115,9 +117,8 @@ and it fights only when Calix is hurt. If Calix stops watering it, it hardens
 
 ### The baby's lines
 
-A newborn repeats only what it has heard: the tree's muttering, the stories in the
-Brauron square, and, from the moment the fruit splits, the Writ. It starts with the
-tree's lines and adds the Writ's as it hears them. Say these in a small high voice,
+The demon repeats only what it has heard: the tree's muttering, the stories in the
+Brauron square, and the Writ on the walk back from the tree. Say these in a small high voice,
 over and over, out of order.
 
 `[quoted]` lines are real text. Say them as written and leave them alone on a style
