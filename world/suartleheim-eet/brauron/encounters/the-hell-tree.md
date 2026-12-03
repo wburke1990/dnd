@@ -143,11 +143,12 @@ drowned girl that says the killer's name without being asked).
 > the eyes and is hard to breathe. The tree is muttering — a low, steady
 > voice.*
 
-**The Writ reach the tree first.** Setha Renk's crew come to the tree to name a newborn
+**The Writ reach the tree before the party.** Setha Renk's crew come to the tree to name a newborn demon
 and sell the name to Preem
 ([the Lapis Writ](../../../../characters/the-lapis-writ.md)). Calix picks a fruit and
 names the demon that climbs out of it, and the Writ start back. **The party meet them
-on the path, walking away from the tree** `[Will, 12/3]`. `[OPEN]` whether the two crews
+on the path, walking away from the tree** `[Will, 12/3]`
+([the run sheet](the-lapis-writ-on-the-path-run-sheet.md)). `[OPEN]` whether the two crews
 fight.
 
 ---
