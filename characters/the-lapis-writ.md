@@ -14,13 +14,12 @@ status: reference
 > **Aniess will try to take it at the Sacred Hunt at Brauron**, which is where
 > they go next ([session 14](../sessions/session-14.md)).
 >
-> **This sheet is the reference.** The scene material — appearance, hook lines,
+> The scene material — appearance, hook lines,
 > the full backstory of each member, the DM-only paragraphs — is in
 > [the rival crews](../world/suartleheim-eet/maalm/encounters/tavern-rival-crews.md#the-lapis-writ--the-ones-who-won).
 > The numbers are in
 > [the godstone dagger §11](../world/suartleheim-eet/raand-copaa/encounters/the-godstone-dagger.md).
-> This file is who they are in one page, plus what has happened between them and the
-> party.
+> This file holds who they are and what has happened between them and the party.
 >
 > Legend: `[loose]` · `[OPEN]` · 🔒 DM secret.
 
@@ -33,13 +32,13 @@ status: reference
   finish the Valley. They relay names to Preem down a paired sending stone, the
   same way the party do.
 - **Where the name comes from.** Setha Renk's mother died holding a
-  claim to a council seat in Maalm. A writ is the claim. The crew is named for her
-  mother's claim.
+  claim to a council seat in Maalm. A writ is the document that sets out a
+  claim. The crew is named for her mother's.
 - **What they are for at the table.** Each of the five took Preem's job and
   is content with it, and each is
   paired with one PC.
   Doruk to Sarric, Issa to Aniess, Bram to Jasper, Calix to Pax, Setha to
-  Blackacre. These are talking scenes.
+  Blackacre. Each pairing is played as a conversation.
 - **Preem ranks them above the party,** and Setha will
   make sure the party know it. Preem pays most to the crews that finish first and
   miss no names; the party are on 5 gp a name
@@ -55,12 +54,12 @@ status: reference
 
 Her mother was the last of a founder house with a live claim to a reserved,
 elves-only council seat, and allied the house with Preem's cabal. One of the old
-houses had her killed to end the claim. Preem took her in and chartered her the
-crew. She wears founder-family clothing, is used to being
+houses had her killed to end the claim. Preem took her in and gave her the
+crew's charter. She wears founder-family clothing, is used to being
 obeyed, and buys rounds in front of the room. She wants Calix,
 who does not know it, and the two of them were children
-together. She will not turn on Preem for money: she wants the seat,
-and Preem is the only way to get it. 🔒 In tomb three she took the
+together. She stays with Preem whatever she is offered: she wants the
+seat, and Preem is the only way to get it. 🔒 In tomb three she took the
 only unsent copy of the names out through the exit and left her co-founder and the
 hired diggers to drown, then buried them off the Valley path.
 
@@ -69,7 +68,7 @@ hired diggers to drown, then buried them off the Valley path.
 
 A Suartleheim powderman who used the craft in the pogroms at home — burning out
 the orc quarters of the port towns, families and town-born half-orcs who had never
-raided anyone. Sukkek was one of them, and two others after it. He says so when
+raided anyone. He burned the orc quarter of Sukkek, then two more. He says so when
 asked. His Church of Sunne calls the orcs sea-devils,
 and he points back to Hjörungavágr three hundred years ago, where his own people
 destroyed the orc fleets. He does not regret it. He speaks kindly and buys the drinks.
@@ -78,7 +77,7 @@ destroyed the orc fleets. He does not regret it. He speaks kindly and buys the d
 — halfling, the one who goes into the tombs, Cleric 4 (Grave Domain). `↔` [Aniess](aniess.md)
 
 Cold to the touch, and her breathing is shallow. She sought out an old funerary rite of
-the dead empire's death-cult and paid for it. It left her calm: the mummies and the quiet in the tombs do not bother her. She can cast
+the dead empire's death-cult and paid for it. It left her calm, and she walks among the mummies at ease. She can cast
 *Locate Object* on anything she has seen inside thirty feet, including the peseshkef.
 
 **[Bram Hale](../world/suartleheim-eet/maalm/encounters/tavern-rival-crews.md#bram-hale--human--writ-muscle-jaspers-mirror)**
@@ -92,13 +91,19 @@ at Aar like him. He takes the first watch on the guest house gallery.
 **[Calix Vire](../world/suartleheim-eet/maalm/encounters/tavern-rival-crews.md#calix-vire--elf--writ-pathfinder-paxs-mirror)**
 — elf, pathfinder, Wizard 4 (School of Divination). `↔` [Pax](pax.md)
 
-A worn coin in hand, a well-fed toad on her shoulder. She flips
-the coin at every fork in the road and goes the way it tells her. She had a
+She carries a worn coin, and a well-fed toad sits on her shoulder. She
+flips the coin at every fork in the road and goes the way it lands. She had a
 private revelation and is certain she was chosen. She is
 elven aristocracy, about thirty, and by her own people's reckoning still a child
-with seventy years to go before the seat Setha is fighting for is even open to
+with seventy years to go before the seat Setha is fighting for opens to
 her. She tells Setha to stop hurrying. 🔒 The voice she takes
 for God is the toad's telepathy. The toad is Preem's quasit.
+
+`[Will, 12/3]` **By the Sacred Hunt she carries a second demon**, on the shoulder
+opposite the toad: a quasit in its own shape, a foot tall, horned, with clawed hands.
+She carries it openly. She got it after Aar. The party can see it next to the toad
+([the hell-tree](../world/suartleheim-eet/brauron/encounters/the-hell-tree.md#pax-at-the-tree)).
+`[OPEN]` where she got it, and whether it is bound to her or to Preem.
 
 ## Numbers
 
@@ -120,11 +125,10 @@ The toad has 7 hit points and AC 13.
 
 They are desert aristocrats with money, so they buy
 passage, and they travel with the established traders on the quickest routes,
-which is part of why they finished the Valley first. They do not go to Kalikhat,
-Jotunheim or the orc-held interior of
-Muspelheim, because the traders they buy passage from do not. At Aar they waited the
-nearly two weeks on
-a berth north and paid for twelve days of a room they took for three.
+which is part of why they finished the Valley first. They go only where those
+traders go, which rules out Kalikhat, Jotunheim and the orc-held interior of
+Muspelheim. At Aar they waited nearly two weeks for a berth north, and paid for
+twelve days in a room they had booked for three.
 
 ## What has happened with the party
 
@@ -132,11 +136,11 @@ a berth north and paid for twelve days of a room they took for three.
 third entrance and the sandal prints of at least three people, no more than a week
 old, with no sign of who made them
 ([valley of the kings](../world/suartleheim-eet/maalm/encounters/valley-of-the-kings.md)).
-🔒 That was the Writ. `[OPEN]` The session notes do not record the party drawing
-any conclusion from it, and nobody at the table has connected it to Setha.
+🔒 That was the Writ. `[OPEN]` whether the party link the prints to the Writ.
 
-`[played]` **Session 13 — the evening at the Tally House, Aar.** The two crews and
-the party in one room, with the Writ packed to sail in the morning. What happened,
+`[played]` **Session 13 — the evening at the Tally House, Aar.** The Writ, the Brass
+Jackals and the party spent the evening there. The Writ were packed to sail in the
+morning. What happened,
 PC by PC:
 
 - **Sarric and Doruk.** Sarric went to him and they talked about killing people.
@@ -165,23 +169,21 @@ PC by PC:
   and got *"Those amateurs?"*, then the boast that the Writ are the best crew
   there is and found the most names.
 - **Sefi answered her back.** The Jackals' scout, across the room: *"Setha! Don't
-  be such a jerk!"* Nobody else in either crew talks to Renk that way and Renk had
-  nothing to say to it.
+  be such a jerk!"* Renk said nothing back.
 - **Pax.** He got Sarric to bring Setha over to meet him and Aniess.
 - **Blackacre went upstairs.** He searched the guest house — empty rooms, locked
   doors, the bath house with the fires lit and the tub being filled — **turned
   into a mouse and got into Setha's room**, then came back down to the kitchen.
   The party have seen the room the knife is kept in.
-- **The brawl did not start.** Doruk was drunk and complaining about Mogg's saga all
-  evening and nobody told either of them what the other is
+- **No brawl.** Doruk was drunk and complained about Mogg's saga all evening.
+  Neither man learned who the other was
   ([the fight](../world/suartleheim-eet/raand-copaa/encounters/the-run-to-copaa.md#the-fight--doruk-and-mogg-run)).
 
 `[played]` **Session 14 — Aniess and Setha, the night before the Writ sailed.** A
 side session with Greg only.
 **Setha gave Aniess her own history**: her mother's claim and the seat, her
 childhood with Calix, that she means to be a great adventurer first and take the
-seat after, and what Preem has given her. The notes do not record Aniess telling
-her anything about herself. Setha sailed within an hour of the talk. Out of the same
+seat after, and what Preem has given her. Setha sailed within an hour of the talk. In the same
 session, Aniess decided she will take the peseshkef at Brauron
 ([session 14](../sessions/session-14.md)).
 
@@ -193,17 +195,15 @@ for the peseshkef,
 
 ## What each side knows
 
-- **Setha knows Aniess works for Preem**, from Aniess's own mouth. Two of Preem's
-  crews have now identified each other by name.
-- **Doruk believes Sarric does not work for Preem**, from Sarric's own mouth, and
-  has not raised it since.
+- **Setha knows Aniess works for Preem**, because Aniess told her.
+- **Doruk believes Sarric does not work for Preem**, because Sarric told him.
 - **The party know** the Writ finished the whole Valley, that Setha comes from a
   founder family and is rich, that Doruk kills for a living and does not regret it,
   that Calix talks to something nobody else can hear, and that the peseshkef and
   the small Anubis are the same stone.
 - **Aniess knows Setha's history from Setha** — the dead mother, the seat, the
   childhood with Calix, and that Preem is how she means to get the seat back
-  (session 14). Whether she has told the rest of the party is not recorded.
+  (session 14). `[OPEN]` whether she has told the rest of the party.
 - **The party do not know** what Setha did in tomb three, that Calix's toad is
   Preem's, or that Preem pays his crews at different rates and they are near the
   bottom.
@@ -214,8 +214,7 @@ for the peseshkef,
 - **The Writ give the party the missing names.** The Writ hold the complete Valley ledger,
   including everything the party left on the walls, and a name costs them nothing
   to give away ([the ledger](../handouts/the-lapis-writ-ledger.md)). It
-  can be run whenever the two crews meet again. Every name they hand over
-  is another name the party relay to Preem.
+  can be run whenever the two crews meet again.
 - **Setha tells the party what she was paid.** She was paid many times what they were,
   for finishing first and missing nothing. This is how the party learn Preem pays
   his crews at different rates
@@ -237,16 +236,15 @@ for the peseshkef,
 
 ## Hooks
 
-1. **The graves off the Valley path.** The graves are off the Valley path and nobody has
-   found them. If the party find them, Setha loses the seat.
+1. **The graves off the Valley path.** If the party find them, Setha loses the seat.
 2. **Work out what Calix's toad is.** Then the Writ are a way for Preem to hear
    what the party do, and Calix is a way to reach Preem.
 3. **Doruk and Mogg.** Doruk burned Mogg's kin. At the Tally House they were
    twenty feet apart and neither knew who the other was. A PC who has heard Doruk's
    story can tell Mogg who he is.
-4. **Setha and Calix.** Calix does not know Setha wants her, and does not know that
-   when she tells Setha to stop hurrying about the seat, she is talking about the
-   seat Setha's mother was killed over. A party who works it out can pressure
+4. **Setha and Calix.** Calix does not know Setha wants her. When Calix tells
+   Setha to stop hurrying about the seat, she does not know it is the seat Setha's
+   mother was killed over. A party who works it out can pressure
    Setha.
 5. **Setha changes sides.** Preem pays her more than anyone else can offer. `[OPEN]` what
    the houses that killed her mother could offer her instead.
@@ -254,15 +252,15 @@ for the peseshkef,
 ## Open threads
 
 - `[OPEN]` **Whether Issa works out what preserved the body** Aniess carried. She
-  is Grave Domain and can count Aniess's slots. Playing it means the Writ's cleric
-  knows the party carry a piece of godstone.
+  is Grave Domain and can count Aniess's slots. If she does, Issa learns that the
+  party carry a piece of godstone.
 - `[OPEN]` **What Calix knows about the murder** of Setha's mother. She was
   fourteen and it was not her house.
 - `[OPEN]` **Whether the Writ are the "second party"** whose fuller name-sheet Mul
   waved at the party
   ([the game preserve](../world/suartleheim-eet/brauron/encounters/the-game-preserve.md)).
 - `[OPEN]` **What Setha wanted** out of the long talk with Aniess in
-  [session 14](../sessions/session-14.md). She sailed within an hour of the talk.
+  [session 14](../sessions/session-14.md).
 - `[OPEN]` **Whether Beartholomew knows the plan changed.** He asked for the knife
   at Aar and it is at Brauron now.
 

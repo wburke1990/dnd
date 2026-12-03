@@ -193,7 +193,7 @@ he senses now, and read him the matching block below.**
 | Sarric | Yes | No |
 | Blackacre, Jasper and Aniess | No | Yes, by the heart and thread |
 | Setha Renk and her crew | No | Yes, by the heart and thread |
-| Calix's toad | No | No |
+| Calix's toad, and the quasit on her other shoulder | No | No |
 
 `[DM]` **Sarric is a Firbolg, one of the earth people, so the earth sense finds him**
 `[Will, 12/3, retcon]`.
@@ -227,8 +227,13 @@ disadvantage for blindness.
 - **Bram Hale**, human.
 - **Calix Vire**, elf.
 
-**Calix's toad** is Preem's quasit, a demon, and neither sense finds it. Pax sees
-Calix's heart and thread, and senses nothing of the toad on her shoulder.
+**Calix's two shoulders.** The toad sits on one. On the other sits a quasit in its own
+shape, a foot tall, horned, with clawed hands, and anyone who can see it can tell it is
+a demon ([the Lapis Writ](../../../../characters/the-lapis-writ.md)). The toad is a quasit
+too, and neither sense finds either of them. Pax sees Calix's heart and thread.
+
+`[DM]` If Pax tells the others what he senses on Calix, they learn he cannot sense the
+toad, and cannot sense the quasit they can all see either.
 
 `[DM]` If the Writ come to the tree while Pax has the sky sense, he counts five hearts
 before anyone else sees them, and knows where they are standing.
