@@ -181,7 +181,7 @@ The mushrooms file sets the schedule:
 
 `[DM]` Vision six happens between hour four and hour six; the sky sense starts when you run
 it. At eight hours the visions end, and the blindness and the sense end with them. Run
-the visions between turns as before. **When the sense changes at the tree, tell Pax what
+the visions between turns. **When the sense changes at the tree, tell Pax what
 he senses now, and read him the matching block below.**
 
 ### What each sense finds at the tree
@@ -229,21 +229,17 @@ disadvantage for blindness.
 - **Bram Hale**, human.
 - **Calix Vire**, elf.
 
-**Calix's quasits.** The toad sits on one of her shoulders. Calix picked a fruit at
+**Calix's quasits.** The toad on one of her shoulders is a quasit. Calix picked a fruit at
 the tree and named the newborn demon that climbed out of it, and it rides on her other
 shoulder: a quasit in its own shape, a foot tall, horned, with clawed hands.
 Anyone who can see it can tell it is a demon. She waters it, so it stays a child and
 keeps talking. Its lines are on [the Lapis Writ](../../../../characters/the-lapis-writ.md#the-babys-lines)
-sheet. The toad is a quasit too. Pax's earth sense and sky sense detect neither quasit.
-Pax sees Calix's heart and thread.
+sheet.
 
 `[DM]` If Pax tells the others what he senses on Calix, he names her heart and her
 thread, and nothing on her shoulders.
 
-`[DM]` If the Writ come to the tree while Pax has the sky sense, he counts five hearts
-before anyone else sees them, and knows where they are standing.
-
-`[DM]` The demons are fiends, from hell. He fights the
+`[DM]` The demons are fiends, so neither sense finds them. He fights the
 Manes and Dretch blind, from the saddle: disadvantage on his attacks, and advantage on
 theirs against him.
 
@@ -272,8 +268,8 @@ theirs against him.
 Then tell him whose hearts they are, by where each one is standing.
 
 `[DM]` **The stone is insane, and it casts at Pax the same as at the rest of the party**
-`[Will, 12/3]`: it shows him *Major Image* walls and
-keeps doing so after he has walked through one.
+`[Will, 12/3]`. It shows him *Major Image* walls and keeps doing so after he has
+walked through one. They have no effect on him (below).
 
 ### The stair
 
@@ -282,26 +278,28 @@ down. With the sky sense he walks toward the stone.
 
 ### The stone's illusions
 
-**He sees through *Major Image*.** The stone builds the wall across the steps, or the
-rock where the way up was, from an image and sound. His sense shows him the roots or
-the stone where they really are, with the stair open between. He knows the wall is an
-image the moment it goes up, and he can say so to the party. Anyone who believes him
-can make the Investigation check with advantage.
+**He is blind, so the stone's illusions have no effect on him** `[Will, 12/4]`. He
+makes no saves against them and takes none of their damage.
 
-The rest:
-
+- **[*Major Image*](https://dnd2024.wikidot.com/spell:major-image).** The stone builds
+  the wall across the steps, or the rock where the way up was. He hears the sound it
+  makes. His sense shows him the roots or the stone where they really are, with the
+  stair open between. He can tell the party the wall is an image the moment it goes
+  up. Anyone who believes him can make the Investigation check with advantage.
 - **[*Programmed Illusion*](https://dnd2024.wikidot.com/spell:programmed-illusion)**,
   the killing of the god: he hears it, and his sense shows him the stair as it is.
 - **[*Phantasmal Force*](https://dnd2024.wikidot.com/spell:phantasmal-force),
   [*Phantasmal Killer*](https://dnd2024.wikidot.com/spell:phantasmal-killer) and
-  [*Weird*](https://dnd2024.wikidot.com/spell:weird)** work inside the target's mind, and they
-  work on him as on anyone. Run them between the mushroom visions and keep the two
-  separate. Read the visions flat from the mushrooms file.
+  [*Weird*](https://dnd2024.wikidot.com/spell:weird).** No effect. Inside a *Weird* he
+  is the one member of the party who is not frightened.
 - **[*Antipathy/Sympathy*](https://dnd2024.wikidot.com/spell:antipathy-sympathy)**
-  triggers on distance as well as on sight. Pax makes the save when he comes in range,
-  like the rest of the party.
+  triggers on whoever sees the stone. He walks up to it.
 - **[*Mirage Arcane*](https://dnd2024.wikidot.com/spell:mirage-arcane)** is solid to
-  the touch, so it stops him.
+  the touch. He can feel it, and his sense shows him the stair underneath it.
+
+**His hound can see.** It balks at a *Major Image* wall, and a *Weird* or *Antipathy*
+can affect it. To ride it through, he makes a DC 15 Wisdom (Animal Handling) check, or
+he gets down and walks.
 
 ---
 
