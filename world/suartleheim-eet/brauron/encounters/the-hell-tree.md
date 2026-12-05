@@ -265,7 +265,12 @@ theirs against him.
 > *Your own heart is among them, with a thread of its own. Its thread is fainter than
 > the others.*
 
-Then tell him whose hearts they are, by where each one is standing.
+Then tell him whose heart each one is, by where each person stands.
+
+`[DM]` **Threads run only from hearts** `[Will, 12/4]`. The pact sends the dragon
+people's souls to the comet when they die. It is undecided whether the
+dragons or the demons have souls or an afterlife. Under the sky sense Pax senses the
+stone's pieces, with no thread running from any of them.
 
 `[DM]` **The stone is insane, and it casts at Pax the same as at the rest of the party**
 `[Will, 12/3]`. It shows him *Major Image* walls and keeps doing so after he has
