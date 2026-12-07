@@ -64,33 +64,32 @@ nameless-and-free.
 
 ## 4. Dragon people — judged in the sky
 
-Most peoples descend from the comet. History opens with one primordial dragon
-falling and becoming the dragonborn island; her children filled the world
-([overview §5](campaign-overview.md)). Later comet-beasts mutated different
-lines — and **each line's dead are judged in the sky by the deity of the
-cosmic beast that made them.** Humans, dwarves, elves, dragonborn, and the
-**giant humans** all belong here.
+Most peoples descend from the comet. History begins when one primordial dragon fell
+and became the dragonborn island. Her children spread across the world
+([overview §5](campaign-overview.md)). Later beasts from the comet changed different
+lines, and **each line's dead are judged in the sky by the deity of the cosmic beast
+that made them.** Humans, dwarves, elves, halflings, gnomes, orcs and half-orcs,
+dragonborn, and the **giant humans** all belong here `[Will, 12/7: gnomes and
+half-orcs]`.
 
-**This is why one-myth-per-region works and is all true at once:** each region
-descends from a different cosmic beast and answers to that beast's pantheon —
-**many subcategories under the one lineage.** **Maalm's Egypt is example #1** —
-Osiris judging the dead who travel the river of stars to the Hall of Two
-Truths ([the dream quest](../../suartleheim-eet/maalm/encounters/the-dream-quest.md)) *is* dragon-people
-sky-judgment. Maalm is the template, not the exception.
+**Each region descends from a different cosmic beast and answers to that beast's
+pantheon.** So each region's myth is true for its own people. In Maalm, Osiris judges
+the dead, who travel the river of stars to the Hall of Two Truths
+([the dream quest](../../suartleheim-eet/maalm/encounters/the-dream-quest.md)). The
+other regions work the same way.
 
-**The road to the sky runs through the deep.** A line's dead follow the sun —
-down at the western horizon, through the Abyss, out at dawn to the judgment
-hall — and each line's god secured that crossing **god-to-god**, in a compact
-with the deep-people whose country the road crosses. The keepers' names given
-as sureties of that compact are the covenant names of the whole names-quest
-(see [Demons, the Hotspot, and the Deep Cities](demons-and-the-hotspot.md)).
-Mortals were never party to it: the rites can be lost, the passage-right
-cannot.
+**The dead pass through the Abyss on their way to judgment.** A line's dead go down with
+the sun at the western horizon, cross the Abyss, and come up at dawn at the judgment
+hall. Each line's god made a compact for that crossing with the deep-people whose
+country the road crosses. The gods gave the names of keepers as sureties for the
+compact, and these are the covenant names the party is looking for
+(see [Demons, the Hotspot, and the Deep Cities](demons-and-the-hotspot.md)). The
+compact is between gods. It holds whether or not mortals keep the rites.
 
-**Island gigantism lives here.** Isolated islands grow their people large (or
-shrink them) — real evolution, fast on Nila. A **giant human** is a dragon-
-person grown big on a lonely island; still sky-judged. **Size is not lineage —
-a giant human is not a True Giant** (those are among the nameless, §5).
+**Island gigantism belongs to this lineage.** Isolated islands grow their people large,
+or shrink them, and evolution works quickly on Nila. A **giant human** is one of the
+dragon people who grew large on an isolated island, and their dead are still judged
+in the sky. True Giants belong to the nameless (§5).
 
 ## 5. The nameless — return to the world
 
@@ -535,8 +534,8 @@ messages for that dream:
 
 **How the party can work it out.** The same way as everything else here —
 burial customs, and who in a room answers the question "did you sleep well."
-Never explain it. The Jasper beat in
-[the dream quest](../../suartleheim-eet/maalm/encounters/the-dream-quest.md) is the first seed: the
+Never explain it. The scene with Jasper in
+[the dream quest](../../suartleheim-eet/maalm/encounters/the-dream-quest.md) is the first place this comes up: the
 siblings ask the man who looks like living stone whether he dreams, and he
 does, because he is dragon-people (§7).
 
