@@ -15,12 +15,13 @@ have been to the tree and are walking back from it. They have the name Preem sen
 ## When it happens
 
 **The party meet the Writ as soon as the fight at the ford ends** `[Will, 12/3]`. The
-Writ come over the rise on the far bank, on the path from the tree.
+Writ ride over the rise on the far bank, on the path from the tree.
 
 **The Brass Jackals make camp and rest. The Writ go hunting the boar.** The party
 choose:
 
-- **Push on to the tree.** They have enough daylight to reach it on day two.
+- **Push on to the tree.** They have enough daylight to reach it today. **They push
+  on** `[Will, 12/7]`.
 - **Rest with the Jackals.** They have had four fights today.
 
 ***Leomund's Tiny Hut* needs a level 5 Bard or Wizard.** It is a 3rd-level spell. Everyone in the party, the Writ and the Brass Jackals is level 4 or
@@ -48,13 +49,14 @@ rest:
 
 ## Read aloud
 
-> *Five people stand on the rise above the far bank. The ground
+> *Five riders on giant hounds stand on the rise above the far bank. The ground
 > around them is dug up in long furrows, and the bark of the low trees is stripped
 > to the height of a man's knee.*
 >
-> *The dwarf is down on one knee in the furrows with his fingers in the dirt. The big
-> man is binding a crosspiece onto a spear a hand's width below the head. The
-> half-elf in good clothes is laughing at something.*
+> *The dwarf leans down out of his saddle and runs his fingers through the dirt of a
+> furrow. The big man has a spear across his saddle and is binding a crosspiece onto it
+> a hand's width below the head. The half-elf in good clothes is laughing at
+> something.*
 >
 > *The elf has a toad on one shoulder. On the other sits something a foot tall, with
 > horns and clawed hands. She holds a waterskin up to it and it drinks.*
@@ -76,7 +78,7 @@ found the boar's trail, and they mean to hunt it before they leave the preserve.
   it is big.
 - **Bram Hale** is fitting the crosspiece to the boar spear, so a charging boar cannot
   run up the shaft at him.
-- **Issa Quib** sits apart from the others, on a stump, eating.
+- **Issa Quib** sits her hound apart from the others, eating.
 - **Calix Vire** waters the newborn every time it asks. It talks the whole time. Its
   lines are in [the baby's lines](../../../../characters/the-lapis-writ.md#the-babys-lines).
   She keeps its true name to herself.
@@ -103,13 +105,11 @@ at the Jackals' camp, or on the road to the tree.
 
 Lines for her. Use two or three:
 
-> "We paid five thousand gold for this, you know. We can kill anyone in here."
-
 > "Doruk, how many of them are still standing? Count the Jackals too."
 
 > "How many spells have you got left between you? Don't answer."
 
-> "Is that your stag, in the antlers? He isn't even running."
+> "Still wearing your antlers, all of you. You're meant to be running."
 
 > "Relax. I've had a good day."
 
@@ -143,10 +143,21 @@ Then the Writ leave to hunt the boar.
 
 ## Pax
 
-If Pax is still in the visions, run him from
-[Pax at the tree](the-hell-tree.md#pax-at-the-tree). With the sky sense he finds five
-hearts on the rise, each with its thread, before anyone else sees the Writ. He senses
-neither demon on Calix's shoulders.
+**Pax has the sky sense for this meeting** `[Will, 12/7]`. Read him this before the
+others see the Writ:
+
+> *Five hearts move over the rise ahead of you, higher off the ground than a man
+> standing. They rise and drop as they move, all together. A thread runs up out of each
+> one, straight into the sky.*
+>
+> *Around you on this bank there are more hearts, at the height of a man's chest. Some
+> of them are low to the ground. Your own is among them, with its fainter thread.*
+
+`[DM]` The five are the Writ, riding. The hearts on his bank are the party and the
+Brass Jackals; the low ones are the Jackals who are down. He senses neither demon on
+Calix's shoulders, and he senses the giant hounds only by the way the hearts move.
+Tell him whose heart each one is once he can match them to voices. The rest of his
+rulings are in [Pax at the tree](the-hell-tree.md#pax-at-the-tree).
 
 ---
 
