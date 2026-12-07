@@ -49,14 +49,17 @@ rest:
 
 ## Read aloud
 
-> *Five riders on giant hounds stand on the rise above the far bank. The ground
+> *Five giant hounds stand on the rise above the far bank. The ground
 > around them is dug up in long furrows, and the bark of the low trees is stripped
 > to the height of a man's knee.*
 >
-> *The dwarf leans down out of his saddle and runs his fingers through the dirt of a
-> furrow. The big man has a spear across his saddle and is binding a crosspiece onto it
-> a hand's width below the head. The half-elf in good clothes is laughing at
-> something.*
+> *The dwarf has climbed down from his hound and kneels in a furrow with his fingers in
+> the dirt. A halfling sits on a stump apart from the others, eating, with her hound
+> lying beside her.*
+>
+> *Three are still in the saddle. The big man has a spear across his saddle and is
+> binding a crosspiece onto it a hand's width below the head. The half-elf in good
+> clothes is laughing at something.*
 >
 > *The elf has a toad on one shoulder. On the other sits something a foot tall, with
 > horns and clawed hands. She holds a waterskin up to it and it drinks.*
@@ -78,7 +81,7 @@ found the boar's trail, and they mean to hunt it before they leave the preserve.
   it is big.
 - **Bram Hale** is fitting the crosspiece to the boar spear, so a charging boar cannot
   run up the shaft at him.
-- **Issa Quib** sits her hound apart from the others, eating.
+- **Issa Quib** sits on a stump apart from the others, eating.
 - **Calix Vire** waters the newborn every time it asks. It talks the whole time. Its
   lines are in [the baby's lines](../../../../characters/the-lapis-writ.md#the-babys-lines).
   She keeps its true name to herself.
@@ -149,6 +152,9 @@ others see the Writ:
 > *Five hearts move over the rise ahead of you, higher off the ground than a man
 > standing. They rise and drop as they move, all together. A thread runs up out of each
 > one, straight into the sky.*
+>
+> *At the top of the rise they stop. Two of them drop lower. One stops at the height of
+> a man's waist. The other moves off from the rest and settles lower still.*
 >
 > *Around you on this bank there are more hearts, at the height of a man's chest. Some
 > of them are low to the ground. Your own is among them, with its fainter thread.*
