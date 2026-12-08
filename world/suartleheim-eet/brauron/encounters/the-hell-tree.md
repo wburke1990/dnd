@@ -33,7 +33,7 @@ marked on [Preem's map](../../../../characters/preem.md).
 Preem asks the party to make their way to a large tree in the wilderness near Brauron,
 pluck one of the fruits, and name whatever is inside. He pays them for the name.
 
-`[DM]` What is inside is a baby demon, and a newborn demon takes as its true name the first
+`[DM]` Each fruit holds a baby demon, and a newborn demon takes as its true name the first
 word it is called. The party names it, and Preem buys that name (see
 [the name quest](../../../nila/lore/demons-and-the-hotspot.md)). The site is poisoned,
 and the poison would kill anyone Preem sent to pick the fruit.
@@ -45,9 +45,8 @@ and the poison would kill anyone Preem sent to pick the fruit.
 Long ago, in the **first pass** (the first age of the world), a comet-stone fell here.
 A comet-stone normally grows into a god — a cosmic beast that a people descends from
 (see [lineages & afterlives](../../../nila/lore/lineages-and-afterlives.md)). The **True Giants** — the world's oldest people, who become mountains
-when they die — tore this one apart before it could land. (That is the killing in
-[Kronos and Uranus](../../../../handouts/kronos-and-uranus.md): a sky-god killed, a tree
-grown from the wound.) A tree grew up where the torn body fell, and its mind stayed
+when they die — tore this one apart before it could land (see
+[Kronos and Uranus](../../../../handouts/kronos-and-uranus.md)). A tree grew up where the torn body fell, and its mind stayed
 alive in the wood. Over thousands of years the roots grew down until they reached hell,
 and then the tree began to fruit.
 
@@ -71,7 +70,7 @@ Brauron:
   table, out of order, two days before they reach the tree.
 - **The myths match.** The stories they met in [Brauron](the-peach-town.md) — the
   temple images, the statue, the fountain — and the texts on the shrines and the stair
-  are all about this tree: the god killed, the child that comes out of the fruit.
+  are all about this tree: the giants killing the god, and a child coming out of a fruit.
 
 ---
 
@@ -89,8 +88,8 @@ which the [True Giants](../../../nila/lore/lineages-and-afterlives.md) kill anyt
   condemned people to the poison-tree to gather it).
 - The **monsters** — the beasts of the hunt, mutated by the poison. `[for David]`
 - The **stair** — how many levels, and what is at the stone.
-- The **mutation** — how the alchemical sickness works on the party the closer they
-  get, and how to track it.
+- The **mutation** — what the alchemical sickness does to the party's bodies. The damage
+  is set ([the sickness](#the-sickness)).
 - The **level**, and where it sits on the itinerary.
 - What the party **recovers** besides the name.
 
@@ -109,7 +108,7 @@ killed, a tree from the wound); the [Juniper Tree](../../../../handouts/the-juni
 [Myrrha](../../../../handouts/ovid-myrrha-and-adonis.md) (a child born out of a fruit
 or out of the wood itself).
 
-The tree's lines are built out of these, and the table is in the run sheet below:
+The tree's lines come from these sources, and the table is in the run sheet below:
 [Polydorus](../../../../handouts/aeneid-polydorus.md) (a murdered boy speaking from
 the root of the thicket grown out of him);
 [Inferno XIII](../../../../handouts/inferno-wood-of-suicides.md) (the dead kept as
@@ -136,20 +135,213 @@ drowned girl that says the killer's name without being asked).
 
 ---
 
+## The ride to the tree — the shrines
+
+The party ride on from [the ford](the-brass-jackals-at-the-ford-run-sheet.md) on their
+hounds, after they meet the Writ coming back
+([the Lapis Writ on the path](the-lapis-writ-on-the-path-run-sheet.md)). They reach the
+tree before dark.
+
+**Nine shrines stand along the path between the ford and the tree**, one stanza of
+**[Anchar](../../../../handouts/anchar.md)** on each, in the poem's order. The ninth
+stands at the edge of the bare ground, in sight of the tree. Read the shrine read-aloud
+in [the game preserve](the-game-preserve.md#read-aloud--a-shrine-on-the-way) at the
+first one, then the stanza to whoever reads the slab.
+
+`[quoted]` Pushkin, "The Upas Tree", translator unidentified. Say each stanza as written,
+and leave it alone on a style pass.
+
+**The first shrine**
+
+```
+Deep in the desert's misery,
+far in the fury of the sand,
+there stands the awesome Upas Tree
+lone watchman of a lifeless land.
+```
+
+**The second shrine**
+
+```
+The wilderness, a world of thirst,
+in wrath engendered it and filled
+its every root, every accursed
+grey leafstalk with a sap that killed.
+```
+
+**The third shrine**
+
+```
+Dissolving in the midday sun
+the poison oozes through its bark,
+and freezing when the day is done
+gleams thick and gem-like in the dark.
+```
+
+**The fourth shrine**
+
+```
+No bird flies near, no tiger creeps;
+alone the whirlwind, wild and black,
+assails the tree of death and sweeps
+away with death upon its back.
+```
+
+**The fifth shrine**
+
+```
+And though some roving cloud may stain
+with glancing drops those leaden leaves,
+the dripping of a poisoned rain
+is all the burning sand receives.
+```
+
+**The sixth shrine**
+
+```
+But man sent man with one proud look
+towards the tree, and he was gone,
+the humble one, and there he took
+the poison and returned at dawn.
+```
+
+**The seventh shrine**
+
+```
+He brought the deadly gum; with it
+he brought some leaves, a withered bough,
+while rivulets of icy sweat
+ran slowly down his livid brow.
+```
+
+**The eighth shrine**
+
+```
+He came, he fell upon a mat,
+and reaping a poor slave's reward,
+died near the painted hut where sat
+his now unconquerable lord.
+```
+
+**The ninth shrine**, at the edge of the bare ground
+
+```
+The king, he soaked his arrows true
+in poison, and beyond the plains
+dispatched those messengers and slew
+his neighbors in their own domains.
+```
+
+---
+
+## Who is at the tree
+
+The Writ have been and gone. The party met them on the path.
+
+**[Cassia Roan](../../../../characters/the-second-hand.md) and the Second Hand reach the
+tree today too** `[Will, 12/8]`. Cassia came through the gate as quarry
+([the dressing](dressing-the-stag.md)) and wears the rack. Like the party, they are here
+to name a demon for Preem. `[OPEN]` how Halvard, Nuru and Corvin got past the wall.
+
+| If the party | The Second Hand |
+|---|---|
+| ride from the ford to the tree without a long rest | arrive an hour after the party. Run **branch B**. |
+| take a long rest on the way | are at the tree when the party arrive. Run **branch A**. |
+
+---
+
 ## Read aloud — at the tree
 
-> *One huge old tree stands alone. Fruit hangs in it — swollen and heavy, each one
-> bigger than a man's head, and here and there a fruit has split open. The air stings
-> the eyes and is hard to breathe. The tree is muttering — a low, steady
-> voice.*
+> *The ground ahead is bare grey dirt, with nothing growing on it. One huge old tree
+> stands alone in the middle. Fruit hangs in it, swollen and heavy, each one bigger
+> than a man's head, and here and there a fruit has split open. Grey birds sit along
+> the low branches, a dozen or more, and they are silent. The air stings
+> the eyes and is hard to breathe. The tree is muttering in a low, steady voice.*
+>
+> *Small grey figures crouch among the roots, each the size of a child. Some are thin,
+> with long arms. Others have round bellies. They turn their heads toward you.*
+>
+> *Your hounds stop at the edge of the bare ground and put their noses down.*
 
-**The Writ reach the tree before the party.** Setha Renk's crew come to the tree to name a newborn demon
-and sell the name to Preem
-([the Lapis Writ](../../../../characters/the-lapis-writ.md)). Calix picks a fruit and
-names the demon that climbs out of it, and the Writ start back. **The party meet them
-on the path, walking away from the tree** `[Will, 12/3]`
-([the run sheet](the-lapis-writ-on-the-path-run-sheet.md)). `[OPEN]` whether the two crews
-fight.
+Then read Pax his own block ([Pax at the tree](#pax-at-the-tree)), and start the
+sickness ([below](#the-sickness)).
+
+### Branch A — the Second Hand got there first
+
+> *Three people stand at the foot of the tree, back to back. A woman among them wears a
+> rack of antlers. A fourth sits up in the branches with a fruit held against his chest.
+> The grey figures sit in a ring around the three, a few paces off.*
+>
+> *The three turn toward your hounds. A crossbow comes up, and a javelin.*
+
+When they see the antlers on the riders, Cassia says:
+
+> "Hold. Hold! They're wearing antlers."
+
+Then, to the party:
+
+> "Where did you get the dogs?"
+
+`[DM]` Corvin climbed for a fruit and picked it by hand. The tree is uncut, so the
+demons watch from a few paces off. The Second Hand have been at the tree two
+hours: each has taken the sickness twice (below), so take 7 off each of their hit
+points. They fight beside the party if a fight starts
+([the alliance](../../../../characters/the-second-hand.md#the-alliance--and-the-anti-tpk-lever)).
+
+### Branch B — the Second Hand come later
+
+An hour after the party reach the tree, the Second Hand walk out of the low trees on
+the far side of the bare ground, on foot. Pax senses them first (his block below).
+
+> *Four people come out of the low trees on the far side of the bare ground, walking. The
+> one in front is a woman in a rack of antlers. She stops when she sees your hounds, and
+> the three behind her spread out. A crossbow comes up, and a javelin.*
+
+Cassia's lines are the same as in branch A, once she sees the party's antlers.
+
+---
+
+## The sickness
+
+**Everyone at the tree takes poison damage, except Jasper, who gains hit points**
+`[Will, 12/8]`.
+
+- **When a creature first comes onto the bare ground, and at the end of each hour it
+  stays there,** it takes **1d6 poison damage**. No save. The hounds take it, and so do
+  the Second Hand. Poison resistance halves it.
+- **Down the stair it is 1d6 more on each level.**
+- **Jasper takes none.** Each time the others take it, roll the same dice for him: he
+  gains that many **temporary hit points**. These add to any he already has from the
+  sickness, and they last until he leaves the deadland. See
+  [Jasper — DM Notes](../../../../characters/jasper-dm-notes.md).
+- The manes, the dretches and the birds take none.
+
+---
+
+## The manes and the dretches
+
+**Eight manes and four dretches** live among the roots
+([the roster](../../../nila/bestiary/available-demons.md)). Each came out of a fruit that
+split while nobody was at the tree, and it hardened before anyone gave it water or a
+name (see
+[what comes out of the fruit](#what-comes-out-of-the-fruit)).
+
+- **At first they only watch.** They watch the party from a few paces off, and
+  follow anyone who walks around the tree.
+- **They fight if someone attacks one of them, or cuts into the tree or its roots.**
+  Picking a fruit by hand does not set them off. When they attack, the tree says line
+  4 or 5 ([the muttering](#the-muttering)).
+- `[proposed]` **Water.** They crowd toward anyone who pours water, and lick it off the
+  ground. One that is drinking does not attack.
+
+---
+
+## The mockingbirds
+
+The grey birds in the branches are mockingbirds, the same kind as the one on the
+approach ([the game preserve](the-game-preserve.md)). **They are silent** `[Will, 12/8]`.
+`[DM]` When you choose, a bird says back a line it has heard at the tree. It can do
+this later, anywhere in the preserve.
 
 ---
 
@@ -158,6 +350,8 @@ fight.
 Pax ate the [market mushrooms](../../../nila/encounters/the-market-mushrooms.md) on the
 morning of day two ([session 19](../../../../sessions/session-19.md)). If the party reach
 the tree inside the eight hours, he arrives blind and is still having the visions.
+**Plan on the sky sense** `[Will, 12/8]`: from hour four to hour seven his last vision is
+a star vision.
 
 - **He is blind** until the visions end. He moves while mounted, because his hound can
   see. `[ruled at the table, session 19]`
@@ -191,14 +385,14 @@ he senses now, and read him the matching block below.**
 | The tree, its fruit and its roots | Yes | No |
 | The comet-stone at the foot of the stair | No | Yes |
 | The mutated animals of the deadland | Yes | No |
-| The newborn demons, the Manes and the Dretch | No | No |
 | Sarric | Yes | No |
 | Blackacre, Jasper and Aniess | No | Yes, by the heart and thread |
-| Setha Renk and her crew | No | Yes, by the heart and thread |
-| Calix's toad, and the quasit on her other shoulder | No | No |
+| The Second Hand | No | Yes, by the heart and thread |
+| The manes, the dretches and the newborn demons | No | No |
+| The hounds and the mockingbirds | No | No |
 
-`[DM]` **Sarric is a Firbolg, one of the earth people, so the earth sense finds him**
-`[Will, 12/3, retcon]`.
+`[DM]` **Sarric is a Firbolg, one of the earth people, so only the earth sense finds
+him** `[Will, 12/3, retcon]`.
 
 ### The sky people
 
@@ -220,37 +414,16 @@ disadvantage for blindness.
 - **Pax himself.** He sees his own heart and its thread, and his thread is fainter than
   the others `[Will, 12/3]`.
 
-**In [the Lapis Writ](../../../../characters/the-lapis-writ.md),** all five:
+**In [the Second Hand](../../../../characters/the-second-hand.md),** all four:
 
-- **Setha Renk**, half-elf.
-- **Doruk Pell**, dwarf.
-- **Issa Quib**, halfling. Halflings descend from humans who grew smaller on islands, and
-  humans are dragon people.
-- **Bram Hale**, human.
-- **Calix Vire**, elf.
-
-**Calix's quasits.** The toad on one of her shoulders is a quasit. Calix picked a fruit at
-the tree and named the newborn demon that climbed out of it, and it rides on her other
-shoulder: a quasit in its own shape, a foot tall, horned, with clawed hands.
-Anyone who can see it can tell it is a demon. She waters it, so it stays a child and
-keeps talking. Its lines are on [the Lapis Writ](../../../../characters/the-lapis-writ.md#the-babys-lines)
-sheet.
-
-`[DM]` If Pax tells the others what he senses on Calix, he names her heart and her
-thread, and nothing on her shoulders.
+- **Cassia Roan**, human.
+- **Halvard Stone**, dwarf.
+- **Nuru**, valley-born. `[proposed]` human.
+- **Corvin Lark**, half-elf.
 
 `[DM]` The demons are fiends, so neither sense finds them. He fights the
-Manes and Dretch blind, from the saddle: disadvantage on his attacks, and advantage on
+manes and dretches blind, from the saddle: disadvantage on his attacks, and advantage on
 theirs against him.
-
-### Read aloud — earth sense, for Pax only
-
-> *You can't see the tree. You know where it is, the same way you knew where the mound
-> was at the ford. It is many times the size of the mound. Its roots run down under your
-> feet a long way. At the bottom they close around a gap the size of a house.*
->
-> *You can feel every fruit on it. Some of the fruits are heavy and solid. In others
-> there is a gap at the middle, the size of a child.*
 
 ### Read aloud — sky sense, for Pax only
 
@@ -261,16 +434,35 @@ theirs against him.
 >
 > *Around you there are hearts, at the height of a man's chest. A thread runs up out of
 > each one, straight into the sky, further than you can follow.*
-
+>
 > *Your own heart is among them, with a thread of its own. Its thread is fainter than
 > the others.*
 
 Then tell him whose heart each one is, by where each person stands.
 
+**In branch A**, add:
+
+> *Three more hearts stand close together ahead of you. A fourth is higher up, above
+> the height of a man on a hound.*
+
+**In branch B**, when the Second Hand come out of the trees:
+
+> *Four hearts are coming toward you across the open ground, at the height of a man's
+> chest. They move at a walk.*
+
 `[DM]` **Threads run only from hearts** `[Will, 12/4]`. The pact sends the dragon
-people's souls to the comet when they die. It is undecided whether the
-dragons or the demons have souls or an afterlife. Under the sky sense Pax senses the
-stone's pieces, with no thread running from any of them.
+people's souls to the comet when they die. `[OPEN]` whether the dragons or the demons
+have souls or an afterlife. Under the sky sense Pax senses the stone's pieces, and only
+the hearts have threads.
+
+### Read aloud — earth sense, for Pax only
+
+> *You know where the tree is, the same way you knew where the mound
+> was at the ford. It is many times the size of the mound. Its roots run down under your
+> feet a long way. At the bottom they close around a gap the size of a house.*
+>
+> *You can feel every fruit on it. Some of the fruits are heavy and solid. In others
+> there is a gap at the middle, the size of a child.*
 
 `[DM]` **The stone is insane, and it casts at Pax the same as at the rest of the party**
 `[Will, 12/3]`. It shows him *Major Image* walls and keeps doing so after he has
@@ -287,12 +479,13 @@ down. With the sky sense he walks toward the stone.
 makes no saves against them and takes none of their damage.
 
 - **[*Major Image*](https://dnd2024.wikidot.com/spell:major-image).** The stone builds
-  the wall across the steps, or the rock where the way up was. He hears the sound it
-  makes. His sense shows him the roots or the stone where they really are, with the
+  a wall across the steps, or puts solid rock where the way up was. He hears the sound
+  it makes. His sense shows him the roots or the stone where they are, with the
   stair open between. He can tell the party the wall is an image the moment it goes
   up. Anyone who believes him can make the Investigation check with advantage.
 - **[*Programmed Illusion*](https://dnd2024.wikidot.com/spell:programmed-illusion)**,
-  the killing of the god: he hears it, and his sense shows him the stair as it is.
+  the giants tearing the god apart: he hears it, and his sense shows him the stair as
+  it is.
 - **[*Phantasmal Force*](https://dnd2024.wikidot.com/spell:phantasmal-force),
   [*Phantasmal Killer*](https://dnd2024.wikidot.com/spell:phantasmal-killer) and
   [*Weird*](https://dnd2024.wikidot.com/spell:weird).** No effect. Inside a *Weird* he
@@ -315,8 +508,7 @@ When a fruit splits open, the newborn talks at once. See [what comes out of the 
 
 **The voice.** The muttering comes from the mind of the dead god the tree grew from
 (below). It can be spoken to (Speak with Plants, or anything like it). It gives false answers, and it calls the demons its children. The lines it mutters are in **the muttering**, below.
-`[OPEN]` its voice — what it wants, what it lies about, what it will trade. The
-muttering is what the tree says to itself.
+`[OPEN]` its voice — what it wants, what it lies about, what it will trade.
 
 **The comet-stone.** The stone the tree grew from is deep underground now, at the
 foot of the stair (see the descent, below).
@@ -416,7 +608,7 @@ that is the DM's call. See [the roster](../../../nila/bestiary/available-demons.
 
 **Fruit that already split.** Fruits split on their own. The demons
 from the fruits already split on the ground hardened days or years ago: **Manes** (CR 1/8) and **Dretch** (CR 1/4), in the branches and down among the
-roots. They are what the party fights at the tree.
+roots. The party fights them at the tree.
 
 **More than one fruit.** Preem pays for one name. Every fruit past the first is another
 demon loose in the world. `[OPEN]` whether a loose demon comes back to the tree.
@@ -434,12 +626,11 @@ The ground is bare, and the air near the tree is
 poison (see [Anchar](../../../../handouts/anchar.md)). The poison is the tree's **alchemical
 sickness**, and it works on anything that stays in it — the animals here have been mutated by it. `[for David]` pick the set of monsters the party meets on the hunt.
 
-`[proposed mechanic]` It works on the party too. The closer they get and the longer
-they stay, the more it mutates them — strongest at the foot of the stair, where the
-stone is.
+It works on the party too: the damage at the tree and on the stair is in
+[the sickness](#the-sickness), above.
 
 `[DM]` The poison here is the alchemical sickness Jasper's people were mutated by. It
-makes him stronger the closer he gets. See
+gives him hit points instead of taking them. See
 [Jasper — DM Notes](../../../../characters/jasper-dm-notes.md).
 
 ---
@@ -461,13 +652,12 @@ the stone.
 
 ## How the stone defends itself `[proposed — Will 9/20]`
 
-The stone drives them back up the stair. It cannot move and it cannot strike, so it
-casts illusions until they leave.
+The stone drives the party back up the stair. It casts illusions until they leave.
 
 **[*Major Image*](https://dnd2024.wikidot.com/spell:major-image) does no damage.** A
 character who touches it or takes the Study action makes
 an Intelligence (Investigation) check against the save DC, after which it goes
-see-through. It is for the stair — a wall across the steps, or the way up replaced with
+see-through. The stone uses it on the stair — a wall across the steps, or the way up replaced with
 solid rock.
 
 **Three illusions do damage. All three are psychic, and damage only a character who
@@ -494,8 +684,7 @@ ends them. The party can carry somebody up the stair through either one.
 **Before they arrive.** [*Dream*](https://dnd2024.wikidot.com/spell:dream) reaches a
 sleeper at any distance: a Wisdom save, 3d6 psychic and no benefit from the night's
 rest. The stone can cast it on them while they sleep
-in the deadland, two days out, where the [mockingbird](the-game-preserve.md) is already
-repeating the tree's muttering.
+in the deadland, two days out.
 
 **Always on.**
 [*Antipathy/Sympathy*](https://dnd2024.wikidot.com/spell:antipathy-sympathy) on the
@@ -506,7 +695,7 @@ have been on the stone since the giants tore the god apart.
 **Other spells the stone could have.**
 
 - [*Detect Thoughts*](https://dnd2024.wikidot.com/spell:detect-thoughts) (2nd) — read
-  them first, then put what it finds into the *Major Image*.
+  the party's thoughts first, then put what it finds into the *Major Image*.
 - [*Programmed Illusion*](https://dnd2024.wikidot.com/spell:programmed-illusion) (3rd) —
   the illusion shows the killing of the god, and repeats whenever somebody steps onto a
   level.

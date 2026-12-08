@@ -16,7 +16,7 @@ status: draft
 
 ---
 
-> The middle of the Brauron quest — the poison deadland between the town and
+> The poison deadland between the town and
 > [the hell-tree](the-hell-tree.md). The party gets in through the hunt, then leaves
 > it and crosses to the tree. Read [the hell-tree](the-hell-tree.md) first; the
 > town is [Brauron](the-peach-town.md).
@@ -44,8 +44,8 @@ out, so they have most of the seven days once they are through the gate. The ful
 - **The man-hunt (Actaeon).** A person is marked as the stag and run down. The quarry
   is given the antlers and hide at the temple (see [Brauron](the-peach-town.md)).
 
-**Both go out the same gate on the same morning and are hunted in the same ground.** The
-boar is loose in the ground the party cross, and the riders hunting the boar cross the same ground.
+**The boar and the quarry go out the same gate on day one and are hunted over the same
+ground.**
 
 ## The hounds, and the head start `[proposed — Will 9/21]`
 
@@ -58,10 +58,10 @@ a gnome to ride.
 **They have the quarry's smell before the quarry leaves.** Each hound is walked up to the
 altar and smells the deer-hide and the quarry's hands
 ([the dressing](dressing-the-stag.md), step 7). The hounds follow it without tracking
-checks, out of sight of the quarry and after a night has passed.
+checks, even when the quarry is out of sight or the trail is a night old.
 
 Washing the smell off takes a long scrub in clean water, and all the water inside the wall
-is poison. The priestess calls it *"bad water."* A quarry who gets in it to break the scent is drinking
+is poison. The priestess calls it *"bad water."* A quarry who wades in to break the scent is drinking
 and breathing the poison.
 
 **The head start is an hour and a quarter**, and it is about six miles. The quarry go through the
@@ -257,8 +257,7 @@ hounds' 60** — unless **Blackacre recasts it.** Longstrider is a druid 1st-lev
 he can put one character back to 40 for an hour per spell slot
 ([Blackacre](../../../../characters/blackacre.md)).
 
-Once the riders reach them, the party fight. The hounds hold the scent and cover ground at
-60 to the party's 30.
+Once the riders reach them, the party fight.
 
 `[OPEN]` **Who is riding at them** — whether the crew that drank with the party at the
 Tally House is the crew that runs them down. The Lapis Writ paid to be here and Calix
@@ -276,7 +275,7 @@ The hunt is the **only way through the gate**, so every one of Preem's
   the 5,000 gp at the temple. **Setha Renk's crew
   is the only one with the 5,000 gp.**
 - **The party come as the quarry** — the one entry they can afford (put a name down as the
-  stag, below) — or they slip in. Calix rides with the hunters; **Pax is run as the stag** in the Actaeon man-hunt.
+  stag, below) — or they get over the wall. Calix rides with the hunters; **Pax is run as the stag** in the Actaeon man-hunt.
 - **Setha Renk is going to the tree herself.** She is out in the
   preserve for the same thing the party are — to name a demon from the tree and sell its name to
   Preem. The Writ reach the tree first, and the party meet them on the path as the Writ
@@ -322,8 +321,7 @@ The hunt is the **only way through the gate**, so every one of Preem's
 
 `[OPEN]` **Who built the wall, and what a gate that size was cut for.** The cult keeps it
 and runs the hunt through it, and the town is four thousand years old
-([the founding](../lore/the-founding-of-brauron.md)). The boar, the quarry and the riders go
-through the gate.
+([the founding](../lore/the-founding-of-brauron.md)).
 
 `[OPEN]` the muster, and the first sight of the far tree.
 
@@ -363,23 +361,22 @@ the symptoms are and how they are tracked is `[OPEN]` below.
 > are weathered and the cut words worn. Further on there is another, and past that
 > another.*
 
-The shrines are **[Brauron](the-peach-town.md)'s** — cut long ago by the town's gnome
-artisans for the [cult of Artemis](the-peach-town.md), who run the hunt and the rite of
-the tree — and untended now. The slabs carry the
-**[Anchar](../../../../handouts/anchar.md)** poem — the lone poison-tree, and the master who
-sends a man to gather its poison, and the man dies of it. (The
-Qur'an's [Zaqqum](../../../../handouts/the-tree-of-zaqqum.md) is down the stair at the tree
-itself — see [the hell-tree](the-hell-tree.md).)
+The shrines are **[Brauron](the-peach-town.md)'s**, cut by the town's gnome artisans
+for the [cult of Artemis](the-peach-town.md), who run the hunt and the rite at the tree.
+The shrines are overgrown and the cuts are worn. The slabs carry the
+**[Anchar](../../../../handouts/anchar.md)** poem. It is about a lone poison tree. A
+master sends a man to gather its poison, and the man dies of it.
 
 ### Read aloud — the bird
 
 > *A bird is singing in a dead tree. The song has words: "My mother she killed me, my
 > father he ate me…" It sings them plainly, waits, and sings them again.*
 
-It is a **mockingbird**, mutated by the tree's poison, that repeats whatever it hears,
-and what it heard was the tree talking to itself. The party hear the tree's words
-before they reach it (see [the hell-tree](the-hell-tree.md)).
+It is a **mockingbird**, mutated by the tree's poison, and it repeats whatever it hears.
+It learned the song from the tree, which talks to itself (see
+[the hell-tree](the-hell-tree.md)).
 
-`[OPEN]` the stages of the approach — how many shrines, and how the mutation is
-tracked.
+**Nine shrines stand between the ford and the tree**, one stanza of the poem on each.
+The stanzas, and the poison damage at the tree, are in
+[the hell-tree](the-hell-tree.md#the-ride-to-the-tree--the-shrines).
 

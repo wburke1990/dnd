@@ -1,5 +1,5 @@
 ---
-summary: The party meet the Lapis Writ walking back from the hell-tree, about to hunt the boar
+summary: The party meet the Lapis Writ riding back from the hell-tree, about to hunt the boar
 status: draft
 ---
 
@@ -8,7 +8,7 @@ status: draft
 The meeting after [the Brass Jackals at the ford](the-brass-jackals-at-the-ford-run-sheet.md)
 in [the game preserve](the-game-preserve.md). The party are on their way to
 [the hell-tree](the-hell-tree.md). [The Lapis Writ](../../../../characters/the-lapis-writ.md)
-have been to the tree and are walking back from it. They have the name Preem sent them to get.
+have been to the tree and are riding back from it. They have the name Preem sent them to get.
 
 ---
 
@@ -31,7 +31,7 @@ lower. Setha and Calix get it at level 5.
 
 ## The Jackals' camp `[Will, 12/3]`
 
-The hunters are still out, with their hounds. The Jackals do three things before they
+The other hunting parties are still out with their hounds. The Jackals do three things before they
 rest:
 
 1. **They cross the ford.** Wading breaks the scent trail. The water is poison: each
@@ -164,6 +164,18 @@ Brass Jackals; the low ones are the Jackals who are down. He senses neither demo
 Calix's shoulders, and he senses the giant hounds only by the way the hearts move.
 Tell him whose heart each one is once he can match them to voices. The rest of his
 rulings are in [Pax at the tree](the-hell-tree.md#pax-at-the-tree).
+
+**All five of the Writ are sky people**, so each has a heart and a thread:
+
+- **Setha Renk**, half-elf.
+- **Doruk Pell**, dwarf.
+- **Issa Quib**, halfling. `[DM]` Halflings descend from humans who grew smaller on
+  islands, and humans are dragon people.
+- **Bram Hale**, human.
+- **Calix Vire**, elf.
+
+`[DM]` If Pax tells the others what he senses on Calix, he names her heart and her
+thread.
 
 ---
 

@@ -174,7 +174,7 @@ The peach town, the game preserve and the hell-tree. Off the map, on the coast n
 | [the sail to brauron](world/suartleheim-eet/brauron/encounters/the-sail-to-brauron.md) | `ready` | The northern leg — the sail up the coast, the storm, the Thinkers, and Brauron |
 | [the game preserve](world/suartleheim-eet/brauron/encounters/the-game-preserve.md) | `draft` | The cult of Artemis hunt in the poison deadland outside Brauron |
 | [the hell tree](world/suartleheim-eet/brauron/encounters/the-hell-tree.md) | `draft` | The giant tree north of Raand, and the demon inside its fruit |
-| [the lapis writ on the path run sheet](world/suartleheim-eet/brauron/encounters/the-lapis-writ-on-the-path-run-sheet.md) | `draft` | The party meet the Lapis Writ walking back from the hell-tree, about to hunt the boar |
+| [the lapis writ on the path run sheet](world/suartleheim-eet/brauron/encounters/the-lapis-writ-on-the-path-run-sheet.md) | `draft` | The party meet the Lapis Writ riding back from the hell-tree, about to hunt the boar |
 | [the peach town](world/suartleheim-eet/brauron/encounters/the-peach-town.md) | `draft` | The last town before the poison deadland, and its Artemis temple |
 
 ## suartleheim-eet/maalm
