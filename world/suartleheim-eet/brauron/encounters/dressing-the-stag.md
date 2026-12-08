@@ -28,14 +28,13 @@ the altar. The sequence stops before the killing. They tie on antlers, lay a dee
 over her shoulders, read out the names of dogs, and walk her out to the gate. The killing
 happens in the preserve ([the game preserve](the-game-preserve.md)).
 
-Four **bee-priestesses (the Melissae)**, veiled: one takes the name, one the water, one
-the basket, one reads. The **eunuch priests (the Megabyzoi)** stand along the wall and
+Four **bee-priestesses (the Melissae)**, veiled: one writes the quarry's name on a tablet,
+one carries the water, one carries the basket, and one reads. The **eunuch priests (the Megabyzoi)** stand along the wall and
 watch.
 
 **The hunters are dressed in hound-pelts and mounted before the quarry's rite starts, and they ride into
 the temple to watch it.** They sit on their hounds below the
-altar while she is dressed. The hounds are there to learn her
-smell, which happens at step 4.
+altar while she is dressed. The hounds learn her smell at step 4.
 
 ## Who is dressed, and in what
 
@@ -49,20 +48,21 @@ Same steps for all three.
 
 ## Cassia
 
-**[Captain Cassia Roan](../../../../characters/the-second-hand.md)** is the one dressed.
-She and the Second Hand chartered passage on a merchant transport carrying wealthy Maalm
+**[Captain Cassia Roan](../../../../characters/the-second-hand.md)** is dressed first.
+She fought beside the party outside Preem's tower
+([the Second Hand ambush](../../maalm/encounters/the-second-hand-ambush.md)). She and the
+Second Hand chartered passage on a merchant transport carrying wealthy Maalm
 hunters ([session 10](../../../../sessions/session-10.md)). **That convoy got here
 first.** The party went to Copaa and Aar
 ([the run to Copaa](../../raand-copaa/encounters/the-run-to-copaa.md)), then lost the mast
 in the storm on the way north
 ([session 15](../../../../sessions/session-15.md)), so they walk into a town the hunters
-have been in for some time. She fought beside the party outside Preem's tower
-([the Second Hand ambush](../../maalm/encounters/the-second-hand-ambush.md)).
+have been in for some time.
 
-**Why she signed.** The hunters pay 5,000 gp to go through the wall, and only
+**Why they signed.** The hunters pay 5,000 gp to go through the gate, and only
 [Setha Renk's crew](../../../../characters/the-lapis-writ.md) could pay it. The quarry go
-through for free and are paid. Anyone else who signs goes out as
-quarry after her; Cassia is dressed first.
+through for free and are paid. **All four of the Second Hand sign as quarry**
+`[Will, 12/8]`: Halvard, Nuru and Corvin are dressed after Cassia.
 
 ## Seven days
 
@@ -77,8 +77,8 @@ quarry after her; Cassia is dressed first.
 
 A quarry who comes back early is turned around. **The tree is one day out**, so there is
 room in the seven days to reach it and get back, with the hunters after them the whole
-way ([the game preserve](the-game-preserve.md)). How fast the sickness works is `[OPEN]`
-there too.
+way ([the game preserve](the-game-preserve.md)). The poison damage at the tree is in
+[the hell-tree](the-hell-tree.md#the-sickness).
 
 ## The live stag
 
@@ -91,7 +91,7 @@ The deer goes to the altar instead of them and their rack is hung in the temple.
 - The priestess says so at the sign-up if she is asked for a way out.
 
 **Catching one while the hunt is running.** Each attempt takes an hour and a DC 15 Wisdom
-(Survival) check. On a failure by 5 or more, one of the poisoned animals comes instead
+(Survival) check. On a failure by 5 or more, one of the poisoned animals attacks instead
 ([the hell-tree](the-hell-tree.md)). The deer has to be subdued or restrained without
 killing it, and walking it back takes two hours, with the deer making noise the whole way.
 
@@ -191,7 +191,7 @@ women vexed by the sharp pangs of childbirth call me to their aid
 | Whether they can sign too | **"Anyone who wants to."** |
 | A way out | **"Bring a live stag and we open the gate. One stag each."** |
 
-> *She scratches the name in and hangs it with the rest.*
+> *She scratches the name in and hangs the tablet on the board with the others.*
 
 ---
 
@@ -285,7 +285,7 @@ that I have begun with you, I will turn to another song.
 **"The hounds go out at noon."**
 
 > *The men back a cart to the open gate and pull the pins on a crate, and a boar six feet
-> at the shoulder runs out into the grass. You hear the boar moving in the grass. The
+> at the shoulder runs out into the grass. The
 > priestess puts a hand flat on Cassia's chest, then on each quarry in turn. The Megabyzoi
 > walk the quarry out through the gate, one on either side of each. The riders wait
 > behind, inside the gate. Beyond the wall the grass is grey and waist-high.*
@@ -295,7 +295,7 @@ that I have begun with you, I will turn to another song.
   tablet still on the board.
 
 `[for David]` This is the Calydonian boar, loosed into the preserve the same morning. The
-beast hunt is after it ([the game preserve](the-game-preserve.md)).
+hunters on the boar hunt are after it ([the game preserve](the-game-preserve.md)).
 David has its stat block. It wanders the preserve, and the party may meet it.
 
 ## The head start

@@ -269,25 +269,24 @@ The hunt is the **only way through the gate**, so every one of Preem's
 [rival crews](../../maalm/encounters/tavern-rival-crews.md) that can get there does
 ([overview §3.C](../../../nila/lore/campaign-overview.md)).
 
-- **The [Lapis Writ](../../maalm/encounters/tavern-rival-crews.md) come as paying hunters.** Maalm
-  aristocrats descended from the founders, of the same class as the "wealthy Maalm hunters"
+- **The [Lapis Writ](../../maalm/encounters/tavern-rival-crews.md) enter as paying hunters.** Maalm
+  aristocrats descended from the founders, the same class as the "wealthy Maalm hunters"
   who chartered the transport out of Maalm; they bought berths north out of Aar and paid
   the 5,000 gp at the temple. **Setha Renk's crew
   is the only one with the 5,000 gp.**
-- **The party come as the quarry** — the one entry they can afford (put a name down as the
-  stag, below) — or they get over the wall. Calix rides with the hunters; **Pax is run as the stag** in the Actaeon man-hunt.
+- **The party enter as the quarry** — the one entry they can afford (put a name down as the
+  stag, below) — or they climb the wall. Calix rides with the hunters; **Pax is run as the stag** in the Actaeon man-hunt.
 - **Setha Renk is going to the tree herself.** She is out in the
-  preserve for the same thing the party are — to name a demon from the tree and sell its name to
-  Preem. The Writ reach the tree first, and the party meet them on the path as the Writ
+  preserve to name a demon from the tree and sell its name to Preem, as the party are. The Writ reach the tree first, and the party meet them on the path as the Writ
   walk away from it ([the hell-tree](the-hell-tree.md)). `[OPEN]` whether she joins a fight she comes
   across
   ([the Lapis Writ](../../../../characters/the-lapis-writ.md)).
-- **[Captain Cassia Roan](../../../../characters/the-second-hand.md) signs as quarry too**,
-  and she is dressed first ([the dressing](dressing-the-stag.md)). Her convoy went
+- **[Captain Cassia Roan](../../../../characters/the-second-hand.md) and the Second Hand
+  sign as quarry too**, all four of them `[Will, 12/8]`. Cassia is dressed as the stag first ([the dressing](dressing-the-stag.md)). Her convoy went
   straight north past Copaa while the party turned inland, and the Writ bought berths out
   of Aar, so both crews are in the temple before the party reach the town.
-- **The other crews** turn up if they can pay their way there ([how each crew moves](../../maalm/encounters/tavern-rival-crews.md)):
-  the crews with money reach the hunt; the [Brass Jackals](../../maalm/encounters/tavern-rival-crews.md) only if
+- **The other crews** reach the hunt if they can pay the fare ([how each crew moves](../../maalm/encounters/tavern-rival-crews.md));
+  the [Brass Jackals](../../maalm/encounters/tavern-rival-crews.md) reach it only if
   their boat survives the crossing. The party runs into rival crews out in the
   deadland, and finds the bodies of the crews that died out there.
 - `[OPEN]` Whether the Writ are the **"second party"** whose longer list of names Mul waved at

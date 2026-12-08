@@ -236,12 +236,12 @@ his neighbors in their own domains.
 
 ## Who is at the tree
 
-The Writ have been and gone. The party met them on the path.
+The Writ have already left the tree. The party met them on the path.
 
 **[Cassia Roan](../../../../characters/the-second-hand.md) and the Second Hand reach the
-tree today too** `[Will, 12/8]`. Cassia came through the gate as quarry
-([the dressing](dressing-the-stag.md)) and wears the rack. Like the party, they are here
-to name a demon for Preem. `[OPEN]` how Halvard, Nuru and Corvin got past the wall.
+tree today too** `[Will, 12/8]`. All four signed as quarry and came through the gate
+wearing racks of antlers ([the dressing](dressing-the-stag.md)). Like the party, they are here to name a
+demon for Preem.
 
 | If the party | The Second Hand |
 |---|---|
@@ -252,7 +252,7 @@ to name a demon for Preem. `[OPEN]` how Halvard, Nuru and Corvin got past the wa
 
 ## Read aloud — at the tree
 
-> *The ground ahead is bare grey dirt, with nothing growing on it. One huge old tree
+> *The ground ahead is bare grey dirt. One huge old tree
 > stands alone in the middle. Fruit hangs in it, swollen and heavy, each one bigger
 > than a man's head, and here and there a fruit has split open. Grey birds sit along
 > the low branches, a dozen or more, and they are silent. The air stings
@@ -268,8 +268,8 @@ sickness ([below](#the-sickness)).
 
 ### Branch A — the Second Hand got there first
 
-> *Three people stand at the foot of the tree, back to back. A woman among them wears a
-> rack of antlers. A fourth sits up in the branches with a fruit held against his chest.
+> *Three people stand at the foot of the tree, back to back, each in a rack of antlers.
+> A fourth, antlered too, sits up in the branches with a fruit held against his chest.
 > The grey figures sit in a ring around the three, a few paces off.*
 >
 > *The three turn toward your hounds. A crossbow comes up, and a javelin.*
@@ -282,8 +282,8 @@ Then, to the party:
 
 > "Where did you get the dogs?"
 
-`[DM]` Corvin climbed for a fruit and picked it by hand. The tree is uncut, so the
-demons watch from a few paces off. The Second Hand have been at the tree two
+`[DM]` Corvin climbed for a fruit and picked it by hand. Nobody has cut into the
+tree, so the demons watch from a few paces off. The Second Hand have been at the tree two
 hours: each has taken the sickness twice (below), so take 7 off each of their hit
 points. They fight beside the party if a fight starts
 ([the alliance](../../../../characters/the-second-hand.md#the-alliance--and-the-anti-tpk-lever)).
@@ -293,8 +293,8 @@ points. They fight beside the party if a fight starts
 An hour after the party reach the tree, the Second Hand walk out of the low trees on
 the far side of the bare ground, on foot. Pax senses them first (his block below).
 
-> *Four people come out of the low trees on the far side of the bare ground, walking. The
-> one in front is a woman in a rack of antlers. She stops when she sees your hounds, and
+> *Four people come out of the low trees on the far side of the bare ground, and all
+> four wear racks of antlers. The woman in front stops when she sees your hounds, and
 > the three behind her spread out. A crossbow comes up, and a javelin.*
 
 Cassia's lines are the same as in branch A, once she sees the party's antlers.
