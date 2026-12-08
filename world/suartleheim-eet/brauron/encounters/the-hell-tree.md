@@ -248,6 +248,11 @@ demon for Preem.
 | ride from the ford to the tree without a long rest | arrive an hour after the party. Run **branch B**. |
 | take a long rest on the way | are at the tree when the party arrive. Run **branch A**. |
 
+**The hounds' charm ends only if the party long rest on the way** `[Will, 12/8]`.
+Sarric's *Animal Friendship* from [session 18](../../../../sessions/session-18.md) lasts
+24 hours, and a long rest takes the party past 24 hours. When it ends the hounds stay with the party. The
+party have fed them rat jerky and let them eat the dead Maalm hunters.
+
 **The satyrs follow the Second Hand** `[Will, 12/8]`. They stay away from the
 tree and catch up with the Second Hand on the ride back
 ([the satyrs run sheet](the-satyrs-run-sheet.md)). If the party leave the tree before the

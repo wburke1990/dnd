@@ -5,8 +5,8 @@ status: draft
 
 # Session 18 — The Mounted Hunters
 
-> Notes taken during play. Picks up from [session 17](session-17.md). The fight began in the
-> sitting before and finished in this one.
+> Notes taken during play. Picks up from [session 17](session-17.md). The fight started in
+> session 17 and ended in this one.
 
 The party fight five Maalm hunters on great hounds in
 [the game preserve](../world/suartleheim-eet/brauron/encounters/the-game-preserve.md). Run sheet:
@@ -18,7 +18,7 @@ The party fight five Maalm hunters on great hounds in
   him to eat rat jerky. The fifth stays charmed with its rider still in the saddle.
 - The four thrown riders go for Sarric on foot.
 - The leader has a longbow (+3 to hit, 1d8 + 1).
-- Three hunters are killed.
+- The party kill three hunters.
 - The fourth surrenders.
 - **Sarric knocks the leader out.** The leader is at 0 hit points,
   stable.
@@ -38,7 +38,8 @@ Bedragon.
 ## After the fight
 
 - **Sarric proposes killing both prisoners**, the leader and the hunter who surrendered.
-- **Blackacre wants to leave the bodies for the swamp.**
+- **Blackacre wants to leave the bodies in the swamp.**
+- **The hounds eat some of the dead Maalm hunters** `[Will, 12/8]`.
 - **Sarric agrees to let the leader live in exchange for information.** Then he leaves the
   leader tied up for the tigers.
 - The fourth hunter surrendered to Aniess. Sarric disarms him and lets him go.
