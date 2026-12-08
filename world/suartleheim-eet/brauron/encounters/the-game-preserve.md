@@ -87,10 +87,10 @@ running it, take half an hour off.
 ## The fight: mounted hunters against the party `[proposed — Will 9/21]`
 
 David runs the riders from [the mounted hunters run sheet](the-mounted-hunters-run-sheet.md).
-On day two the party fight the grove satyrs instead; David runs them from
-[the satyrs run sheet](the-satyrs-run-sheet.md).
+On day two, on the ride back from the tree, the party fight the grove satyrs instead
+`[Will, 12/8]`; David runs them from [the satyrs run sheet](the-satyrs-run-sheet.md).
 
-**A hunting party of Maalm aristocrats on great hounds, against the party on foot.** They
+**A hunting party of Maalm aristocrats rides great hounds against the party, who are on foot.** They
 are the aristocrats who chartered the transport, and there are several such parties
 spread across the preserve. **The party meet one hunting party at a time.**
 
@@ -277,18 +277,18 @@ The hunt is the **only way through the gate**, so every one of Preem's
 - **The party enter as the quarry** — the one entry they can afford (put a name down as the
   stag, below) — or they climb the wall. Calix rides with the hunters; **Pax is run as the stag** in the Actaeon man-hunt.
 - **Setha Renk is going to the tree herself.** She is out in the
-  preserve to name a demon from the tree and sell its name to Preem, as the party are. The Writ reach the tree first, and the party meet them on the path as the Writ
+  preserve to name a demon from the tree and sell its name to Preem, the same job the party have. The Writ reach the tree first, and the party meet them on the path as the Writ
   walk away from it ([the hell-tree](the-hell-tree.md)). `[OPEN]` whether she joins a fight she comes
   across
   ([the Lapis Writ](../../../../characters/the-lapis-writ.md)).
 - **[Captain Cassia Roan](../../../../characters/the-second-hand.md) and the Second Hand
-  sign as quarry too**, all four of them `[Will, 12/8]`. Cassia is dressed as the stag first ([the dressing](dressing-the-stag.md)). Her convoy went
+  sign as quarry too**, all four of them, and the priestesses dress the four together `[Will, 12/8]` ([the dressing](dressing-the-stag.md)). Her convoy sailed
   straight north past Copaa while the party turned inland, and the Writ bought berths out
   of Aar, so both crews are in the temple before the party reach the town.
 - **The other crews** reach the hunt if they can pay the fare ([how each crew moves](../../maalm/encounters/tavern-rival-crews.md));
   the [Brass Jackals](../../maalm/encounters/tavern-rival-crews.md) reach it only if
-  their boat survives the crossing. The party runs into rival crews out in the
-  deadland, and finds the bodies of the crews that died out there.
+  their boat survives the crossing. The party meet rival crews in the
+  deadland and find the bodies of crews that died there.
 - `[OPEN]` Whether the Writ are the **"second party"** whose longer list of names Mul waved at
   the party in [Session 10](../../../../sessions/session-10.md) — they cleared the Valley
   and brought back every name in it.

@@ -10,9 +10,14 @@ met in the peach grove outside Brauron ([session 17](../../../../sessions/sessio
 are a hunting party like the Maalm aristocrats: mounted on great hounds, in the preserve
 for the hunt. They came for the party.
 
+**When.** Day two, on the ride back from [the hell-tree](the-hell-tree.md)
+`[Will, 12/8]`. They are on the Second Hand's trail. If the party meet Cassia's crew at
+the tree, the satyrs attack both crews together. If the party miss them, the satyrs
+attack the Second Hand alone.
+
 **Eight satyrs on eight hounds, one satyr with pipes.** Eight at CR 1/2 is 2,000 XP
-adjusted for a party of five: between hard and deadly at level 4, and it leaves room in
-the day's 8,500 for the beasts. A hound that fights on after its rider dies adds CR 1
+adjusted for a party of five: between hard and deadly at level 4. The day's budget is 8,500 XP,
+and the rest goes to the beasts. A hound that fights on after its rider dies adds CR 1
 (200 XP), the same as the hunters' hounds.
 
 | | |
@@ -32,7 +37,7 @@ hunters' sheet has the opportunity-attack and prone details:
 
 ## Every turn
 
-The hunters close with lances. The satyrs stay out and shoot. A hound moves 60 feet, or
+The satyrs stay out of reach and shoot. A hound moves 60 feet, or
 120 if it Dashes, and the satyr shoots once from the saddle at any point in that move.
 So the turn is: **ride in to 80 feet, one arrow, ride back out.** End every turn 80 feet
 or more from the nearest character: inside the shortbow's range, outside a 60-foot
@@ -54,13 +59,13 @@ bow range. Roll initiative when the first rider turns inward.
 character within 60 feet saves. Seven arrows go at whoever fails: attacks on a sleeping
 target have advantage. The piper's hound carries him back out.
 
-**Turn 2: the same target.** Seven arrows go at the sleeper until he wakes. The piper
-rides in and plays the frightening strain on the characters who are awake: a frightened
+**Turn 2: the same target.** Seven riders shoot the sleeping character until he wakes. The piper
+rides in and plays the fear tune on the characters who are awake: a frightened
 character cannot move closer to the piper. A character who saved on turn 1 is immune to
 the lullaby, so the piper changes the tune each turn.
 
-**Turn 3 and after: the ring.** Keep riding the ring. Arrows go on the character with
-the least armour, or the one on the ground. The piper plays whichever tune the fewest
+**Turn 3 and after: the ring.** Keep riding the ring. The riders shoot the character with
+the lowest AC, or a character who is prone. The piper plays whichever tune the fewest
 characters have saved against. A rider who takes an arrow or a spell moves to the far
 side of the ring from the character who shot or cast it.
 
@@ -75,7 +80,7 @@ side of the ring from the character who shot or cast it.
 - **The hound is killed.** The satyr uses his reaction to land on his feet, or falls
   prone within 5 feet of it. On foot in the grass he moves 20 feet a turn. He walks away
   from the party and keeps shooting.
-- **The rider is killed.** The hound goes independent on the next round and bites the
+- **The rider is killed.** The hound acts on its own from the next round and bites the
   nearest character. It keeps fighting beside the other hounds.
 - **The hound is shoved or dragged.** The satyr makes a DC 10 Dexterity save or falls off,
   prone within 5 feet of the hound.

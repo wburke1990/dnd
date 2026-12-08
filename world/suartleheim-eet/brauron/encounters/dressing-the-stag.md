@@ -48,21 +48,21 @@ Same steps for all three.
 
 ## Cassia
 
-**[Captain Cassia Roan](../../../../characters/the-second-hand.md)** is dressed first.
+**[Captain Cassia Roan](../../../../characters/the-second-hand.md)** is dressed with her crew.
 She fought beside the party outside Preem's tower
 ([the Second Hand ambush](../../maalm/encounters/the-second-hand-ambush.md)). She and the
 Second Hand chartered passage on a merchant transport carrying wealthy Maalm
-hunters ([session 10](../../../../sessions/session-10.md)). **That convoy got here
+hunters ([session 10](../../../../sessions/session-10.md)). **That convoy arrived
 first.** The party went to Copaa and Aar
 ([the run to Copaa](../../raand-copaa/encounters/the-run-to-copaa.md)), then lost the mast
 in the storm on the way north
-([session 15](../../../../sessions/session-15.md)), so they walk into a town the hunters
-have been in for some time.
+([session 15](../../../../sessions/session-15.md)), so the party reach a town where the
+hunters are already settled.
 
 **Why they signed.** The hunters pay 5,000 gp to go through the gate, and only
 [Setha Renk's crew](../../../../characters/the-lapis-writ.md) could pay it. The quarry go
-through for free and are paid. **All four of the Second Hand sign as quarry**
-`[Will, 12/8]`: Halvard, Nuru and Corvin are dressed after Cassia.
+through for free and are paid. **All four of the Second Hand sign as quarry**,
+and the priestesses dress Cassia, Halvard, Nuru and Corvin at the same time `[Will, 12/8]`.
 
 ## Seven days
 

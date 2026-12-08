@@ -239,7 +239,7 @@ his neighbors in their own domains.
 The Writ have already left the tree. The party met them on the path.
 
 **[Cassia Roan](../../../../characters/the-second-hand.md) and the Second Hand reach the
-tree today too** `[Will, 12/8]`. All four signed as quarry and came through the gate
+tree today too** `[Will, 12/8]`. All four signed as quarry and walked through the gate
 wearing racks of antlers ([the dressing](dressing-the-stag.md)). Like the party, they are here to name a
 demon for Preem.
 
@@ -247,6 +247,11 @@ demon for Preem.
 |---|---|
 | ride from the ford to the tree without a long rest | arrive an hour after the party. Run **branch B**. |
 | take a long rest on the way | are at the tree when the party arrive. Run **branch A**. |
+
+**The satyrs follow the Second Hand** `[Will, 12/8]`. They stay away from the
+tree and catch up with the Second Hand on the ride back
+([the satyrs run sheet](the-satyrs-run-sheet.md)). If the party leave the tree before the
+Second Hand arrive, the satyrs attack Cassia's crew without the party there.
 
 ---
 
