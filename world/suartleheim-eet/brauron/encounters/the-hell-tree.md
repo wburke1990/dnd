@@ -486,22 +486,27 @@ down. With the sky sense he walks toward the stone.
 ### The stone's illusions
 
 **He is blind, so the stone's illusions have no effect on him** `[Will, 12/4]`. He
-makes no saves against them and takes none of their damage.
+makes no saves against them. The only damage he takes from them is the dragon's breath
+(below).
 
 - **[*Major Image*](https://dnd2024.wikidot.com/spell:major-image).** The stone builds
   a wall across the steps. He hears the sound it makes. His sense shows him the roots
   where they are, with the stair open between. He can tell the party the wall is an
   image the moment it goes up. Anyone who believes him can make the Investigation
   check with advantage.
-- **[*Phantasmal Force*](https://dnd2024.wikidot.com/spell:phantasmal-force),
-  [*Phantasmal Killer*](https://dnd2024.wikidot.com/spell:phantasmal-killer) and
-  [*Weird*](https://dnd2024.wikidot.com/spell:weird).** No effect. Inside a *Weird*
-  everyone in the party is frightened except him.
+- **[*Phantasmal Killer*](https://dnd2024.wikidot.com/spell:phantasmal-killer)**, on
+  the landing. The stone casts it on everyone but him. He walks among the others while
+  the roots close over them, and drags anyone still under the spell up to the first
+  flight.
+- **[*Illusory Dragon*](https://dnd5e.wikidot.com/spell:illusory-dragon).** He cannot
+  see it, so he makes no save against the fear. Its breath
+  does real damage and needs no sight, so it hits him like anyone else in the cone.
 - **[*Antipathy/Sympathy*](https://dnd2024.wikidot.com/spell:antipathy-sympathy)**
-  triggers on whoever sees the stone. He walks up to it.
+  works on anyone who comes within 120 feet of the stone, sighted or blind. `[OPEN]`
+  whether it stays.
 
-**His hound can see.** It balks at a *Major Image* wall, and a *Weird* or *Antipathy*
-can affect it. To ride it through, he makes a DC 15 Wisdom (Animal Handling) check, or
+**His hound can see.** It balks at a *Major Image* wall, and the dragon or *Antipathy*
+can frighten it. To ride it through, he makes a DC 15 Wisdom (Animal Handling) check, or
 he gets down and walks.
 
 ---
@@ -642,19 +647,19 @@ gives him hit points instead of taking them. See
 
 ## The descent — the stair to the stone
 
-At the base of the tree a **stair goes down**, following the roots into the earth. It
-has **three flights**. The **broken stone** — the comet-stone, the god's body — lies at
-the foot of the third.
+At the base of the tree a **stair goes down** inside the roots. It has **two flights
+with a landing between**. The **broken stone** — the comet-stone, the god's body — lies
+in a room at the foot of the second flight.
 
 The Qur'an's **[Zaqqum](../../../../handouts/the-tree-of-zaqqum.md)**, As-Saffat
-37:62–68 in Arberry's words, is cut into the stair in order: two verses on the first
-flight, three on the second, two on the third. The stone casts at the party on each
-flight. Its spells are in [how the stone defends itself](#how-the-stone-defends-itself),
-below.
+37:62–68 in Arberry's words, is cut into the wood in order: two verses on the first
+flight, three on the landing, two in the room with the stone. The stone casts one spell at
+each of these three places. The spell rules are in
+[how the stone defends itself](#how-the-stone-defends-itself), below.
 
 `[quoted]` Arberry, as written. Leave the verses alone on a style pass.
 
-**The first flight**
+### The first flight
 
 ```
 Is that better as a hospitality, or the Tree of Ez-Zakkoum?
@@ -663,7 +668,7 @@ We have appointed it as a trial for the evildoers.
 
 The stone casts ***Major Image***: a wall across the steps.
 
-**The second flight**
+### The landing
 
 ```
 It is a tree that comes forth in the root of Hell;
@@ -671,58 +676,78 @@ its spathes are as the heads of Satans,
 and they eat of it, and of it fill their bellies,
 ```
 
-The stone casts ***Phantasmal Force*** on one character, then ***Phantasmal Killer***
-on another.
+The stone casts ***Phantasmal Killer*** on every character on the landing except Pax,
+all at once. Each one sees the same thing. Read this to each player whose character
+fails the save:
 
-**The third flight, and the stone**
+> *The wood of the walls is bare here, and the grain runs in knots. In one of the knots
+> is your face. It is in the next knot too, and the next. The wood swells out toward you.
+> Roots push out of the walls and up through the steps, over your feet, across the stair
+> above you and below you.*
+
+On each failed save after that, the roots close in further. Pax drags anyone still under the
+spell up to the first flight.
+
+### The room with the stone
 
 ```
 then on top of it they have a brew of boiling water,
 then their return is unto Hell.
 ```
 
-***Antipathy/Sympathy*** is on the stone the whole time. When the party reach the foot
-of the flight, the stone casts ***Weird***.
+When the party come into the room, the stone casts ***Illusory Dragon***. A Huge dragon
+made of shadow stands over the broken stone.
 
-`[OPEN]` what else is at the stone.
+`[OPEN]` *Antipathy/Sympathy* on the stone, which works on Pax too (below). Keep it or
+cut it. `[OPEN]` what else is in the room.
 
 ---
 
 ## How the stone defends itself
 
 The stone drives the party back up the stair. It casts illusions until they leave. It
-casts each spell once each time the party come down the stair.
+casts each spell once each time the party come down the stair, and can keep all of them
+going at the same time.
 
-**[*Major Image*](https://dnd2024.wikidot.com/spell:major-image) does no damage.** A
-character who touches it or takes the Study action makes
-an Intelligence (Investigation) check against the save DC. On a success the wall goes
-see-through for that character.
+**The stone's spell save DC is 15.**
 
-**Three illusions do damage. All three are psychic, and damage only a character who
-believes the illusion.**
+**[*Major Image*](https://dnd2024.wikidot.com/spell:major-image), on the first
+flight.** No save, no damage. A character who touches the wall or takes the Study
+action makes an Intelligence (Investigation) check against DC 15. On a success the wall
+goes see-through for that character.
 
-- [*Phantasmal Force*](https://dnd2024.wikidot.com/spell:phantasmal-force) — one
-  character, 1d6 psychic a turn, Intelligence save. Only that character sees it.
-- [*Phantasmal Killer*](https://dnd2024.wikidot.com/spell:phantasmal-killer) — one
-  character, frightened, 4d10 psychic at the end of each of its turns, Wisdom save,
-  concentration.
-- [*Weird*](https://dnd2024.wikidot.com/spell:weird) — every character in a 30-foot
-  sphere, each one seeing something different, frightened, 4d10 psychic at the end of
-  each of its turns until it saves.
+**[*Phantasmal Killer*](https://dnd2024.wikidot.com/spell:phantasmal-killer), on the
+landing.** One casting on each character, every one but Pax. Each makes a Wisdom save.
 
-`[DM]` **Cap the *Weird*.** As printed the damage continues on a character who leaves
-the sphere: the sphere sets which characters make the first save, and after that the
-damage follows the frightened creature, and the stone's concentration cannot be broken.
-Five characters take 22 a turn each, and the party dies in three rounds. **Here it ends
-for a character the moment they reach the second flight.**
+- **Fail:** 4d10 psychic, and disadvantage on ability checks and attack rolls. At the
+  end of each of their turns they save again, and take 4d10 more on a failure.
+- **Success:** half damage, and the spell ends for them.
+- `[DM]` **It ends for a character the moment they reach the first flight.** As
+  printed it lasts a minute, and two failed saves kill most level 4 characters.
 
-*Phantasmal Force* and *Phantasmal Killer* take one character at a time, and a made save
-ends them. The party can carry somebody up the stair through either one.
+**[*Illusory Dragon*](https://dnd5e.wikidot.com/spell:illusory-dragon), in the room with
+the stone** (*Xanathar's Guide to Everything*). It lasts **1 minute**, and the stone
+casts it once a descent.
 
-**Always on.**
-[*Antipathy/Sympathy*](https://dnd2024.wikidot.com/spell:antipathy-sympathy) on the
-stone — anyone who sees it makes a Wisdom save or is frightened and has to move away.
-It runs for ten days at a time and needs nobody standing there to cast it.
+- **Fear.** When the dragon appears, each character who can see it makes a Wisdom save
+  or is frightened of it for 1 minute. A frightened character who ends their turn out of
+  sight of the dragon saves again, and on a success the fear ends. A character free of
+  the fear can walk back into the room.
+- **Breath.** The stone can move the dragon up to 60 feet on each of its turns, and
+  breathe a 60-foot cone during the move: Intelligence save, **7d6 necrotic**, half on a
+  success. `[DM]` The stone is insane, and it breathes when it wants to. Use the
+  breath when the party ignore the dragon or walk past it, or when they come back into
+  the room after shaking off the fear.
+- **Seeing through it.** Attacks miss it. A character who uses an action to examine it
+  makes an Investigation check against DC 15. On a success they see through it and have
+  advantage on saves against the breath.
+
+**[*Antipathy/Sympathy*](https://dnd2024.wikidot.com/spell:antipathy-sympathy), on the
+stone.** In the 2024 text a creature of the chosen kind makes a Wisdom save when it
+comes within 120 feet of the target. On a failure it is frightened and uses its movement
+to get as far away as it can. It saves again whenever it ends a turn more than 120 feet
+away. It lasts ten days, and the stone could keep it up the whole time. It works without
+sight, so it works on Pax. `[OPEN]` above.
 
 `[DM]` The Last Thinker fights with earth and stone ([his block](../../../island-of-the-thinkers/encounters/the-last-thinker.md))
 and the party meets him first, on the sail up. Keep the stone to illusion.
