@@ -67,7 +67,7 @@ Brauron:
   and **the muttering** in the run sheet. They hear it first from the
   [mockingbird](the-game-preserve.md) on the approach, which learned to copy the
   muttering — give the bird three or four lines from the
-  table, out of order, two days before they reach the tree.
+  table, out of order, before they reach the tree.
 - **The myths match.** The stories they met in [Brauron](the-peach-town.md) — the
   temple images, the statue, the fountain — and the texts on the shrines and the stair
   are all about this tree: the giants killing the god, and a child coming out of a fruit.
@@ -87,7 +87,7 @@ which the [True Giants](../../../nila/lore/lineages-and-afterlives.md) kill anyt
 - The **ritual** — the holy rite performed here (the real upas legend sent
   condemned people to the poison-tree to gather it).
 - The **monsters** — the beasts of the hunt, mutated by the poison. `[for David]`
-- The **stair** — how many levels, and what is at the stone.
+- The **stone** — what else is at the foot of the stair.
 - The **mutation** — what the alchemical sickness does to the party's bodies. The damage
   is set ([the sickness](#the-sickness)).
 - The **level**, and where it sits on the itinerary.
@@ -319,7 +319,7 @@ Cassia's lines are the same as in branch A, once she sees the party's antlers.
 - **When a creature first comes onto the bare ground, and at the end of each hour it
   stays there,** it takes **1d6 poison damage**. No save. The hounds take it, and so do
   the Second Hand. Poison resistance halves it.
-- **Down the stair it is 1d6 more on each level.**
+- **Down the stair it is 1d6 more on each flight.**
 - **Jasper takes none.** Each time the others take it, roll the same dice for him: he
   gains that many **temporary hit points**. These add to any he already has from the
   sickness, and they last until he leaves the deadland. See
@@ -475,7 +475,7 @@ the hearts have threads.
 > there is a gap at the middle, the size of a child.*
 
 `[DM]` **The stone is insane, and it casts at Pax the same as at the rest of the party**
-`[Will, 12/3]`. It shows him *Major Image* walls and keeps doing so after he has
+`[Will, 12/3]`. It shows him *Major Image* walls, and casts more after he has
 walked through one. They have no effect on him (below).
 
 ### The stair
@@ -489,21 +489,16 @@ down. With the sky sense he walks toward the stone.
 makes no saves against them and takes none of their damage.
 
 - **[*Major Image*](https://dnd2024.wikidot.com/spell:major-image).** The stone builds
-  a wall across the steps, or puts solid rock where the way up was. He hears the sound
-  it makes. His sense shows him the roots or the stone where they are, with the
-  stair open between. He can tell the party the wall is an image the moment it goes
-  up. Anyone who believes him can make the Investigation check with advantage.
-- **[*Programmed Illusion*](https://dnd2024.wikidot.com/spell:programmed-illusion)**,
-  the giants tearing the god apart: he hears it, and his sense shows him the stair as
-  it is.
+  a wall across the steps. He hears the sound it makes. His sense shows him the roots
+  where they are, with the stair open between. He can tell the party the wall is an
+  image the moment it goes up. Anyone who believes him can make the Investigation
+  check with advantage.
 - **[*Phantasmal Force*](https://dnd2024.wikidot.com/spell:phantasmal-force),
   [*Phantasmal Killer*](https://dnd2024.wikidot.com/spell:phantasmal-killer) and
-  [*Weird*](https://dnd2024.wikidot.com/spell:weird).** No effect. Inside a *Weird* he
-  is the one member of the party who is not frightened.
+  [*Weird*](https://dnd2024.wikidot.com/spell:weird).** No effect. Inside a *Weird*
+  everyone in the party is frightened except him.
 - **[*Antipathy/Sympathy*](https://dnd2024.wikidot.com/spell:antipathy-sympathy)**
   triggers on whoever sees the stone. He walks up to it.
-- **[*Mirage Arcane*](https://dnd2024.wikidot.com/spell:mirage-arcane)** is solid to
-  the touch. He can feel it, and his sense shows him the stair underneath it.
 
 **His hound can see.** It balks at a *Major Image* wall, and a *Weird* or *Antipathy*
 can affect it. To ride it through, he makes a DC 15 Wisdom (Animal Handling) check, or
@@ -527,12 +522,12 @@ foot of the stair (see the descent, below).
 
 ## The muttering
 
-The tree talks the whole time the party is there, to itself. Roll d20 or pick. Repeat lines — say one twice in a row, come back to one from
+The tree talks to itself the whole time the party is there. Roll d20 or pick. Repeat lines — say one twice in a row, come back to one from
 ten minutes ago, break off in the middle and start a different one. It answers
 questions only under Speak with Plants, and it goes on muttering underneath the answer.
 
-**Say the Juniper lines first** (1–3). The [mockingbird](the-game-preserve.md) on the
-approach has already sung them two days out.
+**Say the Juniper lines first** (1–3). The [mockingbird](the-game-preserve.md) sang them
+to the party on the approach.
 
 `[quoted]` is real text, said as written. **Do not rewrite these, and do not smooth
 them out** — they are quotations, and the house style does not govern them (see
@@ -569,8 +564,8 @@ real-world god; nothing else is cut.
 - Somebody cuts, pulls, or digs: 4, 5.
 - Somebody names a fruit: 20.
 - Down the stair, the closer to the stone: 6, 7, 10, 11, 12, 13. The
-  [Zaqqum](../../../../handouts/the-tree-of-zaqqum.md) verses stay on the levels,
-  one a level, as below.
+  [Zaqqum](../../../../handouts/the-tree-of-zaqqum.md) verses are cut into the stair
+  (below).
 
 ---
 
@@ -602,7 +597,7 @@ the wording out, and leave them alone on a style pass.
 **The water.** In the Three Citrons the maiden asks for water and vanishes when it comes
 too slowly. The newborn also asks for water:
 
-- **Water given in the same round it asks** — it keeps talking as long as someone pours. The party has only the water in the skins they carried across
+- **If someone gives it water in the round it asks** — it keeps talking as long as someone pours. The party has only the water in the skins they carried across
   the deadland.
 - **No water** — it stops speaking and hardens. After that it fights or burrows into the
   ground, and if it was named it guards that name from then on.
@@ -616,9 +611,9 @@ binds it like any other true name. No roll.
 **What steps out.** A child steps out of the fruit. Once it hardens it is a **Quasit** (CR 1); its shape after
 that is the DM's call. See [the roster](../../../nila/bestiary/available-demons.md).
 
-**Fruit that already split.** Fruits split on their own. The demons
-from the fruits already split on the ground hardened days or years ago: **Manes** (CR 1/8) and **Dretch** (CR 1/4), in the branches and down among the
-roots. The party fights them at the tree.
+**Fruit that already split.** Fruits split on their own, and split fruits lie on the
+ground. The demons that came out of them hardened days or years ago into **Manes** (CR
+1/8) and **Dretches** (CR 1/4). They sit in the branches and among the roots. The party fights them at the tree.
 
 **More than one fruit.** Preem pays for one name. Every fruit past the first is another
 demon loose in the world. `[OPEN]` whether a loose demon comes back to the tree.
@@ -647,34 +642,67 @@ gives him hit points instead of taking them. See
 
 ## The descent — the stair to the stone
 
-At the base of the tree a **stair goes down**, following the roots into the earth, and
-ends far below at the **broken stone** — the comet-stone, the god's body.
+At the base of the tree a **stair goes down**, following the roots into the earth. It
+has **three flights**. The **broken stone** — the comet-stone, the god's body — lies at
+the foot of the third.
 
-The party goes down it a level at a time. One verse of the Qur'an's
-**[Zaqqum](../../../../handouts/the-tree-of-zaqqum.md)** goes on each level,
-in Arberry's words — *a tree that comes
-forth in the root of Hell*. `[proposed]` the As-Saffat run (37:62–68), one verse a level, ending on
-the stone.
+The Qur'an's **[Zaqqum](../../../../handouts/the-tree-of-zaqqum.md)**, As-Saffat
+37:62–68 in Arberry's words, is cut into the stair in order: two verses on the first
+flight, three on the second, two on the third. The stone casts at the party on each
+flight. Its spells are in [how the stone defends itself](#how-the-stone-defends-itself),
+below.
 
-`[OPEN]` how many levels, and what else is at the stone.
+`[quoted]` Arberry, as written. Leave the verses alone on a style pass.
+
+**The first flight**
+
+```
+Is that better as a hospitality, or the Tree of Ez-Zakkoum?
+We have appointed it as a trial for the evildoers.
+```
+
+The stone casts ***Major Image***: a wall across the steps.
+
+**The second flight**
+
+```
+It is a tree that comes forth in the root of Hell;
+its spathes are as the heads of Satans,
+and they eat of it, and of it fill their bellies,
+```
+
+The stone casts ***Phantasmal Force*** on one character, then ***Phantasmal Killer***
+on another.
+
+**The third flight, and the stone**
+
+```
+then on top of it they have a brew of boiling water,
+then their return is unto Hell.
+```
+
+***Antipathy/Sympathy*** is on the stone the whole time. When the party reach the foot
+of the flight, the stone casts ***Weird***.
+
+`[OPEN]` what else is at the stone.
 
 ---
 
-## How the stone defends itself `[proposed — Will 9/20]`
+## How the stone defends itself
 
-The stone drives the party back up the stair. It casts illusions until they leave.
+The stone drives the party back up the stair. It casts illusions until they leave. It
+casts each spell once each time the party come down the stair.
 
 **[*Major Image*](https://dnd2024.wikidot.com/spell:major-image) does no damage.** A
 character who touches it or takes the Study action makes
-an Intelligence (Investigation) check against the save DC, after which it goes
-see-through. The stone uses it on the stair — a wall across the steps, or the way up replaced with
-solid rock.
+an Intelligence (Investigation) check against the save DC. On a success the wall goes
+see-through for that character.
 
 **Three illusions do damage. All three are psychic, and damage only a character who
 believes the illusion.**
 
 - [*Phantasmal Force*](https://dnd2024.wikidot.com/spell:phantasmal-force) — one
-  character, 1d6 psychic a turn, Intelligence save. Nobody else can see it.
+  character, 1d6 psychic a turn, Intelligence save. Only that character sees it.
 - [*Phantasmal Killer*](https://dnd2024.wikidot.com/spell:phantasmal-killer) — one
   character, frightened, 4d10 psychic at the end of each of its turns, Wisdom save,
   concentration.
@@ -685,44 +713,16 @@ believes the illusion.**
 `[DM]` **Cap the *Weird*.** As printed the damage continues on a character who leaves
 the sphere: the sphere sets which characters make the first save, and after that the
 damage follows the frightened creature, and the stone's concentration cannot be broken.
-Five characters take 22 a turn each, and the party dies in three rounds. **Here it ends for a character the
-moment they reach the level above.** The stone casts it to make them climb.
+Five characters take 22 a turn each, and the party dies in three rounds. **Here it ends
+for a character the moment they reach the second flight.**
 
 *Phantasmal Force* and *Phantasmal Killer* take one character at a time, and a made save
 ends them. The party can carry somebody up the stair through either one.
 
-**Before they arrive.** [*Dream*](https://dnd2024.wikidot.com/spell:dream) reaches a
-sleeper at any distance: a Wisdom save, 3d6 psychic and no benefit from the night's
-rest. The stone can cast it on them while they sleep
-in the deadland, two days out.
-
 **Always on.**
 [*Antipathy/Sympathy*](https://dnd2024.wikidot.com/spell:antipathy-sympathy) on the
 stone — anyone who sees it makes a Wisdom save or is frightened and has to move away.
-It runs for ten days at a time and needs nobody standing there to cast it, so it may
-have been on the stone since the giants tore the god apart.
-
-**Other spells the stone could have.**
-
-- [*Detect Thoughts*](https://dnd2024.wikidot.com/spell:detect-thoughts) (2nd) — read
-  the party's thoughts first, then put what it finds into the *Major Image*.
-- [*Programmed Illusion*](https://dnd2024.wikidot.com/spell:programmed-illusion) (3rd) —
-  the illusion shows the killing of the god, and repeats whenever somebody steps onto a
-  level.
-- [*Modify Memory*](https://dnd2024.wikidot.com/spell:modify-memory) (5th) — they climb
-  out of the deadland without the name.
-- [*Mirage Arcane*](https://dnd2024.wikidot.com/spell:mirage-arcane) (7th) — rebuilds
-  the stair and the ground above it for ten days, and it is solid to the touch.
-- [*Project Image*](https://dnd2024.wikidot.com/spell:project-image) (7th) and
-  [*Seeming*](https://dnd2024.wikidot.com/spell:seeming) (5th) — a body on the stair for
-  the stone to talk through.
-
-`[OPEN]` the party's level here, which decides how much of the list is legal:
-*Phantasmal Force* and *Detect Thoughts* are 2nd, *Programmed Illusion* 3rd,
-*Phantasmal Killer* 4th, *Dream*, *Modify Memory* and *Seeming* 5th, *Mirage Arcane*
-and *Project Image* 7th, *Antipathy/Sympathy* 8th, *Weird* 9th. Give the stone a fixed
-list and a number of uses a day.
+It runs for ten days at a time and needs nobody standing there to cast it.
 
 `[DM]` The Last Thinker fights with earth and stone ([his block](../../../island-of-the-thinkers/encounters/the-last-thinker.md))
 and the party meets him first, on the sail up. Keep the stone to illusion.
-
