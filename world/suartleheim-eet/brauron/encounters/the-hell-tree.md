@@ -502,8 +502,9 @@ makes no saves against them. The only damage he takes from them is the dragon's 
   see it, so he makes no save against the fear. Its breath
   does real damage and needs no sight, so it hits him like anyone else in the cone.
 - **[*Antipathy/Sympathy*](https://dnd2024.wikidot.com/spell:antipathy-sympathy)**
-  works on anyone who comes within 120 feet of the stone, sighted or blind. `[OPEN]`
-  whether it stays.
+  The stone casts it when angered. It works on anyone within 120 feet, sighted or
+  blind.
+  He makes the save like everyone else.
 
 **His hound can see.** It balks at a *Major Image* wall, and the dragon or *Antipathy*
 can frighten it. To ride it through, he makes a DC 15 Wisdom (Animal Handling) check, or
@@ -698,8 +699,10 @@ then their return is unto Hell.
 When the party come into the room, the stone casts ***Illusory Dragon***. A Huge dragon
 made of shadow stands over the broken stone.
 
-`[OPEN]` *Antipathy/Sympathy* on the stone, which works on Pax too (below). Keep it or
-cut it. `[OPEN]` what else is in the room.
+Pieces broken off the stone lie on the floor around it. They are the only things of
+value under the tree. Taking one angers the stone (below).
+
+`[OPEN]` what a piece is worth, and what else is in the room.
 
 ---
 
@@ -717,7 +720,7 @@ action makes an Intelligence (Investigation) check against DC 15. On a success t
 goes see-through for that character.
 
 **[*Phantasmal Killer*](https://dnd2024.wikidot.com/spell:phantasmal-killer), on the
-landing.** One casting on each character, every one but Pax. Each makes a Wisdom save.
+landing.** The stone casts it once on each character except Pax. Each makes a Wisdom save.
 
 - **Fail:** 4d10 psychic, and disadvantage on ability checks and attack rolls. At the
   end of each of their turns they save again, and take 4d10 more on a failure.
@@ -742,12 +745,26 @@ casts it once a descent.
   makes an Investigation check against DC 15. On a success they see through it and have
   advantage on saves against the breath.
 
-**[*Antipathy/Sympathy*](https://dnd2024.wikidot.com/spell:antipathy-sympathy), on the
-stone.** In the 2024 text a creature of the chosen kind makes a Wisdom save when it
-comes within 120 feet of the target. On a failure it is frightened and uses its movement
-to get as far away as it can. It saves again whenever it ends a turn more than 120 feet
-away. It lasts ten days, and the stone could keep it up the whole time. It works without
-sight, so it works on Pax. `[OPEN]` above.
+**[*Antipathy/Sympathy*](https://dnd2024.wikidot.com/spell:antipathy-sympathy), when
+the stone is angered.** The stone casts it on itself the moment someone strikes it,
+picks up a piece of it, or cuts or digs at the roots in its room. The printed casting
+time is an hour; the stone casts it at once.
+
+- **Everyone within 120 feet of the stone makes a DC 15 Wisdom save**, Pax included:
+  the spell works without sight. Anyone who comes within 120 feet later also makes
+  the save.
+- **Fail:** frightened, and uses their movement to get as far from the stone as they can.
+  `[DM]` **House rule: a character who fails drops any piece of the stone they are
+  holding.**
+- **Success:** the character can stay at the stone and take pieces.
+- **Ending it.** A frightened character who ends a turn more than 120 feet from the
+  stone saves again. On a success the fear ends, and they are immune to it for 1
+  minute. After that minute they save again if they come back within 120 feet.
+- It lasts ten days.
+
+`[DM]` A character who makes the save can fill their pack while the others are driven
+up the stair.
 
 `[DM]` The Last Thinker fights with earth and stone ([his block](../../../island-of-the-thinkers/encounters/the-last-thinker.md))
-and the party meets him first, on the sail up. Keep the stone to illusion.
+and the party meets him first, on the sail up. Keep the stone to illusion, and
+*Antipathy/Sympathy* when it is angered.
