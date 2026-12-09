@@ -699,7 +699,13 @@ made of shadow stands over the broken stone.
 Pieces broken off the stone lie on the floor around it. They are the only things of
 value under the tree. Taking one angers the stone (below).
 
-`[OPEN]` what a piece is worth, and what else is in the room.
+🔒 `[Will, 12/9]` **The pieces are godstone.** They can be made into magic items, and
+into warforged. Kuru's warforged are made from the phoenix's stone, and the Church
+has only the stone it already holds
+([the economy of the stone](../../../kuru/lore/kuru-and-the-phoenix.md)). This stone
+comes from a different god, and it can make new warforged too.
+
+`[OPEN]` what else is in the room.
 
 ---
 
