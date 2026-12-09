@@ -109,7 +109,7 @@ them in invisible ([her prep](../world/suartleheim-eet/maalm/encounters/v-second
   on Jasper's shoulder. So Preem doesn't know yet; the report, and the double-into-triple-
   agent turn, land at the **next long rest** (Batrick's one private window, via his sending
   stone) ([V. prep](../world/suartleheim-eet/maalm/encounters/v-second-contact.md), [Preem](../characters/preem.md)).
-- **DM note.** Played as prepped: V. genuinely doesn't know about the name quest or
+- **DM note.** Played as prepped: V. doesn't know about the name quest or
   the demon army — her standing brief pays the party to discover Preem's aims, so
   they'd be paid by the First Foundation to report the very work they do for Preem.
   (Prep planted the offer notes on **Aniess and Pax**; played as **Jasper's pocket** —
@@ -220,6 +220,11 @@ fetch a new map**, and they talked in a **ground-floor study** while it was foun
   (Cassia had just ribbed Blackacre about the library — Preem's tower has one). He lives in
   [Mul's file](../characters/mul.md) for now. `[OPEN]` whether he's a **bound demon** in
   disguise like the rest of Preem's tower staff (Mul, Batrick) — and if so, what kind.
+
+## Bedragon's grave `[Will, 12/8]`
+
+The party found the grave of Bedragon, the dragonborn founder of Maalm. A tapestry there
+shows him killing Ammit.
 
 ## Session end — leaving Mul; next session ahead
 
