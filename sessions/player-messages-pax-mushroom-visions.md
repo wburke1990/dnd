@@ -1,5 +1,5 @@
 ---
-summary: Will's chat with Andrew narrating Pax's mushroom visions on the ride north
+summary: Will's chat with Andrew narrating Pax's mushroom visions after the fight with the Maalm lancers
 status: played
 ---
 
@@ -20,7 +20,7 @@ What the messages contain, in order:
    the northeast that he is drawing nearer to. He hears battle ahead.
 3. At the start of the session he can see his own body and Sarric's, without
    clothes, and is otherwise blind.
-4. He is a dragon gliding over the bay of Brauron, with no town there. Hands
+4. He is a dragon gliding over the empty bay of Brauron. Hands
    tear its wing and pull it apart.
 5. He sees the beating hearts of Jasper, Aniess and Blackacre, his own fainter
    heart, and later the hearts of the Lapis Writ and the Jackals. Faint lines of

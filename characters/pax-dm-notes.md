@@ -62,12 +62,12 @@ Jogo. From the account:
 - Something vast called him by a name. He says it had known him since before his birth. He can't remember it. He remembers thinking it was his true name and that he had always known it.
 
 **Settled 9/1: the forgotten name is Auralith Vael'Tharos**, the one Andrew wrote on his
-own sheet. Pax bought a supply of mushrooms at Aar in S11 and means to eat them
-([the market mushrooms](../world/nila/encounters/the-market-mushrooms.md)), and that is
-where he is told it. He also hears it a second time in another voice, read off a list with
-names he does not know. Whose list is `[OPEN]`.
+own sheet. Pax bought a supply of mushrooms at Aar in S11
+([the market mushrooms](../world/nila/encounters/the-market-mushrooms.md)). When he eats
+them, a voice tells him the name. He hears it a second time in another voice, read
+off a list of other names. Whose list is `[OPEN]`.
 
-He ate them on the ride north with the Lapis Writ and the Jackals. Will narrated
+He ate them after the fight with the Maalm lancers. Will narrated
 the visions to Andrew over chat, 12/1–12/9/26:
 [Pax's mushroom visions](../sessions/player-messages-pax-mushroom-visions.md).
 

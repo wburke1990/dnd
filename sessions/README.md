@@ -114,7 +114,7 @@ the **rat man**, who's a real recurring antagonist but not yet statted).
 | [session 17](session-17.md) | `draft` | The party fight five mounted hunters in the preserve and take two of them prisoner |
 | [session 18](session-18.md) | `draft` | The party's first day in the game preserve, and the fight at the ford |
 | [session 19](session-19.md) | `draft` | The ford fight ends, the party meet Setha, ride the shrines, and open a peach at the tree |
-| [player messages pax mushroom visions](player-messages-pax-mushroom-visions.md) | `played` | Will's chat with Andrew narrating Pax's mushroom visions on the ride north |
+| [player messages pax mushroom visions](player-messages-pax-mushroom-visions.md) | `played` | Will's chat with Andrew narrating Pax's mushroom visions after the fight with the Maalm lancers |
 | [session 01](session-01.md) | `played` | Meet Preem, take the names commission, and the rat man escapes |
 | [session 02](session-02.md) | `played` | The road to the Valley of the Kings, the Set-beast, and Tomb I cleared |
 | [session 03](session-03.md) | `played` | Tombs II and III — the cave lions and the mummy Kethara |
