@@ -48,7 +48,10 @@ The party take a short rest, then ride past the shrines toward the tree.
 
 ## The tree
 
-The party reach the tree and get the message from [Preem's map](../characters/preem.md).
+The party reach the tree, and words appear on [Preem's map](../characters/preem.md):
+
+> *"You have reached the tree of Zaqqum. Pluck a fruit, and name what you find inside. I
+> will pay you well when you send me the name."*
 
 Batrick and Jasper's owl cut down a ripe peach. It hits the ground and splits, and a voice
 cries out in pain. The party pry the peach open, and David's new character jumps out.
