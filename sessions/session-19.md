@@ -1,5 +1,5 @@
 ---
-summary: Day two of the hunt in the game preserve
+summary: The party's first day in the game preserve, and the fight at the ford
 status: draft
 ---
 
@@ -7,7 +7,7 @@ status: draft
 
 > Notes taken during play. Picks up from [session 18](session-18.md).
 
-Day two in [the game preserve](../world/suartleheim-eet/brauron/encounters/the-game-preserve.md).
+The party's first day in [the game preserve](../world/suartleheim-eet/brauron/encounters/the-game-preserve.md).
 Run sheet: [the Brass Jackals at the ford](../world/suartleheim-eet/brauron/encounters/the-brass-jackals-at-the-ford-run-sheet.md).
 
 ## Pax eats two mushrooms
@@ -16,7 +16,7 @@ Pax eats one dried and one fresh mushroom
 ([the market mushrooms](../world/nila/encounters/the-market-mushrooms.md)). He rolls two
 CON saves against DC 13: a 12 (fail) and an 18 (pass).
 
-- Over the next 8 hours he has visions one to seven from the market mushrooms file.
+- Over the next 8 hours he has the first seven visions.
 - He takes 1 level of exhaustion for the failed save, and 1 more for the second mushroom.
 - He sits with his eyes open. When someone asks him a question, he talks about
   something else.
