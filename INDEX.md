@@ -300,6 +300,8 @@ Sailing, weather, fleets and what lives in the water.
 | [halen](characters/halen.md) | `next` | The Ninth's wizard, with one of Preem's quasits on his shoulder |
 | [the ninth](characters/the-ninth.md) | `next` | The crew that will keep a demon's true name instead of relaying it, now in Brauron |
 | [beartholomew](characters/beartholomew.md) | `draft` | Aniess's friend from the Order's cohort, working Aar's wharf as a Company ore guard |
+| [peach boy dm notes](characters/peach-boy-dm-notes.md) | `draft` | DM notes on Peach Boy, covering his true name, Batrick, and arc options Will gave David |
+| [peach boy](characters/peach-boy.md) | `draft` | Player character (David), a newborn demon who emerged from a peach at the hell-tree |
 | [the ashfoot](characters/the-ashfoot.md) | `draft` | Preem's crew that has been out among the scattered sites too long, held for a later city |
 | [aniess](characters/aniess.md) | `reference` | Player character (Greg) — a yuan-ti rogue-cleric of Kuru's crusader order |
 | [annibel](characters/annibel.md) | `reference` | The half-orc general who reversed Kuru's reconquest and was defeated at Ilka Mak |
@@ -313,7 +315,7 @@ Sailing, weather, fleets and what lives in the water.
 | [lucrecia](characters/lucrecia.md) | `reference` | A wealthy human of House Vettia in Maalm who gave the party their way into the mill |
 | [manizheh](characters/manizheh.md) | `reference` | The demon bound to the dead man for thirty-one years, and mother of his two children |
 | [mul](characters/mul.md) | `reference` | The yochlol disguised as an elf who carries Preem's messages to the party |
-| [party roster](characters/party-roster.md) | `reference` | Player-submitted character concepts and the mechanics each player gets to drive |
+| [party roster](characters/party-roster.md) | `reference` | Player-submitted character concepts and the mechanics each player controls |
 | [pax dm notes](characters/pax-dm-notes.md) | `reference` | DM notes on Pax — his campaign connections and how to keep the Green Revelation unsettled |
 | [pax](characters/pax.md) | `reference` | Player character (Andrew) — an aasimar monk who believes the living world chose him |
 | [plot balance](characters/plot-balance.md) | `reference` | Every written thread listed under the PC it belongs to, with what has been run |

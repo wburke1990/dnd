@@ -1,0 +1,52 @@
+---
+summary: Player character (David), a newborn demon who emerged from a peach at the hell-tree
+status: draft
+---
+
+# Peach Boy
+## Changeling or halfling Wild Magic sorcerer, played by David
+
+> **DM notes:** [`peach-boy-dm-notes.md`](peach-boy-dm-notes.md) has our notes and campaign
+> ties, kept out of David's sheet.
+>
+> **David's character.** Everything below the line comes from David's messages to Will
+> (10/27 and the end of [session 20](../sessions/session-20.md)). His words are quoted as
+> he wrote them. `[draft]` David's character sheet is not in the repo yet. Update this file
+> from the sheet when it arrives.
+
+---
+
+## Basic information
+
+**Name:** Peach Boy. David: *"His real name is Shundorbonn."*
+**Origin:** A demon from the Abyss. He emerged from a peach on the hell-tree in the body
+of a halfling boy ([session 20](../sessions/session-20.md)).
+**Race:** Changeling or halfling. David is choosing between them. David: *"I think Changling
+makes sense thematically as hes a demon but takes on the body of a halfling boy. And when
+the party isnt looking shapeshifts into other forms."*
+**Class:** Sorcerer, Wild Magic origin.
+**Feat:** Magic Initiate (David considered Shadow Touched).
+**Alignment:** Chaotic evil. David: *"He is bloodthirsty afterall!"*
+**Languages:** Common and Abyssal.
+
+## Kit
+
+- **Sickle.** David: *"because he wants to slash people for their blood, i mean cut down
+  crops ..."*
+- **Arcane focus:** a necklace of vines.
+- **Metamagic:** Quickened Spell and Subtle Spell.
+
+## Spells
+
+David picked spells that fit a small child. As of 10/27:
+
+- ***Disguise Self***, to keep the party from noticing his other forms.
+- ***Silvery Barbs***. David: *"aka throwing a temper tantrum that he wants a do over"*
+- ***Sleep***. David: *"aka nap time"*
+
+At the table he has since changed some of these. Will remembers *Spider Climb* and a spell
+for throwing blocks at people.
+
+## Personality
+
+A destructive toddler. David: *"This character is going to be hysterical."* (spelling corrected from David's message)

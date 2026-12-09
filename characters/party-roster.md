@@ -1,15 +1,15 @@
 ---
-summary: Player-submitted character concepts and the mechanics each player gets to drive
+summary: Player-submitted character concepts and the mechanics each player controls
 status: reference
 ---
 
 # Party Roster — Session-Zero Concepts & Player Mechanics
 
-> Raw player-submitted character concepts, quest motivations, and the per-player
-> "mechanics" each gets to drive. This is the planning table; the polished
-> individual sheets live alongside it ([Blackacre](blackacre.md),
-> [Aniess](aniess.md), [Sarric](sarric.md), [Jasper](jasper.md), [Pax](pax.md)).
-> Some details here are newer than those sheets — see "to propagate" notes.
+> Player-submitted character concepts, quest motivations, and the mechanics each
+> player controls. Each character also has a sheet ([Blackacre](blackacre.md),
+> [Aniess](aniess.md), [Sarric](sarric.md), [Jasper](jasper.md), [Pax](pax.md), [Peach Boy](peach-boy.md)).
+> Some details here are newer than the sheets. Notes marked "to propagate" list what
+> still needs copying to a sheet.
 
 ---
 

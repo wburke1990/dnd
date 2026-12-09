@@ -69,7 +69,7 @@ If you learn something worth remembering across sessions, add it here.
 - **Never rewrite what a player wrote about their own character.** The
   individual **PC sheets** — `characters/blackacre.md` (Sam),
   `aniess.md` (Greg), `sarric.md` (Jeremy), `jasper.md` (Doug),
-  `pax.md` (Andrew) — and the player-submitted concepts in
+  `pax.md` (Andrew), `peach-boy.md` (David) — and the player-submitted concepts in
   `party-roster.md` are the **players'**: their backstory, personality, and
   choices belong to them, not to us. You may add clearly-marked DM notes and
   lean on their characters in encounter/lore prep, but do **not** rewrite,
