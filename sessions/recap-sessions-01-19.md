@@ -37,3 +37,28 @@ Discord message.
 - **S18** Pax ate two mushrooms, went blind and saw visions. Pax made a mist that blinded everyone, and you charged into battle at a ford where the Brass Jackals were fighting a shambling mound, crocodiles, and some tigers. Jasper ripped open the jaws of a crocodile and then threw its carcass at the tigers. Sarric killed a crocodile with a natural 20, Pax killed one with his fists while blind, and the shambling mound knocked Aniess unconscious twice.
 - **S19** You won the fight. The Jackals gave you potions and Pim healed you. You met the Lapis Writ and told Setha about the Varek son. She was annoyed you took some of her glory, and glad he was likely dead. Mogg revealed that Sarric's good friend Doruk rode with the dwarves who burned orc villages across Suartleheim Eet, but you averted a confrontation and saved the Jackals again. You noticed that Calix had a new quasit. You rode past the shrines to the tree of Zaqqum, and Preem's map said: "Pluck a fruit, and name what you find inside." A peach fell and split, and a little boy jumped out.
 ```
+
+```
+**Part 4: Highlights**
+**Blackacre**
+- As a giant spider he spotted the rock trap at the mill, then chased V. across the abyss alone until she dropped him. (S6)
+- At the offering bowl he gave up his charts, and with them his freedom at sea. (S7)
+- He got 40 lbs of rat jerky through customs as Aniess's special diet, and the guards apologized for being insensitive to diverse humanoids. (S9)
+- 😬 Cassia: "You're 20 minutes late, we almost left." (S9)
+**Aniess**
+- She spent every spell slot she had trying to save Rustam, then threatened to fight three of you to keep his body out of the sea. (S11)
+- Her natural 20 showed her that her Anubis statue and the peseshkef are cut from the same stone. (S12)
+- 😬 She walked straight through the tripwire at the mill. (S6)
+**Sarric**
+- "I burned a kid to death. I didn't know the kid was in the tent." He asked Anubis if this hall waits for him when he dies. Anubis said no. (S8)
+- "Fuck everybody, let's do it." (S9)
+- 😬 He got jealous of Pax and Pim and produced bees. (S12)
+**Jasper**
+- He gave up a piece of the cornerstone of his family's house, and knew almost every answer at Thoth's gate. (S7)
+- "We burned down a village. They made a play about it." (S8)
+- He lifted the bell hammer by himself. It takes three people. (S14)
+**Pax**
+- "My sin is certainty. I called my anger righteous." (S8)
+- Shaking, he asked the al Qahtani children: "Do you know what that spell does?" (S8)
+- 😬 He learned the coffee was slave-grown, spat out the coffee beans he was chewing, and started retching. (S9)
+```
