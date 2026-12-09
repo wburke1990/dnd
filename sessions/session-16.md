@@ -38,7 +38,9 @@ rest of the party are outside the walls.
 
 ## Where it stands
 
-- **The fight is not over.** The Thinker is at 50 hit points and the tree is down.
+- **At the end of the session** the Thinker is at 50 hit points and the tree is down.
+- **The party killed the Thinker** `[Will, 12/8]`, and a serpent towed the boat west to
+  Brauron.
 - **Blackacre acts next**, inside the walls and restrained.
 - **The mast is still gone**, and the tree they needed for a new one is on the ground.
-- **The island is still sinking.** How much hilltop is left has not been settled.
+- **The island is still sinking.** `[OPEN]` How much of the hilltop is above water.

@@ -13,7 +13,7 @@ Run sheets: [the Brass Jackals at the ford](../world/suartleheim-eet/brauron/enc
 
 ## The ford, continued
 
-Play resumes on Jasper's turn. The Jackals move to their level 4 numbers.
+Play resumes on Jasper's turn. The Jackals now use their level 4 stat blocks.
 
 - **Jasper is the first of the party to damage the mound.** The table names him MVP of the fight.
 - **Hadda crits the mound** with Sneak Attack for 21. Veska hits it for 4. Mogg misses.
@@ -34,6 +34,8 @@ Play resumes on Jasper's turn. The Jackals move to their level 4 numbers.
 The party meet [Setha](../characters/the-lapis-writ.md) and the Writ, and the two crews talk.
 
 - **The party see Calix's quasit.**
+- **The party tell Setha they left the Varek son naked and tied to a tree for the tigers.**
+  She is annoyed that they took some of her glory, and glad he is likely dead. `[Will, 12/8]`
 - **Mogg tells the party that Doruk**, the Writ member matched to Sarric, **used to ride with the dwarf parties** that burned orc
   villages across Suartleheim Eet.
 
@@ -54,8 +56,8 @@ The party reach the tree, and words appear on [Preem's map](../characters/preem.
 > will pay you well when you send me the name."*
 
 Batrick and Jasper's owl cut down a ripe peach. It hits the ground and splits, and a voice
-cries out in pain. The party pry the peach open, and David's new character jumps out.
+cries out in pain. The party pry the peach open, and David's new character, [Peach Boy](../characters/peach-boy.md), jumps out.
 
 ## Where we stopped
 
-End of session. David's new character has just come out of the peach.
+End of session. Peach Boy has just come out of the peach.
