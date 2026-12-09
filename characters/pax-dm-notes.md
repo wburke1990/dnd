@@ -14,9 +14,9 @@ and campaign ties live here so the sheet stays the player's.
 
 Pax's three readings of himself — delusional, chosen, both — should stay unresolved as long as possible. Give the world enough ambiguous evidence that neither the table nor Pax can settle it: plants that might lean toward him, healing that might be the moss. Resist confirming or debunking the Green Revelation.
 
-His confession in the Hall of Two Truths during the dream quest: a man who has reframed exile as purpose and believes he was chosen to act for the world. Decide what Pax confesses if the power he claims to speak for answers him.
+His confession in the Hall of Two Truths during the dream quest: Pax was exiled, and he believes he was chosen to act for the world. Decide what Pax confesses if the power he claims to speak for answers him.
 
-The organization has three founding members. Establish their dynamic — who leads and who follows — now that all three backstories are in hand. Pax is the one most likely to escalate, and the one most likely to read ordinary events as messages meant for him.
+The Verdant Fist has three founding members. Decide which of the three leads and which follow. Pax is the one most likely to escalate, and the one most likely to read ordinary events as messages meant for him.
 
 ---
 
@@ -31,27 +31,24 @@ speaks to him (see the four-day vision below, and
 [player messages — earth dreams](../sessions/player-messages-earth-dreams.md)). Pax
 attributes both to the Green Revelation. Neither is.
 
-So every time one of them happens, he gets a fact he can point at. The first is at
+He takes each of these dreams as proof. The first is at
 **[Haals](../world/suartleheim-eet/raand-copaa/encounters/the-haals-runoff.md)**: he and
 Sarric dream the buried giant more often the closer they get to the mine, and Pax will
 take it as the world telling him it is injured. It is the firbolg dead in the
 mountain, and Sarric is having the same dreams and calls them ordinary.
 
-Two things to hold to:
-
 - **Do not confirm and do not debunk.** Sarric
   has his people's word for it and offers it flatly; the Green Revelation is Pax's word
   for the same nights.
 - **Follow his reading.** He acts on it and it gets him to the right place — the mountain
-  is being dug into and something is wrong with it. He is right about what to do and wrong
-  about why.
+  is being dug into and something is wrong with it.
 
 ---
 
 ## Campaign Connections
 
-- The ecoterrorist organization connects directly to the campaign's land destruction and volcanism themes; Pax's "wounded living world" vision matches the geological and volcanic mythology of the setting.
-- His belief that civilization is on probation will put him in direct conflict with the wizard's operation once it is understood.
+- The Verdant Fist fights people who destroy the land. The campaign's mines and volcanoes give Pax's "wounded living world" places to point at.
+- His belief that civilization is on probation will put him against the wizard once he learns what the wizard is doing.
 - Describe the Compost Staff and the green-gold glow whenever Pax is in a scene.
 
 ---
@@ -70,24 +67,25 @@ own sheet. Pax bought a supply of mushrooms at Aar in S11 and means to eat them
 where he is told it. He also hears it a second time in another voice, read off a list with
 names he does not know. Whose list is `[OPEN]`.
 
+He ate them on the ride north with the Lapis Writ and the Jackals. Will narrated
+the visions to Andrew over chat, 12/1–12/9/26:
+[Pax's mushroom visions](../sessions/player-messages-pax-mushroom-visions.md).
+
 Connections to existing material:
 
 - **The vision includes both of his parents' lineages.** Per
   [lineages & afterlives](../world/nila/lore/lineages-and-afterlives.md) §6, Pax is the
   child of a Celestial and a nameless earth-person. The Celestial side carries a name
   and a heaven. The earth-nameless side dissolves into the land and is unowned. The
-  vision covers both: he rose to the star/celestial side and was named, then
-  fell back down through the roots into the network and the common stock — the
-  earth side. At death he chooses which claims him; in the vision he saw both.
-- **The celestial half is spoken to in dreams.** §11 says: on his
-  celestial nights "something speaks to him, and he wakes instructed," and he
-  chalks it up to the Green Revelation. The four-day vision is the same thing
+  vision covers both: he rose to the stars and was named, then sank back through
+  the roots into the network below. At death he chooses which claims him.
+- **The Celestial speaks to him in dreams.** §11 says that on some nights
+  "something speaks to him, and he wakes instructed," and he chalks it up to the Green Revelation. The four-day vision is the same thing
   happening for longer — the mushroom moved him to another plane, as
-  *Dream of the Blue Veil* does. Andrew's account describes a longer instance of a
-  dream Pax has had all his life.
+  *Dream of the Blue Veil* does.
 - **Who named him (settled with Will).** A Celestial of his home heaven. The
-  Verdant Fist sits in **northwestern Musleheim** (Norse register), so the namer
-  is that region's sky-power — his celestial parent's side. It holds his true
+  Verdant Fist sits in **northwestern Musleheim** , so the namer
+  is the Celestial worshipped there, drawn from Norse myth — his celestial parent's side. It holds his true
   name, so he can be claimed or called. He was named by a Celestial; whether he
   believes that or doubts it stays open, because the earth half sends him dreams
   of its own.
@@ -96,20 +94,19 @@ Connections to existing material:
   ([lineages & afterlives](../world/nila/lore/lineages-and-afterlives.md) §5–6): their dead
   become the woods — tree, then leaf-litter, root, and rot, the common stock new
   forest-nameless are drawn from. The Verdant Fist creed (the body a bridge between spirit and soil;
-  the Compost Staff) is that doctrine. Their country is northwest Musleheim; the
+  the Compost Staff) comes from this belief. Their country is northwest Musleheim; the
   real-world root is Askr and Embla, the first people made from ash and elm.
 - **The stolen trees at Jotunheim.** Two of his people's holy dead — an ash and an
   elm — were carried through the tunnels by the Lonka zealots ~1,900 ya and rooted on
   the caldera ring-wall, where the zealots named them Askr and Embla and hold them to
-  be the dragon's children ([Lonka / Jotunheim](../world/lonka/lore/lonka-jotunheim.md) §5). Cut
-  off from the common stock of the forest-dead, the two trees came to believe it, and
-  the trees and the zealots each repeat the story back to the other. Pax is the
-  one forest-nameless still joined to the living forest and its common stock — his tie
-  into Jotunheim (Sam's quest); the elm is the tree whose roots gave him the mushroom.
+  be the dragon's children ([Lonka / Jotunheim](../world/lonka/lore/lonka-jotunheim.md) §5). Away
+  from the other forest dead, the two trees came to believe they are the dragon's
+  children. The zealots tell them so, and they tell the zealots. Pax is the one
+  forest-nameless still joined to the living forest and its common stock. This is how
+  Pax enters Sam's quest at Jotunheim; the elm is the tree whose roots gave him the mushroom.
   The rite he performs there is
   [the rite at the Jotunheim trees](../world/lonka/encounters/jotunheim-trees-rite.md).
-- **Names.** Mul's "a name… is a key" line came the same session Pax described
-  being named and then losing the name. The sheet lists a **True name: Auralith
+- **Names.** The sheet lists a **True name: Auralith
   Vael'Tharos**; whether the forgotten star-name is that or the Celestial's name
   for him is open.
 
@@ -128,11 +125,10 @@ Connections to existing material:
   [sessions 7](../sessions/session-07.md)–[9](../sessions/session-08.md)), with the stars
   below them as well as above.
 
-He has stood above the world and looked down at it, and he still says it is flat. Play it
-that way.
+Play it that way.
 
-**Do not argue with him through an NPC, and do not stage a lecture.** The world will keep
-putting it in front of him without anyone making a point of it — the horizon at sea with
+**Do not argue with him through an NPC, and do not stage a lecture.** Other scenes show
+him the world is round: the horizon at sea with
 a navigator learning the stars beside him, the pre-Fall map in
 [Tomb 1](../world/suartleheim-eet/maalm/prompts/tomb-1-inner-chamber-ancient-map.md), and the
 Thinkers' island going under and coming up as a dragon
@@ -141,7 +137,7 @@ He can go on rejecting all of it. Leave it to Andrew whether it ever matters.
 
 Open:
 
-- Which Celestial, and its name — a Norse-register sky-power to coin.
+- Which Celestial, and its name, drawn from Norse myth.
 - Pax's earth parent's people — **settled: the forest-nameless of northwest
   Musleheim** (above).
 - Whether any of it is real, per the standing rule that his three readings stay
