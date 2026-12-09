@@ -163,7 +163,7 @@ Foundation's own city and they are **ruthless,** so the remnant operates with ha
 - This reframes the party's [Session 1](../../../sessions/session-01.md) doorstep ambush: it
   was never Preem watching his hirelings — it was **Preem's enemy watching Preem,**
   through a thief who doesn't know whose errand he runs. The party has begun pulling
-  the thread (a caught [gate guard](../../../sessions/session-04.md) in Ratatat's pay).
+  the thread (a caught [gate guard](../../../sessions/session-02.md) in Ratatat's pay).
 - **Why it matters:** the order the party may ultimately side with to *avert* the
   cataclysm is already moving against their patron — and its first, grubbiest face is a
   rat-ridden thief who isn't even in on the secret. The trail runs **guard → Ratatat →

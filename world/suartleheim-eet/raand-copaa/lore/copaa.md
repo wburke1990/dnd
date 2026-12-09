@@ -102,7 +102,7 @@ are held. They do not go onto the barges that leave the lake for the sea — the
 contaminant the beds pulled out of the water. A party watching the outbound barges sees ore,
 and no crates.
 
-**Eating the fruit gives leprosy.** `[settled — play, S10]` That is what the poison does in
+**Eating the fruit gives leprosy.** `[settled — play, S9]` That is what the poison does in
 this form — the same poison takes other forms elsewhere, with other effects. The Company
 boxes the tomatoes and does not sell them, but the town's displaced poor — the people the
 bad water forced into vagrancy (above) — **broke into the warehouse and ate them, and got
@@ -122,7 +122,7 @@ load. A dwarf too old for the mine keeps it (`[OPEN]` — name for David).
 
 This is the tavern where the party can meet **[Annibel](../encounters/the-haals-runoff.md)** —
 the runoff encounter already sites her "a tavern near Copaa or its port at Aar." An old
-scarred half-orc drinking alone, one more half-orc in a world full of them, selling what
+scarred half-orc drinking alone, selling what
 she knows about the mine for the price of the drink.
 
 ## The inn `[draft]`
@@ -164,7 +164,7 @@ few families that were here before the Company keeps it (`[OPEN]` — name for D
 - `[OPEN]` Where the crates go — the guarded chinampa produce that never reaches the
   outbound sea barges (David's hook, 7/28). What is in them is settled: the contaminant the
   beds pull out of the Haals water (the chinampas section, above).
-- `[settled — play, S10]` The boxed tomatoes **give leprosy**; the Company holds the crates
+- `[settled — play, S9]` The boxed tomatoes **give leprosy**; the Company holds the crates
   and does not sell them. A warehouse break-in by the town's vagrants is how the
   [tomb-lepers](../../maalm/encounters/valley-of-the-kings.md) were made — and why the warehouse and
   the chinampa water-farms are now heavily guarded. (What the contaminant chemically is

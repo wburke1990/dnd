@@ -40,7 +40,7 @@ Jasper's confession in the Hall of Two Truths is not a conventional sin. It is s
 
 *"I lived. Everyone else didn't. I was fourteen. I have never understood why that happened and I have never stopped feeling that it should have been different. I don't know what I could have done. I don't know if that matters."*
 
-Anubis looks at him for a long moment after he speaks. Then nods. The absence of judgment is its own kind of relief. His openness — the fact that he has nothing he wouldn't talk about — means the Hall does not find him in the same way it finds the others. He arrives honest and leaves the same way.
+Anubis looks at him for a long moment after he speaks. Then nods. His openness — the fact that he has nothing he wouldn't talk about — means the Hall does not find him in the same way it finds the others. He arrives honest and leaves the same way.
 
 **On his black and white thinking:**
 
@@ -52,12 +52,12 @@ Jasper may not know about the camp. If he doesn't, hearing Sarric's confession i
 
 ---
 
-## His hometown — Zarta, a Company coffee town in Musleheim `[settled — play, S10]`
+## His hometown — Zarta, a Company coffee town in Musleheim `[settled — play, S9]`
 
 Settled in play: Jasper's home town is **[Zarta](../world/nila/lore/nila-atlas.md)** — a
 **[Company](../world/nila/lore/the-company.md) coffee-plantation town in Musleheim** (Zarta is already
 in the atlas; Jogo named the plantations in his hometown at the coffeehouse,
-[Session 10](../sessions/session-10.md)). That places his line in **Musleheim**, answering the
+[Session 9](../sessions/session-09.md)). That places his line in **Musleheim**, answering the
 open question in [lineages & afterlives §7](../world/nila/lore/lineages-and-afterlives.md) (earth genasi
 are the Bad-Pass mutation of the Muspel folk).
 
@@ -66,7 +66,7 @@ are the Bad-Pass mutation of the Muspel folk).
   Musleheim — enclosing the orc herders' grazing land into coffee rows and driving them off
   ([the Company](../world/nila/lore/the-company.md)) — give that a name and a trade. The empire whose
   coffee V. served is the one that cleared his home ground.
-- **Same wound as Sarric's Eet.** The Company now sits on two PCs' homelands — Sarric's Eet
+- **Sarric's Eet too.** The Company now sits on two PCs' homelands — Sarric's Eet
   and Jasper's Musleheim town — so V.'s "the coffee isn't clean" cup points at both.
 - `[OPEN]` whether his community's destruction is the recent Company clearance, the lingering
   Bad-Pass sickness (above), or both.

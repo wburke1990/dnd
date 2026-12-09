@@ -1,95 +1,170 @@
 ---
-summary: Ship's roles handed out, then the burning wreck outside Maalm and the merfolk fight
+summary: Rustam killed to end the sepsis, and his body dragged through Aar to his brother's door
 status: played
 ---
 
-# Session 11 — Out of Maalm, and the Ship That Was Still Burning
-## Crew roles aboard the sloop; the party choose Copaa; the drifting wreck and the merfolk
+# Session 11 — Below the *Nasira*
+## The hold of the *Nasira*, Rustam carried to Aar, and Beartholomew at the watch-stone
 
-> Live table notes. The party sailed from Maalm and ran the first half of
-> [the drifting wreck](../world/the-sea/encounters/the-drifting-wreck.md). **The session
-> ended mid-encounter** — see *Where it stands* at the bottom.
+> Live table notes. Picks up [the drifting wreck](../world/the-sea/encounters/the-drifting-wreck.md)
+> at §5, where [session 10](session-10.md) left off with the merfolk dead and nobody yet
+> down the hole.
+>
 
 ---
 
 # WHAT HAPPENED
 
-## The party chose Copaa
+## They got aboard and went down
 
-Given the fork in the [cold-run packet](../world/suartleheim-eet/brauron/encounters/the-sail-to-brauron.md),
-they are **going to Copaa**, not straight on to Brauron and the Sacred Hunt. The inland
-road out of Aar is now the live route: Sker, Copaa on the lake, the bridge and the
-Mughal tombs, and Haals beyond.
+The party entered the wreck and searched her. **They found Rustam**, aft in the
+flooded hold with the beam across his legs.
 
-## The crew list
+## Evidence of the attack
 
-**Blackacre handed out the ship's roles** aboard his sloop, and the party are learning
-them on the way:
+They examined the damage to the ship.
 
-| Who | Aboard the sloop |
-|---|---|
-| **Blackacre** | Master. His boat |
-| **Sarric** | Learning first mate |
-| **Aniess** | Learning navigation |
-| **Jasper** | Carpenter and bosun |
-| **Pax** | Dogsbody |
+- **The mast stumps.** They examined them — both masts sawn off flat a foot above the
+  deck and taken, the shrouds cut away at her sides, sawdust and chips trodden into the
+  planking.
+- **The five dead crew.** Forward of the water, in pieces on the hold floor.
 
-Recorded in [sailing and storms](../world/the-sea/lore/sailing-and-storms.md) so the
-stations hold for later crossings.
+## Rustam talks, without Blackacre
 
-## Pax is a flat-earther, and has eleven toes
+**Sam was not at the table**, so Blackacre was not in the scene. Rustam's dialogue is
+written for Blackacre: that he recognizes him, that he saw him in Maalm, and that he gave
+Sayid the name. The rest of the party asked questions and Rustam answered them.
 
-Andrew established both at the table. **Pax believes the world is flat**, and he has
-**eleven toes**.
+What they got out of him:
 
-He holds the first one having already **seen the world from among the stars** — his own
-four-day vision, where the world "became small below him," and the two sessions the whole
-party spent on the boat on the river of stars. His account on his sheet says he saw the
-world entire *"not as a map or a sphere."*
+- **Sayid is looking for Blackacre.** By name, and paying: two hundred alive, half
+  that dead.
+- **Rustam had seen Blackacre in Maalm** — bloodied, coming up the street.
 
-## The wreck
+## Off the wreck
 
-They raised the smoke and came up on the **Nasira** — masts sawn out and taken, deck
-burned through, drifting. Merfolk were over her, stripping her.
+**They stayed out of the water.** The sharks came up on the bodies and nobody went in.
+They got back aboard the sloop and left the *Nasira* sinking.
 
-- **They heard Rustam first.** *"Is anyone there?"* — groaning up through the deck from
-  the flooded after hold.
-- **Then it went straight to a fight.** No bargaining with the merfolk.
-- **Pax rolled hot.** Two merfolk and a merrow dead inside two rounds. **Five of them
-  died in all and one merfolk got away** — the band broke once the harpooner dropped,
-  which is what the stat block says they do.
-- **Pax took 14** in the middle of it. **Blackacre healed him between rounds** and kept
-  him on his feet.
-- **Jasper went into the water** in heavy armour carrying three heavy weapons, and
-  nearly drowned. He **speared the side of the boat** and hung there until the party got
-  a rope to him and hauled him back aboard.
-- **Could Aniess have talked to them?** Greg asked at the table; William ruled no,
-  remembering the language as Abyssal. **It is Primordial**, and Aquan is one of its
-  dialects, so the answer was yes. Corrected in
-  [the language rules](../world/nila/lore/house-rules-and-world-mechanics.md) — she is
-  the party's way of talking to the sea from here on.
-- **They spent the session enjoying themselves** and did not get much further than that.
+## Trying to save him
+
+They cast everything they had on the leg and the infection, and the infection did not
+improve.
+
+- **Goodberry.** No effect on the sepsis. He did get more coherent.
+- **Cure Wounds, over and over.** **Aniess spent every slot she had on him.** The wounds
+  closed. The sepsis was unchanged.
+
+`[DM]` The run sheet's ruling — *do not let magic cure the leg or the infection* — not disputed by anyone
+at the table. They spent the spells and stopped when
+nothing changed.
+
+## Sarric kills him
+
+**They gave up, and Sarric stabbed him in the neck.**
+
+## The body, and the argument over it
+
+Rustam had asked twice not to be put in the sea, asked for ground and somebody who knows
+where it is, and asked for his brother Ruslan in Aar to be told.
+
+**Sarric, Jasper and Pax wanted to throw him overboard.** **Aniess threatened to fight
+them over it, and the rest gave in.** Greg did this unprompted; it was not in the prep.
+
+**They kept the body and sailed for Aar.**
+
+## Two days at sea, with the body
+
+The run went two days, and they met the **sounding whale** and the **giant sea turtle**
+on the way. Neither fought them.
+
+**Asked for their names, neither animal gave one.** They got nothing else from either.
+
+Both entries have been **removed from the
+[sea-beasts table](../world/the-sea/bestiary/sea-beasts.md)** now that they have been
+run, and the orca pod and the milky sea replaced them.
+
+**The body bloated on the way.** The healing they had spent on him did nothing to
+preserve him, and the body decayed at the rate the run sheet gives.
+
+`[ruled 9/1]` **Purify Food and Drink, cast on the body, slowed the decay.** Once the
+party worked out what was happening to it, William let Aniess use it that way — one cast,
+and the decay stayed slowed for the rest of the passage. **The Anubis statue never came up**, so
+Gentle Repose stayed unused and casting it from the statue is still untested.
+
+## Aar — Aniess delivers the body
+
+**She did not cover it.** She dragged Rustam through the streets to Ruslan's house and
+knocked.
+
+1. **Ruslan's daughter opened the door.**
+2. She screamed, and **the wife came out** to the screaming.
+3. **The servants came**, and then **Ruslan**.
+4. **Aniess left** while they were still in the doorway with the body.
+
+Nobody in the family has been told who this is, how he died, or who killed him.
+
+## Aar — the others at the market
+
+While Aniess was at the house, **Sarric, Jasper and Pax were buying stores for the next
+leg**.
+
+**Pax bought mushrooms.** He made a deal with a mushroom trader for a supply of the ones
+with **purple spots and orange gills**. Andrew intends to eat them.
+
+## Aniess meets Beartholomew, and the session ends
+
+She went on to the market to meet the others and **ran into
+[Beartholomew](../characters/beartholomew.md)** at the watch-stone.
+
+**They traded the cant.** The countersign from
+[the canting songs](../handouts/canting-songs.md) ran as written, four lines, two each.
+
+**He asked her there.** He named the job at the watch-stone, in front of the dock crews,
+and did not save it for a quiet room
+([Beartholomew](../characters/beartholomew.md)).
+
+**We stopped there.** [The godstone dagger](../world/suartleheim-eet/raand-copaa/encounters/the-godstone-dagger.md)
+§1 is run.
 
 ---
 
 ## Where it stands
 
-**The encounter is not finished.** Next session picks up on the deck of the *Nasira*:
-
-- **Rustam is still under the beam**, in the air pocket, dying. Nobody has reached him.
-- **One merfolk got away** and the rest are dead. Nobody is left in the water to argue
-  over the bodies, so the bargaining scene in §7 is off the table unless more come up.
-- The ship is still settling, and the clock in the run sheet is still running.
-- Everything Blackacre is meant to learn — Sayid, the drums, the price on his head, and
-  who pointed at Maalm — is still in Rustam's mouth and has not been said yet.
-
-Run it from [Part Two of the run sheet](../world/the-sea/encounters/the-drifting-wreck.md),
-picking up at §5.
+- **Rustam's scene ran without Blackacre.** Rustam recognizing him cannot be run again.
+  The party will have to tell him next session.
+- **Nobody followed what the whale said.** It said *"two beating things"* went north, which
+  is what the merfolk said too. `[DM]` Those are Sayid's hulls towing the *Nasira*'s
+  spars; the party have not worked that out.
+- **Ruslan's household has the body, and nobody has told them anything about it.** They
+  can come to Aniess asking who he was and how he died, and she is the only one of the
+  party they saw. Ruslan's own scene — the Company flag, the convoys, the arrangement
+  with the Mukka privateers — is still unrun, and it
+  now has to start from a woman who left his brother's body at his door without telling
+  them anything
+  ([the drifting wreck](../world/the-sea/encounters/the-drifting-wreck.md), *Afterward,
+  in Aar*).
+- **Pax's mushrooms.** Written up as
+  [the market mushrooms](../world/nila/encounters/the-market-mushrooms.md) — a DC 13 CON
+  save he is allowed to decline, and five stages of vision that refer to the name he cannot
+  remember from the four-day vision without stating it.
+- **Next session is the evening at the Tally House.** Beartholomew has already given them
+  the job. In the room: the two
+  rival crews, and the Writ's boat north leaving the next day. Lines for everyone in the
+  room in [the run to Copaa](../world/suartleheim-eet/raand-copaa/encounters/the-run-to-copaa.md),
+  Part Two.
 
 ## Threads
 
-- **Pax's flat earth** is now a live thing to test at sea, and the horizon, the atlas
-  and the sinking island of the Thinkers all argue with it.
-- **Copaa** is where they are headed, so the road myths and the Haals runoff move up the
-  order.
-- **Sayid is a day away** on this coast and has not been met.
+- **Aniess and the body.** She threatened to fight Sarric, Jasper and Pax over it and
+  got her way, and the body went to the family.
+- **Sarric killed Rustam.** Jeremy did it to end the sepsis. No one has raised it since.
+- **The Anubis in her pack.** Rustam's body decays too far for Gentle Repose after two
+  days, and the run to the family took two days. She is Cleric 2 and does not
+  have the slot, so the statue is her only way to cast it
+  ([the godstone dagger](../world/suartleheim-eet/raand-copaa/encounters/the-godstone-dagger.md)).
+  `[TODO]` whether it came up at the table.
+
+- **Animals that gave no name.** The party asked two beasts for names and got none. The
+  [campaign overview](../world/nila/lore/campaign-overview.md) puts it as *"the power to
+  name is the power to own, and to remake."* The players asked for the names. There is no prep for what the animals would say.

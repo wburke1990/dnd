@@ -1,74 +1,53 @@
 ---
-summary: The party fight five mounted hunters in the preserve and take two of them prisoner
+summary: The party's first day in the game preserve, and the fight at the ford
 status: draft
 ---
 
-# Session 18 — The Mounted Hunters
+# Session 18
 
-> Notes taken during play. Picks up from [session 17](session-17.md). The fight started in
-> session 17 and ended in this one.
+> Notes taken during play. Picks up from [session 17](session-17.md).
 
-The party fight five Maalm hunters on great hounds in
-[the game preserve](../world/suartleheim-eet/brauron/encounters/the-game-preserve.md). Run sheet:
-[the mounted hunters](../world/suartleheim-eet/brauron/encounters/the-mounted-hunters-run-sheet.md).
+The party's first day in [the game preserve](../world/suartleheim-eet/brauron/encounters/the-game-preserve.md).
+Run sheet: [the Brass Jackals at the ford](../world/suartleheim-eet/brauron/encounters/the-brass-jackals-at-the-ford-run-sheet.md).
 
-## The fight
+## Pax eats two mushrooms
 
-- **Halen and the Ninth attack the party as the hunt begins.** `[Will, 12/8]`
+Pax eats one dried and one fresh mushroom
+([the market mushrooms](../world/nila/encounters/the-market-mushrooms.md)). He rolls two
+CON saves against DC 13: a 12 (fail) and an 18 (pass).
 
-- **Sarric casts *Animal Friendship* on all five hounds.** Four buck their riders and run to
-  him to eat rat jerky. The fifth stays charmed with its rider still in the saddle.
-- The four thrown riders go for Sarric on foot.
-- The leader has a longbow (+3 to hit, 1d8 + 1).
-- The party kill three hunters.
-- The fourth surrenders.
-- **Sarric knocks the leader out.** The leader is at 0 hit points,
-  stable.
+- Over the next 8 hours he has the first seven visions.
+- He takes 1 level of exhaustion for the failed save, and 1 more for the second mushroom.
+- He sits with his eyes open. When someone asks him a question, he talks about
+  something else.
+- `[ruled at the table]` **He is blind while the visions last.** He can still move while mounted,
+  because his hound can see. He kills a crocodile while blind and riding the hound.
+- `[ruled at the table]` **He senses the most powerful earth creatures nearby**, and has
+  blindsight of those creatures only. At the ford he senses the shambling mound.
 
-## The leader's house
+## The ford
 
-The hunters belong to **House Varek**, a Maalm noble house. The leader is a son of the house. House Varek came to Maalm with
-Bedragon.
+The party reach the ford on the charmed hounds, riding out of a mist Pax made
+`[Will, 12/8]`. On the far bank the Brass Jackals are fighting a shambling mound. Sefi is inside it, and a crocodile has Pim. David adds
+a fourth crocodile to the river.
 
-`[DM, after the session]` What happens next, away from the party:
+- **Blackacre shapes the water** so the crocodile cannot drown Pim.
+- **Jasper kills the crocodile holding Pim.** He pulls its jaws apart, then uses Action
+  Surge to throw the carcass to the tigers. They leave it and keep circling. These are Sundarbans tigers, and
+  they eat people.
+- **Sarric kills a crocodile** with a bow shot, a natural 20.
+- **Pax kills a crocodile with his fists**, blind, from the saddle.
+- **Mogg hits the mound.** Only Mogg has hit it so far. The mound hits Mogg for about 10.
+- **The mound drops Aniess** with a natural 20. Over the fight it knocks her unconscious
+  twice. `[Will, 12/8]` Her hound is charmed by Sarric. It
+  leaves her and goes to him.
+- **Sefi passes her save** inside the mound.
+- **Hadda and Veska hit the tigers.** The tigers miss everything, and they
+  turn to run.
+- **The fourth crocodile** turns to flee.
+- **Blackacre casts *Faerie Fire*** on the mound and one tiger.
 
-- The tigers find the leader tied to the tree and eat him.
-- The hunter who surrendered gets out of the preserve alive. He breaks his promise to Sarric
-  and tells House Varek what happened.
-- House Varek puts a bounty on Sarric and the rest of the party.
+## Where we stopped
 
-## After the fight
-
-- **Sarric proposes killing both prisoners**, the leader and the hunter who surrendered.
-- **Blackacre wants to leave the bodies in the swamp.**
-- **The hounds eat some of the dead Maalm hunters** `[Will, 12/8]`.
-- **Sarric agrees to let the leader live in exchange for information.** Then he leaves the
-  leader tied up for the tigers.
-- The fourth hunter surrendered to Aniess. Sarric disarms him and lets him go.
-  Sarric tells him that if anyone asks what happened to the son of House Varek, he should say
-  *"I don't know."*
-- `[Will]` What the leader tells them.
-
-## The hounds' names
-
-- Sarric names his hound **Jubjub**.
-- Blackacre names his **Don Junior**, then renames it **New Boat**.
-- Jasper names his **Ivan**.
-- Aniess names hers **Vespera**. The hound is female. `[Will, 12/8]`
-- Pax names his **Gretzky**. `[Will, 12/8]`
-
-## On the bodies
-
-Prepped loot:
-
-- Five sets of scale mail, shields, lances and hunting swords. Hound-pelt cloaks.
-  Hunting horns. The leader's longbow.
-- Waterskins of clean water, about two days' worth for each rider. All the water inside the
-  wall is poison.
-- Dried meat and bread, rope, a net, skinning knives, a bone saw, a pot of salt.
-- Heads of commoners tied to the saddles by their hair.
-- A strip of the quarry's deer-hide. Whoever carries it smells like the quarry to the other
-  hounds in the preserve.
-- Coin purses with Maalm silver, 2d10 gp each. A signet ring with the Varek seal on each
-  hunter.
-- Five charmed great hounds, ridable at Speed 60, for the 24 hours the spell lasts.
+Next session starts on Jasper's turn. He is on his hound in the middle of the river, holding
+his sword. The mound is at 69 of 136 HP. Aniess is down.

@@ -21,7 +21,7 @@ Rebuild this by hand when a thread is run. It is not generated.
 
 | Thread | Where | Status |
 |---|---|---|
-| Preem's letter of marque brings him to Maalm | [sessions 01–10](../sessions/) | `played` |
+| Preem's letter of marque brings him to Maalm | [sessions 1–9](../sessions/) | `played` |
 | Confession tablet in the Valley | [valley of the kings](../world/suartleheim-eet/maalm/encounters/valley-of-the-kings.md) | `played` |
 | V. steals his atlas | [v second contact](../world/suartleheim-eet/maalm/encounters/v-second-contact.md) | `played` |
 | The wandering fleet lore, settled with Sam; sailing and storms run off his boat | [floating fleet](../world/the-sea/lore/floating-fleet.md), [sailing and storms](../world/the-sea/lore/sailing-and-storms.md) | `reference`, settled |
@@ -30,7 +30,7 @@ Rebuild this by hand when a thread is run. It is not generated.
 | Musa's watch-stone at the landing port — his kinsman-prophet's grave, one of the sea-road watch-stones he keeps | [aar](../world/suartleheim-eet/raand-copaa/lore/aar.md) | `reference` |
 | Musa at Haals — his own kinsman, who tells him the dragon people are kept after death and the Firbolg are not; *"power never used is power no longer"* | [the mines of haals](../world/suartleheim-eet/raand-copaa/encounters/the-mines-of-haals.md) | `draft` |
 | Sayid, the fleet revolt, and the recognition rule | [blackacre](blackacre.md) | **unwritten** as a meeting |
-| Sayid hunting him ship by ship, and the man who gave him up in Maalm | [the drifting wreck](../world/the-sea/encounters/the-drifting-wreck.md), [sayid](sayid.md), [session 11](../sessions/session-11.md) | part `played` — the fight ran, Rustam has not spoken |
+| Sayid hunting him ship by ship, and the man who gave him up in Maalm | [the drifting wreck](../world/the-sea/encounters/the-drifting-wreck.md), [sayid](sayid.md), [session 10](../sessions/session-10.md) | part `played` — the fight ran, Rustam has not spoken |
 | Jotunheim — the zealot/nomad rift, Arishat, the bride and the trials | [jotunheim as guests](../world/lonka/encounters/jotunheim-as-guests.md), [lonka jotunheim](../world/lonka/lore/lonka-jotunheim.md) | `draft` |
 | The fleet offer at ~level 20, and what happens to Moku | [blackacre dm notes](blackacre-dm-notes.md) | `draft`, endgame |
 | The lost tribes of dragonborn | [floating fleet](../world/the-sea/lore/floating-fleet.md) | `idea` |
@@ -39,7 +39,7 @@ Rebuild this by hand when a thread is run. It is not generated.
 
 | Thread | Where | Status |
 |---|---|---|
-| The camp, confessed in the Hall of Two Truths | [session 09](../sessions/session-09.md), [sarric dm notes](sarric-dm-notes.md) | `played` |
+| The camp, confessed in the Hall of Two Truths | [session 08](../sessions/session-08.md), [sarric dm notes](sarric-dm-notes.md) | `played` |
 | The river-bank dream in the tombs | [player messages — earth dreams](../sessions/player-messages-earth-dreams.md) | `played` |
 | V. gives him a sending stone | [v second contact](../world/suartleheim-eet/maalm/encounters/v-second-contact.md) | `played` |
 | The wanted posters | [sarric dm notes](sarric-dm-notes.md) | **unwritten** as a scene |
@@ -55,8 +55,8 @@ Rebuild this by hand when a thread is run. It is not generated.
 
 | Thread | Where | Status |
 |---|---|---|
-| Confession in the Hall of Two Truths | [session 09](../sessions/session-09.md) | `played` |
-| The four-day vision, told aloud to Jogo | [pax](pax.md), [session 10](../sessions/session-10.md) | `played` |
+| Confession in the Hall of Two Truths | [session 08](../sessions/session-08.md) | `played` |
+| The four-day vision, told aloud to Jogo | [pax](pax.md), [session 9](../sessions/session-09.md) | `played` |
 | The river-bank dream, and the instructed nights | [player messages — earth dreams](../sessions/player-messages-earth-dreams.md) | `played`, ongoing |
 | V. plants a note on him | [v second contact](../world/suartleheim-eet/maalm/encounters/v-second-contact.md) | `played` |
 | He is the only PC with a bindable true name | [house rules](../world/nila/lore/house-rules-and-world-mechanics.md) | `reference`, unused |
@@ -74,9 +74,9 @@ Rebuild this by hand when a thread is run. It is not generated.
 | Thread | Where | Status |
 |---|---|---|
 | Preem plants Batrick on him as a spy | [the psychic bat](the-psychic-bat.md), [session 01](../sessions/session-01.md) | `played`, unrevealed |
-| Survivor's guilt, confessed to Anubis without hedging | [jasper dm notes](jasper-dm-notes.md), [session 09](../sessions/session-09.md) | `played` |
+| Survivor's guilt, confessed to Anubis without hedging | [jasper dm notes](jasper-dm-notes.md), [session 08](../sessions/session-08.md) | `played` |
 | The al Qahtani children ask whether he dreams | [the dream quest](../world/suartleheim-eet/maalm/encounters/the-dream-quest.md) | `played` |
-| His hometown is Zarta, a Company coffee town | [jasper dm notes](jasper-dm-notes.md), [session 10](../sessions/session-10.md) | `played` |
+| His hometown is Zarta, a Company coffee town | [jasper dm notes](jasper-dm-notes.md), [session 9](../sessions/session-09.md) | `played` |
 | Musa has never seen anything like him | [the mines of haals](../world/suartleheim-eet/raand-copaa/encounters/the-mines-of-haals.md) | `draft`, one line |
 | The hell-tree's poison makes him stronger while the party mutates | [the hell tree](../world/suartleheim-eet/brauron/encounters/the-hell-tree.md) | `draft` |
 | His rock is superficial and he is dragon-people | [lineages and afterlives](../world/nila/lore/lineages-and-afterlives.md) §7 | `reference`, unrevealed |
@@ -87,8 +87,8 @@ Rebuild this by hand when a thread is run. It is not generated.
 
 | Thread | Where | Status |
 |---|---|---|
-| The bowl takes the memory of a night with her friends | [aniess](aniess.md), [session 08](../sessions/session-08.md) | `played` |
-| Confession in the Hall of Two Truths | [session 09](../sessions/session-09.md) | `played` |
+| The bowl takes the memory of a night with her friends | [aniess](aniess.md), [session 07](../sessions/session-07.md) | `played` |
+| Confession in the Hall of Two Truths | [session 08](../sessions/session-08.md) | `played` |
 | Default capture target of the akhekh, which was remade as she was | [akhekh road ambush](../world/suartleheim-eet/maalm/encounters/akhekh-road-ambush.md) | `played` |
 | V. plants a note on her | [v second contact](../world/suartleheim-eet/maalm/encounters/v-second-contact.md) | `played` |
 | Musa: *"You have been changed. Who holds the name you had before?"* | [the mines of haals](../world/suartleheim-eet/raand-copaa/encounters/the-mines-of-haals.md) | `draft`, one line |

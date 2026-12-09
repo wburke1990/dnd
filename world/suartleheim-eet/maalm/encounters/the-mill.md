@@ -16,7 +16,7 @@ status: played
 
 ---
 
-> Ratatat gave up the meeting place under torture ([Session 6](../../../../sessions/session-06.md)):
+> Ratatat gave up the meeting place under torture ([Session 5](../../../../sessions/session-05.md)):
 > *"Bring more to the mill. — V."* The mill is a small artisanal grinder in
 > the mixed city, run by a miller who knows nothing. Below it, in the old
 > water-tunnels, is where **[V.](../../../nila/lore/the-first-foundation.md)** — the
@@ -33,7 +33,7 @@ status: played
 The trail runs **guard → Ratatat → V., and stops at V.** ([the rat man](../bestiary/the-rat-man.md),
 [the First Foundation](../../../nila/lore/the-first-foundation.md)). The party has the guard
 and the rat man. The mill is where the thread reaches V. — and where it ends,
-because V. is compartmentalized and there is nothing above him that Ratatat could
+because V. is compartmentalized and there is nothing above her that Ratatat could
 have known to give up.
 
 **What the meeting is.** V.'s errand is to buy the maps Ratatat steals off Preem's
@@ -126,12 +126,12 @@ screens with rats and bolts.
 - **If Ratatat is present,** he is not the fight either — he screens and scatters. A
   party that fixates on the rat man lets V. walk.
 - **The lead ends at V., on purpose.** Whatever happens, there is **no thread above
-  V.** to pull — he is the cut-out's cut-out. What the party gains is a **person to
+  V.** to pull — she is the cut-out's cut-out. What the party gains is a **person to
   find again, a place to watch, and a door into the deep.**
 
 ---
 
-# AS PLAYED (Session 7)
+# AS PLAYED (Session 6)
 
 > David cancelled; William ran it solo and played V. from David's script.
 
@@ -139,7 +139,7 @@ The party came in on **Lucrecia's servant Daniel's** afternoon grain run and
 explored the tunnels. **Aniess failed Perception and sprang the tripwire**, so
 V. had the drop. As **Jasper** stepped through a doorway V. put a **knife to
 his throat**, delivered her speech close to word-for-word (the *"kindly FUCK
-OFF"* line above), and began **marching the party out** with Jasper as her
+OFF"* line below), and began **marching the party out** with Jasper as her
 shield. **Aniess cast a spell** and it broke into combat: **Sarric shot the
 knife from her hand**, then on his next turn **crit**, which **drove her to
 run for the shaft** — the party's **53 damage total** over the fight was never
@@ -218,12 +218,12 @@ V.'s map-buying has netted nothing.
 # THE TIME-RACE
 
 It is **mid-morning** and the [Dream Quest](the-dream-quest.md) runs tonight, so
-the party may hit the mill first ([Session 6 pacing](../../../../sessions/session-06.md)).
+the party may hit the mill first ([Session 5 pacing](../../../../sessions/session-05.md)).
 The corrupt watch **walked Ratatat off** in the square's sham arrest, so he is
 **loose and short two fingers** — and he is the one who can warn V., because V.
 handles him by note, not by the Foundation's magic comms.
 
-**The party's route in (Session 7): Lucrecia's man Daniel.** At the bank the
+**The party's route in (Session 6): Lucrecia's man Daniel.** At the bank the
 party learned the noble **Lucrecia** has her **garden grain milled here** — the
 founder-house garden grain the mill runs on — so she knows the place and offered
 her servant **Daniel** to **guide them on his afternoon grain run.** That is a

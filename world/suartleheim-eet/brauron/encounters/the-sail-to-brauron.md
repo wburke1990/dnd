@@ -6,9 +6,9 @@ status: ready
 # The Sail to Brauron — the coast north, the storm, and the Thinkers
 
 > **DM reference.** The
-> party took **Copaa** first ([session 11](../../../../sessions/session-11.md)) and sailed
+> party took **Copaa** first ([session 10](../../../../sessions/session-10.md)) and sailed
 > north out of **Aar** afterwards, so this leg is running now: §§1–4 were played in
-> [session 15](../../../../sessions/session-15.md) and §5 is what is ahead. The Hunt runs
+> [session 14](../../../../sessions/session-14.md) and §5 is what is ahead. The Hunt runs
 > once a year and is the only way into the preserve, so the crews gather when it comes
 > near — and the crews that sailed straight north are there already.
 
@@ -25,7 +25,7 @@ Brauron. The mast is gone, and the island is going under while the fight runs
 
 ## 1 · The sail  `→` [sailing-and-storms.md](../../../the-sea/lore/sailing-and-storms.md) · [sea-beasts.md](../../../the-sea/bestiary/sea-beasts.md)
 
-The party sail Blackacre's sloop — six hull boxes, the stations handed out in session 11.
+The party sail Blackacre's sloop — six hull boxes, the stations handed out in session 10.
 A coastal hop is one watch and an open stretch three to five; one hand keeps her
 each watch and checks against the weather DC (**calm 8, fresh 10, rising 13, gale 16**);
 a failure costs a watch, a hull box, or the course. Roll **1d6** each watch for the
@@ -35,7 +35,7 @@ within a day of Brauron.
 Roll the **sea table** once per day of open water. Rolls 7, 10, 13 and 15 can be resolved
 without a fight; at level 3 the party break contact and run from the rest.
 
-## 2 · The rising sea — the four choices  `[played — session 15]`
+## 2 · The rising sea — the four choices  `[played — session 14]`
 
 When it builds, offer four ways to meet it:
 
@@ -47,10 +47,10 @@ When it builds, offer four ways to meet it:
 **Running before it, or a drive-through that goes badly, is what puts them on the
 island.**
 
-## 3 · The storm  `[played — session 15]`  `→` [sailing-and-storms.md](../../../the-sea/lore/sailing-and-storms.md)
+## 3 · The storm  `[played — session 14]`  `→` [sailing-and-storms.md](../../../the-sea/lore/sailing-and-storms.md)
 
 The rolls at the table — the dolphins, Sarric overboard, Aniess's natural 1 and
-the mast snapping off — is in [session 15](../../../../sessions/session-15.md).
+the mast snapping off — are in [session 14](../../../../sessions/session-14.md).
 
 All hands to three stations — **Helm** (DEX/WIS), **Sails** (STR/DEX), **Deck** (STR/CON,
 or Blackacre's magic). Three phases, rising then peak then breaking; each round everyone
@@ -65,7 +65,7 @@ names what they are doing and rolls their station against **DC 15**.
 - **Three clean rounds** and it passes. Total the hull boxes, then check navigation for
   where it left them.
 
-## 4 · The Island of the Thinkers  `[played — session 15]`
+## 4 · The Island of the Thinkers  `[played — session 14]`
 
 The island has its own folder now:
 [the island of the thinkers](../../../island-of-the-thinkers/encounters/island-of-the-thinkers.md)
@@ -82,7 +82,7 @@ the fight. What happened:
    and went down giant stairs to a hall: a great black bell, a hammer, a mural of dragons
    over a forested island, and a tremor below. Jasper struck the bell alone.
 4. **The island began to sink.** They ran out with the bell still going, the beach went
-   under, the Thinker spoke, and they rolled initiative. **The fight has not been run.**
+   under, the Thinker spoke, and they rolled initiative. **The fight is still to run.**
 
 Still ahead: the island sinks while they row out, and a dragon comes out of the water
 where it stood and goes up into the sky. Do not explain it. The comet cycle is not named
@@ -102,7 +102,7 @@ fruit.
 - **The rival crews** — the scene runs on Aar's waterfront
   ([the run to Copaa](../../raand-copaa/encounters/the-run-to-copaa.md) §4), from
   [tavern-rival-crews.md](../../maalm/encounters/tavern-rival-crews.md).
-- **The burned ship in Maalm's approaches** — played in sessions 11 and 12:
+- **The burned ship in Maalm's approaches** — played in sessions 10 and 11:
   [the drifting wreck](../../../the-sea/encounters/the-drifting-wreck.md).
 - **The landfall at Aar and the road inland to Copaa** —
   [the run to Copaa](../../raand-copaa/encounters/the-run-to-copaa.md).

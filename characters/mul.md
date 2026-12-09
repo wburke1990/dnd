@@ -86,7 +86,7 @@ he spends his words *fishing*.
 - *(if they push harder)* "You are asking above my station. I carry, I do not ask. I stopped asking a very long time ago." *(and there — for one line — the nasal warmth is just gone)* "It is better. Truly. Not asking is better."
 
 **"There was a man who died in the tombs — well-dressed, two guards, a year ago."** *(the lepers' story, Tomb 1)*
-- *(no surprise at all)* "Ah. Yes. Before you, there were others. They were... less careful than you were. Or less lucky." *(a small, awful shrug)* "We do not always get everyone back. He sends many crews. You are the ones who came home." *(the "we" — let it sit)*
+- *(no surprise at all)* "Ah. Yes. Before you, there were others. They were... less careful than you were. Or less lucky." *(a small shrug)* "We do not always get everyone back. He sends many crews. You are the ones who came home." *(the "we" — let it sit)*
 
 **"What's coming? The comet — the bleeding star?"**
 - "The star that bleeds. Yes." *(a beat too long)* "The master will tell you what he wants you to know of it, and not a word before. It is not my place."
@@ -114,7 +114,7 @@ he spends his words *fishing*.
 - *(if they keep pushing)* "The coin is good, the work is easy, and the questions were never part of the arrangement. You are paid by the name — not by the answer." *(a small, final nod)* "Shall we talk about the next map instead? *That,* I am allowed to help you with."
 - **DM note:** he never raises his voice and never gets angry — he just keeps walking the conversation back to the purse until they let it go. The wall has no door in it: if a PC won't drop it, he simply repeats that the questions aren't part of the deal and offers the next job. ("Some have [killed for wages like that]" is plainly true — the crews that didn't come home; see the [man who died in the tombs](../world/suartleheim-eet/maalm/encounters/valley-of-the-kings.md).)
 
-### The turn of the screw — closing the scene
+### Closing the scene
 
 Mul settles the full payment — generous, a little extra "from the master, with his thanks" — and sends them off with the next thread: *"There will be more. There is always more. He will send the next map when the stone is warm again. Go. Rest. You have earned it."*
 
@@ -160,9 +160,9 @@ Then, as they reach the stairs, quiet, and meaning it more than they can know:
 
 ---
 
-## Bellington — the library assistant `[new — S10]`
+## Bellington — the library assistant `[new — S9]`
 
-A **gnome** who runs the tower **library** and fetches the party their maps. Introduced when the party came to Preem's tower for a **replacement map** after V. lifted the one Preem gave them ([Session 10](../sessions/session-10.md)); Mul sent him to the library while he kept the party in a ground-floor study.
+A **gnome** who runs the tower **library** and fetches the party their maps. Introduced when the party came to Preem's tower for a **replacement map** after V. lifted the one Preem gave them ([Session 9](../sessions/session-09.md)); Mul sent him to the library while he kept the party in a ground-floor study.
 
 `[settled — Maurezhi]` Like the rest of Preem's tower staff (Mul, [Batrick](the-psychic-bat.md), the paymaster quasit), Bellington is a **bound demon in disguise** — a **Maurezhi** (CR 7; [demon roster](../world/nila/bestiary/available-demons.md)). A maurezhi devours the dead and takes their memory, knowledge, and shape, which is the nature that fits **the keeper of Preem's archive of the names of the dead:** he eats the cataloged dead to hold what they knew, and wears a borrowed gnome to mind the library. To the party he is only a mild gnome librarian who fetches maps. `[OPEN]` how much of the maurezhi ever shows through, and when.
 

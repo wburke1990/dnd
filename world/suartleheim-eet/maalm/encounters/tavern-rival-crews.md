@@ -233,7 +233,7 @@ player can't learn by talking.*
 
 - **Lapis Writ** — chartered, funded, smug, and *done* (cleared the whole Valley
   without missing a name). Each is a PC's road-not-taken: the version who said
-  **yes** and is proud of it. *The dark mirror — who you become if you win.*
+  **yes** and is proud of it. 
 - **Brass Jackals** — foreign freelancers from the north (Kuru), loud, broke, a
   member or two lighter than they started. Not a reflection but a **warning** —
   the world's casualties, robbing graves to survive. *The cost — what the quest
@@ -246,8 +246,7 @@ player can't learn by talking.*
 When the PCs push through the door, the room is already leaning toward one
 table: **Mogg**, the Brass Jackals' half-orc, is **mid-saga**. He's telling
 **one** of his people's old sea-stories — every half-orc descends from the
-Muspel, so the fall of the orc fleets is *his* family's tragedy, and he tells it
-with the dry relish only an orc brings to his own kind's doom. Pick **one** of
+Muspel, so the fall of the orc fleets is *his* family's tragedy, and he tells it. Pick **one** of
 the two below for the party to walk in on (he saves the other for the next
 round). Either way they **overhear the whole naval backstory** — the orcs' fall,
 the dwarves, the lost fleets — without a line of DM exposition.
@@ -507,7 +506,7 @@ keeping and Calix's life carried on unchanged.
 
 **Ages.** A half-elf matures at a human rate and reaches adulthood at about
 twenty; an elf reaches physical maturity at roughly the same rate but is not held an adult
-by her own people until about a hundred. So two children of eleven and thirteen are two
+by her own people until about a hundred. So two children of twelve and fourteen are two
 children. Setha is about twenty-eight now and Calix about thirty — the same age to
 look at, and sixteen years since the murder.
 
@@ -554,7 +553,7 @@ loyal to him — the only door that ever opened for her — but **no true
 believer**; toward the houses she carries cold, patient fury.
 
 `[settled 9/1]` **She will not turn on Preem.** Doruk told Sarric she pays well and is not
-in it for the money ([session 13](../../../../sessions/session-13.md)), and he is right.
+in it for the money ([session 12](../../../../sessions/session-12.md)), and he is right.
 What she is in it for is the seat, and Preem's patronage is the only route to it she has.
 Someone could outbid a paycheck. Nobody else can give her the seat. The flawless Valley
 run shows Preem what she can do and builds the record she means to use against the houses.
@@ -882,7 +881,7 @@ Hadda waters it; she drinks it like fire and pretends not to notice.
   ever — no. Never mind. It's just a job. That's what Riska said. She was scout
   before me."* *[quickly bright again]* *"She'd have laughed at how deep I got."*
 
-- *Talking back to Setha* `[played — session 13]`. When Renk called the Jackals
+- *Talking back to Setha* `[played — session 12]`. When Renk called the Jackals
   *"those amateurs?"* across the room, Sefi answered her: *"Setha! Don't be such a jerk!"*
   No one else in either crew talks back to Renk, and Renk did not answer.
 

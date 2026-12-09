@@ -4,7 +4,7 @@ status: played
 ---
 
 # The Akhekh on the Road Home
-## Ambush between the Valley of the Kings and Maalm — Session 5
+## Ambush between the Valley of the Kings and Maalm — Session 4
 
 *A live-table situation. Full stat block, parley rules, and lore live in
 [`bestiary/akhekh.md`](../bestiary/akhekh.md) — this sheet is the specific
@@ -276,7 +276,7 @@ the party carries the **youngest** home along with their own, and Maalm — a
 temple, a healer, or just time and her mother's street — undoes the
 conditioning. She is the redeemable one: the Elder and the Smith are too far
 gone by their own choice, but the kid was *taken*. If the party cuts her down
-instead of freeing her, let it cost them — she should haunt the table.
+instead of freeing her, let it cost them.
 
 ---
 

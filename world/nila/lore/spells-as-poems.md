@@ -8,7 +8,7 @@ status: reference
 A brainstorming list for reflavoring spells as recited poems, the way the
 family's *Dream of the Blue Veil* is cast by reciting
 [*Wynken, Blynken, and Nod*](../../../handouts/wynken-blynken-and-nod.md) (played
-in [Session 8](../../../sessions/session-08.md), where the party read it verse by
+in [Session 7](../../../sessions/session-07.md), where the party read it verse by
 verse with Ali). This is a DM working doc, not a player handout — when we
 settle on one, the poem itself gets saved verbatim into `handouts/` with its
 real-world attribution.
@@ -26,7 +26,7 @@ real-world attribution.
   one each. Match the split to the poem's stanzas.
 - **Prefer ritual or long-casting spells.** The recited poem only fits a
   spell that is already cast slowly. *Dream of the Blue Veil* is a 10-minute
-  cast — that is why Session 8 worked. Action-cast combat spells fight the
+  cast — that is why Session 7 worked. Action-cast combat spells fight the
   device. See below.
 
 ## Cast slowly?

@@ -1,5 +1,5 @@
 ---
-summary: The party's first day in the game preserve, and the fight at the ford
+summary: The ford fight ends, the party meet Setha, ride the shrines, and open a peach at the tree
 status: draft
 ---
 
@@ -7,47 +7,56 @@ status: draft
 
 > Notes taken during play. Picks up from [session 18](session-18.md).
 
-The party's first day in [the game preserve](../world/suartleheim-eet/brauron/encounters/the-game-preserve.md).
-Run sheet: [the Brass Jackals at the ford](../world/suartleheim-eet/brauron/encounters/the-brass-jackals-at-the-ford-run-sheet.md).
+Run sheets: [the Brass Jackals at the ford](../world/suartleheim-eet/brauron/encounters/the-brass-jackals-at-the-ford-run-sheet.md),
+[the Lapis Writ on the path](../world/suartleheim-eet/brauron/encounters/the-lapis-writ-on-the-path-run-sheet.md),
+[the hell-tree](../world/suartleheim-eet/brauron/encounters/the-hell-tree.md).
 
-## Pax eats two mushrooms
+## The ford, continued
 
-Pax eats one dried and one fresh mushroom
-([the market mushrooms](../world/nila/encounters/the-market-mushrooms.md)). He rolls two
-CON saves against DC 13: a 12 (fail) and an 18 (pass).
+Play resumes on Jasper's turn. The Jackals now use their level 4 stat blocks.
 
-- Over the next 8 hours he has the first seven visions.
-- He takes 1 level of exhaustion for the failed save, and 1 more for the second mushroom.
-- He sits with his eyes open. When someone asks him a question, he talks about
-  something else.
-- `[ruled at the table]` **He is blind while the visions last.** He can still move while mounted,
-  because his hound can see. He kills a crocodile while blind and riding the hound.
-- `[ruled at the table]` **He senses the most powerful earth creatures nearby**, and has
-  blindsight of those creatures only. At the ford he senses the shambling mound.
+- **Jasper is the first of the party to damage the mound.** The table names him MVP of the fight.
+- **Hadda crits the mound** with Sneak Attack for 21. Veska hits it for 4. Mogg misses.
+- **Pim casts *Healing Word* on Aniess** for 9, and she is back up. He fails a DC 14
+  Strength check to pull Sefi out of the mound.
+- **Sefi fails her save** inside the mound and takes 12. She is at 9 of 21.
+- **Batrick deals the last blow to the mound** on his turn.
+- **The table names Blackacre runner-up**, for the *Faerie Fire* on the mound.
 
-## The ford
+### After the fight
 
-The party reach the ford on the charmed hounds, riding out of a mist Pax made
-`[Will, 12/8]`. On the far bank the Brass Jackals are fighting a shambling mound. Sefi is inside it, and a crocodile has Pim. David adds
-a fourth crocodile to the river.
+- **Hadda gives the party two potions of healing.**
+- **Pim gives them an Experimental Elixir** of healing (2d4 + 4).
+- **Pim casts *Cure Wounds* twice** with his last two slots, for 20 and 17.
 
-- **Blackacre shapes the water** so the crocodile cannot drown Pim.
-- **Jasper kills the crocodile holding Pim.** He pulls its jaws apart, then uses Action
-  Surge to throw the carcass to the tigers. They leave it and keep circling. These are Sundarbans tigers, and
-  they eat people.
-- **Sarric kills a crocodile** with a bow shot, a natural 20.
-- **Pax kills a crocodile with his fists**, blind, from the saddle.
-- **Mogg hits the mound.** Only Mogg has hit it so far. The mound hits Mogg for about 10.
-- **The mound drops Aniess** with a natural 20. Over the fight it knocks her unconscious
-  twice. `[Will, 12/8]` Her hound is charmed by Sarric. It
-  leaves her and goes to him.
-- **Sefi passes her save** inside the mound.
-- **Hadda and Veska hit the tigers.** The tigers miss everything, and they
-  turn to run.
-- **The fourth crocodile** turns to flee.
-- **Blackacre casts *Faerie Fire*** on the mound and one tiger.
+## Setha
 
-## Where we stopped
+The party meet [Setha](../characters/the-lapis-writ.md) and the Writ, and the two crews talk.
 
-Next session starts on Jasper's turn. He is on his hound in the middle of the river, holding
-his sword. The mound is at 69 of 136 HP. Aniess is down.
+- **The party see that Calix has a new quasit.**
+- **The party tell Setha they left the Varek son naked and tied to a tree for the tigers.**
+  She is annoyed that they took some of her glory, and glad he is likely dead. `[Will, 12/8]`
+- **Mogg tells the party that Doruk**, Sarric's friend in the Writ, **used to ride with the dwarf parties** that burned orc
+  villages across Suartleheim Eet.
+- **The party head off a fight after Mogg says this, and save the Jackals again.**
+  `[Will, 12/8]`
+
+## The shrines
+
+The party take a short rest, then ride past the shrines toward the tree.
+
+- **The mockingbird sings three more lines** while the party travel with the Jackals.
+- **On the road it sings lines 1–3** of the tree's muttering, the Juniper lines.
+- **The party leave the hounds** once everyone has taken the first 1d6 poison damage.
+- **Jasper gains his temporary hit points.**
+
+## The tree
+
+The party reach the tree, and words appear on [Preem's map](../characters/preem.md):
+
+> *"You have reached the tree of Zaqqum. Pluck a fruit, and name what you find inside. I
+> will pay you well when you send me the name."*
+
+Batrick and Jasper's owl cut down a ripe peach. It hits the ground and splits, and a voice
+cries out in pain. The party pry the peach open, and David's new character, [Peach Boy](../characters/peach-boy.md), jumps out.
+

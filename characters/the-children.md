@@ -14,11 +14,11 @@ The children are the party's primary contact for the dream quest. They hire the 
 ## Basic Information
 
 **Muntadhir al Qahtani** — the older child, a boy. Adult.
-**Alizayd ("Ali") al Qahtani** — the younger child, a girl. Adult. `[settled — S8, table]` Her given name is **Alizayd**; she goes by **Ali**. She is a woman (see DM note).
+**Alizayd ("Ali") al Qahtani** — the younger child, a girl. Adult. `[settled — S7, table]` Her given name is **Alizayd**; she goes by **Ali**. She is a woman (see DM note).
 
 **Family business:** [PLACEHOLDER — BUSINESS NAME] — a wealthy merchant operation dealing in healing spells and potions. The children are powerful spellcasters in their own right.
 
-**Standing in Maalm.** `[settled — S7, table]` They are held to be the **finest healers in Maalm**. The elite quarter buys from them — cosmetic **skin treatments** for wealthy clients like the noble [Lucrecia](lucrecia.md), who complains about how expensive her skin is to keep — and the family also runs **charity in the lower city**, treating the poor the elite look down on them for it. Lucrecia named them this way to the party without knowing the party already works for them ([Session 7](../sessions/session-07.md)).
+**Standing in Maalm.** `[settled — S6, table]` They are held to be the **finest healers in Maalm**. The elite quarter buys from them — cosmetic **skin treatments** for wealthy clients like the noble [Lucrecia](lucrecia.md), who complains about how expensive her skin is to keep — and the family also runs **charity in the lower city**, treating the poor, which the elite look down on them for. Lucrecia named them this way to the party without knowing the party already works for them ([Session 6](../sessions/session-06.md)).
 
 **Ancestral heritage (paternal).** `[settled — table]` The al Qahtani line descends from the **Amseh faithful who survived the Dark Age underground** and came up when Maalm was raised over the tunnels. The proof they held is the **small Anubis** — the ~5,000-year heirloom their father wouldn't explain, given to the party after the Dream Quest and carried now by [Aniess](aniess.md), in truth a piece of **godstone**, the sentient comet-fall god-matter ([Kuru & the phoenix](../world/kuru/lore/kuru-and-the-phoenix.md)), carried out of the empire and back up ([the Dream Quest](../world/suartleheim-eet/maalm/encounters/the-dream-quest.md#the-small-anubis--what-the-rite-requires)). **Neither Muntadhir nor Ali knows this;** they hold the underground survival as their father's legend. (It is an **Amseh** god's godstone, not the phoenix's — so no demon-hatred; see [Kuru & the phoenix](../world/kuru/lore/kuru-and-the-phoenix.md).) See [Lucrecia](lucrecia.md), whose House Vettia shares the descent but converted away from it.
 
@@ -69,7 +69,7 @@ This answer is honest and slightly ambiguous. The children do not fully understa
 
 Their mother was bound to the material plane by their father using her true name, renewed every year. She does not know what she would have chosen, because the binding made the question permanently unanswerable even to her. The sentence she spoke — *"I don't know what I would have chosen"* — is the most honest thing anyone in this story ever said.
 
-**The younger daughter's name — `[settled — S8, table]`.**
+**The younger daughter's name — `[settled — S7, table]`.**
 
 Her name is **Alizayd**, and she goes by **Ali**. **She is a woman** — do
 not "fix" her gender to match the Alizayd reading. The name scans as a
@@ -102,7 +102,7 @@ They honor this bargain fully and without resentment. They are grateful. They ju
 **Before the dream — explaining why they need the party:**
 *"We have tried. The dream does not take us. We fall asleep and we simply — sleep. We don't know if it is because of what we are, or because we loved him, or because the door knows we are not ready to stand before that judgment ourselves. We only know that you can go where we cannot."*
 
-**Her warnings before the crossing (S8) — her father's, handed down:**
+**Her warnings before the crossing (S7) — her father's, handed down:**
 - *"Turn back at the blue veil. Do not pass beyond it, into the land of the dead."*
 - Any wound taken in the dream is a real wound when they wake.
 

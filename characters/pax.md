@@ -84,7 +84,7 @@ He later fell in with Sarric and Jasper, becoming the third member of their orga
 
 ### The Four-Day Vision
 
-*Written by Andrew — kept verbatim. Pax told it aloud to Jogo during [Session 10](../sessions/session-10.md).*
+*Written by Andrew — kept verbatim. Pax told it aloud to Jogo during [Session 9](../sessions/session-09.md).*
 
 Pax maintains that the mushroom was not discovered. It was given. He had been traveling with Brother Reedhand when they stopped beneath an old elm, enormous and half-hollow, with roots that had broken through the earth like the backs of buried animals. Pax sat against the trunk for some time and, as he tells it, entered into a conversation with the tree. Brother Reedhand remembers Pax sitting silently with his forehead pressed against the bark for nearly three hours. Pax remembers a lengthy discussion. The elm told him that men spend their lives looking upward for revelation when the oldest truths are buried beneath their feet. It instructed him to dig between two of its largest roots, where he would find a gift. So Pax dug.
 
@@ -128,10 +128,10 @@ Then he looked at the empty place beneath the elm where the mushroom had grown a
 
 **The green-gold glow:** Pax's skin and the lines beneath it carry a faint luminescence he attributes to the Green Revelation, not his celestial heritage. He calls his light **"photosynthetic judgment."**
 
-**The world is flat.** `[Andrew, session 11]` Pax believes it, and says so. He is now
+**The world is flat.** `[Andrew, session 10]` Pax believes it, and says so. He is now
 sailing open water with the belief intact.
 
-**Eleven toes.** `[Andrew, session 11]`
+**Eleven toes.** `[Andrew, session 10]`
 
 **Charges outstanding:** Sabotage, trespass, unlawful release of animals, destruction of equipment, impersonating a religious authority, and "making threats on behalf of rivers," among others. Some he denies. Not all.
 

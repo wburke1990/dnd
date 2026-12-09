@@ -52,11 +52,11 @@ Same steps for all three.
 She fought beside the party outside Preem's tower
 ([the Second Hand ambush](../../maalm/encounters/the-second-hand-ambush.md)). She and the
 Second Hand chartered passage on a merchant transport carrying wealthy Maalm
-hunters ([session 10](../../../../sessions/session-10.md)). **That convoy arrived
+hunters ([session 9](../../../../sessions/session-09.md)). **That convoy arrived
 first.** The party went to Copaa and Aar
 ([the run to Copaa](../../raand-copaa/encounters/the-run-to-copaa.md)), then lost the mast
 in the storm on the way north
-([session 15](../../../../sessions/session-15.md)), so the party reach a town where the
+([session 14](../../../../sessions/session-14.md)), so the party reach a town where the
 hunters are already settled.
 
 **Why they signed.** The hunters pay 5,000 gp to go through the gate, and only
@@ -101,7 +101,7 @@ killing it, and walking it back takes two hours, with the deer making noise the 
 ## The pay
 
 **A hunting party pays 5,000 gp for its place**, one fee for the whole party. Pim Riddle
-told the party at Aar ([session 13](../../../../sessions/session-13.md)). The temple keeps **1,000** and splits
+told the party at Aar ([session 12](../../../../sessions/session-12.md)). The temple keeps **1,000** and splits
 the other **4,000** among the quarry who sign — 1,000 each for four, 800 each for five —
 paid to a named address whether or not they live. If 4,000 gp is too much coin for the
 party, lower the entry fee and the pay drops with it.
@@ -116,8 +116,6 @@ party, lower the entry fee and the pay drops with it.
 | **The rack** | Worn until the horn, and it is taller than the grass. Disadvantage on Dexterity (Stealth). A hunter who kills a quarry cuts the rack off the body and keeps it. The gate opens only for a quarry wearing the rack. |
 | **The pay** | 4,000 gp split among the quarry — 1,000 each for four, 800 each for five. |
 | **The horn** | Sundown on day 7. A quarry at the gate is let in, and the rack is hung in the temple. |
-
-The hounds at the gate are named off the roll the priestess reads, the same roll every hunt.
 
 ## If the party interrupt
 

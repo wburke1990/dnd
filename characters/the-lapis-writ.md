@@ -9,10 +9,10 @@ status: reference
 > party, for the same patron. They cleared every tomb in the
 > [Valley of the Kings](../world/suartleheim-eet/maalm/encounters/valley-of-the-kings.md)
 > without missing a name, and they say so. The party drank with them at the
-> Tally House in Aar in [session 13](../sessions/session-13.md), and they sailed
+> Tally House in Aar in [session 12](../sessions/session-12.md), and they sailed
 > north the next morning with the **peseshkef** still on Setha Renk's belt.
 > **Aniess will try to take it at the Sacred Hunt at Brauron**, which is where
-> they go next ([session 14](../sessions/session-14.md)).
+> they go next ([session 13](../sessions/session-13.md)).
 >
 > The scene material — appearance, hook lines,
 > the full backstory of each member, the DM-only paragraphs — is in
@@ -110,7 +110,7 @@ walk away from it.
 
 
 She keeps its true name to herself. Nobody has bound it. Binding it takes *Planar
-Binding*, a 5th-level spell, and both crews are level 4.
+Binding*, a 5th-level spell, and both crews are level 4, except Sefi at level 3.
 
 **Calix keeps it watered.** She carries a skin for it and pours whenever it asks, so it
 stays a child, and it talks. It has the quasit's stat block,
@@ -174,7 +174,7 @@ old, with no sign of who made them
 ([valley of the kings](../world/suartleheim-eet/maalm/encounters/valley-of-the-kings.md)).
 🔒 That was the Writ. `[OPEN]` whether the party link the prints to the Writ.
 
-`[played]` **Session 13 — the evening at the Tally House, Aar.** The Writ, the Brass
+`[played]` **Session 12 — the evening at the Tally House, Aar.** The Writ, the Brass
 Jackals and the party spent the evening there. The Writ were packed to sail in the
 morning. What happened,
 PC by PC:
@@ -215,19 +215,19 @@ PC by PC:
   Neither man learned who the other was
   ([the fight](../world/suartleheim-eet/raand-copaa/encounters/the-run-to-copaa.md#the-fight--doruk-and-mogg-run)).
 
-`[played]` **Session 14 — Aniess and Setha, the night before the Writ sailed.** A
+`[played]` **Session 13 — Aniess and Setha, the night before the Writ sailed.** A
 side session with Greg only.
 **Setha gave Aniess her own history**: her mother's claim and the seat, her
 childhood with Calix, that she means to be a great adventurer first and take the
 seat after, and what Preem has given her. Setha sailed within an hour of the talk. In the same
 session, Aniess decided she will take the peseshkef at Brauron
-([session 14](../sessions/session-14.md)).
+([session 13](../sessions/session-13.md)).
 
-`[played]` **Session 15 — they sailed with it.** The party left Aar without going
+`[played]` **Session 14 — they sailed with it.** The party left Aar without going
 for the peseshkef,
 **the Writ sailed north at first light with the knife**, and
 [Beartholomew](beartholomew.md)'s request is unanswered
-([session 15](../sessions/session-15.md)).
+([session 14](../sessions/session-14.md)).
 
 ## What each side knows
 
@@ -239,7 +239,7 @@ for the peseshkef,
   the small Anubis are the same stone.
 - **Aniess knows Setha's history from Setha** — the dead mother, the seat, the
   childhood with Calix, and that Preem is how she means to get the seat back
-  (session 14). `[OPEN]` whether she has told the rest of the party.
+  (session 13). `[OPEN]` whether she has told the rest of the party.
 - **The party do not know** what Setha did in tomb three, that Calix's toad is
   Preem's, or that Preem pays his crews at different rates and they are near the
   bottom.
@@ -296,7 +296,7 @@ for the peseshkef,
   waved at the party
   ([the game preserve](../world/suartleheim-eet/brauron/encounters/the-game-preserve.md)).
 - `[OPEN]` **What Setha wanted** out of the long talk with Aniess in
-  [session 14](../sessions/session-14.md).
+  [session 13](../sessions/session-13.md).
 - `[OPEN]` **Whether Beartholomew knows the plan changed.** He asked for the knife
   at Aar and it is at Brauron now.
 

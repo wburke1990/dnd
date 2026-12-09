@@ -6,13 +6,13 @@ status: next
 # The Godstone Dagger — the peseshkef at Aar
 
 > **The theft did not happen at Aar, and it moves to Brauron.**
-> `[played — sessions 12 to 15]` Aniess and Beartholomew traded the countersign at
+> `[played — sessions 11 to 14]` Aniess and Beartholomew traded the countersign at
 > the watch-stone and he asked her there
-> ([session 12](../../../../sessions/session-12.md)); the party took the job at the Tally
-> House ([session 13](../../../../sessions/session-13.md)); and then they sailed without
-> going for it ([session 15](../../../../sessions/session-15.md)), so the Writ left Aar
+> ([session 11](../../../../sessions/session-11.md)); the party took the job at the Tally
+> House ([session 12](../../../../sessions/session-12.md)); and then they sailed without
+> going for it ([session 14](../../../../sessions/session-14.md)), so the Writ left Aar
 > with the knife. On the walk to Musa's stone
-> ([session 14](../../../../sessions/session-14.md)) **Aniess settled that she will take
+> ([session 13](../../../../sessions/session-13.md)) **Aniess settled that she will take
 > it at the [Sacred Hunt](../../brauron/encounters/the-game-preserve.md)** instead.
 >
 > **The Aar scenes below will not be run** — the bath house, the gallery and the guest
@@ -33,7 +33,7 @@ status: next
 
 ---
 
-## 1 · The meeting — at the watch-stone `[played — session 12]`
+## 1 · The meeting — at the watch-stone `[played — session 11]`
 
 **He asks the moment he sees her, and then he does not bring it up again.** He meets her at noon at
 the foot of the watch-stone on the wharf he is paid to guard, in a Company coat, in front
@@ -114,7 +114,7 @@ after his shift, and he buys.
 **He does not raise the knife again.** He asked at noon, and now he is drinking. Two things belong in the rest of that night: he goes through the cohort, who is
 where and who is dead; and he brings up **a night out they had**, which is the night Aniess
 gave away at the offering bowl in
-[session 8](../../../../sessions/session-08.md) and cannot remember. He does not know it is
+[session 7](../../../../sessions/session-07.md) and cannot remember. He does not know it is
 gone. Beartholomew supplies the details of that night; let Greg decide how Aniess answers —
 [Beartholomew](../../../../characters/beartholomew.md).
 
@@ -176,7 +176,7 @@ What it does is below.
 
 ### What it does — the rite `[settling]`
 
-**Wondrous weapon, requires attunement.** Once per dawn, touch the notch between the prongs
+**Wondrous item, requires attunement.** Once per dawn, touch the notch between the prongs
 to the mouth of a corpse and cast **Speak with Dead** from it, no slot and no spellcasting
 required. Everything else is the spell as written:
 
@@ -339,7 +339,7 @@ gets back to Maalm, and what Preem does with it.
   caught, he does not know them.
 - **He pays either way** and does not ask how they did it.
 
-## 7 · What Aniess found out `[played — session 13]`
+## 7 · What Aniess found out `[played — session 12]`
 
 **This happened in the tavern, not on the towpath.** Greg rolled a natural 20 investigating
 Setha, and Aniess put the small Anubis beside the peseshkef and saw they are the same

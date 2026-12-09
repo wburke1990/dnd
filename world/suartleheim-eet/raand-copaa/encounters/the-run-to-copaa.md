@@ -9,31 +9,31 @@ status: next
 > the coast, the landfall at **[Aar](../lore/aar.md)**, and the road up the canal. The party
 > chose Copaa over Brauron at the table, so the storm and the Thinkers are not in this run —
 > they are in [the sail to Brauron](../../brauron/encounters/the-sail-to-brauron.md), which
-> the party sailed out of Aar in [session 15](../../../../sessions/session-15.md). Run each
+> the party sailed out of Aar in [session 14](../../../../sessions/session-14.md). Run each
 > section from the summary here; the `→` link goes to
 > the full write-up.
 >
-> **§1 to §4 are part run** — [session 12](../../../../sessions/session-12.md) finished the
+> **§1 to §4 are part run** — [session 11](../../../../sessions/session-11.md) finished the
 > wreck, killed Rustam, carried his body to his brother at Aar, ran the market, and ended
 > at the watch-stone, where Aniess and Beartholomew traded the cant and he asked on
-> the spot. **Session 13 is the evening at the Tally House,** with the job already in hand
+> the spot. **Session 12 is the evening at the Tally House,** with the job already in hand
 > and the Writ sailing tomorrow. The whole evening, character by character, is in
 > **[Part Two](#part-two--run-sheet-the-night-at-aar)** at the bottom of this file.
 
 ---
 
-## 1 · The *Nasira*  `[played — session 12]`  `→` [the-drifting-wreck.md](../../../the-sea/encounters/the-drifting-wreck.md)
+## 1 · The *Nasira*  `[played — session 11]`  `→` [the-drifting-wreck.md](../../../the-sea/encounters/the-drifting-wreck.md)
 
 **What the table did with it:** they got Rustam out from under the beam, could not stop the
 sepsis, and Sarric cut his throat. Aniess stopped the other three throwing him over the
 side, and the body went two days up the coast to his brother at Aar. Full account in
-[session 12](../../../../sessions/session-12.md). Blackacre was not at that table, so
+[session 11](../../../../sessions/session-11.md). Blackacre was not at that table, so
 **Rustam never told him about Sayid** — the rest of the party know about the price on his
 head and he does not.
 
 Kept below as written, for the record:
 
-**Run from §5 of the wreck sheet.** The state at the end of session 11:
+**Run from §5 of the wreck sheet.** The state at the end of session 10:
 
 - **Rustam is still under the beam,** alive, in the air pocket aft. Nobody has reached
   him. He has said nothing yet about **Sayid** — the drums, the price on Blackacre's
@@ -65,7 +65,7 @@ to do. Full timeline and the discovery in
 
 ## 1a · V.'s message — once they are off her  `[run]`
 
-Owed since [session 10](../../../../sessions/session-10.md), where the docks ambush was
+Owed since [session 9](../../../../sessions/session-09.md), where the docks ambush was
 skipped. **V.** reaches **Sarric** through the sending stone she gave him. A sending stone
 carries **25 words**, which is why this is 25 words:
 
@@ -76,15 +76,15 @@ carries **25 words**, which is why this is 25 words:
   not dead.
 - **The apology to Blackacre** is for the atlas, which she paid for and then took anyway.
   She says she is not sorry.
-- **Fester is Ratatat**, the rat man Jasper took two fingers off in session 6. She said in
-  session 10 that she had not killed him. He is loose, and Jasper is the one who took the fingers.
+- **Fester is Ratatat**, the rat man Jasper took two fingers off in session 5. She said in
+  session 9 that she had not killed him. He is loose, and Jasper is the one who took the fingers.
 
 Sarric hears it in his own head and cannot answer until his turn, when he can reply with
 the stone's own sending if he wants to.
 
 ## 2 · The crew  `→` [sailing-and-storms.md](../../../the-sea/lore/sailing-and-storms.md)
 
-Blackacre handed out the stations in session 11 and the party are learning them:
+Blackacre handed out the stations in session 10 and the party are learning them:
 
 | Who | Aboard the sloop |
 |---|---|
@@ -96,7 +96,7 @@ Blackacre handed out the stations in session 11 and the party are learning them:
 
 - **Aniess makes the course checks,** because navigation is hers now.
 - **Aniess speaks Primordial,** and Aquan is one of its dialects, so she can talk to
-  anything that comes up out of the water. This was ruled the wrong way in session 11
+  anything that comes up out of the water. This was ruled the wrong way in session 10
   and corrected after ([the language rules](../../../nila/lore/house-rules-and-world-mechanics.md)).
 - **Pax believes the world is flat,** and says so.
 
@@ -123,7 +123,7 @@ wants weather on the way down, a Rising sea and one hard night of watches is eno
 transport carrying wealthy Maalm hunters to the Sacred Hunt, and it does not stop for Copaa. **The party's sloop is the faster boat and
 gets to Aar ahead of them,** so they part at sea or in the basin and the convoy
 carries on up the coast. At Aar the party drink with the rival crews (§4). **They sailed
-north after Aar** ([session 15](../../../../sessions/session-15.md)), so the convoy has a
+north after Aar** ([session 14](../../../../sessions/session-14.md)), so the convoy has a
 long head start and Cassia is at Brauron ahead of them
 ([the dressing](../../brauron/encounters/dressing-the-stag.md)).
 
@@ -134,7 +134,7 @@ on everything, more men than buildings. A canal runs straight inland from the ba
 
 **In the order the party reaches them:**
 
-1. **The watch-stone.** `[played — session 12]` [Musa's massebah](../lore/aar.md) stands above the harbour, and the
+1. **The watch-stone.** `[played — session 11]` [Musa's massebah](../lore/aar.md) stands above the harbour, and the
    Company built its wharves around it. Four inscriptions, handed over as printed
    handouts — no check, no scene:
    [the vision of the land to come](../../../../handouts/locksley-hall-vision.md) (Tennyson),
@@ -160,7 +160,7 @@ on everything, more men than buildings. A canal runs straight inland from the ba
    house while they wait on a boat north; the **Brass Jackals** are broke and a member or
    two down. Each crew member is paired with a PC. Use **Calix's pet toad** once,
    murmuring into her head, and do not explain it.
-4. **Beartholomew.** `[played — session 12]` `→` [the godstone dagger](the-godstone-dagger.md)
+4. **Beartholomew.** `[played — session 11]` `→` [the godstone dagger](the-godstone-dagger.md)
    The watch-stone scene is run: the cant, and **he asked on the spot** — the **Amseh
    ceremonial blade** off **Setha Renk's** belt, carried up the canal, because he cannot
    leave the wharf without losing the posting. He gets it out of the way in the first
@@ -189,7 +189,7 @@ Newer stonework sits on older courses the whole way in.
   ending now. Told the truth, he ages where he stands or walks back into the hill.
 - **Copaa, on the lake.**  `→` [copaa.md](../lore/copaa.md) An ore town: the
   landing where the Haals ore comes down the river, a tavern, an inn. The river runs
-  fouled and the fields have the same leprosy the party saw in session 10. **Jogo's story is
+  fouled and the fields have the same leprosy the party saw in session 9. **Jogo's story is
   here,** and so is the Second Foundation's guarded chinampa operation at the river mouth,
   whose crates never reach the outbound barges. **Ottmar Lisk** keeps the store, and the
   knife is delivered to him.
@@ -211,10 +211,10 @@ that runs slower the nearer Haals they get are the next leg —
   to Aar, §4 above.
 - **The storm and the Island of the Thinkers,** and Brauron, the peach town and the
   Sacred Hunt — [the sail to Brauron](../../brauron/encounters/the-sail-to-brauron.md).
-  They turned north out of Aar in [session 15](../../../../sessions/session-15.md), so
+  They turned north out of Aar in [session 14](../../../../sessions/session-14.md), so
   that leg is running; the island has its own folder,
   [world/island-of-the-thinkers](../../../island-of-the-thinkers/README.md).
-- **The docks ambush** out of Maalm, skipped in session 10. The Second Hand's split-rune
+- **The docks ambush** out of Maalm, skipped in session 9. The Second Hand's split-rune
   has still not changed hands.
 
 ---
@@ -287,7 +287,7 @@ Hadda has the Expertise, and Sefi is a level below Riska, the scout she replaced
 
 ## The order of the evening
 
-**He has already asked.** [Session 12](../../../../sessions/session-12.md) stopped at the
+**He has already asked.** [Session 11](../../../../sessions/session-11.md) stopped at the
 watch-stone at noon, and Beartholomew put it to Aniess there. He asked in the first minute
 ([Beartholomew](../../../../characters/beartholomew.md)). He does not ask again tonight.
 The party already have the job, and the evening is: the room, the two crews, whatever they
@@ -296,8 +296,7 @@ get out of Bear over the drink, and then the knife.
 ## The boat goes tomorrow `[settled — Will 9/1]`
 
 **The Writ have been stuck at Aar several days waiting on passage, and their boat leaves
-tomorrow.** Renk goes aboard wearing the peseshkef. That replaces the two or three days in
-[the godstone dagger](the-godstone-dagger.md) §4 with one night.
+tomorrow.** Renk goes aboard wearing the peseshkef.
 
 **Those days are why there is a job at all.** Beartholomew saw the knife in the port, put it
 in a report, sent it up the canal by bargeman, and the order to take it came back down to
@@ -454,7 +453,7 @@ speaks quietly and he buys. `↔` **[Sarric](../../../../characters/sarric.md)**
   *"Last three that sat there, it said no."*
 - *On the boat.* *"I asked it whether we'd sail. It came up sail. So we sail."*
 - *To Pax.* *"You hear it too — the voice. No? Huh. It told me you would. Give it time."*
-- `[run]` **Use the toad once.** It murmurs, he tilts his head at nothing and answers it,
+- `[run]` **Use the toad once.** It murmurs, she tilts her head at nothing and answers it,
   and the conversation carries on. Do not explain it. It is
   [Preem's quasit](../../../../characters/preems-demons.md).
 
@@ -923,12 +922,12 @@ sails at dawn, so she is out of range by morning either way.
 ## Connections
 
 - **[The drifting wreck](../../../the-sea/encounters/the-drifting-wreck.md)** — §5 to §8,
-  where session 12 opens, and Ruslan in Aar afterward.
+  where session 11 opens, and Ruslan in Aar afterward.
 - **[Aar](../lore/aar.md)** — the port, the watch-stone, the sheds, the canal.
 - **[The godstone dagger](the-godstone-dagger.md)** — Beartholomew's ask at the landfall.
 - **[Copaa](../lore/copaa.md)** and **[the Haals runoff](the-haals-runoff.md)** — where this
   run ends and the Haals sessions begin.
 - **[The sail to Brauron](../../brauron/encounters/the-sail-to-brauron.md)** — the other
   half of the old file, held for the Hunt.
-- **[Session 11](../../../../sessions/session-11.md)** — the crew list, the fork, and the
+- **[Session 10](../../../../sessions/session-10.md)** — the crew list, the fork, and the
   unfinished encounter.

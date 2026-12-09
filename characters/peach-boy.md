@@ -10,7 +10,7 @@ status: draft
 > ties, kept out of David's sheet.
 >
 > **David's character.** Everything below the line comes from David's messages to Will
-> (10/27 and the end of [session 20](../sessions/session-20.md)). His words are quoted as
+> (10/27 and the end of [session 19](../sessions/session-19.md)). His words are quoted as
 > he wrote them. `[draft]` David's character sheet is not in the repo yet. Update this file
 > from the sheet when it arrives.
 
@@ -20,7 +20,7 @@ status: draft
 
 **Name:** Peach Boy. David: *"His real name is Shundorbonn."*
 **Origin:** A demon from the Abyss. He emerged from a peach on the hell-tree in the body
-of a halfling boy ([session 20](../sessions/session-20.md)).
+of a halfling boy ([session 19](../sessions/session-19.md)).
 **Race:** Changeling or halfling. David is choosing between them. David: *"I think Changling
 makes sense thematically as hes a demon but takes on the body of a halfling boy. And when
 the party isnt looking shapeshifts into other forms."*

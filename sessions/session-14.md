@@ -1,77 +1,99 @@
 ---
-summary: A session with Greg — Aniess and Setha talk, then the walk with Beartholomew
+summary: Out of Aar without the knife, the storm that snapped the mast, and the bell under the island
 status: played
 ---
 
-# Session 14 — Aniess at Aar
-## The talk with Setha, and the walk to Musa's stone with Beartholomew
+# Session 14 — The Bell Under the Island
+## The dolphins, the mast gone, the Last Thinker, and the door in the hill
 
-> Live table notes. A **session with Greg only**, at
-> **[Aar](../world/suartleheim-eet/raand-copaa/lore/aar.md)** before the party sailed.
-> Picks up from [session 13](session-13.md), the evening at the Tally House, and continues
-> in [session 15](session-15.md), where they sail.
+> Live table notes. They sail from
+> **[Aar](../world/suartleheim-eet/raand-copaa/lore/the-tally-house-and-the-guest-house.md)**,
+> meet the storm from
+> [sailing and storms](../world/the-sea/lore/sailing-and-storms.md), and land on the
+> **[Island of the Thinkers](../world/island-of-the-thinkers/encounters/island-of-the-thinkers.md)**,
+> where [the Last Thinker](../world/island-of-the-thinkers/encounters/the-last-thinker.md)
+> is.
+> Picks up from [session 13](session-13.md), the night before at Aar, and from
+> [session 12](session-12.md) for the rest of the party. Session 12 ended at the Tally House:
+> the party had agreed to the theft, and the bath house was being heated.
 
 ---
 
 # WHAT HAPPENED
 
-## Aniess and Setha
+## They left Aar without the knife
 
-**A long talk with [Setha Renk](../characters/the-lapis-writ.md)**, the night before the
-Writ sailed. **Setha told her most of her own history:**
-
-- **Her past**, and her mother's claim to the council seat in Maalm that the crew is named
-  for.
-- **Her childhood with Calix.** `[settled — session 14]` The two of them were children together.
-- **What she is doing about it.** She means to become a great adventurer first and take
-  the seat back after.
-- **Her relationship with Preem** — that he took her in after her mother was killed and
-  chartered her the crew.
-
-The two of them had already identified each other as Preem's in
-[session 13](session-13.md). Both crews are his.
-
-## The walk with Beartholomew
-
-**Aniess and [Beartholomew](../characters/beartholomew.md) walked out to
-[Musa's watch-stone](../world/suartleheim-eet/raand-copaa/lore/aar.md) above the harbour,**
-where he asked her for the knife in [session 12](session-12.md).
-
-They covered four things:
-
-- **Their past.** The cohort, the Order, and the year they were both taken off the street
-  ([Beartholomew](../characters/beartholomew.md)).
-- **The history of Aar.** Musa's landfall, and the stone he set over the harbour.
-- **All four inscriptions** ([Aar](../world/suartleheim-eet/raand-copaa/lore/aar.md)) —
-  the prophecy of the country the gnomes would take, the prophecy that has already
-  come true, the third, which has not come true yet, and the gnomes' lament for
-  Kalikhat. The
-  party were handed all four in [session 12](session-12.md); this time the two of them read
-  them through.
-- **What happens next.**
-
-## The plan
-
-**Aniess will try to take the peseshkef at Brauron.** The theft did not happen at Aar, and
-the Writ sailed with the knife, so the attempt moves to the
-[Sacred Hunt](../world/suartleheim-eet/brauron/encounters/the-game-preserve.md) —
-where the Writ are going and the party now are
+**They sailed without going for the peseshkef.** The Lapis Writ sailed on with it
 ([the godstone dagger](../world/suartleheim-eet/raand-copaa/encounters/the-godstone-dagger.md)).
+Beartholomew's request is unanswered.
+
+## The dolphins, and the storm
+
+**A pod of dolphins came up on the bow-wave as the weather built** — a 1 on the
+[sea table](../world/the-sea/bestiary/sea-beasts.md). Then the storm.
+
+- **Round one: Sarric went into the water** on a failed sailing check.
+- **The dolphins put him back aboard.** A pod near a swimmer gives an overboard character
+  advantage to reach a line.
+- **Round two: Aniess rolled a natural 1.** `[ruled at the table]` **The mast snapped off
+  and flew away.**
+- **They drifted through the night**, and reached the island at dawn. `[Will, 12/8]`
+  They spent the night bailing, and it does not count as a long rest.
+
+## The tree, and the Thinker
+
+They went up to the tree and met the Last Thinker.
+
+**They talked with him, then went to the cistern for water.**
+
+## The door in the hill
+
+**From the cistern they saw the door in the hillside.** They pulled layers of moss and
+dirt off the hill to open it.
+
+**From inside, looking back, the door they had opened is cut into a far larger one.** On the
+outside, moss and dirt cover the whole of the larger door.
+
+## The chamber
+
+They went down the giant stairs to the hall. It has a mural, a throne, a bell, and a stair
+that goes further down.
+
+**Jasper picked up the hammer and struck the bell.** `[DM]` The run sheet has the hammer
+taking three of them to lift. At the table Jasper took it alone.
+
+- **The floor shook, and the bell kept ringing.**
+- **They ran back up the stairs** with the bell still going behind them.
+
+## The top of the hill
+
+**The sea was over the beach.** The Thinker said his line —
+
+> *"The sun turns black, earth sinks in the sea. Mankind returns to clay."*
+
+— and **they rolled initiative.**
+
+**The session ends on round one of that fight.**
 
 ---
 
 ## Where it stands
 
-- **The theft is still on.** Aniess is running it.
-- **It happens at Brauron**, not Aar. The prep for the bath house, the gallery and the
-  guest house is no longer used. The Writ, their numbers and Issa's *Locate Object* still
-  apply.
-- **Beartholomew stays at Aar.** He is on the Company's books as an ore guard and has not
-  left the wharf.
+- **Initiative is rolled.** The fight starts at the first turn of round one.
+  The stat block, the spell list and the round-by-round are in
+  [the Last Thinker](../world/island-of-the-thinkers/encounters/the-last-thinker.md).
+  **David plays him**, and he picks the dying line.
+- **The mast is gone.** They took water and left the tree.
+- **The island is sinking while the fight runs.** Decide before the next session how fast,
+  and how much hilltop is left by the end of it.
+- **The Writ sailed with the peseshkef.** `[OPEN]` What Beartholomew does without it.
 
 ## Threads
 
-- `[OPEN]` **What Setha wanted out of it.** She told a rival crew's spy about her mother,
-  the council seat, Preem, and the woman she wants. She sailed an hour later.
-- `[OPEN]` **Whether Beartholomew knows the plan changed.** The knife is at Brauron now,
-  and he asked for it at Aar.
+- `[OPEN]` **The second door.** The one they opened is set into a far larger door. Moss and
+  dirt cover the larger door. Decide what it is for and what size of creature it was cut for.
+- `[OPEN]` **What he is fighting for.** In the prep, asking them to ring the bell is his
+  dying line. At the table he was alive when they rang it.
+- **The stair going further down** is unexplored. The way below is
+  collapsed in the run sheet; it is still there on the map.
+- `[OPEN]` **The island.** Decide what the comet cycle is and how the party learns of it.

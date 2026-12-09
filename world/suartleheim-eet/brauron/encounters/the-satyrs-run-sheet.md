@@ -6,7 +6,7 @@ status: next
 # The satyrs — run sheet for David
 
 The second day's fight in [the game preserve](the-game-preserve.md). The satyrs the party
-met in the peach grove outside Brauron ([session 17](../../../../sessions/session-17.md))
+met in the peach grove outside Brauron ([session 16](../../../../sessions/session-16.md))
 are a hunting party like the Maalm aristocrats: mounted on great hounds, in the preserve
 for the hunt. They came for the party.
 
@@ -59,7 +59,7 @@ bow range. Roll initiative when the first rider turns inward.
 character within 60 feet saves. Seven arrows go at whoever fails: attacks on a sleeping
 target have advantage. The piper's hound carries him back out.
 
-**Turn 2: the same target.** Seven riders shoot the sleeping character until he wakes. The piper
+**Turn 2: the same target.** Seven riders shoot the sleeping character until they wake. The piper
 rides in and plays the fear tune on the characters who are awake: a frightened
 character cannot move closer to the piper. A character who saved on turn 1 is immune to
 the lullaby, so the piper changes the tune each turn.

@@ -22,7 +22,7 @@ status: played
 > **Status: brainstorm, not a finished set-piece.** This captures the design so
 > far so it can be picked up in another session. Open decisions are marked
 > `[OPEN]`. Grounded in the played mill fight
-> ([Session 7](../../../../sessions/session-07.md)) and [The Mill](the-mill.md) (V.'s
+> ([Session 6](../../../../sessions/session-06.md)) and [The Mill](the-mill.md) (V.'s
 > writeup and stat block).
 
 ## Where it sits
@@ -30,9 +30,9 @@ status: played
 First contact with **[V.](the-mill.md)** happened at the mill and went to a
 fight: she took Jasper hostage, **Sarric shot the knife from her hand and then
 crit, driving her to run**, she **dropped Blackacre**, Misty Stepped the abyss,
-and slid into the deep ([S7](../../../../sessions/session-07.md)). She did not read the 
+and slid into the deep ([S6](../../../../sessions/session-06.md)). She did not read the 
 party as Preem's at the time because of the quick transition to combat and 
-**did not recruit them.** Session 7 leaves it: *"next contact is `[OPEN]`."* 
+**did not recruit them.** Session 6 leaves it: *"next contact is `[OPEN]`."* 
 She tailed them after the Mill and learned who they are from their conversations
 as well as from the finger Sarric threw at her. This is that next contact. 
 
@@ -50,7 +50,7 @@ Both motives got **stronger** from what actually played:
 - **The map.** No maps have **ever** changed hands — Ratatat failed to steal the
   party's atlas ([S1](../../../../sessions/session-01.md)) and the Second Hand's, so V.'s
   whole buy-the-maps operation netted **zero** intelligence
-  ([S7 notes](../../../../sessions/session-07.md)). The only Preem atlas she can still
+  ([S6 notes](../../../../sessions/session-06.md)). The only Preem atlas she can still
   reach in Maalm is the **party's own** — the one Ratatat never got. So the
   meeting is her **last play** before she runs, and she **takes it herself:** she
   **lifts the atlas** by legerdemain — resolved by
@@ -64,7 +64,7 @@ Both motives got **stronger** from what actually played:
 ## Why she's blown and leaving
 
 **Daniel** is carrying the whole mill story back to
-**[Lucrecia](../../../../sessions/session-07.md)**, who **gossips**, and the millers and guards may talk,
+**[Lucrecia](../../../../sessions/session-06.md)**, who **gossips**, and the millers and guards may talk,
 so the party's run-ins with V. and ratatat will spread through Maalm's elite fast — and can reach the
 **[Second Foundation](../../../nila/lore/the-second-foundation.md)**, whose ground this is.
 A First Foundation agent exposed on Second Foundation ground has to get out — the two
@@ -79,8 +79,7 @@ book, picking a pocket is a contest: the thief's **Sleight of Hand** check again
 mark's **passive Perception** (or an active Perception check if the mark is watching).
 Run those numbers here and the contest is already over:
 
-- **Her side — floor 18.** Sleight of Hand **+8** (Dex +4, proficiency +2 doubled by
-  Expertise to +4 → +8). **Reliable Talent** turns any d20 of 9 or lower into a 10, so
+- **Her side — floor 18.** Sleight of Hand **+8** (Dex +4, proficiency +4). **Reliable Talent** turns any d20 of 9 or lower into a 10, so
   her die is **never below 10**: her result is **never below 10 + 8 = 18**, tops out at
   20 + 8 = 28, and averages about **21**.
 - **Their side — ceiling ~15.** A level-2 PC's passive Perception is **10 + Wisdom mod +
@@ -157,7 +156,7 @@ here they only see her, no narration.
 
 *(DM — three things she does **not** know yet.
 **1. The name quest.** V. has no idea Preem has the party collecting **true names** (~17
-names for ~85 gp — [the tomb quest](../../../../sessions/session-05.md)). She can't ask for what
+names for ~85 gp — [the tomb quest](../../../../sessions/session-04.md)). She can't ask for what
 she doesn't know exists, so her offers stay general — report your errands, copy your
 maps, bring back what you can. She **learns about the names through the party's reports,**
 and that Preem is gathering ancient true names is a real discovery for the First
@@ -215,13 +214,13 @@ and the map-selection history — see Background: "The location.")*
 
 ---
 
-## The staging (the fun part)
+## The staging
 
 `[settled — table]` **She robs them before she ever invites them.** The order she
 runs it:
 
 1. **She finds Ratatat.** He is **free** — the sham arrest walked him off to safety
-   in [S7](../../../../sessions/session-07.md), not into a cell — so she only has to **locate**
+   in [S6](../../../../sessions/session-06.md), not into a cell — so she only has to **locate**
    him. With him back in reach, his **rats** work for her again.
 2. **The rats find the party** and keep a tail on them, leading her to wherever they
    are.
@@ -377,8 +376,7 @@ it. Beats to pull from:
   who were down at the mill, **Lucrecia** and her gossip, the **guards** tangled in it. A
   ruthless agent would. She won't, so she is exposed and leaving instead. She can say it
   to their faces: *I could make all of this go away tonight and walk out clean. I'm not
-  going to.* It is the same choice she made with each of them, at the scale of a city —
-  and the hardest proof of her code.
+  going to.* It is the same choice she made with each of them, at the scale of a city.
 - **Urgency.** She is blown — Lucrecia's gossip is carrying her through Maalm's elite
   toward the Second Foundation, whose ground this is. This is a one-time offer; she
   cannot sit here long, and she says so.
@@ -402,7 +400,7 @@ gone — the whole reason she is choosy about them.
 
 **Keep the pay small.** These are level-2 wages, not the map. Anchor: the whole tomb
 quest paid the party **~85 gp for seventeen names**
-([the names ledger](../../../../sessions/session-05.md)), so intel work is **a handful of gold a
+([the names ledger](../../../../sessions/session-04.md)), so intel work is **a handful of gold a
 delivery** and the 50-pp map is the one windfall on the table. Numbers to tune:
 - **Sign-on** — a few gp each, good faith.
 - **A copy of any atlas** Preem gives them — **~25 gp each** (she has the main one now;
@@ -422,9 +420,9 @@ delivery** and the 50-pp map is the one windfall on the table. Numbers to tune:
 
 ---
 
-# AS PLAYED (S10)
+# AS PLAYED (S9)
 
-Run at the top of [Session 10](../../../../sessions/session-10.md), the coffeehouse where S9
+Run at the top of [Session 9](../../../../sessions/session-09.md), the coffeehouse where S8
 ended. What landed at the table:
 
 - She dropped invisibility **over Sarric's coffee**, admonished them for the mill, and
@@ -478,4 +476,4 @@ She reaches Sarric through the stone she gave him:
 - She **got out of Maalm alive.**
 - She has Sarric **apologize to Blackacre on her behalf** (for lifting his map).
 - She reveals she **didn't kill Fester after all** — he's sore about the missing fingers.
-  **Fester = Ratatat** (the rat man Jasper de-fingered, [S6](../../../../sessions/session-06.md)).
+  **Fester = Ratatat** (the rat man Jasper de-fingered, [S5](../../../../sessions/session-05.md)).

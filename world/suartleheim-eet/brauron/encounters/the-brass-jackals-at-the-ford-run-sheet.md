@@ -7,7 +7,7 @@ status: next
 
 The fight after [the mounted hunters](the-mounted-hunters-run-sheet.md) in
 [the game preserve](the-game-preserve.md). The party ride the charmed hounds from
-[session 18](../../../../sessions/session-18.md) and reach a river. On the far bank
+[session 17](../../../../sessions/session-17.md) and reach a river. On the far bank
 [the Brass Jackals](../../../../characters/the-brass-jackals.md) are fighting a shambling
 mound. Sefi is inside the mound, and a crocodile has Pim by the leg. Two tigers circle in
 the grass. Two more crocodiles wait in the ford.
@@ -34,7 +34,7 @@ ride on and leave the Jackals to fight alone.
 |---|---|---|
 | **Sefi** | 15 / 15 HP | Inside the mound. Engulfed at the start of the fight. |
 | **Pim** | 9 / 21 HP, AC 16 | Grappled by a crocodile on the far bank. |
-| **Mogg** | 18 / 32 HP, AC 14 | Raging, alone on the mound. Greataxe +5, 11 (1d12 + 5). Resists bludgeoning while raging. Relentless Endurance: once, he drops to 1 HP instead of 0. |
+| **Mogg** | 18 / 32 HP, AC 14 | Raging, the only Jackal fighting the mound. Greataxe +5, 11 (1d12 + 5). Resists bludgeoning while raging. Relentless Endurance: once, he drops to 1 HP instead of 0. |
 | **Hadda** | 14 / 24 HP, AC 14 | On Pim's crocodile. Shortsword +5, 6 (1d6 + 3), plus 7 (2d6) when an ally is next to the target. |
 | **Veska** | 12 / 21 HP, AC 16 | On Pim's crocodile. Mace +4, 5 (1d6 + 2). She fights with the mace only. |
 
@@ -143,7 +143,7 @@ about 38 damage a round between them against AC 15. The rolls are the same as ro
   (Athletics)**. On a success Sefi lands prone next to it.
 - **Sefi gets out herself.** On her turn she makes the same check, at DC 14.
 
-**The mound holds one creature at a time, It holds Sefi now.** Once she is out,
+**The mound holds one creature at a time, and it holds Sefi now.** Once she is out,
 a rider hit by both slams is pulled from the saddle and engulfed. Hounds are Large, too big
 for the mound to engulf.
 

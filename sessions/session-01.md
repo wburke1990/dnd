@@ -56,11 +56,11 @@ the names are what he uses for his real work, demon-binding by true name.)
 
 - **The rat man is still loose, and he comes back.** He follows the party and
   turns up again in later sessions. By
-  Session 2 it's established that **he's bribing the city-gate guides** to
+  Session 2 it's established that **he's bribing the city-gate guards** to
   track the party's movements. The ambush *right outside Preem's tower* is a
   thread to keep pulling — he's watching Preem's hirelings, which the party
   will (wrongly) read as Preem himself watching them. (Pulled in
-  [Session 4](session-04.md): the party caught a gate guard who knows him.)
+  [Session 2](session-02.md): the party caught a gate guard who knows him.)
 - **His real motive: the maps.** Preem outfits every crew with magic gifts
   ([Preem's gifts](../characters/preem.md#preems-gifts--bestowed-in-the-first-scene)),
   and the rat man knows it — so he waits outside the tower and **ambushes crews the
@@ -96,7 +96,7 @@ the names are what he uses for his real work, demon-binding by true name.)
   the encounter. This became a running prop across the next two sessions:
   they keep offering it to everything they meet.
 - Preem read as a respectable patron. The party has no reason yet to
-  distrust him — which is exactly the setup the campaign wants. (Their
+  distrust him. (Their
   later suspicion lands on *him* when the watcher is really the rat man —
   and behind the rat man, Preem's rivals the First Foundation, not Preem.)
 - 🔒 **The centipede was Preem's — and that crew of five was the Brass Jackals.**

@@ -55,7 +55,7 @@ the men who point travelers toward the Valley aren't the neutral locals they
 seem.
 
 - The party's working theory is that the guards answer to **Preem**. That's
-  *wrong* — but it's a productive wrong. The rot is **one man, not the post:**
+  *wrong*. The rot is **one man, not the post:**
   **Hygelac** takes the **rat man's** coin (the creature that ambushed the party
   outside Preem's tower in Session 1). Hygelac also pulls **shifts in the town
   square,** and what he's really paid for is to **look the other way while the
@@ -63,6 +63,22 @@ seem.
   the party has correctly sensed something's off at the gate, but wrongly pinned
   it on their patron instead of on the escaped ambusher — and on the one bought
   guard, not the whole watch.
+
+## The gate guard
+
+- At Maalm's gates the party questioned the guards about the rat man, with Insight checks.
+- One guard knew him. When the rat man came up, he went quiet and evasive. The table made it
+  canon that this guard is in on it. This guard is **Hygelac**, the bought guard above.
+
+- Hygelac watches who comes and goes for the rat man. The square's guards are paid for the
+  muscle in [The Second Hand Ambush](../world/suartleheim-eet/maalm/encounters/the-second-hand-ambush.md).
+- The party can question him, tail him to the rat man, turn him so he feeds the rat man false reports of the party's movements, or expose him and watch the network react. The rat man runs from fights, so Hygelac
+  is worth more as a lead than as a fight.
+- 🔒 The chain runs Hygelac → [Ratatat](../world/suartleheim-eet/maalm/bestiary/the-rat-man.md)
+  → V. Ratatat is paid to steal Preem's maps for a buyer he knows only as V.
+  V. is a [First Foundation](../world/nila/lore/the-first-foundation.md) agent.
+- `[OPEN]` Whether Hygelac is a paid informant who will flip, or knows where the rat man
+  hides and will not talk.
 
 ## The first tomb
 
@@ -113,7 +129,7 @@ chamber and recovered what the tomb held (per Preem's commission, the
     the **cost of silence:** the lepers eat because he said nothing, and the rat
     man's watch shields its paymaster in the open because *honest men like Wiglaf
     said nothing.* He is complicit-by-silence in the exact thing Cassia burned
-    for naming. Neither is wrong; neither is clean.
+    for naming.
   - **Where this can go.** Wiglaf is a live **inside man** if the party ever
     moves to expose the racket — he could corroborate what Cassia named, but
     doing so risks the charity he's been protecting, so make him *pay* to help.

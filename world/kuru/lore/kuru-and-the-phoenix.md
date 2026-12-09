@@ -335,7 +335,7 @@ two stones it knows about and, if the quasit is visible and in range, one it doe
 `[settled]` **The map is not magic.** The stone does the work; the map is the surface you
 tap it against to key a place
 ([the Valley](../../suartleheim-eet/maalm/encounters/valley-of-the-kings.md)). Preem's atlas
-was an atlas, V. took it in session 10, and Bellington's replacement is a replacement.
+was an atlas, V. took it in session 9, and Bellington's replacement is a replacement.
 
 ### The hive mind — from symbiosis to parasitism
 

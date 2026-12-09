@@ -48,9 +48,7 @@ A comet-stone normally grows into a god — a cosmic beast that a people descend
 when they die — tore this one apart before it could land (see
 [Kronos and Uranus](../../../../handouts/kronos-and-uranus.md)). A tree grew up where the torn body fell, and its mind stayed
 alive in the wood. Over thousands of years the roots grew down until they reached hell,
-and then the tree began to fruit.
-
-The tree is the only thing that grew here. The god fell in
+and then the tree began to fruit. The god fell in
 the first pass, so it is older than the gnomes and the Muspel empire. `[OPEN]` exact date.
 
 ---
@@ -249,7 +247,7 @@ demon for Preem.
 | take a long rest on the way | are at the tree when the party arrive. Run **branch A**. |
 
 **The hounds' charm ends only if the party long rest on the way** `[Will, 12/8]`.
-Sarric's *Animal Friendship* from [session 18](../../../../sessions/session-18.md) lasts
+Sarric's *Animal Friendship* from [session 17](../../../../sessions/session-17.md) lasts
 24 hours, and a long rest takes the party past 24 hours. When it ends the hounds stay with the party. The
 party have fed them rat jerky and let them eat the dead Maalm hunters.
 
@@ -294,8 +292,7 @@ Then, to the party:
 
 `[DM]` Corvin climbed for a fruit and picked it by hand. Nobody has cut into the
 tree, so the demons watch from a few paces off. The Second Hand have been at the tree two
-hours: each has taken the sickness twice (below), so take 7 off each of their hit
-points. They fight beside the party if a fight starts
+hours: each has taken the sickness three times (below), so take 10 off each of their hit points. They fight beside the party if a fight starts
 ([the alliance](../../../../characters/the-second-hand.md#the-alliance--and-the-anti-tpk-lever)).
 
 ### Branch B — the Second Hand come later
@@ -358,16 +355,16 @@ this later, anywhere in the preserve.
 ## Pax at the tree
 
 Pax ate the [market mushrooms](../../../nila/encounters/the-market-mushrooms.md) on the
-morning of day two ([session 19](../../../../sessions/session-19.md)). If the party reach
+morning of day two ([session 18](../../../../sessions/session-18.md)). If the party reach
 the tree inside the eight hours, he arrives blind and is still having the visions.
 **Plan on the sky sense** `[Will, 12/8]`: from hour four to hour seven his last vision is
 a star vision.
 
 - **He is blind** until the visions end. He moves while mounted, because his hound can
-  see. `[ruled at the table, session 19]`
+  see. `[ruled at the table, session 18]`
 - **He has one sense at a time, and the last vision sets which.** After an earth vision
   he senses the most powerful earth creatures nearby, and has blindsight of those
-  creatures only `[ruled at the table, session 19]`. After a star vision he has the sky
+  creatures only `[ruled at the table, session 18]`. After a star vision he has the sky
   sense: he senses the comet-stone, and he sees the heart of every sky person near him,
   with a thread running from it up into the sky `[Will, 12/3]`.
 

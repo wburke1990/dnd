@@ -7,7 +7,7 @@ status: next
 
 > **How to use this doc.** Two parts. Part One is background — read once in prep. Part Two is the run sheet, in play order: read-aloud, the lines to say, the rolls, the resolutions. Run the session from Part Two.
 >
-> **Played in [session 15](../../../sessions/session-15.md)** up to the bell. The fight on
+> **Played in [session 14](../../../sessions/session-14.md)** up to the bell. The fight on
 > the hilltop is **[the Last Thinker](the-last-thinker.md)** and it has not been run.
 
 ---
@@ -97,7 +97,7 @@ the garden. He does not give up the tree. His stat block, his lines and the figh
 
 ---
 
-## The door in the hill  `[played — session 15]`
+## The door in the hill  `[played — session 14]`
 
 The party went to the cistern for water and found the door from there. It took work to get open — they pulled moss and dirt off the hillside.
 
@@ -133,7 +133,7 @@ The party went to the cistern for water and found the door from there. It took w
 > *Every so often a tremor moves through the floor.*
 
 **The hammer takes three of them to lift.** `[DM]` At the table Jasper took it alone
-([session 15](../../../sessions/session-15.md)); it was allowed.
+([session 14](../../../sessions/session-14.md)); it was allowed.
 
 **The stair going further down** is collapsed. It is drawn on the map but cannot be used.
 

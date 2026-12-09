@@ -337,7 +337,7 @@ her on it she says *"I've not seen one of you before,"* and leaves it. The
 questions are her brother's to ask at the house — see
 [The Jasper Question](#the-jasper-question--how-the-no-dream-secret-surfaces).
 
-## What He Will and Won't Say Here
+## What She Will and Won't Say Here
 
 - **Will:** her father died; there is a rite to be performed for him; it
   pays in goods-at-cost plus a personal debt from both siblings; come to
@@ -683,7 +683,7 @@ Before they lie down, **Muntadhir** asks whether they've eaten, and tells
 them to — they'll want their strength for what's ahead. A plain host's
 nudge; it also gives the party a moment to deal with food before the rite (as
 of this session they're carrying **Goodberries** and a load of **rats** and
-haven't eaten all day — see [Session 6](../../../../sessions/session-06.md)).
+haven't eaten all day — see [Session 5](../../../../sessions/session-05.md)).
 
 *(Muntadhir:)*
 *"Have you eaten? Eat first. You'll want your strength for this — go in hungry and I don't think you come back the better for it."*
@@ -1259,8 +1259,6 @@ The session ends with dawn and two children and an empty house. Don't rush to th
 The wife spoke one sentence. The children heard it. The party did not. Whether anyone ever learns what she said — and what it meant — is a thread you can pull on for the rest of the campaign, or leave alone. Either choice is correct.
 
 The dead man's name appears on no report. He was not a king. He was not a god. He was a merchant who did one complicated thing and went to his judgment. Whatever Osiris decided, the party will never know.
-
-That is what death is.
 
 ---
 

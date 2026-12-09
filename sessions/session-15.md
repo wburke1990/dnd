@@ -1,99 +1,46 @@
 ---
-summary: Out of Aar without the knife, the storm that snapped the mast, and the bell under the island
+summary: The whole session is the fight on the hilltop, and the tree is cut down
 status: played
 ---
 
-# Session 15 — The Bell Under the Island
-## The dolphins, the mast gone, the Last Thinker, and the door in the hill
+# Session 15 — The Tree Cut Down
+## The fight with the Last Thinker, on the sinking hill
 
-> Live table notes. They sail from
-> **[Aar](../world/suartleheim-eet/raand-copaa/lore/the-tally-house-and-the-guest-house.md)**,
-> meet the storm from
-> [sailing and storms](../world/the-sea/lore/sailing-and-storms.md), and land on the
-> **[Island of the Thinkers](../world/island-of-the-thinkers/encounters/island-of-the-thinkers.md)**,
-> where [the Last Thinker](../world/island-of-the-thinkers/encounters/the-last-thinker.md)
-> is.
-> Picks up from [session 14](session-14.md), the night before at Aar, and from
-> [session 13](session-13.md) for the rest of the party. Session 13 ended at the Tally House:
-> the party had agreed to the theft, and the bath house was being heated.
+> Live table notes. Picks up from [session 14](session-14.md), on round one of the fight
+> at the top of the hill. His stat block and how he fights are in
+> [the Last Thinker](../world/island-of-the-thinkers/encounters/the-last-thinker.md).
 
 ---
 
 # WHAT HAPPENED
 
-## They left Aar without the knife
+**The whole session was the fight.**
 
-**They sailed without going for the peseshkef.** The Lapis Writ sailed on with it
-([the godstone dagger](../world/suartleheim-eet/raand-copaa/encounters/the-godstone-dagger.md)).
-Beartholomew's request is unanswered.
+## They went for the tree
 
-## The dolphins, and the storm
+**Jasper attacked the tree first, then Sarric, then Aniess.**
 
-**A pod of dolphins came up on the bow-wave as the weather built** — a 1 on the
-[sea table](../world/the-sea/bestiary/sea-beasts.md). Then the storm.
+**The tree is dead.**
 
-- **Round one: Sarric went into the water** on a failed sailing check.
-- **The dolphins put him back aboard.** A pod near a swimmer gives an overboard character
-  advantage to reach a line.
-- **Round two: Aniess rolled a natural 1.** `[ruled at the table]` **The mast snapped off
-  and flew away.**
-- **They drifted through the night**, and reached the island at dawn. `[Will, 12/8]`
-  They spent the night bailing, and it does not count as a long rest.
+## The Thinker
 
-## The tree, and the Thinker
+**He is at 50 hit points** at the end of the session.
 
-They went up to the tree and met him.
+## Where they stopped
 
-**They talked with him, then went to the cistern for water.**
+**Blackacre is alone with the Thinker inside the earth walls around the tree.** The
+rest of the party are outside the walls.
 
-## The door in the hill
-
-**From the cistern they saw the door in the hillside.** They pulled layers of moss and
-dirt off the hill to open it.
-
-**From inside, looking back, the door they had opened is cut into a far larger one.** On the
-outside, moss and dirt cover the whole of the larger door.
-
-## The chamber
-
-They went down the giant stairs to the hall. It has a mural, a throne, a bell, and a stair
-that goes further down.
-
-**Jasper picked up the hammer and struck the bell.** `[DM]` The run sheet has the hammer
-taking three of them to lift. At the table Jasper took it alone.
-
-- **The floor shook, and the bell kept ringing.**
-- **They ran back up the stairs** with the bell still going behind them.
-
-## The top of the hill
-
-**The sea was over the beach.** The Thinker said his line —
-
-> *"The sun turns black, earth sinks in the sea. Mankind returns to clay."*
-
-— and **they rolled initiative.**
-
-**The session ends on round one of that fight.**
+**Blackacre is restrained** by the Thinker's **Root the ground** legendary action. `[DM]` Expect him to cast
+*Misty Step* out on his next turn.
 
 ---
 
 ## Where it stands
 
-- **Initiative is rolled.** The fight starts at the first turn of round one.
-  The stat block, the spell list and the round-by-round are in
-  [the Last Thinker](../world/island-of-the-thinkers/encounters/the-last-thinker.md).
-  **David plays him**, and he picks the dying line.
-- **The mast is gone.** They took water and left the tree.
-- **The island is sinking while the fight runs.** Decide before the next session how fast,
-  and how much hilltop is left by the end of it.
-- **The Writ sailed with the peseshkef.** `[OPEN]` What Beartholomew does without it.
-
-## Threads
-
-- `[OPEN]` **The second door.** The one they opened is set into a far larger door. Moss and
-  dirt cover the larger door. Decide what it is for and what size of thing it was cut for.
-- `[OPEN]` **What he is fighting for.** In the prep, asking them to ring the bell is his
-  dying line. At the table he was alive when they rang it.
-- **The stair going further down** is unexplored. The way below is
-  collapsed in the run sheet; it is still there on the map.
-- `[OPEN]` **The island.** Decide what the comet cycle is and how the party learns of it.
+- **At the end of the session** the Thinker is at 50 hit points and the tree is down.
+- **After this session the party killed the Thinker** `[Will, 12/8]`, and a serpent towed
+  the boat west to Brauron.
+- **Blackacre acts next**, inside the walls and restrained.
+- **The mast is still gone**, and the tree they needed for a new one is on the ground.
+- **The island is still sinking.** `[OPEN]` How much of the hilltop is above water.

@@ -40,7 +40,7 @@ out, so they have most of the seven days once they are through the gate. The ful
 
 - **The beast-hunt (the Calydonian boar).** The cult brings a boar to the gate in a
   crate and looses it an hour and a quarter before noon on day one, ahead of the quarry
-  ([the dressing](dressing-the-stag.md), step 10). `[for David]` its stat block.
+  ([the dressing](dressing-the-stag.md), step 5). `[for David]` its stat block.
 - **The man-hunt (Actaeon).** A person is marked as the stag and run down. The quarry
   is given the antlers and hide at the temple (see [Brauron](the-peach-town.md)).
 
@@ -57,7 +57,7 @@ a gnome to ride.
 
 **They have the quarry's smell before the quarry leaves.** Each hound is walked up to the
 altar and smells the deer-hide and the quarry's hands
-([the dressing](dressing-the-stag.md), step 7). The hounds follow it without tracking
+([the dressing](dressing-the-stag.md), step 4). The hounds follow it without tracking
 checks, even when the quarry is out of sight or the trail is a night old.
 
 Washing the smell off takes a long scrub in clean water, and all the water inside the wall
@@ -217,7 +217,7 @@ is harder to hit.
 **The hunters are hunting to kill.** The boar is run down and killed. So is the person in
 the antlers. The temple reads the Actaeon story over the quarry at the
 dressing — the hounds pull the stag down and tear it apart
-([the dressing](dressing-the-stag.md), step 7). The temple pays each quarry's share to the
+([the dressing](dressing-the-stag.md), step 4). The temple pays each quarry's share to the
 address they gave, whether they live or not.
 
 **The quarry survive by standing at the gate at sundown on day seven**, or by
@@ -263,7 +263,7 @@ Once the riders reach them, the party fight.
 Tally House is the crew that runs them down. The Lapis Writ paid to be here and Calix
 rides with the hunters (below). **Setha is headed for the tree.**
 
-## The rival crews at the hunt `[S10]`
+## The rival crews at the hunt `[S9]`
 
 The hunt is the **only way through the gate**, so every one of Preem's
 [rival crews](../../maalm/encounters/tavern-rival-crews.md) that can get there does
@@ -290,7 +290,7 @@ The hunt is the **only way through the gate**, so every one of Preem's
   their boat survives the crossing. The party meet rival crews in the
   deadland and find the bodies of crews that died there.
 - `[OPEN]` Whether the Writ are the **"second party"** whose longer list of names Mul waved at
-  the party in [Session 10](../../../../sessions/session-10.md) — they cleared the Valley
+  the party in [Session 9](../../../../sessions/session-09.md) — they cleared the Valley
   and brought back every name in it.
 
 ## What still needs building
@@ -326,7 +326,7 @@ and runs the hunt through it, and the town is four thousand years old
 
 This is what a **hunter** sees, at noon on day one. A **quarry** sees the same wall an
 hour and a quarter earlier, from the other side of the gate, with the boar's crate coming up behind
-them ([the dressing](dressing-the-stag.md), step 10).
+them ([the dressing](dressing-the-stag.md), step 5).
 
 ---
 
@@ -361,8 +361,7 @@ the symptoms are and how they are tracked is `[OPEN]` below.
 > another.*
 
 The shrines are **[Brauron](the-peach-town.md)'s**, cut by the town's gnome artisans
-for the [cult of Artemis](the-peach-town.md), who run the hunt and the rite at the tree.
-The shrines are overgrown and the cuts are worn. The slabs carry the
+for the [cult of Artemis](the-peach-town.md), who run the hunt and the rite at the tree. The slabs carry the
 **[Anchar](../../../../handouts/anchar.md)** poem. It is about a lone poison tree. A
 master sends a man to gather its poison, and the man dies of it.
 

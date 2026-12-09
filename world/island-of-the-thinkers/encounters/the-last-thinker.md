@@ -27,7 +27,7 @@ in the party can replace a mast with magic at level 3.**
   Fleet valued him. There is no spell on a druid 3's list that does it. If Sam asks, tell
   him so. It is why they need the tree.
 - **Ash is boat timber.** Oars and spars are made of it. Ash is the only timber on the island.
-- **Jasper is the ship's carpenter** (session 11). Given the trunk and carpenter's tools
+- **Jasper is the ship's carpenter** (session 10). Given the trunk and carpenter's tools
   he can shape a spar and step it: a day's work, DC 13 with the tools. `[run]`
 - **Nothing else on the island is tall enough.** The statues are stone, and the driftwood
   on the beach is too short.
@@ -43,9 +43,9 @@ tall enough for a mast takes forty years to grow.
 `[DM]` **And there is no seed.** Ash trees are male or female, and this one is male: it
 makes pollen. There is no female ash on the island, and no seed anywhere on it.
 
-## The trigger `[played — session 15]`
+## The trigger `[played — session 14]`
 
-In [session 15](../../../sessions/session-15.md) the party left the tree alone. They went to the cistern for water,
+In [session 14](../../../sessions/session-14.md) the party left the tree alone. They went to the cistern for water,
 found the door in the hillside, opened it, went down and rang the bell. The fight starts
 at the top of the hill with the bell still sounding below and the beach going under, after
 he says the *Völuspá* line under **How David plays him**, below.
@@ -164,7 +164,7 @@ not both.
   while somebody has hold of him. This is most of what his 1st-level slots are for.
 - `[DM]` **One levelled spell a turn.** A turn he casts *Healing Word* with his bonus
   action is a turn his action can only be a cantrip — [*Thorn Whip*][thorn-whip], or a
-  swing. The Lapis Writ in the bath house follow the same rule.
+  swing.
 
 ## Legendary actions
 

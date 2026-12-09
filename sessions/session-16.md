@@ -1,46 +1,26 @@
 ---
-summary: The whole session is the fight on the hilltop, and the tree is cut down
-status: played
+summary: The party meet satyrs in the peach grove around Brauron, and the talk ends in a quarrel
+status: draft
 ---
 
-# Session 16 — The Tree Cut Down
-## The fight with the Last Thinker, on the sinking hill
+# Session 16 — The Satyrs in the Grove
 
-> Live table notes. Picks up from [session 15](session-15.md), on round one of the fight
-> at the top of the hill. His stat block and how he fights are in
-> [the Last Thinker](../world/island-of-the-thinkers/encounters/the-last-thinker.md).
+> Picks up from [session 15](session-15.md).
 
----
+The party roam the peach grove around [Brauron](../world/suartleheim-eet/brauron/encounters/the-peach-town.md).
+They meet a group of satyrs who are in town for the hunt. The satyrs talk with the party,
+and the talk ends in a quarrel.
 
-# WHAT HAPPENED
+They watch the play about Momotarō, the peach boy who founded the town. In a magic shop
+they make an enemy of [Halen](../characters/halen.md) of [the Ninth](../characters/the-ninth.md).
 
-**The whole session was the fight.**
+They spend the rest of the day exploring the town. They sneak into the kennels, and Sarric
+charms ten giant hunting dogs with *Animal Friendship*. They take a long rest in the
+dormitories in Brauron, and go to the temple of Artemis the next morning `[Will, 12/8]`.
+There they are ritually transformed into stags, the prey of the sacred hunt.
 
-## They went for the tree
+`[OPEN]` Still to record: what the satyrs and the party said, whether they fought, and
+how the quarrel ended.
 
-**Jasper attacked the tree first, then Sarric, then Aniess.**
-
-**The tree is dead.**
-
-## The Thinker
-
-**He is at 50 hit points** at the end of the session.
-
-## Where they stopped
-
-**Blackacre is alone with the Thinker inside the earth walls around the tree.** The
-rest of the party are outside the walls.
-
-**Blackacre is restrained** by the Thinker's **Root the ground** legendary action. `[DM]` Expect him to cast
-*Misty Step* out on his next turn.
-
----
-
-## Where it stands
-
-- **At the end of the session** the Thinker is at 50 hit points and the tree is down.
-- **The party killed the Thinker** `[Will, 12/8]`, and a serpent towed the boat west to
-  Brauron.
-- **Blackacre acts next**, inside the walls and restrained.
-- **The mast is still gone**, and the tree they needed for a new one is on the ground.
-- **The island is still sinking.** `[OPEN]` How much of the hilltop is above water.
+The same satyrs enter the preserve behind the party on day two of the hunt:
+[the satyrs run sheet](../world/suartleheim-eet/brauron/encounters/the-satyrs-run-sheet.md).

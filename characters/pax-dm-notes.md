@@ -39,7 +39,7 @@ mountain, and Sarric is having the same dreams and calls them ordinary.
 
 Two things to hold to:
 
-- **Do not confirm and do not debunk.** Nobody in the scene knows enough to say. Sarric
+- **Do not confirm and do not debunk.** Sarric
   has his people's word for it and offers it flatly; the Green Revelation is Pax's word
   for the same nights.
 - **Follow his reading.** He acts on it and it gets him to the right place — the mountain
@@ -56,7 +56,7 @@ Two things to hold to:
 
 ---
 
-## The four-day vision (S10)
+## The four-day vision (S9)
 
 Andrew's account is on the sheet under *The Four-Day Vision*, told in-game to
 Jogo. From the account:
@@ -65,7 +65,7 @@ Jogo. From the account:
 - Something vast called him by a name. He says it had known him since before his birth. He can't remember it. He remembers thinking it was his true name and that he had always known it.
 
 **Settled 9/1: the forgotten name is Auralith Vael'Tharos**, the one Andrew wrote on his
-own sheet. Pax bought a supply of mushrooms at Aar in S12 and means to eat them
+own sheet. Pax bought a supply of mushrooms at Aar in S11 and means to eat them
 ([the market mushrooms](../world/nila/encounters/the-market-mushrooms.md)), and that is
 where he is told it. He also hears it a second time in another voice, read off a list with
 names he does not know. Whose list is `[OPEN]`.
@@ -115,7 +115,7 @@ Connections to existing material:
 
 ## The flat earth
 
-`[Andrew, session 11]` Pax holds that the world is flat, and Andrew plays it straight.
+`[Andrew, session 10]` Pax holds that the world is flat, and Andrew plays it straight.
 
 **He has already seen otherwise, twice, and he still holds it.**
 
@@ -125,7 +125,7 @@ Connections to existing material:
   was above it, he looked at it, and he reports that it was not a sphere.
 - **The river of stars.** The whole party sailed above the world for two sessions on the
   dead man's boat ([the dream quest](../world/suartleheim-eet/maalm/encounters/the-dream-quest.md),
-  [sessions 8](../sessions/session-08.md)–[9](../sessions/session-09.md)), with the stars
+  [sessions 7](../sessions/session-07.md)–[9](../sessions/session-08.md)), with the stars
   below them as well as above.
 
 He has stood above the world and looked down at it, and he still says it is flat. Play it

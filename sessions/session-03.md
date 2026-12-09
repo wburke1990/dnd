@@ -40,8 +40,7 @@ carefully rather than charge in.
 The party had their **mummy encounter** with **Kethara** (Farseh-ti) — the
 ancient grief-made-undead wife of Amseh IV, who has kept her vigil in the
 Valley for thousands of years and watches over the lepers sheltering among
-the tombs. She is not a monster to be put down; she's sorrow with limited
-healing powers and a curse for anyone who harms those under her protection.
+the tombs. She is not a monster to be put down; she has limited healing powers and a curse for anyone who harms those under her protection.
 
 - The party came through the encounter and **cleared Tombs II and III**,
   recovering what each held (the **names**, per the commission).
@@ -50,7 +49,7 @@ healing powers and a curse for anyone who harms those under her protection.
 
 # DM NOTES & OPEN THREADS
 
-- **Rat meat: resolved (gloriously).** The lions accepted it. If the
+- **Rat meat: resolved.** The lions accepted it. If the
   party keeps the bit going, that's fine — but the gag has had its big
   moment.
 - **Kethara / the lepers.** Note for continuity how the party treated the
@@ -74,7 +73,7 @@ healing powers and a curse for anyone who harms those under her protection.
 - [ ] Log the **names** recovered from Tombs II & III in the names ledger.
 - [ ] Track party standing with **Kethara and the lepers** for continuity.
 - [ ] Still unresolved from Session 1: the **escaped rat man** — who is
-      **bribing the city-gate guides** to shadow the party (which the party
+      **bribing the city-gate guards** to shadow the party (which the party
       has misread as Preem watching them). **Now being pulled:** in
-      [Session 4](session-04.md) the party Insight-checked the gate guards
+      [Session 2](session-02.md) the party Insight-checked the gate guards
       and caught **one who knows the rat man** — a live lead into his network.

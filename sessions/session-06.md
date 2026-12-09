@@ -1,264 +1,212 @@
 ---
-summary: The square ambush wins the Second Hand, and Ratatat loses two fingers
+summary: Tea with Lucrecia at the bank, then first contact with V. at the mill
 status: played
 ---
 
-# Session 06 — The Second Hand, and the Rat Man's Two Fingers
-## Back in Maalm · the square ambush, an alliance won, and Ratatat interrogated then walked off by the watch
+# Session 06 — The Bank, and First Contact at the Mill
+## David cancelled; William ran the table solo and played every character — including V. from David's script
 
-> *Logged from a table recap. One gap still flagged below: whether the
-> split-glyph actually changed hands.*
+> Logged from a table recap. The mill ran close to how it's built —
+> [The Mill](../world/suartleheim-eet/maalm/encounters/the-mill.md).
 
 ---
 
 # WHAT HAPPENED
 
-## Back through the gate
+## Tea with Lucrecia at the bank
 
-- Returning to **Maalm**, the party met the **same three gate guards** from
-  [Session 4](session-04.md) and had a brief conversation at the gate.
-- They left the **supply cart** behind — the cart they'd been using to haul
-  their supplies never got dealt with on the way in. Still outstanding
-  (see loose ends).
+- Picking up from the [Session 5](session-05.md) Ratatat interrogation, the
+  party **followed Lucrecia to the bank** (the
+  [bank house](../world/suartleheim-eet/maalm/lore/bedraageon-square.md) on Bedraageon Square). She took
+  a **meeting** there, then **bought them tea** in the waiting room's
+  tearoom.
+- Over tea she laid out Maalm by caste: the **walled interior of the star
+  fortress**, the **nicer neighborhoods around the walls**, and the **worst
+  neighborhoods further south**, which she spoke of with contempt. The party
+  **read her as classist**, and had it right.
+- Asked about the **al Qahtani** ([the children](../characters/the-children.md)),
+  she named them the **finest healers in Maalm** and said she takes **skin
+  treatments** from them, complaining about **how expensive her skin is** to
+  keep.
+- Pressed, she added that the **al Qahtani do charity in the lower city** —
+  her "bad neighborhoods" — and was **disdainful** that they spend their
+  work on the low caste.
+- The party gave themselves a name for hired men who run the rich's errands:
+  **Pinkertons.**
+- She complained about a **neighbor's flowers** and asked whether the party
+  would **go beat up the neighbors** until they changed them.
+- They **showed her the *"Bring more to the mill. — V."* note**
+  ([the rat man](../world/suartleheim-eet/maalm/bestiary/the-rat-man.md)). She **knew the mill** — it
+  grinds the **grain she grows in her garden** into her bread, the founder
+  houses' [garden-grain grinder](../world/suartleheim-eet/maalm/encounters/the-mill.md). She offered to
+  send her **servant, Daniel**, to **show them the way on his next grain run
+  there, that afternoon.**
 
-## The main square — the Second Hand ambush
+## That afternoon — the mill, and first contact with V.
 
-- In the **main square** they walked into
-  [The Second Hand Ambush](../world/suartleheim-eet/maalm/encounters/the-second-hand-ambush.md):
-  **Ratatat** and the three bought guards (**Marcellus** the sergeant,
-  **Bernardo**, **Francisco**) pinning down the **Second Hand**, Preem's
-  other name-hunting crew ([writeup](../characters/the-second-hand.md)).
-- The party waded in and **saved the crew.** This time they **captured
-  Ratatat** rather than letting him flee — a break from every prior
-  encounter, where he **runs** ([`bestiary/the-rat-man.md`](../world/suartleheim-eet/maalm/bestiary/the-rat-man.md)).
-- With the crew saved, the **Second Hand became allies.**
+- **Daniel guided the party to the mill** and they went down into the
+  tunnels and **explored.**
+- **Aniess failed her Perception check and walked through the tripwire**,
+  which **alerted V.** — so V. had the drop on them.
+- As **Jasper** stepped through a doorway, **V. put a knife to his throat.**
+  She gave **David's speech almost word for word** (the *"kindly FUCK OFF"*
+  line, quoted in full in [the Mill](../world/suartleheim-eet/maalm/encounters/the-mill.md)) and started
+  **marching the party out**, keeping Jasper between herself and them,
+  herding them toward the exit.
+- Instead of going along, **Aniess cast a spell**, which **broke into
+  combat.**
+- **Sarric shot the knife out of V.'s hand.** On his **second turn he
+  crit**, and that **drove V. to run.** Over the fight the party dealt **53
+  damage total** — never enough to drop a level-10 rogue, but she fights to
+  break contact, not to win.
+- **Blackacre, in giant spider form**, kept pace with her across the
+  ceiling, out of the traps' reach. He **spotted the fall-rock trap** (the
+  poised ceiling rubble) as he ran past it and **saved the party from it**,
+  and **saw V. open the hidden door** to the passages down to the **abyss**,
+  his speed letting the party keep up.
+- Cornered at the shaft and unable to outrun the spider, **V. Misty Stepped
+  across the abyss** rather than take the ladder down. **Blackacre followed.**
+  When the others gave **covering fire from the far rim**, the **lip
+  collapsed** — the false rim over the drop — and they had to **fall back
+  into the passages.** That left **Blackacre isolated** on the far side, and
+  **V. dropped him** before **sliding down into the abyss**.
+- **No maps changed hands** — Ratatat has **failed every attempt** to steal
+  one, so there was nothing to hand off (see notes).
+- The party **chose not to pursue** into the deep. They **healed Blackacre**
+  with the **leftover Goodberries** from the day before.
+- After the healing, **Sarric took one of Ratatat's severed fingers, wrote on
+  it with his pen — *we've got your guy* — and threw it down the shaft after
+  V.**, shouting after her that she was a **coward** for running instead of
+  standing to fight. Then the party **left the mill.**
 
-## Cassia's history
+## After the mill — the millers, and a rest at Lucrecia's
 
-- They spoke with **Captain Cassia Roan** about her time in Maalm's watch.
-  She told them the **guards were corrupt**, that she was **leaving the
-  city**, and that she **feared for her life.**
-
-## The interrogation, and letting him go
-
-- Before handing Ratatat over, the party **interrogated him. Sarric led
-  it**, and at his direction **Jasper severed two of Ratatat's fingers.**
-- Under the torture, **Ratatat gave up V.**: **V. was going to meet him at
-  a nearby mill** — the *"Bring more to the mill. — V."*
-  [note](../world/suartleheim-eet/maalm/bestiary/the-rat-man.md) made live. This is the party's first
-  concrete line on the guard → Ratatat → **V.** chain, now pointing at a
-  place and a meeting.
-- Then — even after Cassia's warning about the corrupt watch — they **let
-  the square guards take Ratatat away.** That's the guards' **sham
-  "arrest"** from the prep: badges out, walking him off to "custody." He's
-  **loose again**, now short two fingers.
-
-## Lucrecia's thanks
-
-- A woman named **Lucrecia**, of Maalm's **elite caste**, thanked the party
-  for fighting Ratatat. (Improvised at the table — an extra token in play.)
-- She **approved of the two severed fingers**: the maiming convinced her the
-  fight was **real**, not a **staged fight** run to take advantage of her.
-- She offered **50 gp for a healing potion.** She first tried to give it to
-  **Aniess**, who **ignored her**, so she handed it to **Sarric** instead.
-- **Sarric pocketed the gold** rather than buying the potion.
-
-## The founder's plaque
-
-- After the fight — in
-  **[Bedraageon Square](../world/suartleheim-eet/maalm/lore/bedraageon-square.md)**, Maalm's central
-  plaza and the same ground as the [Session 1](session-01.md) ambush — they
-  noticed the **grave-plaque** set flat by the fountain. **Blackacre read
-  it:** the epitaph of **Bedraageon**, the dragonborn founder of Maalm.
-
-## The potion shop — the Dream Quest opens
-
-- **Aniess** went into the **al Qahtani family's healing-goods shop** to buy
-  **ink and parchment.**
-- The hiring ran through **Ali (Zaynab) al Qahtani** rather than her brother
-  Muntadhir: **Ali hired Aniess to perform the
-  [Dream Quest](../world/suartleheim-eet/maalm/encounters/the-dream-quest.md)** — the death-rite for the
-  family's late father, Ghassan.
-- Aniess asked whether she should **bring anything to the ritual.** Ali:
-  **"Bring a pillow."**
-- **Aniess suspected the family was really after a resurrection** and ran
-  **Insight checks.**
-- **Aniess rolled a natural 20.** She read that **Ali means her no harm**,
-  but is **hiding something** — and that **the ritual already failed for Ali
-  and Muntadhir**, for a reason Ali isn't giving. (DM gave a lot on the
-  crit.)
-
-## The docks, tomorrow
-
-- The **Second Hand** offered to meet the party at the **docks tomorrow at
-  9 AM**, as they're departing — a send-off. The crew **hasn't raised the
-  split-rune** with the party; the plan is to hand it over there, and the
-  dockside fight is what **earns** it.
-- **Cassia** is leaving Maalm by boat. A run-in with the **city guards** may
-  hit before she gets aboard.
+- Out of the tunnels, **Sarric yelled at the millers** about **rogues running
+  around the tunnels** under their mill. The **millers didn't understand** —
+  there are tunnels under the **whole of Maalm** — so it went nowhere. A funny
+  beat.
+- Sarric **weighed torturing the millers** for what they knew, and **let it
+  go** when their **young daughter** was there to walk in on it. The millers
+  are innocents who know nothing, and the tunnels run under all of Maalm
+  anyway — nothing to give.
+- **Daniel offered the party the servants' quarters of Lucrecia's mansion** to
+  recover in while she finished her errands. They went and took a **short
+  rest.**
+- **Daniel is eager to tell Lucrecia everything that happened.** She's **a bit
+  of a gossip**, so the story will likely **spread fast** once she's back at
+  the mansion.
+- The party **planned to head to the al Qahtani mansion** after leaving
+  Lucrecia's.
 
 ---
 
 # DM NOTES & OPEN THREADS
 
-- **Ratatat: captured, interrogated, then lost to the sham arrest.** The
-  party cornered him — the one thing the encounter says not to let happen —
-  but the **guards' backup exit still carried him off**, so he's alive and
-  loose, and the recurring-antagonist design holds. He now carries a
-  **permanent mark: two severed fingers** (Sarric's call, Jasper's blade) —
-  recognizable by it from here on.
-- **The interrogation cracked the V. thread open.** Ratatat gave up that
-  **V. was going to meet him at a nearby mill** — the *"Bring more to the
-  mill. — V."* note made live. Ratatat is paid to steal Preem's maps for **"V."**
-  without knowing V. is the
-  [First Foundation](../world/nila/lore/the-first-foundation.md)'s one Maalm agent, so
-  this is the party's first concrete line on **V.** and the on-ramp to
-  Preem's rivals. **The mill has no writeup — it's improvised**, so it needs
-  building before the party goes: who V. is (still `[OPEN]`), what the
-  meeting is, whether V. shows in person or sends someone. First contact
-  with the Foundation is the obvious next beat. **Watch the clock:** the
-  corrupt watch just walked Ratatat off, so V. may learn the meeting is
-  blown before the party can get there.
-- **They handed him to the watch after being told the watch is corrupt.**
-  Cassia had just named the rot, and the party still walked Ratatat into
-  the hands of the people she was blacklisted for exposing. Worth checking
-  whether that was a **deliberate play** (tail the escort, let the network
-  relax) or a miss. Either way the **sham arrest landed exactly as
-  written.**
-- **The Second Hand alliance is live — and the handoff has a time and
-  place.** The **split-rune** (the "break it when you're dying" token that
-  arms the [anti-TPK lever](../characters/the-second-hand.md#the-alliance--and-the-anti-tpk-lever))
-  wasn't exchanged in the square; the crew set a **dockside meet, tomorrow
-  9 AM**, as everyone's departing. **Cassia is fleeing Maalm by boat**
-  (matches her "leaving the city / fears for her life") — so the docks can
-  double as a **city-guard confrontation** before she's aboard, with the
-  party choosing whether to cover her exit. The rune changes hands there if
-  it stays clean.
-- **Cassia's backstory reached the table.** Corrupt watch, leaving the
-  city, fears for her life — this tracks her written history (**ex–Maalm
-  watch, forced out and blacklisted for moving to expose Marcellus's
-  racket**); the "leaving / fears for her life" is the table's present-tense
-  rendering. **Marcellus was one of the three square guards** — if he
-  dropped in the fight, that's the man she was forced out for naming.
-- **Lucrecia — a new elite-caste contact (improvised).** She reads Maalm's
-  **elite caste** as the **elven old families** of the gated upper city
-  ([the elven stronghold](../world/suartleheim-eet/maalm/lore/maalm-the-elven-stronghold.md)); `[OPEN]`
-  whether she ties to the **Second Foundation**, that elite's inner faction
-  ([the-second-foundation.md](../world/nila/lore/the-second-foundation.md)). Her logic
-  on the fingers folds neatly into the **sham-fight** theme running through
-  the corrupt watch: real maiming reads to her as proof the fight wasn't
-  staged. Two character beats left live: **Aniess snubbed her** (a slighted
-  Maalm noble — a bridge to burn or mend later), and **Sarric pocketed the
-  potion gold** (a self-serving streak, and a lie waiting to surface — he
-  owes a healing potion that doesn't exist).
-- **Blackacre holds the founder's epitaph now.** The plaque he read is
-  Bedraageon's grave-inscription (the "lay of the last survivor") in
-  Maalm's civic heart — the same square as the Session 1 ambush, so the
-  callback lands on its own.
-- **The Dream Quest hook opened — hired by Ali, not Muntadhir.** David
-  didn't want to play his character Muntadhir, so the hiring went to the
-  sister, **Ali (Zaynab) al Qahtani**, which fits her written role as the
-  sibling who "says the true things her brother won't"
-  ([the children](../characters/the-children.md)). The **ink and parchment**
-  Aniess bought line up with the ritual — the **Dream of the Blue Veil**
-  incantation. Full encounter:
-  [The Dream Quest](../world/suartleheim-eet/maalm/encounters/the-dream-quest.md).
-- **Aniess's nat-20 opened a hidden thread.** She read that **Ali means her
-  no harm but is hiding something**, and — the big one — that **the rite
-  already failed for Ali and Muntadhir**, for a reason Ali is keeping back.
-  The DM leaned into the crit and handed over a lot. So the setup is now:
-  the siblings **tried this themselves and it didn't take**, and they're
-  hiring the party to do what they couldn't. **The reason is already canon**
-  — the Dream of the Blue Veil is a **door of sleep**, and the half-demon
-  children can't cross it: *"we lie down, we say the words, we close our eyes
-  — and we just sleep. No water, no boat, no him"*
-  ([the-dream-quest.md](../world/suartleheim-eet/maalm/encounters/the-dream-quest.md)). **They do not
-  dream**, so the rite has nowhere to take them. What's `[OPEN]` is **how
-  much of that Ali is hiding** and **when it surfaces** (the Jasper beat
-  below is one vehicle). This is also where Aniess's **resurrection**
-  suspicion lives: as written the rite is a **death-rite** (shepherding
-  Ghassan to judgment, not raising him), so if the family wants more than a
-  clean passage, that gap is the deeper secret.
-- **Planned: the Jasper beat surfaces the "no dream" secret.** When the
-  al Qahtani meet **Jasper**, they take an interest in him — is he
-  ensouled, is he a **construct**, does he **dream**? Pressed, **Muntadhir
-  and Ali admit they don't dream.** (Jasper is canonically an **Earth
-  Genasi with a soul**, not a construct
-  — [jasper.md](../characters/jasper.md) — so the siblings' question is
-  their misread of the rock-man; the point is the mirror: a man who *looks*
-  soulless but dreams, beside two ensouled siblings who can't.) This is the
-  clean way to expose what Aniess's nat-20 already caught.
-- **Pacing into next session.** The **Dream Quest runs tonight**; it's only
-  **mid-morning** now, so expect the party to **hit the mill first**. The
-  race is live: **Ratatat, freed by the sham arrest, will likely warn V.**,
-  and if the party is slow the **mill turns up empty** — no meeting, no
-  lead. They may also stop at **[The Twelve](../world/suartleheim-eet/maalm/lore/maalm-founding.md)**,
-  Maalm's oldest tavern (named for Bedraageon's twelve companions).
-- **Dream Quest house prep fleshed out** (in
-  [the-dream-quest.md](../world/suartleheim-eet/maalm/encounters/the-dream-quest.md)): the al Qahtani
-  house is now an **Egyptian-museum of Amseh relics**; **Muntadhir gives a
-  tour** before the rite, dropping his father's **old-gods worship** (last
-  believer in Maalm) and the **legend that the faithful survived the Dark
-  Age underground** in the tunnels the city was later built over — which
-  seeds the **under-city / Ammit's-tomb** thread (kept as *legend*, since
-  canon frames the deep as lethal and empty). Muntadhir was chosen for the
-  tour partly because **David sat him out today**, so he's fresh for it. A
-  **house map** (museum layout) was found — drop the image into `maps/` when
-  ready.
-- **The small Anubis statue is now a live prop.** It's the Dream of the Blue
-  Veil's **other-plane component** (the one relic the father didn't buy),
-  and **Muntadhir gifts it to the party on success** — a genuine object from
-  the other side to pull on later.
-- **Party state / food & rats.** The party **hasn't eaten today**; they cast
-  **Goodberry** last night and have some **left over**, and they're hauling
-  **20 dead rats** they need to **process and dry** before the meat spoils.
-  Muntadhir's pre-ritual *"have you eaten?"* prompt is the nudge to sort
-  food out before the crossing (they'll want their strength). The al Qahtani
-  **house sits just outside the gated old-elf quarter** in a good district
-  (new-money merchants, not old elite), with a **kitchen garden** that feeds
-  the morning-after **breakfast** — all now in
-  [the-dream-quest.md](../world/suartleheim-eet/maalm/encounters/the-dream-quest.md).
+- **First contact with the First Foundation is made — and V. escaped into
+  the deep.** The party ran [The Mill](../world/suartleheim-eet/maalm/encounters/the-mill.md) close to
+  how it's built: Aniess sprang the tripwire (handing V. the drop), V. took
+  Jasper hostage and gave her speech, Aniess's spell turned it to a fight,
+  and **Sarric disarmed her and then crit, driving her to run** (the party's
+  **53 total** was never going to drop a level-10 rogue — she breaks contact
+  the moment it turns costly). The traps did their jobs: **Blackacre (giant
+  spider)** caught the fall-rock trap and saved the party, and the **false
+  lip collapsed** under the covering fire, isolating him. V. **Misty Stepped
+  the abyss, dropped Blackacre, and slid into the deep.** The party didn't
+  pursue deeper into V's territory, healed Blackacre, and left. So the
+  payload landed: **V. is a face now**. The party **read much better than expected.** Her exit
+  state, for next contact: the **53** left her at roughly **20 of 73 HP**, and she
+  spent **two of her three 2nd-level slots on Misty Step** getting clear — so she
+  went down the shaft **wounded and holding a single 2nd-level slot** (one more
+  *Misty Step* or one *Invisibility*).
+- **The maps never changed hands — and never have.** Ratatat's whole scheme
+  (steal Preem's crews' maps, sell them to V.) has **netted nothing in
+  play**: he **failed to steal the party's map** ([S1](session-01.md)) and
+  **failed to steal the Second Hand's**, both times. So V.'s buy-the-maps
+  operation has bought no maps, and the mill meeting had nothing to exchange.
+  The [mill](../world/suartleheim-eet/maalm/encounters/the-mill.md) / [First Foundation](../world/nila/lore/the-first-foundation.md)
+  prep assumes successful thefts — reconcile that with what actually
+  happened: **V. has no intelligence out of Ratatat**, and Ratatat is a
+  failure as an asset.
+- **Lucrecia is the party's road to the mill — and tied to it.** At the bank
+  she turned into the way in: she has her **garden grain milled at the mill**
+  (the founder-house garden grain the [mill writeup](../world/suartleheim-eet/maalm/encounters/the-mill.md)
+  runs on), knows the place, and lent her servant **Daniel** to guide the
+  party in on his afternoon grain run — clean cover behind a grain delivery.
+  Her classism carried the scene (the caste map, the **al Qahtani** skin
+  treatments and "how expensive her skin is," the disdain for their
+  lower-city charity). The **flowers errand** — send the party to rough up a
+  neighbor over their flowers — is a petty-tyrant hook to pull on if wanted.
+  `[OPEN]` her tie to the [Second Foundation](../world/nila/lore/the-second-foundation.md).
+- **The "finest healers" are the al Qahtani — the Dream Quest family.**
+  Lucrecia's healers are the same [al Qahtani](../characters/the-children.md)
+  the party already works for. New canon (folded into their writeup): they do
+  **elite skin treatments** and run **charity in the lower city** the elite
+  look down on — a healer house serving both the noble quarter and the poor.
+  It links two live threads: the noble who is the party's road to the mill
+  patronizes the half-demon family running the [Dream Quest](../world/suartleheim-eet/maalm/encounters/the-dream-quest.md).
+- **Daniel** — Lucrecia's servant, new NPC, who makes her grain runs to the
+  mill and guided the party there. He put the party up in the **servants'
+  quarters of Lucrecia's mansion** for a short rest, and is eager to relay
+  the whole mill story to her.
+- **Lucrecia will spread the tale — she gossips.** Daniel is taking the mill
+  story back to her, and she talks — so the party's run-in with V. and the
+  fight in the forbidden tunnels will likely **become talk among Maalm's
+  elite** fast, filtered through a classist noble. A reputation thread:
+  `[OPEN]` who hears it and whether it costs or buys them anything.
+- **The millers confirmed the under-city is everywhere.** Sarric's telling-off
+  landed flat because **there are tunnels under all of Maalm** — the deep
+  isn't a secret under one mill, it's the ground the whole city stands on
+  ([the deep](../world/suartleheim-eet/maalm/lore/maalm-the-elven-stronghold.md)). Feeds the under-city
+  thread.
+- **Sarric's turn is darkening** He led Ratatat's maiming
+  ([S5](session-05.md)), wrote *we've got your guy* on one of the severed
+  fingers and threw it down the shaft after V., and **weighed torturing the
+  innocent millers** — then stopped at their **daughter.** His moral line is
+  **captured enemies yes, innocent people in front of a child no** — the exact
+  wound his backstory turns on (the burned camp, the screams that were "not
+  only men," [sarric.md](../characters/sarric.md)). That line is the whole gap
+  between him and his built mirror **Doruk Pell**
+  ([the rival crews](../world/suartleheim-eet/maalm/encounters/tavern-rival-crews.md)), who has none
+  of it and sleeps fine. Tonight's **Hall of Two Truths**
+  ([Dream Quest](../world/suartleheim-eet/maalm/encounters/the-dream-quest.md)) — his confession, the
+  scales that don't weigh context — lands straight on it.
 
 ---
 
 # LOOSE ENDS FOR PREP
 
-- [ ] **The supply cart** — the party never dealt with it. Decide whether
-      it matters (left at the gate, rented and owed back, still loaded).
-- [x] **What Ratatat gave up** — **V. is meeting him at a nearby mill.**
-- [ ] **The mill meeting** — build it (no writeup yet) and decide how the
-      party plays it: intercept, observe, or ambush **V.**, the
-      [First Foundation](../world/nila/lore/the-first-foundation.md)'s Maalm agent
-      (`[OPEN]` who V. is). First contact with Preem's rivals. **Time race:**
-      the Dream Quest is tonight and it's mid-morning — if the party is too
-      slow, **Ratatat warns V.** and the mill turns up empty.
-- [ ] **Process the 20 rats** — dry/cure the meat before it spoils (the
-      rat-meat prop), and get the party fed (leftover Goodberries + a real
-      meal) before the ritual.
-- [ ] **Run the Dream Quest** — now hired (by Ali) at the al Qahtani shop;
-      resolve Aniess's resurrection suspicion in play. Pre-dream house scene
-      is now prepped — the **house-as-museum**, **Muntadhir's tour** (the
-      father's old-gods faith + the underground-survival legend), the
-      **small Anubis** as the other-plane component, and the **statue gift**
-      on success. [`the-dream-quest.md`](../world/suartleheim-eet/maalm/encounters/the-dream-quest.md)
-- [ ] **What Ali is hiding, and when it surfaces** — the rite failed for
-      the siblings because **they don't dream** (canon: the door of sleep);
-      `[OPEN]` is how much Ali admits and whether there's a deeper aim
-      (Aniess's **resurrection** read). Planned vehicle: **the Jasper beat**
-      — the al Qahtani ask whether Jasper has a soul / is a construct /
-      dreams, and admit they don't.
-- [ ] **Lucrecia** — new elite-caste contact. **Sarric owes a healing
-      potion** he took 50 gp for and never bought; **Aniess snubbed her.**
-      `[OPEN]` her tie to the [Second Foundation](../world/nila/lore/the-second-foundation.md).
-- [ ] **The docks — tomorrow 9 AM.** Run
-      [Departure Under Fire](../world/suartleheim-eet/maalm/encounters/docks-departure.md): a **send-off**
-      turns into a **trumped-up arrest** (illegal export of the **20 rats**),
-      the **Second Hand opens fire from the boat**, and **waves** of guards push
-      the party to **flee by boat** with **Cassia**. Surviving it **earns the
-      split-rune** (handed over after). The guards carry Ratatat's payback
-      (*"Ratatat sends his regards"*; bribe price = *"two fingers"*).
-- [ ] Carry forward from [Session 5](session-05.md): the **"last of the
-      names" scene at [Mul's tower](../characters/mul.md#scene--return-to-the-tower)**,
-      now that the party is back in Maalm.
-- [ ] The **Dask** thread — the caught gate guard from
-      [Session 4](session-04.md) — still open.
+- [ ] **The deep is open.** The party watched V. go **down the shaft into
+      the abyss** and chose not to follow. They now know a way down toward
+      the deep — Ammit's tomb, the Abyss — and that V. uses it
+      ([the deep](../world/suartleheim-eet/maalm/lore/maalm-the-elven-stronghold.md)). Seeds the
+      under-city thread the [Dream Quest](../world/suartleheim-eet/maalm/encounters/the-dream-quest.md)
+      also touches.
+- [ ] **Find V. again.** First contact is made and she got clean away into
+      the deep. She did not read the party as Preem's until after the encounter 
+      and did **not** turn or recruit
+      them; next contact is `[OPEN]`. She went down the shaft **at ~20/73 HP and
+      down to one 2nd-level slot** — hurt and nearly out of escape magic. Whether
+      she's healed and re-supplied by the time they meet again depends on how soon
+      that is.
+- [ ] **The maps — Ratatat has never landed one.** No stolen maps exist to
+      recover; his scheme has failed at every turn. Decide what that means
+      for the First Foundation's map-buying operation, and whether Ratatat
+      keeps trying.
+- [ ] **Lucrecia** — road to the mill (used); the party rested in her
+      **mansion's servants' quarters**; the **flowers errand** is open;
+      **Sarric took 50 gp to buy a healing potion, pocketed the cash, and
+      never bought one** — `[settled: he never intends to]`
+      ([Session 5](session-05.md)); `[OPEN]` her tie to the
+      [Second Foundation](../world/nila/lore/the-second-foundation.md), and what her
+      **gossip** does to the party's standing.
+- [ ] **Next: the al Qahtani mansion.** After Lucrecia's, the party means to
+      head to the [al Qahtani](../characters/the-children.md) house — their
+      employers, and the [Dream Quest](../world/suartleheim-eet/maalm/encounters/the-dream-quest.md)
+      tonight. Likely the lead-in to the rite.
+- [x] **al Qahtani standing** — folded into
+      [the children](../characters/the-children.md): finest healers in Maalm,
+      elite skin treatments, disdained lower-city charity.
+- [ ] Carried from [Session 5](session-05.md): the **Dream Quest** tonight,
+      the **docks at 9 AM tomorrow**
+      ([Departure Under Fire](../world/suartleheim-eet/maalm/encounters/docks-departure.md)), and
+      **Sarric's owed potion.**

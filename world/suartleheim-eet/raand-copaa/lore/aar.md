@@ -66,7 +66,7 @@ dragonborn seer of his own kind, so this watch-stone is his kinsman's grave — 
 sea-road watch-stones he has kept all his life. Finding it here sets up his meeting with
 Musa down in [the mines of Haals](../encounters/the-mines-of-haals.md).
 
-`[played — session 12]` The party landed at Aar and were handed the four inscriptions
+`[played — session 11]` The party landed at Aar and were handed the four inscriptions
 there. There is only one watch-stone, and it stands at Aar.
 
 ## The docks — the Hunt crews `[loose]`
@@ -140,8 +140,6 @@ The party landed at Aar. Aal can still be visited.
 
 ## Open threads
 
-- `[OPEN]` Whether the party lands at Aar or Aal — the port writeup and the watch-stone go
-  to whichever they pick.
 - `[OPEN]` What the Company ships out besides ore. The crates the
   [Second Foundation](../../../nila/lore/the-second-foundation.md) holds back at
   [Copaa](copaa.md) never reach the outbound barges; what leaves Aar by sea, the Company

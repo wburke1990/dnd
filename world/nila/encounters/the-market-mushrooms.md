@@ -5,7 +5,7 @@ status: ready
 
 # The Market Mushrooms
 
-> **Pax bought these in [session 12](../../../sessions/session-12.md)**, from a trader in
+> **Pax bought these in [session 11](../../../sessions/session-11.md)**, from a trader in
 > the Aar market, purple spots on the cap and orange gills, and Andrew means to eat them.
 > Run this whenever he does. It takes about fifteen minutes of play, split across the
 > in-game night.
@@ -22,7 +22,7 @@ trader, so Pax can do this more than once.
 **They are not the mushroom from under the elm.** The one Brother Reedhand told him not
 to eat was white with blue flecks that moved
 ([Pax's four-day vision](../../../characters/pax.md)). These are a different thing bought
-off a stall. Pax has not said he knows the difference.
+off a stall.
 
 They are a real toxin and a strong hallucinogen. One dose will not kill him.
 
@@ -120,7 +120,7 @@ say so. If Pax describes it to them afterward, let Sarric or Aniess make the con
 > You do not reach the stars. You stop under them and hang there.
 
 `[DM]` **This confirms the flat earth**, and it is a hallucination showing him what he
-already believes (`[Andrew, session 11]`). Do not treat it as evidence and do not have
+already believes (`[Andrew, session 10]`). Do not treat it as evidence and do not have
 anything in the world contradict it during the vision. Later, the horizon and the atlas
 can contradict him.
 

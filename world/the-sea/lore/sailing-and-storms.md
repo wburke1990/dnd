@@ -73,7 +73,7 @@ each round a player says what their character is doing and rolls the ability tha
 fits. Setting a course and keeping a lookout fold into whoever holds the watch;
 the old bosun's job is Deck.
 
-**Who has which job.** `[from play, session 11]` Blackacre handed the roles out when
+**Who has which job.** `[from play, session 10]` Blackacre handed the roles out when
 they sailed from Maalm, and the party are learning them as they go:
 
 | Who | Aboard |
@@ -226,7 +226,7 @@ rest at the cost of the night's progress.
 
 ---
 
-## Getting lost — the sandbox delivers
+## Getting lost
 
 A blown leg or a failed course is not a dead end. When the party runs before a
 storm, fails navigation badly, or makes for the nearest shelter, they **fetch

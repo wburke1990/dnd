@@ -6,8 +6,8 @@ status: reference
 # Lucrecia — of House Vettia
 
 > **Wealthy new-money NPC**, improvised at the table in
-> [Session 6](../sessions/session-06.md) and drawn out in
-> [Session 7](../sessions/session-07.md). A wealthy **human** of **House Vettia** — new-money in the good
+> [Session 5](../sessions/session-05.md) and drawn out in
+> [Session 6](../sessions/session-06.md). A wealthy **human** of **House Vettia** — new-money in the good
 > merchant district southwest of the star fort, the [al Qahtani](the-children.md)'s
 > neighbor — who became the party's way into [the mill](../world/suartleheim-eet/maalm/encounters/the-mill.md)
 > — she has her garden grain milled there, and lent her servant Daniel to guide
@@ -28,7 +28,7 @@ status: reference
   She takes the **elven old families** for the true elite, and holds the lower
   city in contempt.
 - `[settled]` **Wealthy, with a mansion and servants.** The party rested in
-  her **servants' quarters** while she finished errands in the city (S7). Her
+  her **servants' quarters** while she finished errands in the city (S6). Her
   man **Daniel** runs her household errands, the grain among them.
 - `[settled]` She grows **grain in her garden** and has it milled at the
   founder houses' [garden-grain grinder](../world/suartleheim-eet/maalm/encounters/the-mill.md) for her
@@ -97,8 +97,8 @@ status: reference
 - **The way to the mill** — her servant **Daniel** guided them in on his
   afternoon grain run, clean cover behind a delivery
   ([the mill](../world/suartleheim-eet/maalm/encounters/the-mill.md)).
-- **A short rest** in her mansion's servants' quarters (S7).
-- **50 gp** (S6) meant for a **healing potion** — offered first to Aniess, who
+- **A short rest** in her mansion's servants' quarters (S6).
+- **50 gp** (S5) meant for a **healing potion** — offered first to Aniess, who
   ignored her, then to **Sarric**, who **pocketed it** and bought nothing. He
   owes a potion that doesn't exist.
 - **The flowers errand** — an open job if the party wants her favor, or her
@@ -117,7 +117,7 @@ status: reference
   party's route to a First Foundation agent (V.) is either coincidence or not.
 - `[OPEN]` **Reputation** — her gossip spreads the mill fight through the
   elite; who hears it, and whether it costs or buys the party anything.
-- `[loose]` **Aniess snubbed her** (S6) — a slighted noble, a bridge to mend
+- `[loose]` **Aniess snubbed her** (S5) — a slighted noble, a bridge to mend
   or burn.
 - `[loose]` **Sarric's owed potion** — the 50 gp he pocketed is a lie waiting
   to surface.

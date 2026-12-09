@@ -98,7 +98,7 @@ This has significant implications:
 
 ## Languages — what carries over, and what does not
 
-`[settled — Will, session 11, corrected after]` Came up when Greg asked whether Aniess
+`[settled — Will, session 10, corrected after]` Came up when Greg asked whether Aniess
 could speak to the merfolk. **She can.**
 
 **Primordial is the one language that spreads across four dialects**, and this is the
@@ -122,7 +122,7 @@ that lives in the sea.
 
 ### What the demons call Abyssal
 
-`[settled — Will, session 11]` **The demons call their own language the language of the
+`[settled — Will, session 10]` **The demons call their own language the language of the
 making.** Not the language of the Abyss and not the demons' tongue — the tongue the world
 was made in, which they hold they still speak and everyone else has lost.
 
@@ -310,4 +310,4 @@ The poem is a children's lullaby about sailing through stars in a wooden shoe. T
 
 ---
 
-*End of House Rules and World Mechanics document.*
+

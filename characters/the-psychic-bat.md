@@ -46,7 +46,7 @@ for the year** of the quest. The mirror tell, in hindsight: the next crew — th
 stairs by *their* familiar, a **centipede,** which had carried *their* summons-note
 the same way (see [Session 1](../sessions/session-01.md)). Note the difference: all
 three **murmur to their hosts,** but only Jasper *knows* his bat talks — **Calix
-hears his toad as God, Pim hears his centipede as his own drugs** — and to everyone
+hears her toad as God, Pim hears his centipede as his own drugs** — and to everyone
 else the toad and centipede stay mute. **[settled — played]**
 
 The familiar is the **closest thing to a DM-character** the party carries — a
@@ -88,7 +88,7 @@ The amulet round Jasper's neck reads conjuration too, which is also correct and 
 nobody anything.
 
 *(Find Familiar lets the caster choose a celestial, fey or **fiend** spirit, so a fiend
-familiar breaks no rule. That is what makes the cover hold up under scrutiny.)*
+familiar breaks no rule.)*
 
 **Detect Evil and Good is what catches him.** It gives the presence and **location of any
 fiend within 30 feet**, needs no ruling, and does not care that he is invisible —
@@ -96,7 +96,7 @@ fiend within 30 feet**, needs no ruling, and does not care that he is invisible 
 says Jasper's bat is a fiend, and that is the thread.
 
 **And it is deniable.** Jasper can answer that the amulet came from a wizard and wizards
-bind what they like. The tell is available and shruggable, which is the right shape for it.
+bind what they like.
 
 **Why it has not fired in eleven sessions.** Detect Magic's aura step needs a **visible**
 creature, and a quasit turns invisible at will. Nobody has looked, and when someone does
@@ -125,7 +125,7 @@ pointing.
 - Lock **who voices it** — offered to sankaku ("the voice of the summon"); the
   other DM floated playing "the bat" too. **[loose]**
 - **Named — Batrick.** `[settled — play]`
-- **How it reports to Preem.** `[settled — play, S10]` A **quasit has no innate telepathy** —
+- **How it reports to Preem.** `[settled — play, S9]` A **quasit has no innate telepathy** —
   its kit is Magic Resistance, Invisibility, Scare, Shape-Shift, Rend, and languages Abyssal
   and Common. Its only telepathic channel is the **find-familiar bond with its caster
   (Jasper)**, which is no use for reaching Preem, and Jasper isn't in on it. So Batrick can't
@@ -134,7 +134,7 @@ pointing.
   stone**, used at the **next long rest** — his one private window. *(Note: "only Jasper
   hears it" is Batrick hiding his voice from the party, not a telepathy limit — those are
   separate.)*
-- **How much it has told Preem.** `[S10]` It has **not yet** reported the party's
+- **How much it has told Preem.** `[S9]` It has **not yet** reported the party's
   **double-agent deal with V.** — that goes up at the **next long rest** (via the stone),
   and only then does Preem's side learn they turned and start playing them as triple agents
   (see [V. — Second Contact](../world/suartleheim-eet/maalm/encounters/v-second-contact.md)).

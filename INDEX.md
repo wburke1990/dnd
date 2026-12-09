@@ -414,28 +414,27 @@ Sailing, weather, fleets and what lives in the water.
 
 | File | Status | What it is |
 |---|---|---|
-| [session 17](sessions/session-17.md) | `draft` | The party meet satyrs in the peach grove around Brauron, and the talk ends in a quarrel |
-| [session 18](sessions/session-18.md) | `draft` | The party fight five mounted hunters in the preserve and take two of them prisoner |
-| [session 19](sessions/session-19.md) | `draft` | The party's first day in the game preserve, and the fight at the ford |
-| [session 20](sessions/session-20.md) | `draft` | The ford fight ends, the party meet Setha, ride the shrines, and open a peach at the tree |
+| [session 16](sessions/session-16.md) | `draft` | The party meet satyrs in the peach grove around Brauron, and the talk ends in a quarrel |
+| [session 17](sessions/session-17.md) | `draft` | The party fight five mounted hunters in the preserve and take two of them prisoner |
+| [session 18](sessions/session-18.md) | `draft` | The party's first day in the game preserve, and the fight at the ford |
+| [session 19](sessions/session-19.md) | `draft` | The ford fight ends, the party meet Setha, ride the shrines, and open a peach at the tree |
 | [session 01](sessions/session-01.md) | `played` | Meet Preem, take the names commission, and the rat man escapes |
 | [session 02](sessions/session-02.md) | `played` | The road to the Valley of the Kings, the Set-beast, and Tomb I cleared |
 | [session 03](sessions/session-03.md) | `played` | Tombs II and III — the cave lions and the mummy Kethara |
-| [session 04](sessions/session-04.md) | `played` | Insight checks at Maalm's gates catch a guard who knows the rat man |
-| [session 05](sessions/session-05.md) | `played` | Tomb IV cleared, and the akhekh on the road home is talked down |
-| [session 06](sessions/session-06.md) | `played` | The square ambush wins the Second Hand, and Ratatat loses two fingers |
-| [session 07](sessions/session-07.md) | `played` | Tea with Lucrecia at the bank, then first contact with V. at the mill |
-| [session 08](sessions/session-08.md) | `played` | The Dream Quest begins — the river of stars and the first four gates |
-| [session 09](sessions/session-09.md) | `played` | Gates Five and Six, the Hall of Two Truths, and Ammit eats Ghassan's heart |
-| [session 10](sessions/session-10.md) | `played` | V.'s offer at the coffeehouse, the docks, and the lost map at Preem's tower |
-| [session 11](sessions/session-11.md) | `played` | Ship's roles handed out, then the burning wreck outside Maalm and the merfolk fight |
-| [session 12](sessions/session-12.md) | `played` | Rustam killed to end the sepsis, and his body dragged through Aar to his brother's door |
-| [session 13](sessions/session-13.md) | `played` | The evening at the Tally House, the two rival crews drunk, and the party take the theft |
-| [session 14](sessions/session-14.md) | `played` | A session with Greg — Aniess and Setha talk, then the walk with Beartholomew |
-| [session 15](sessions/session-15.md) | `played` | Out of Aar without the knife, the storm that snapped the mast, and the bell under the island |
-| [session 16](sessions/session-16.md) | `played` | The whole session is the fight on the hilltop, and the tree is cut down |
+| [session 04](sessions/session-04.md) | `played` | Tomb IV cleared, and the akhekh on the road home is talked down |
+| [session 05](sessions/session-05.md) | `played` | The square ambush wins the Second Hand, and Ratatat loses two fingers |
+| [session 06](sessions/session-06.md) | `played` | Tea with Lucrecia at the bank, then first contact with V. at the mill |
+| [session 07](sessions/session-07.md) | `played` | The Dream Quest begins — the river of stars and the first four gates |
+| [session 08](sessions/session-08.md) | `played` | Gates Five and Six, the Hall of Two Truths, and Ammit eats Ghassan's heart |
+| [session 09](sessions/session-09.md) | `played` | V.'s offer at the coffeehouse, the docks, and the lost map at Preem's tower |
+| [session 10](sessions/session-10.md) | `played` | Ship's roles handed out, then the burning wreck outside Maalm and the merfolk fight |
+| [session 11](sessions/session-11.md) | `played` | Rustam killed to end the sepsis, and his body dragged through Aar to his brother's door |
+| [session 12](sessions/session-12.md) | `played` | The evening at the Tally House, the two rival crews drunk, and the party take the theft |
+| [session 13](sessions/session-13.md) | `played` | A session with Greg — Aniess and Setha talk, then the walk with Beartholomew |
+| [session 14](sessions/session-14.md) | `played` | Out of Aar without the knife, the storm that snapped the mast, and the bell under the island |
+| [session 15](sessions/session-15.md) | `played` | The whole session is the fight on the hilltop, and the tree is cut down |
 | [player messages earth dreams](sessions/player-messages-earth-dreams.md) | `reference` | Chat messages to Jeremy and Andrew offering Sarric and Pax inherited dreams |
-| [recap sessions 01 20](sessions/recap-sessions-01-20.md) | `reference` | Player-facing timeline of sessions 1 to 20, written for the group's Discord |
+| [recap sessions 01 19](sessions/recap-sessions-01-19.md) | `reference` | Player-facing timeline of sessions 1 to 19, written for the group's Discord |
 
 ## references
 

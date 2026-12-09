@@ -213,7 +213,7 @@ any of them can go into a handout verbatim.
 **Already used.** *Beowulf*'s lay of the last survivor — "Hold thou, O Earth,
 now heroes may not, the wealth of the race!" (tr. Francis Gummere, 1910) — is
 [Bedraageon](../world/suartleheim-eet/maalm/lore/bedraageon-square.md)'s
-grave inscription, read in [session 6](../sessions/session-06.md). Don't use it for
+grave inscription, read in [session 5](../sessions/session-05.md). Don't use it for
 another death.
 
 **The Last Thinker's dying line comes out of this list, and David picks it.**

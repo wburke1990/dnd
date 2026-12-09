@@ -63,7 +63,7 @@ If you learn something worth remembering across sessions, add it here.
   sessions there have been; increment `NN` yourself off the
   highest-numbered existing `sessions/session-*.md`, and add the row to
   `sessions/README.md`. In-game continuity across a session break is normal
-  — a new session can pick up the same in-game day (e.g. S7 continued S6's
+  — a new session can pick up the same in-game day (e.g. S6 continued S5's
   afternoon). Only the session logs are numbered; content/prep files
   (`encounters/`, `characters/`, `lore/`) are not.
 - **Never rewrite what a player wrote about their own character.** The
@@ -634,7 +634,7 @@ Content is filed **by place**, because that is how the campaign moves:
   `README.md` indexing that region.
   - `suartleheim-eet/` — the SE landmass and the campaign's home ground. It
     subdivides by locality because its arcs are at different stages:
-    `maalm/` (played out, sessions 1–10), `brauron/` (the arc being prepped
+    `maalm/` (played out, sessions 1–9), `brauron/` (the arc being prepped
     now; off the map, on the coast north of Raand), and `raand-copaa/`.
   - `musleheim/`, `kuru/`, `lonka/`, `kalikhat/`, `the-sea/` — not yet visited.
   - `nila/` — everything not tied to a place: the campaign overview, the

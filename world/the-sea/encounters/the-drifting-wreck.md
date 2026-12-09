@@ -5,8 +5,8 @@ status: played
 
 # The Drifting Wreck
 
-> **Run and finished.** [Session 11](../../../sessions/session-11.md) was the merfolk
-> fight on deck; [session 12](../../../sessions/session-12.md) was the hold, Rustam, and
+> **Run and finished.** [Session 10](../../../sessions/session-10.md) was the merfolk
+> fight on deck; [session 11](../../../sessions/session-11.md) was the hold, Rustam, and
 > the body. Blackacre's player was absent for §6, so Rustam recognizing him never
 > happened and the party carry that to him second-hand. Sarric killed Rustam to end the
 > sepsis, and the body went to Ruslan in Aar rather than into the sea.
@@ -133,7 +133,7 @@ his mouth on the deck. It comes from Ruslan, in Aar, afterward.
 
 **He was in Maalm.** He watched a bloodied party come up the street, a dragonborn druid
 among them, going to Lucrecia's house
-([session 07](../../../sessions/session-07.md)). He sailed the next morning, one day
+([session 06](../../../sessions/session-06.md)). He sailed the next morning, one day
 ahead of them.
 
 **He gave Sayid the name.** When they had him below with the others and asked their
@@ -405,7 +405,7 @@ yesterday, standing away north, towing two spars each.
 
 ### The sharks `[added 8/25]`
 
-**In session 11 it went to a fight, so §7 above is spent** — five merfolk are dead, one
+**In session 10 it went to a fight, so §7 above is spent** — five merfolk are dead, one
 got away, and there is nobody left in the water to bargain with. What is in the water
 instead is blood. The merfolk have been putting the ship's **fourteen dead** over the side
 all morning, and now their own dead are down there with them.
@@ -456,7 +456,7 @@ Aar is several days off and this is a hot coast, so the choice has a clock on it
 - **Days three and four.** The skin slips off in sheets when he is handled. The swelling
   peaks. If the gas has nowhere to go the belly splits.
 
-Bodies do not explode. They swell and leak, and the belly ruptures. By the second morning
+They swell and leak, and the belly ruptures. By the second morning
 the smell fills the deck, and the party bury him at sea after all — which he asked them
 not to do.
 

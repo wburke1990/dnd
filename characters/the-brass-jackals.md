@@ -10,7 +10,7 @@ status: reference
 > where they started, and stuck in port without a boat. The party first met
 > them on Preem's stairs in [session one](../sessions/session-01.md) and drank
 > with them at the Tally House in Aar in
-> [session 13](../sessions/session-13.md).
+> [session 12](../sessions/session-12.md).
 >
 > **This sheet is the reference.** The scene material — appearance, hook lines,
 > the full backstory of each member, the DM-only paragraphs — is in
@@ -159,11 +159,11 @@ is Preem's — each crew is led up those stairs by its own familiar, and the
 centipede carried the Jackals' summons the way the bat carried the party's
 ([session 1](../sessions/session-01.md)).
 
-`[played]` **Session 13 — the evening at the Tally House, Aar.** Both crews and the
+`[played]` **Session 12 — the evening at the Tally House, Aar.** Both crews and the
 party in one room. What happened:
 
 - **The opening.** Mogg was up on a bench mid-saga and the room was listening, and
-  Doruk was drunk and huffing at it from the Writ's end. Nobody started anything.
+  Doruk was drunk and huffing at it from the Writ's end.
 - **Pax and Pim got on.** They compared hearing voices, and **Pax gave him a
   mushroom** — one of the large purple-spotted, orange-gilled ones from the market.
    **Pax met the centipede** and does not know what it is.
@@ -180,7 +180,7 @@ party in one room. What happened:
   evening and nobody told either of them the other's part in the burnings
   ([the fight](../world/suartleheim-eet/raand-copaa/encounters/the-run-to-copaa.md#the-fight--doruk-and-mogg-run)).
 
-`[played]` **Session 15 — the party sailed and the Jackals did not.** The party left
+`[played]` **Session 14 — the party sailed and the Jackals did not.** The party left
 Aar by sea. The Jackals are broke, have no berth, and are still there.
 
 ## What each side knows
@@ -210,7 +210,7 @@ Aar by sea. The Jackals are broke, have no berth, and are still there.
 
 1. **Sefi.** Help the kid and the Jackals will be grateful. Leave her and she keeps
    going down shafts she is not ready for. Veska wants to keep her alive.
-2. **Pim's mushroom.** Pax handed him something. Nothing has come of it yet.
+2. **Pim's mushroom.** Pax handed him something.
 3. **The boat.** Fix it, buy them passage, or leave them on the beach.
 4. **Work out what the centipede is.** Same thread as Calix's toad. Free it or kill
    it and Preem loses his spy on the crew he does not trust.

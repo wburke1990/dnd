@@ -109,7 +109,7 @@ wants to go drinking.
 
 ## The memory Aniess lost `[run]`
 
-At the offering bowl in [session 8](../sessions/session-08.md), Aniess summoned a mug of
+At the offering bowl in [session 7](../sessions/session-07.md), Aniess summoned a mug of
 beer and gave up **the memory of a night out with her friends** — and lost it for good.
 Beartholomew is one of those friends, and **he remembers that night.**
 
@@ -154,7 +154,7 @@ and get the order back. He wants it taken tonight.
   the night out she gave up.
 - **[The godstone dagger](../world/suartleheim-eet/raand-copaa/encounters/the-godstone-dagger.md)** —
   he asks the party to take the knife.
-- **[Session 8](../sessions/session-08.md)** — the offering bowl, and the memory she paid.
+- **[Session 7](../sessions/session-07.md)** — the offering bowl, and the memory she paid.
 - **[Kuru & the phoenix](../world/kuru/lore/kuru-and-the-phoenix.md)** — what godstone is and
   why the Church cannot make more of it.
 - **[Aar](../world/suartleheim-eet/raand-copaa/lore/aar.md)** — the port he guards, the canal,

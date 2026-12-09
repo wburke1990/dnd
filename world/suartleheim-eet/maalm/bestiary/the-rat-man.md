@@ -5,11 +5,11 @@ status: completed
 
 # The Rat Man — Ratatat, the Rat Caller
 
-> **Recurring antagonist.** The rat-headed humanoid who has been ambushing
+> **Recurring antagonist.** The rat-headed humanoid has been ambushing
 > [Preem](../../../../characters/preem.md)'s crews on the tower steps since
-> [Session 1](../../../../sessions/session-01.md) — he **ambushes** departing crews for their
-> **gifts (the maps above all)** — though he has **yet to land one** — brings **his rats,** **pays the square's
-> guards** for muscle, and **flees rather than dies.** 🔒 He's a **useful
+> [Session 1](../../../../sessions/session-01.md). He goes after departing crews for their
+> **gifts, the maps above all,** and has **yet to take one**. He brings **his rats,** **pays
+> the square's guards** for muscle, and **flees rather than dies.** 🔒 He's a **useful
 > idiot:** a buyer he knows only as **"V."** pays him to steal Preem's **maps,**
 > and Ratatat asks no questions. He has **no idea** V. is an agent of the
 > [First Foundation](../../../nila/lore/the-first-foundation.md), Preem's wronged rivals —
@@ -27,7 +27,7 @@ status: completed
 ## Who he is — reconciling the card with canon
 
 - `[settled]` **He's the rat man.** The "Scatter!" reaction (bolt at low HP) is
-  his established **run-don't-die** behavior across Sessions 1–4; the rats are
+  his established **run-don't-die** behavior across Sessions 1–2; the rats are
   "his rats"; the card itself flags him as a **recurring informant/villain.** He
   fits the campaign's rat man exactly.
 - `[settled]` **Name:** **Ratatat** (David named him at the table). Keep **"the
@@ -55,7 +55,7 @@ status: completed
     ruthless — so the Foundation runs **compartmentalized:** agents don't know
     each other, and they handle real comms **by magic,** leaving no network to
     roll up). V. keeps Ratatat at arm's length precisely so a captured thief is a
-    dead end. The caught [gate guard](../../../../sessions/session-04.md) and Ratatat both
+    dead end. The caught [gate guard](../../../../sessions/session-02.md) and Ratatat both
     point at **V. and no further.** `[settled — chat]` V. is a hooded human
     **[First Foundation](../../../nila/lore/the-first-foundation.md)** agent (a level-10 Arcane
     Trickster) working under the alias **V.**; `[OPEN]` her real name.
@@ -197,6 +197,6 @@ drop to 8 to taste, or omit entirely for a smoother fight.
   the buyer Ratatat is meant to fence Preem's maps to: a **hooded human woman, a level-10 Arcane
   Trickster,** working under the **alias V.** They meet in the under-city tunnels by
   an artisanal mill — now written up as [The Mill](../encounters/the-mill.md). The
-  [gate-guard lead](../../../../sessions/session-04.md) and Ratatat both point here, and the
+  [gate-guard lead](../../../../sessions/session-02.md) and Ratatat both point here, and the
   trail **ends here** (V. is compartmentalized; no network above to uncover).
   `[OPEN]` her real name.
