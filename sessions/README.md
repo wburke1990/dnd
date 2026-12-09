@@ -132,5 +132,6 @@ the **rat man**, who's a real recurring antagonist but not yet statted).
 | [session 15](session-15.md) | `played` | Out of Aar without the knife, the storm that snapped the mast, and the bell under the island |
 | [session 16](session-16.md) | `played` | The whole session is the fight on the hilltop, and the tree is cut down |
 | [player messages earth dreams](player-messages-earth-dreams.md) | `reference` | Chat messages to Jeremy and Andrew offering Sarric and Pax inherited dreams |
+| [recap sessions 01 20](recap-sessions-01-20.md) | `reference` | Player-facing timeline of sessions 1 to 20, written for the group's Discord |
 
 <!-- END GENERATED INDEX -->
