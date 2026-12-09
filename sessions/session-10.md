@@ -223,8 +223,8 @@ fetch a new map**, and they talked in a **ground-floor study** while it was foun
 
 ## Bedragon's grave `[Will, 12/8]`
 
-The party found the grave of Bedragon, the dragonborn founder of Maalm. A tapestry there
-shows him killing Ammit.
+The party found a fountain with a plaque that marks the grave of Bedragon, the dragonborn
+founder of Maalm. A tapestry in the coffeehouse shows him killing Ammit.
 
 ## Session end — leaving Mul; next session ahead
 

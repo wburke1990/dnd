@@ -17,7 +17,7 @@ Discord message.
 - **S6** You saved the crew of the Second Hand from an ambush and captured Ratatat, the rat man. Sarric questioned him, Jasper cut off two of his fingers, and the city watch took him away.
 - **S7** You had tea with Lucrecia at the bank. Daniel guided you to the Mill, where you met V. She took Jasper hostage, Sarric's crit drove her off, and she escaped down a shaft. Sarric threw Ratatat's fingers down the shaft.
 - **S8–9** You ran the Dream Quest for Ghassan al Qahtani: six gates on a river of stars, and confessions in the Hall of Two Truths. Aniess gave up a memory at the offering bowl. You lingered in the hall, and Ammit ate Ghassan's heart. Each of you got 100 gp and the friendship of the al Qahtani.
-- **S10** V. asked you to work against Preem, and you said yes. She gave Sarric a sending stone and pickpocketed Preem's atlas from Blackacre. You learned of the suffering of Jasper's people and the tomatoes of leprosy. Bellington, Mul's librarian, gave you a new map. You found the grave of Bedragon, the dragonborn founder of Maalm, and a tapestry showed you how he killed Ammit.
+- **S10** V. asked you to work against Preem, and you said yes. She gave Sarric a sending stone and pickpocketed Preem's atlas from Blackacre. You learned of the suffering of Jasper's people and the tomatoes of leprosy. Bellington, Mul's librarian, gave you a new map. You found the fountain and plaque at the grave of Bedragon, the dragonborn founder of Maalm. A tapestry in the coffeehouse showed you how he killed Ammit.
 ```
 
 ```
