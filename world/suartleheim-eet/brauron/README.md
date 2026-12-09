@@ -26,4 +26,10 @@ The peach town, the game preserve and the hell-tree. Off the map, on the coast n
 | [the lapis writ on the path run sheet](encounters/the-lapis-writ-on-the-path-run-sheet.md) | `draft` | The party meet the Lapis Writ riding back from the hell-tree, about to hunt the boar |
 | [the peach town](encounters/the-peach-town.md) | `draft` | The last town before the poison deadland, and its Artemis temple |
 
+### Image prompts
+
+| File | Status | What it is |
+|---|---|---|
+| [the dragon under the tree](prompts/the-dragon-under-the-tree.md) | `draft` | The illusory dragon in the dark room under the hell-tree, one eye on the party |
+
 <!-- END GENERATED INDEX -->

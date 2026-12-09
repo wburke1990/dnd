@@ -47,7 +47,9 @@ A comet-stone normally grows into a god — a cosmic beast that a people descend
 (see [lineages & afterlives](../../../nila/lore/lineages-and-afterlives.md)). The **True Giants** — the world's oldest people, who become mountains
 when they die — tore this one apart before it could land (see
 [Kronos and Uranus](../../../../handouts/kronos-and-uranus.md)). A tree grew up where the torn body fell, and its mind stayed
-alive in the wood. Over thousands of years the roots grew down until they reached hell,
+alive in the wood. 🔒 `[Will, 12/9]` **The god was a dragon.** The broken stone at the
+foot of the stair is what is left of its body, and the dragon the stone shows in its
+room shows the god when it was alive. Over thousands of years the roots grew down until they reached hell,
 and then the tree began to fruit. The god fell in
 the first pass, so it is older than the gnomes and the Muspel empire. `[OPEN]` exact date.
 
@@ -290,8 +292,7 @@ Then, to the party:
 
 > "Where did you get the dogs?"
 
-`[DM]` Corvin climbed for a fruit and picked it by hand. Nobody has cut into the
-tree, so the demons watch from a few paces off. The Second Hand have been at the tree two
+`[DM]` Corvin climbed for a fruit and picked it by hand. The tree is uncut, so the demons watch from a few paces off. The Second Hand have been at the tree two
 hours: each has taken the sickness three times (below), so take 10 off each of their hit points. They fight beside the party if a fight starts
 ([the alliance](../../../../characters/the-second-hand.md#the-alliance--and-the-anti-tpk-lever)).
 
@@ -329,17 +330,17 @@ Cassia's lines are the same as in branch A, once she sees the party's antlers.
 
 **Eight manes and four dretches** live among the roots
 ([the roster](../../../nila/bestiary/available-demons.md)). Each came out of a fruit that
-split while nobody was at the tree, and it hardened before anyone gave it water or a
+split when no one was at the tree, and hardened before it was given water or a
 name (see
 [what comes out of the fruit](#what-comes-out-of-the-fruit)).
 
 - **At first they only watch.** They watch the party from a few paces off, and
   follow anyone who walks around the tree.
 - **They fight if someone attacks one of them, or cuts into the tree or its roots.**
-  Picking a fruit by hand does not set them off. When they attack, the tree says line
+  They let a character pick a fruit by hand. When they attack, the tree says line
   4 or 5 ([the muttering](#the-muttering)).
 - `[proposed]` **Water.** They crowd toward anyone who pours water, and lick it off the
-  ground. One that is drinking does not attack.
+  ground. A demon stops attacking while it drinks.
 
 ---
 
@@ -600,7 +601,7 @@ the wording out, and leave them alone on a style pass.
 **The water.** In the Three Citrons the maiden asks for water and vanishes when it comes
 too slowly. The newborn also asks for water:
 
-- **If someone gives it water in the round it asks** — it keeps talking as long as someone pours. The party has only the water in the skins they carried across
+- **If someone gives it water on the same round it asks for it** — it keeps talking as long as someone pours. The party has only the water in the skins they carried across
   the deadland.
 - **No water** — it stops speaking and hardens. After that it fights or burrows into the
   ground, and if it was named it guards that name from then on.
@@ -618,10 +619,10 @@ that is the DM's call. See [the roster](../../../nila/bestiary/available-demons.
 ground. The demons that came out of them hardened days or years ago into **Manes** (CR
 1/8) and **Dretches** (CR 1/4). They sit in the branches and among the roots. The party fights them at the tree.
 
-**More than one fruit.** Preem pays for one name. Every fruit past the first is another
+**More than one fruit.** Preem pays for one name. Each fruit past the first lets another
 demon loose in the world. `[OPEN]` whether a loose demon comes back to the tree.
 
-**Brauron's founder came out of this tree.** A fruit fell in the river and
+**Brauron's founder was born from a fruit of this tree.** A fruit fell in the river and
 floated down out of the deadland to an old gnome couple, who gave the child water and raised
 him as **Momotarō**. His statue is in the square the party walked through two days ago.
 See [the founding of Brauron](../lore/the-founding-of-brauron.md).
@@ -648,6 +649,9 @@ gives him hit points instead of taking them. See
 At the base of the tree a **stair goes down** inside the roots. It has **two flights
 with a landing between**. The **broken stone** — the comet-stone, the god's body — lies
 in a room at the foot of the second flight.
+
+🔒 `[Will, 12/9]` **A false wall closes the head of the stair and blocks the
+daylight.** Below it the party see only by the light they carry.
 
 The Qur'an's **[Zaqqum](../../../../handouts/the-tree-of-zaqqum.md)**, As-Saffat
 37:62–68 in Arberry's words, is cut into the wood in order: two verses on the first
@@ -693,8 +697,18 @@ then on top of it they have a brew of boiling water,
 then their return is unto Hell.
 ```
 
-When the party come into the room, the stone casts ***Illusory Dragon***. A Huge dragon
-made of shadow stands over the broken stone.
+When the party come into the room, the stone casts ***Illusory Dragon***.
+🔒 `[Will, 12/9]` A Huge dragon lies curled where the stone is. Its head lies flat on
+the floor, turned so that the party see only one of its eyes. The upper lid hangs half down over the eye. A few scales catch the party's
+light, and the rest of the body is in the dark.
+([The image prompt](../prompts/the-dragon-under-the-tree.md).)
+
+Pax sees the broken stone with the sky sense, large and glowing. The others see the
+dragon. When the illusion ends at the end of its minute, the stone casts it again on its
+next turn, and for that moment the others see the stone.
+
+**What the dragon says.** The stone is insane. The dragon speaks only lines rolled on
+[the muttering](#the-muttering) table.
 
 Pieces broken off the stone lie on the floor around it. They are the only things of
 value under the tree. Taking one angers the stone (below).
@@ -712,8 +726,9 @@ comes from a different god, and it can make new warforged too.
 ## How the stone defends itself
 
 The stone drives the party back up the stair. It casts illusions until they leave. It
-casts each spell once each time the party come down the stair, and can keep all of them
-going at the same time.
+casts each spell once each time the party come down the stair, except the dragon, which
+it casts again whenever it ends. It can keep all of them
+active at once.
 
 **The stone's spell save DC is 15.**
 
@@ -733,7 +748,7 @@ landing.** The stone casts it once on each character except Pax. Each makes a Wi
 
 **[*Illusory Dragon*](https://dnd5e.wikidot.com/spell:illusory-dragon), in the room with
 the stone** (*Xanathar's Guide to Everything*). It lasts **1 minute**, and the stone
-casts it once a descent.
+casts it again each time it ends, while anyone is in the room.
 
 - **Fear.** When the dragon appears, each character who can see it makes a Wisdom save
   or is frightened of it for 1 minute. A frightened character who ends their turn out of
@@ -743,7 +758,7 @@ casts it once a descent.
   breathe a 60-foot cone during the move: Intelligence save, **7d6 necrotic**, half on a
   success. `[DM]` The stone is insane, and it breathes when it wants to. Use the
   breath when the party ignore the dragon or walk past it, or when they come back into
-  the room after shaking off the fear.
+  the room after the fear ends.
 - **Seeing through it.** Attacks miss it. A character who uses an action to examine it
   makes an Investigation check against DC 15. On a success they see through it and have
   advantage on saves against the breath.
