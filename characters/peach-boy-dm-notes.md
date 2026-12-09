@@ -12,16 +12,16 @@ holds Will's prep, and the options Will sent David on 12/8.
 
 ## His name and Preem `[Will, 12/8]`
 
-David gave the name **Shundorbonn** as Peach Boy's real name. `[OPEN]` Whether that is his
-true name, and whether he tells it to anyone, is David's decision. Will told David to think
-before he gives it out.
+🔒 **Shundorbonn is Peach Boy's true name** `[Will, 12/8]`. `[OPEN]` Whether he tells it
+to anyone is David's decision. Will told David to think
+before he tells anyone.
 
 - **[Batrick](the-psychic-bat.md) works for [Preem](preem.md).** Preem binds him every year
   with *Planar Binding*, and he has to do what Preem says. Batrick very likely has orders to
   learn the true names of other demons.
-- **Peach Boy and Batrick know each other as demons on sight**, and they can talk
+- **Peach Boy and Batrick each recognise the other as a demon on sight**, and they can talk
   telepathically.
-- **If Peach Boy's true name reaches Preem, Preem can bind him at any time.** Preem can
+- **If Preem learns Peach Boy's true name, Preem can bind him at any time.** Preem can
   summon him by name from anywhere into an inverted magic circle. He then uses Portent to
   make Peach Boy fail the save against *Planar Binding*.
 
