@@ -27,13 +27,13 @@ CON saves against DC 13: a 12 (fail) and an 18 (pass).
 
 ## The ford
 
-The party reach the ford on the charmed hounds. On the far bank the Brass Jackals are
-fighting a shambling mound. Sefi is inside it, and a crocodile has Pim. David adds
+The party reach the ford on the charmed hounds, riding out of a mist Pax made
+`[Will, 12/8]`. On the far bank the Brass Jackals are fighting a shambling mound. Sefi is inside it, and a crocodile has Pim. David adds
 a fourth crocodile to the river.
 
 - **Blackacre shapes the water** so the crocodile cannot drown Pim.
-- **Jasper kills the crocodile holding Pim.** He pulls its jaws apart and throws the
-  carcass to the tigers. They leave it and keep circling. These are Sundarbans tigers, and
+- **Jasper kills the crocodile holding Pim.** He pulls its jaws apart, then uses Action
+  Surge to throw the carcass to the tigers. They leave it and keep circling. These are Sundarbans tigers, and
   they eat people.
 - **Sarric kills a crocodile** with a bow shot, a natural 20.
 - **Pax kills a crocodile with his fists**, blind, from the saddle.
