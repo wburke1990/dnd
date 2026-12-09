@@ -25,7 +25,7 @@ The party fight five Maalm hunters on great hounds in
 
 ## The leader's house
 
-The hunters belong to **House Varek**, a Maalm noble house. The leader is a son of the house. The noble houses came to Maalm with
+The hunters belong to **House Varek**, a Maalm noble house. The leader is a son of the house. House Varek came to Maalm with
 Bedragon.
 
 `[DM, after the session]` What happens next, away from the party:
@@ -52,7 +52,8 @@ Bedragon.
 - Sarric names his hound **Jubjub**.
 - Blackacre names his **Don Junior**, then renames it **New Boat**.
 - Jasper names his **Ivan**.
-- Aniess and Pax name the other two hounds next week.
+- Aniess names hers **Vespera**. She is female. `[Will, 12/8]`
+- Pax names his **Gretzky**. `[Will, 12/8]`
 
 ## On the bodies
 
