@@ -33,11 +33,13 @@ Play resumes on Jasper's turn. The Jackals now use their level 4 stat blocks.
 
 The party meet [Setha](../characters/the-lapis-writ.md) and the Writ, and the two crews talk.
 
-- **The party see Calix's quasit.**
+- **The party see that Calix has a new quasit.**
 - **The party tell Setha they left the Varek son naked and tied to a tree for the tigers.**
   She is annoyed that they took some of her glory, and glad he is likely dead. `[Will, 12/8]`
 - **Mogg tells the party that Doruk**, the Writ member matched to Sarric, **used to ride with the dwarf parties** that burned orc
   villages across Suartleheim Eet.
+- **The party head off a fight after Mogg says this, and save the Jackals again.**
+  `[Will, 12/8]`
 
 ## The shrines
 

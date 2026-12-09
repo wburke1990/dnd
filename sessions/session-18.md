@@ -14,6 +14,8 @@ The party fight five Maalm hunters on great hounds in
 
 ## The fight
 
+- **Halen and the Ninth attack the party as the hunt begins.** `[Will, 12/8]`
+
 - **Sarric casts *Animal Friendship* on all five hounds.** Four buck their riders and run to
   him to eat rat jerky. The fifth stays charmed with its rider still in the saddle.
 - The four thrown riders go for Sarric on foot.
@@ -52,7 +54,7 @@ Bedragon.
 - Sarric names his hound **Jubjub**.
 - Blackacre names his **Don Junior**, then renames it **New Boat**.
 - Jasper names his **Ivan**.
-- Aniess names hers **Vespera**. She is female. `[Will, 12/8]`
+- Aniess names hers **Vespera**. The hound is female. `[Will, 12/8]`
 - Pax names his **Gretzky**. `[Will, 12/8]`
 
 ## On the bodies

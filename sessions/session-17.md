@@ -11,8 +11,12 @@ The party roam the peach grove around [Brauron](../world/suartleheim-eet/brauron
 They meet a group of satyrs who are in town for the hunt. The satyrs talk with the party,
 and the talk ends in a quarrel.
 
-They spend the rest of the day exploring the town and meeting people. They sneak into the
-kennels and charm ten giant hunting dogs, and take a long rest in the dormitories in Brauron. They go to the temple the next morning. `[Will, 12/8]`
+They watch the play about Momotarō, the peach boy who founded the town. In a magic shop
+they make an enemy of [Halen](../characters/halen.md) of [the Ninth](../characters/the-ninth.md).
+
+They spend the rest of the day exploring the town. They sneak into the
+kennels and charm ten giant hunting dogs, and take a long rest in the dormitories in Brauron. They go to the temple of Artemis the next morning. `[Will, 12/8]`
+There they are ritually transformed into stags, the prey of the sacred hunt.
 
 `[OPEN]` Still to record: what the satyrs and the party said, whether they fought, and
 how the quarrel ended.

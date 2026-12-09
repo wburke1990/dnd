@@ -38,7 +38,8 @@ a fourth crocodile to the river.
 - **Sarric kills a crocodile** with a bow shot, a natural 20.
 - **Pax kills a crocodile with his fists**, blind, from the saddle.
 - **Mogg hits the mound.** Only Mogg has hit it so far. The mound hits Mogg for about 10.
-- **The mound drops Aniess** with a natural 20. Her hound is charmed by Sarric. It
+- **The mound drops Aniess** with a natural 20. Over the fight it knocks her unconscious
+  twice. `[Will, 12/8]` Her hound is charmed by Sarric. It
   leaves her and goes to him.
 - **Sefi passes her save** inside the mound.
 - **Hadda and Veska hit the tigers.** The tigers miss everything, and they
