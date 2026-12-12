@@ -1,11 +1,11 @@
 ---
 summary: The giant tree north of Raand, and the demon inside its fruit
-status: draft
+status: ready
 ---
 
 # The Hell-Tree
 
-## A D&D Encounter / Site — Design Note `[draft]`
+## A D&D Encounter / Site — Design Note
 
 > **How to use this doc.** Two parts. Part One is background — read once in prep. Part Two is the run sheet, in play order: read-aloud, the lines to say, the rolls, the resolutions. Run the session from Part Two.
 
@@ -355,9 +355,9 @@ this later, anywhere in the preserve.
 
 ## Pax at the tree
 
-Pax ate the [market mushrooms](../../../nila/encounters/the-market-mushrooms.md) on the
-morning of day two ([session 18](../../../../sessions/session-18.md)). If the party reach
-the tree inside the eight hours, he arrives blind and is still having the visions.
+Pax ate the [market mushrooms](../../../nila/encounters/the-market-mushrooms.md) on day
+one, after the fight with the hunters ([session 18](../../../../sessions/session-18.md)). If the party reach
+the tree within eight hours of eating them, he arrives blind and is still having the visions.
 **Plan on the sky sense** `[Will, 12/8]`: from hour four to hour seven his last vision is
 a star vision.
 
@@ -514,8 +514,9 @@ he gets down and walks.
 When a fruit splits open, the newborn talks at once. See [what comes out of the fruit](#what-comes-out-of-the-fruit), below.
 
 **The voice.** The muttering comes from the mind of the dead god the tree grew from
-(below). It can be spoken to (Speak with Plants, or anything like it). It gives false answers, and it calls the demons its children. The lines it mutters are in **the muttering**, below.
-`[OPEN]` its voice — what it wants, what it lies about, what it will trade.
+(below). The god is mad. Under Speak with Plants, or anything like it, the party hear the
+same muttering, and it goes on whatever they say to it. It calls the demons its children.
+The lines it mutters are in **the muttering**, below.
 
 **The comet-stone.** The stone the tree grew from is deep underground now, at the
 foot of the stair (see the descent, below).
@@ -525,8 +526,7 @@ foot of the stair (see the descent, below).
 ## The muttering
 
 The tree talks to itself the whole time the party is there. Roll d20 or pick. Repeat lines — say one twice in a row, come back to one from
-ten minutes ago, break off in the middle and start a different one. It answers
-questions only under Speak with Plants, and it goes on muttering underneath the answer.
+ten minutes ago, break off in the middle and start a different one.
 
 **Say the Juniper lines first** (1–3). The [mockingbird](the-game-preserve.md) sang them
 to the party on the approach.
@@ -681,9 +681,15 @@ Each one sees the same thing. Read this to each player whose character
 fails the save:
 
 > *The walls here are bark, full of knots. In one of the knots is your
-> face. It is in the next knot too, and the next. The walls move in from both sides. The
+> face. It is in the next knot too, and the next. Between your faces are smaller ones, the
+> size of a child's, pressed out from under the bark. Sap runs from their eyes. The bark
+> over one of them splits down the middle. The walls move in from both sides. The
 > bark presses against your shoulders, your chest and your back, and holds you where you
 > stand.*
+
+`[DM]` The small faces come from [Myrrha](../../../../handouts/ovid-myrrha-and-adonis.md):
+she sinks her face into the bark, the sap runs from it, and the bark splits and the child
+comes out.
 
 A character who fails cannot move. Pax, or anyone who made the save, can drag them up to
 the first flight, and the spell ends for them there.
