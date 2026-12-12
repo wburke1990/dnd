@@ -483,18 +483,17 @@ down. With the sky sense he walks toward the stone.
 
 ### The stone's illusions
 
-**He is blind, so the stone's illusions have no effect on him** `[Will, 12/4]`. He
-makes no saves against them. The only damage he takes from them is the dragon's breath
+**He is blind, so the stone's illusions have no effect on him** `[Will, 12/4]`. The only damage he takes from them is the dragon's breath
 (below).
 
-- **[*Major Image*](https://dnd2024.wikidot.com/spell:major-image).** The stone builds
-  a wall across the steps. He hears the sound it makes. His sense shows him the roots
-  where they are, with the stair open between. He can tell the party the wall is an
+- **[*Major Image*](https://dnd2024.wikidot.com/spell:major-image).** The stone makes
+  an image of a bark wall across the steps. His sense shows him the
+  stair open in front of him. He can tell the party the wall is an
   image the moment it goes up. Anyone who believes him can make the Investigation
   check with advantage.
 - **[*Phantasmal Killer*](https://dnd2024.wikidot.com/spell:phantasmal-killer)**, on
   the landing. The stone casts it on everyone but him. He walks among the others while
-  the roots close over them, and drags anyone still under the spell up to the first
+  the walls close in on them, and drags anyone still under the spell up to the first
   flight.
 - **[*Illusory Dragon*](https://dnd5e.wikidot.com/spell:illusory-dragon).** He cannot
   see it, so he makes no save against the fear. Its breath
@@ -502,7 +501,6 @@ makes no saves against them. The only damage he takes from them is the dragon's 
 - **[*Antipathy/Sympathy*](https://dnd2024.wikidot.com/spell:antipathy-sympathy)**
   The stone casts it when angered. It works on anyone within 120 feet, sighted or
   blind.
-  He makes the save like everyone else.
 
 **His hound can see.** It balks at a *Major Image* wall, and the dragon or *Antipathy*
 can frighten it. To ride it through, he makes a DC 15 Wisdom (Animal Handling) check, or
@@ -646,11 +644,11 @@ gives him hit points instead of taking them. See
 
 ## The descent — the stair to the stone
 
-At the base of the tree a **stair goes down** inside the roots. It has **two flights
+At the base of the tree a **stair goes down** inside the tree. It has **two flights
 with a landing between**. The **broken stone** — the comet-stone, the god's body — lies
 in a room at the foot of the second flight.
 
-🔒 `[Will, 12/9]` **A false wall closes the head of the stair and blocks the
+🔒 `[Will, 12/9]` **A false wall of bark closes the head of the stair and blocks the
 daylight.** Below it the party see only by the light they carry.
 
 The Qur'an's **[Zaqqum](../../../../handouts/the-tree-of-zaqqum.md)**, As-Saffat
@@ -668,7 +666,7 @@ Is that better as a hospitality, or the Tree of Ez-Zakkoum?
 We have appointed it as a trial for the evildoers.
 ```
 
-The stone casts ***Major Image***: a wall across the steps.
+The stone casts ***Major Image***: a wall of bark across the steps.
 
 ### The landing
 
@@ -682,12 +680,11 @@ The stone casts ***Phantasmal Killer*** on every character on the landing except
 all at once. Each one sees the same thing. Read this to each player whose character
 fails the save:
 
-> *The wood of the walls is bare here, and the grain runs in knots. In one of the knots
-> is your face. It is in the next knot too, and the next. The wood swells out toward you.
-> Roots push out of the walls and up through the steps, over your feet, across the stair
-> above you and below you.*
+> *The walls here are bark, full of knots. In one of the knots is your
+> face. It is in the next knot too, and the next. The walls move in from both sides. The
+> bark touches your shoulders.*
 
-On each failed save after that, the roots close in further. Pax drags anyone still under the
+On each failed save after that, the walls close in further. Pax drags anyone still under the
 spell up to the first flight.
 
 ### The room with the stone
@@ -699,7 +696,7 @@ then their return is unto Hell.
 
 When the party come into the room, the stone casts ***Illusory Dragon***.
 🔒 `[Will, 12/9]` A Huge dragon lies curled where the stone is. Its head lies flat on
-the floor, turned so that the party see only one of its eyes. The upper lid hangs half down over the eye. A few scales catch the party's
+the floor, turned so that the party see only one of its eyes. The upper lid hangs half down over the eye. A few scales shine in the party's
 light, and the rest of the body is in the dark.
 ([The image prompt](../prompts/the-dragon-under-the-tree.md).)
 
