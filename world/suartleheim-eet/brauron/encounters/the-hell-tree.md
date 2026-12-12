@@ -239,24 +239,29 @@ his neighbors in their own domains.
 The Writ have already left the tree. The party met them on the path.
 
 **[Cassia Roan](../../../../characters/the-second-hand.md) and the Second Hand reach the
-tree today too** `[Will, 12/8]`. All four signed as quarry and walked through the gate
-wearing racks of antlers ([the dressing](dressing-the-stag.md)). Like the party, they are here to name a
-demon for Preem.
+tree on the morning of day two** `[Will, 12/12]`. All four signed as quarry and walked
+through the gate wearing racks of antlers ([the dressing](dressing-the-stag.md)). Like the
+party, they are here to name a demon for Preem. They left the gate on foot at a quarter to
+eleven on day one, and the tree is a day's walk, so they camp on the way. The party rode
+the hounds and reached the tree before dark on day one.
 
 | If the party | The Second Hand |
 |---|---|
-| ride from the ford to the tree without a long rest | arrive an hour after the party. Run **branch B**. |
-| take a long rest on the way | are at the tree when the party arrive. Run **branch A**. |
+| camp near the tree overnight | walk out of the low trees in the morning. Run [the Second Hand arrive](#the-second-hand-arrive), below. |
+| leave the tree the same day | meet the party on the path past the shrines, walking toward the tree, unless the party ride back another way. |
 
-**The hounds' charm ends only if the party long rest on the way** `[Will, 12/8]`.
-Sarric's *Animal Friendship* from [session 17](../../../../sessions/session-17.md) lasts
-24 hours, and a long rest takes the party past 24 hours. When it ends the hounds stay with the party. The
-party have fed them rat jerky and let them eat the dead Maalm hunters.
+The [sickness](#the-sickness) hits only creatures on the bare ground, so the party can
+camp in the low trees around it.
+
+**The hounds' charm ends on the afternoon of day two** `[Will, 12/8]`. Sarric's *Animal
+Friendship* from [session 17](../../../../sessions/session-17.md) lasts 24 hours. When it
+ends the hounds stay with the party. The party have fed them rat jerky and let them eat
+the dead Maalm hunters.
 
 **The satyrs follow the Second Hand** `[Will, 12/8]`. They stay away from the
 tree and catch up with the Second Hand on the ride back
-([the satyrs run sheet](the-satyrs-run-sheet.md)). If the party leave the tree before the
-Second Hand arrive, the satyrs attack Cassia's crew without the party there.
+([the satyrs run sheet](the-satyrs-run-sheet.md)). If the party miss the Second Hand, the
+satyrs attack Cassia's crew alone.
 
 ---
 
@@ -276,15 +281,15 @@ Second Hand arrive, the satyrs attack Cassia's crew without the party there.
 Then read Pax his own block ([Pax at the tree](#pax-at-the-tree)), and start the
 sickness ([below](#the-sickness)).
 
-### Branch A — the Second Hand got there first
+### The Second Hand arrive
 
-> *Three people stand at the foot of the tree, back to back, each in a rack of antlers.
-> A fourth, antlered too, sits up in the branches with a fruit held against his chest.
-> The grey figures sit in a ring around the three, a few paces off.*
->
-> *The three turn toward your hounds. A crossbow comes up, and a javelin.*
+Run this on the morning of day two if the party camped near the tree.
 
-When they see the antlers on the riders, Cassia says:
+> *Four people come out of the low trees on the far side of the bare ground, and all
+> four wear racks of antlers. The woman in front stops when she sees you, and the three
+> behind her spread out. A crossbow comes up, and a javelin.*
+
+When she sees the antlers on the party, Cassia says:
 
 > "Hold. Hold! They're wearing antlers."
 
@@ -292,20 +297,9 @@ Then, to the party:
 
 > "Where did you get the dogs?"
 
-`[DM]` Corvin climbed for a fruit and picked it by hand. The tree is uncut, so the demons watch from a few paces off. The Second Hand have been at the tree two
-hours: each has taken the sickness three times (below), so take 10 off each of their hit points. They fight beside the party if a fight starts
+`[DM]` They take the sickness when they step onto the bare ground, the same as the party.
+They fight beside the party if a fight starts
 ([the alliance](../../../../characters/the-second-hand.md#the-alliance--and-the-anti-tpk-lever)).
-
-### Branch B — the Second Hand come later
-
-An hour after the party reach the tree, the Second Hand walk out of the low trees on
-the far side of the bare ground, on foot. Pax senses them first (his block below).
-
-> *Four people come out of the low trees on the far side of the bare ground, and all
-> four wear racks of antlers. The woman in front stops when she sees your hounds, and
-> the three behind her spread out. A crossbow comes up, and a javelin.*
-
-Cassia's lines are the same as in branch A, once she sees the party's antlers.
 
 ---
 
@@ -447,16 +441,6 @@ theirs against him.
 > the others.*
 
 Then tell him whose heart each one is, by where each person stands.
-
-**In branch A**, add:
-
-> *Three more hearts stand close together ahead of you. A fourth is higher up, above
-> the height of a man on a hound.*
-
-**In branch B**, when the Second Hand come out of the trees:
-
-> *Four hearts are coming toward you across the open ground, at the height of a man's
-> chest. They move at a walk.*
 
 `[DM]` **Threads run only from hearts** `[Will, 12/4]`. The pact sends the dragon
 people's souls to the comet when they die. `[OPEN]` whether the dragons or the demons
