@@ -682,10 +682,11 @@ fails the save:
 
 > *The walls here are bark, full of knots. In one of the knots is your
 > face. It is in the next knot too, and the next. The walls move in from both sides. The
-> bark touches your shoulders.*
+> bark presses against your shoulders, your chest and your back, and holds you where you
+> stand.*
 
-Pax drags anyone still under the
-spell up to the first flight.
+A character who fails cannot move. Pax, or anyone who made the save, can drag them up to
+the first flight, and the spell ends for them there.
 
 ### The room with the stone
 
@@ -737,8 +738,9 @@ goes see-through for that character.
 **[*Phantasmal Killer*](https://dnd2024.wikidot.com/spell:phantasmal-killer), on the
 landing.** The stone casts it once on each character except Pax. Each makes a Wisdom save.
 
-- **Fail:** 4d10 psychic, and disadvantage on ability checks and attack rolls until they
-  reach the first flight.
+- **Fail:** 4d10 psychic. The walls close on them: their speed is 0, and they have
+  disadvantage on ability checks and attack rolls. This lasts until someone drags them to
+  the first flight, or until the minute ends.
 - **Success:** half damage, and the spell ends for them.
 - `[DM]` **One save, no repeats.** As printed the target saves again at the end of each
   turn for a minute, taking 4d10 on each failure.
