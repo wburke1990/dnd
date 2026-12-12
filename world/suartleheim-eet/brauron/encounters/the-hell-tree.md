@@ -676,15 +676,15 @@ its spathes are as the heads of Satans,
 and they eat of it, and of it fill their bellies,
 ```
 
-The stone casts ***Phantasmal Killer*** on every character on the landing except Pax,
-all at once. Each one sees the same thing. Read this to each player whose character
+The stone casts ***Phantasmal Killer*** on every character on the landing except Pax.
+Each one sees the same thing. Read this to each player whose character
 fails the save:
 
 > *The walls here are bark, full of knots. In one of the knots is your
 > face. It is in the next knot too, and the next. The walls move in from both sides. The
 > bark touches your shoulders.*
 
-On each failed save after that, the walls close in further. Pax drags anyone still under the
+Pax drags anyone still under the
 spell up to the first flight.
 
 ### The room with the stone
@@ -737,11 +737,11 @@ goes see-through for that character.
 **[*Phantasmal Killer*](https://dnd2024.wikidot.com/spell:phantasmal-killer), on the
 landing.** The stone casts it once on each character except Pax. Each makes a Wisdom save.
 
-- **Fail:** 4d10 psychic, and disadvantage on ability checks and attack rolls. At the
-  end of each of their turns they save again, and take 4d10 more on a failure.
+- **Fail:** 4d10 psychic, and disadvantage on ability checks and attack rolls until they
+  reach the first flight.
 - **Success:** half damage, and the spell ends for them.
-- `[DM]` **It ends for a character the moment they reach the first flight.** As
-  printed it lasts a minute, and two failed saves kill most level 4 characters.
+- `[DM]` **One save, no repeats.** As printed the target saves again at the end of each
+  turn for a minute, taking 4d10 on each failure.
 
 **[*Illusory Dragon*](https://dnd5e.wikidot.com/spell:illusory-dragon), in the room with
 the stone** (*Xanathar's Guide to Everything*). It lasts **1 minute**, and the stone
