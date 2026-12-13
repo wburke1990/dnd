@@ -34,7 +34,7 @@ the party isnt looking shapeshifts into other forms."*
 
 - **Sickle.** David: *"because he wants to slash people for their blood, i mean cut down
   crops ..."*
-- **Arcane focus:** a necklace of vines.
+- **Arcane focus:** a necklace of thorns (changed from vines on 12/13).
 - **Metamagic:** Quickened Spell and Subtle Spell.
 
 ## Spells
