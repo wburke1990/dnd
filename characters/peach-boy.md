@@ -65,10 +65,13 @@ Down for a nap if David ever misses a session
 He is a changling
 ```
 
+Will added one more the same day: *"He will burn a spell slot on disguise self every
+morning just for fun."*
+
 Two lines may be transcription slips; ask David. *"Carrie"* is probably the cantrip
 *Magic Stone*, which makes three pebbles to throw. *"Level if they start bottling blood"*
 may be missing a word.
 
 ## Personality
 
-He acts like a destructive toddler. David: *"This character is going to be hysterical."*
+He is a destructive toddler. David: *"This character is going to be hysterical."*
