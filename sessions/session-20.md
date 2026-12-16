@@ -44,3 +44,16 @@ Run sheet: [the hell-tree](../world/suartleheim-eet/brauron/encounters/the-hell-
 - **As they enter the room, the dragon slowly opens one eye.** The dragon is invisible
   to Pax.
 - **The session ends with Sarric yelling at the dragon:** "I already killed you!"
+
+## The tree's lines said this session
+
+From [the muttering](../world/suartleheim-eet/brauron/encounters/the-hell-tree.md#the-muttering):
+
+- 19: "The bark split and the child came out."
+- 5: "The spears they put in me took root."
+- 1: "My mother she killed me. My father he ate me." The party had heard it before.
+- 13: "But man dieth, and wasteth away. And where is he."
+
+`[Will, 12/15]` The dragon's answer to Sarric, to open next session: line 12, "There is
+hope of a tree, if it be cut down, that it will sprout again." `[quoted]` Job 14:7, as
+written.
