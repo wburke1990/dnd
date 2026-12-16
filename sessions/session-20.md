@@ -43,3 +43,4 @@ Run sheet: [the hell-tree](../world/suartleheim-eet/brauron/encounters/the-hell-
   verses cut into the wood.
 - **As they enter the room, the dragon slowly opens one eye.** The dragon is invisible
   to Pax.
+- **The session ends with Sarric yelling at the dragon:** "I already killed you!"
