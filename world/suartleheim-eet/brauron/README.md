@@ -22,6 +22,7 @@ The peach town, the game preserve and the hell-tree. Off the map, on the coast n
 | [dressing the stag](encounters/dressing-the-stag.md) | `ready` | The priestesses of Artemis dress Cassia as the stag, using the steps of a Homeric sacrifice |
 | [the hell tree](encounters/the-hell-tree.md) | `ready` | The giant tree north of Raand, and the demon inside its fruit |
 | [the sail to brauron](encounters/the-sail-to-brauron.md) | `ready` | The northern leg — the sail up the coast, the storm, the Thinkers, and Brauron |
+| [the company of longinus](encounters/the-company-of-longinus.md) | `draft` | Kuru soldiers come to Brauron for the peseshkef, and Aniess chooses Setha or Kuru |
 | [the game preserve](encounters/the-game-preserve.md) | `draft` | The cult of Artemis hunt in the poison deadland outside Brauron |
 | [the lapis writ on the path run sheet](encounters/the-lapis-writ-on-the-path-run-sheet.md) | `draft` | The party meet the Lapis Writ riding back from the hell-tree, about to hunt the boar |
 | [the peach town](encounters/the-peach-town.md) | `draft` | The last town before the poison deadland, and its Artemis temple |

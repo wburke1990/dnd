@@ -6,7 +6,7 @@ status: draft
 # The Knight Who Was Forgiven — Longinus and the Lance
 
 > **DM reference.** The Church of Sunne's saint for soldiers, and the war among
-> Kuru's factions that he comes from. Companion to
+> Kuru's factions, in which he fought. Companion to
 > [Kuru & the phoenix](kuru-and-the-phoenix.md), which covers the founder, the
 > godstone and the warforged. Legend: `[settled]` agreed · `[loose]` floated, not
 > locked · `[OPEN]` still to decide · 🔒 DM secret.
@@ -44,12 +44,16 @@ a new one from the phoenix's stone. That made him the **first warforged**.
    flesh.
 3. The blood ran down the shaft onto Longinus's hands. He wiped his eyes with them, and
    he could see.
-4. He knelt. The founder forgave him in front of both armies.
-5. The rival lord's soldiers put down their weapons and joined the founder. The other
+4. The founder died of the wound. His men laid godstone in it.
+5. On the third day he rose. Longinus knelt, and the founder forgave him in front of
+   both armies.
+6. The rival lord's soldiers put down their weapons and joined the founder. The other
    factions followed over the next years, and the united army drove the empire out.
 
-`[loose]` The founder's side was closed with godstone. It was his second godstone
-part, after the hand. The Church grants a warforged each new stone for a new wound, and
+`[Will 12/23]` The founder's death and rising are taken from Jesus and the
+phoenix.
+
+`[loose]` The stone in his side was his second godstone part, after the hand. The Church grants a warforged each new stone for a new wound, and
 its priests cite the wound in the founder's side as the first case.
 
 `[Will 12/23]` The name is the real one, **Longinus**. The source is John 19, King James
@@ -68,6 +72,11 @@ Caxton's *Golden Legend*, 1483 ([the full text](../../../handouts/life-of-saint-
 > touched his eyes, and anon he that had been tofore blind saw anon clearly, wherefore
 > he refused all chivalry and abode with the apostles
 
+`[Will 12/23]` **The founder and Longinus are both alive today.**
+
+`[loose]` Longinus is a monk in a small house far from Ankalia, as in the *Life*. The
+company that fights under his name believes he died a soldier.
+
 ---
 
 ## 3. What the Church teaches
@@ -82,7 +91,26 @@ Caxton's *Golden Legend*, 1483 ([the full text](../../../handouts/life-of-saint-
   too.
 - **A soldier serves Sunne by fighting in Musleheim.** Priests preach Longinus at the
   docks before the ships leave for
-  [Musleheim](../../musleheim/lore/the-muspel-empire.md). A knight who has killed at home is told to go and kill orcs.
+  [Musleheim](../../musleheim/lore/the-muspel-empire.md). A knight who has
+  killed at home is told to go and kill orcs.
+
+### The company of Longinus
+
+`[loose]` One company of the Order of Emplere Cnihtas carries his name. Its soldiers are
+men who have killed someone at home, and serving in it earns them their forgiveness.
+They carry lances, wear a red lance head on a white coat, and say John 19:37 together
+before a fight:
+
+> They shall look on him whom they pierced.
+
+The company is invented. In June 1098, days after Pirrus let the crusaders into Antioch
+(§7), a peasant named **Peter Bartholomew** said he had found Longinus's lance under the
+floor of the church of Saint Peter there. The starving army marched out behind it and
+won. People doubted him, and in April 1099 he walked through fire to prove it and died
+soon after.
+
+They first appear at Brauron
+([the company at Brauron](../../suartleheim-eet/brauron/encounters/the-company-of-longinus.md)).
 
 ---
 
@@ -130,7 +158,7 @@ Two sources have the whole sentence:
 
 ---
 
-## 7. Pirrus, who let down the ladder
+## 7. Pirrus and the ladder at Calaik
 
 `[loose]` Kuru took Calaik with help from inside. **Pirrus**, an officer of the
 garrison, commanded three towers. He made friends with a Kuru commander and let
@@ -162,7 +190,7 @@ in a Kuru chronicle that the party can read:
 ## 9. Open threads
 
 - `[OPEN]` The founder's name, and whether he is Warforged 1.
-- `[OPEN]` Whether the founder is still alive.
+- `[OPEN]` Where the founder is, and who in Kuru knows he is alive.
 - `[OPEN]` Whether Longinus took the stone himself. If he did, he may be one of the
   surviving old guard.
 - `[OPEN]` Which lord sent Longinus, and whether that family still holds land.

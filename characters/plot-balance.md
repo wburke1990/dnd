@@ -97,6 +97,7 @@ Rebuild this by hand when a thread is run. It is not generated.
 | The Order runs the same operation as Preem | [aniess](aniess.md), [campaign overview](../world/nila/lore/campaign-overview.md) §2 | `reference`, long-term |
 | Recruitment by a rival name-hunting crew | [rival crew plots](../world/suartleheim-eet/maalm/encounters/rival-crew-plots.md) | `idea` |
 | Beartholomew asks her to steal a godstone knife at Aar | [the godstone dagger](../world/suartleheim-eet/raand-copaa/encounters/the-godstone-dagger.md), [beartholomew](beartholomew.md) | `draft` |
+| Kuru soldiers come to Brauron for the peseshkef, and she chooses Setha or Kuru | [the company of Longinus](../world/suartleheim-eet/brauron/encounters/the-company-of-longinus.md) | `draft` |
 | Olora, Dillon; the trainer and the handler | [aniess](aniess.md) | **unwritten**, two still unnamed |
 | The warforged grove | [great tree sites](../world/nila/encounters/great-tree-sites.md) | `idea`, on hold |
 
@@ -124,26 +125,26 @@ Own threads only, ensemble scenes excluded.
 | Sarric | 3 | 6 | 1 |
 | Pax | 4 | 7 | 0 |
 | Jasper | 4 | 3 | 2 |
-| Aniess | 4 | 3 | 3 |
+| Aniess | 4 | 4 | 3 |
 
 ## What is thin
 
-- **Jasper and Aniess have nothing of their own coming up.** Every Jasper and Aniess
-  entry above that is not `played` is either a single line inside somebody else's scene
-  or a fact nobody has staged yet. Sarric and Pax both have threads at Haals; Pax and
-  Blackacre both have threads at Jotunheim.
+- **Jasper has nothing of his own coming up.** Every Jasper entry above that is not
+  `played` is either a single line inside somebody else's scene or a fact with no scene
+  written for it. Sarric and Pax both have threads at Haals; Pax and Blackacre both have
+  threads at Jotunheim.
 - **Aniess has the least ahead of her.** The Shepard hunt — her old motivation — is
   retired (Shepard was Jeremy's abandoned PC), kept as a fallback to revive if she runs
-  short. That leaves the Serpent of Punt / Axiom reveal as her one planned thread, and
-  little else. She needs new material.
+  short. That leaves the company of Longinus at Brauron and the Serpent of Punt / Axiom
+  reveal.
 - **Jasper's home town was settled in play and left there.** Zarta is on the map, it is a
   Company town, and no encounter goes there.
 - **Two of Aniess's backstory NPCs still have `[PLACEHOLDER NAME]`** — the warforged
   trainer and the handler, the two figures she has known longest.
-- **Blackacre's antagonist still has not appeared in person.** Sayid is now on paper in
-  play — his writ, and a ship his people burned
-  ([the drifting wreck](../world/the-sea/encounters/the-drifting-wreck.md)) — but he
-  has not been in a room with Blackacre, and Sam has said he is not ready for that yet.
+- **Blackacre's antagonist still has not appeared in person.** The party have seen
+  Sayid's writ and a ship his people burned
+  ([the drifting wreck](../world/the-sea/encounters/the-drifting-wreck.md)). Sam has said
+  he is not ready to meet him yet.
 - The Brauron arc that is `next` gives Pax the stag hunt, Sarric the bee-priestesses and
-  Jasper the hell-tree ruling; **Blackacre now has the wreck on the sea leg**, and
-  Aniess still has nothing keyed to her.
+  Jasper the hell-tree ruling. **Blackacre has the wreck on the sea leg**, and
+  **Aniess has the company of Longinus**.
