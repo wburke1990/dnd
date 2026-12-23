@@ -619,6 +619,11 @@ optional. `uv lock --check` fails the commit when `scripts/pyproject.toml` has
 drifted from `uv.lock`, which is how an unpinned, unscanned dependency would
 otherwise slip in.
 
+**Only a fixable CVE blocks a commit.** `[Will, 12/23]` The hook runs
+**`cve-gate`**, which reads pip-audit's report: a CVE with a patched release
+blocks until we upgrade, and a CVE with no fix yet prints a warning and passes.
+Don't add per-CVE exceptions; the gate starts blocking once a fix is published.
+
 ## Repo layout
 
 **Start at [`INDEX.md`](INDEX.md).** It is generated from every content file's
@@ -804,6 +809,10 @@ critic-gate               # pre-commit check: confirms a prose-critic subagent
                           # uncovered files when one didn't. Passes silently
                           # when there is no transcript to check against.
                           # PROSE_CRITIC_BYPASS=1 skips it, loudly.
+
+cve-gate                  # pre-commit check: runs pip-audit, blocks on CVEs that
+                          # have a fixed release, warns on the ones that don't.
+                          # Blocks if the scan itself fails.
 
 prose-lint                # house-style linter for content markdown; flags
                           # coined labels, significance-flags, similes, etc.

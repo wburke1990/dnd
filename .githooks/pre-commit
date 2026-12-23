@@ -164,8 +164,9 @@ run_check "uv lock --check (lockfile current)" \
 # Dependency CVE scan against the PyPI advisory database. Skip on network
 # failure so commits aren't blocked when offline.
 if curl -sfI --max-time 4 https://pypi.org/simple/ >/dev/null 2>&1; then
-    run_check "pip-audit (CVEs)" \
-        uv --directory "$SCRIPTS_DIR" run --quiet pip-audit --progress-spinner off \
+    # cve-gate blocks only on CVEs that have a fixed release, and prints the
+    # rest. Called without run_check, which would swallow that warning on a pass.
+    uv --directory "$SCRIPTS_DIR" run --quiet cve-gate \
         || failures=$((failures + 1))
 else
     # Unconditional, not TTY-gated: an unscanned commit must never look like a
