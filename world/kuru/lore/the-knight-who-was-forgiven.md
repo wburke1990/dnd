@@ -1,0 +1,171 @@
+---
+summary: The soldier who lanced the first warforged, was forgiven, and became Sunne's knight-saint
+status: draft
+---
+
+# The Knight Who Was Forgiven — Longinus and the Lance
+
+> **DM reference.** The Church of Sunne's saint for soldiers, and the war among
+> Kuru's factions that he comes from. Companion to
+> [Kuru & the phoenix](kuru-and-the-phoenix.md), which covers the founder, the
+> godstone and the warforged. Legend: `[settled]` agreed · `[loose]` floated, not
+> locked · `[OPEN]` still to decide · 🔒 DM secret.
+>
+> `[for Doug]` Built on **Longinus**, the soldier who put a lance in Christ's side.
+> Doug studies him. This is a surprise for Doug: keep it out of player
+> handouts until it comes up in play.
+
+---
+
+## 1. The war among the factions
+
+`[loose]` Kuru's revolt against the Muspel empire ran from ~1,600 to ~1,450 years ago
+([Kuru & the phoenix §5](kuru-and-the-phoenix.md)). For much of that time the people of
+Kuru also fought each other. Three factions held land:
+
+- **The shore people**, whose families lived on the island before the Muspel colony.
+- **The rebel lords**, colonists who wanted the empire gone. Each wanted the crown.
+- **The loyal towns**, colonists who paid the empire's taxes and garrisoned its soldiers.
+
+The founder was one of the rebel lords. He lost a hand fighting the empire and made
+a new one from the phoenix's stone. That made him the **first warforged**.
+
+---
+
+## 2. The lance
+
+`[Will 12/23]` The first warforged was wounded by a man of Kuru.
+
+`[loose]` The story as the Church tells it:
+
+1. A rival lord sent his soldiers against the founder. One of them was **Longinus**, an
+   old lancer who was going blind.
+2. Longinus put his lance into the founder's side, under the ribs, where he was still
+   flesh.
+3. The blood ran down the shaft onto Longinus's hands. He wiped his eyes with them, and
+   he could see.
+4. He knelt. The founder forgave him in front of both armies.
+5. The rival lord's soldiers put down their weapons and joined the founder. The other
+   factions followed over the next years, and the united army drove the empire out.
+
+`[loose]` The founder's side was closed with godstone. It was his second godstone
+part, after the hand. The Church grants a warforged each new stone for a new wound, and
+its priests cite the wound in the founder's side as the first case.
+
+`[Will 12/23]` The name is the real one, **Longinus**. The source is John 19, King James
+Version, quoted word for word:
+
+> But one of the soldiers with a spear pierced his side, and forthwith came there out
+> blood and water. (19:34)
+>
+> And again another scripture saith, They shall look on him whom they pierced. (19:37)
+
+Kuru's priests read these two lines aloud on his feast day. The healing comes from
+Caxton's *Golden Legend*, 1483 ([the full text](../../../handouts/life-of-saint-longinus.md)):
+
+> Some say that when he smote our Lord with the spear in the side, the precious blood
+> avaled by the shaft of the spear upon his hands, and of adventure with his hands he
+> touched his eyes, and anon he that had been tofore blind saw anon clearly, wherefore
+> he refused all chivalry and abode with the apostles
+
+---
+
+## 3. What the Church teaches
+
+`[loose]`
+
+- **Longinus is the soldiers' saint.** Knights of the Order of Emplere Cnihtas pray to him
+  the night before a battle. He is painted kneeling, with blood on his face and his eyes
+  open.
+- **A soldier can be forgiven for killing.** Longinus wounded the god's chosen man and was
+  forgiven. The priests teach that any soldier who then serves Sunne will be forgiven
+  too.
+- **A soldier serves Sunne by fighting in Musleheim.** Priests preach Longinus at the
+  docks before the ships leave for
+  [Musleheim](../../musleheim/lore/the-muspel-empire.md). A knight who has killed at home is told to go and kill orcs.
+
+---
+
+## 4. The lances
+
+`[loose]` Two temples each show a lance and say it is Longinus's.
+
+- **Ankalia** has a long ash lance with an iron head. The shaft is stained brown for the
+  top two feet.
+- **Ekkek** has a broken lance head in a glass case. Pilgrims pay a silver piece to press
+  a cloth to the glass, then hold the cloth to their eyes.
+
+`[OPEN]` Which one is real. The real one has a flake of godstone in the iron, so
+*Detect Magic* shows an aura with no school
+([what godstone looks like](kuru-and-the-phoenix.md)).
+
+---
+
+## 5. The barefoot
+
+`[loose]` A crowd of poor pilgrims follows the Kuru army at Calaik. They walk barefoot,
+carry clubs and sharpened poles, and eat what they find. The knights camp upwind of them
+and leave them out of the letters home. The orcs fear them more than the knights,
+because of a story that the barefoot eat the dead.
+
+The barefoot pray to Longinus too. They say he was a poor man who fought on foot,
+and that the painters gave him a knight's spurs.
+
+`[for Doug]` These are the **Tafurs** of the First Crusade, from the *Chanson
+d'Antioche*. Doug has given a talk on them.
+
+---
+
+## 6. 🔒 What the Church leaves out
+
+`[loose]` The priests read the *Life* aloud and stop after "saw anon clearly". The next
+words are **"wherefore he refused all chivalry"**. Once Longinus could see, he gave up
+being a knight and lived as a monk.
+
+Two sources have the whole sentence:
+
+- An old copy of the *Life* that the fire-wardens keep at Ankalia
+  ([the Flame of Ankalia §5](the-flame-of-ankalia.md)).
+- The songs of the barefoot.
+
+---
+
+## 7. Pirrus, who let down the ladder
+
+`[loose]` Kuru took Calaik with help from inside. **Pirrus**, an officer of the
+garrison, commanded three towers. He made friends with a Kuru commander and let
+down a ladder at night. The Church says he converted to Sunne that same week.
+
+`[for Doug]` The real Pirrus did this at Antioch in 1098, and Doug wrote the entry on him
+for Fordham's Siege of Antioch Project. These lines are Doug's, word for word. Put them
+in a Kuru chronicle that the party can read:
+
+> Very little historical information is known about Pirrus, and his exact function,
+> motivations, and backstory vary in the narrative sources of the First Crusade.
+
+> His literary presence is, however, more developed than his historical one.
+
+---
+
+## 8. At the table
+
+- **A painting.** An old soldier kneels with blood on his face and a lance on the ground
+  beside him. The man standing over him has a stone hand pressed to his own side.
+- **A relic seller** offers a splinter of the lance for 5 gp. He has a sack of them.
+- **A knight** who has killed a man at home asks a priest whether Longinus's forgiveness
+  covers it. The priest asks which ship he is sailing on.
+- **[Aniess](../../../characters/aniess.md)** was raised in the Order, so Greg can be
+  told the Church's version whenever it comes up.
+
+---
+
+## 9. Open threads
+
+- `[OPEN]` The founder's name, and whether he is Warforged 1.
+- `[OPEN]` Whether the founder is still alive.
+- `[OPEN]` Whether Longinus took the stone himself. If he did, he may be one of the
+  surviving old guard.
+- `[OPEN]` Which lord sent Longinus, and whether that family still holds land.
+- `[OPEN]` Doug's own argument about Longinus. Section 3 uses the medieval legend and
+  the title of his dissertation, *The Knight God Forgave*. Revise it if we get to read
+  the text.

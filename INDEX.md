@@ -12,7 +12,7 @@ design doc, and [the atlas](world/nila/lore/nila-atlas.md) for where places are.
 |---|---|---|
 | [island-of-the-thinkers](world/island-of-the-thinkers/README.md) | 2 | The island of shrinking statues, out in the water north of Aar, and the hilltop fight on it. |
 | [kalikhat](world/kalikhat/README.md) | 1 | The north coast strip, and the gates of the underworld. |
-| [kuru](world/kuru/README.md) | 2 | The NE landmass, the Order of Sunne and the phoenix. |
+| [kuru](world/kuru/README.md) | 3 | The NE landmass, the Order of Sunne and the phoenix. |
 | [lonka](world/lonka/README.md) | 6 | Jotunheim, the dragonborn origin and the Bleeding Star. |
 | [musleheim](world/musleheim/README.md) | 5 | The fire island: the Muspel empire and the orc wars. |
 | [nila](world/nila/README.md) | 26 | The world itself: cosmology, history, rules, and the powers that span regions. |
@@ -51,6 +51,7 @@ The NE landmass, the Order of Sunne and the phoenix.
 
 | File | Status | What it is |
 |---|---|---|
+| [the knight who was forgiven](world/kuru/lore/the-knight-who-was-forgiven.md) | `draft` | The soldier who lanced the first warforged, was forgiven, and became Sunne's knight-saint |
 | [kuru and the phoenix](world/kuru/lore/kuru-and-the-phoenix.md) | `reference` | Kuru's history and its comet-born phoenix, the one god that does not stay dead |
 | [the flame of ankalia](world/kuru/lore/the-flame-of-ankalia.md) | `reference` | The fire Kuru's priests keep burning, the purity law around it, and the birds they read |
 
@@ -377,6 +378,7 @@ Sailing, weather, fleets and what lives in the water.
 | [job 14 hope of a tree](handouts/job-14-hope-of-a-tree.md) | `reference` | Job 14 in the King James — a cut tree grows back, and a dead man does not rise |
 | [kronos and uranus](handouts/kronos-and-uranus.md) | `reference` | Hesiod, "Theogony," trans. Evelyn-White — the sickle, the blood, and the ash-tree nymphs |
 | [last kings lament](handouts/last-kings-lament.md) | `reference` | Lament of Amseh IV, the last king — given in the Tomb 4 inner chamber over the little coffins |
+| [life of saint longinus](handouts/life-of-saint-longinus.md) | `reference` | Caxton's 1483 Golden Legend — the knight who lanced Christ, was healed, and left chivalry |
 | [locksley hall vision](handouts/locksley-hall-vision.md) | `reference` | Tennyson, "Locksley Hall" — tomb inscription on Musa's watch-stone at the landing port |
 | [lysistrata the bear](handouts/lysistrata-the-bear.md) | `reference` | Aristophanes, "Lysistrata" 638-651, trans. Lindsay — a girl was a Bear at Brauron |
 | [momotaro](handouts/momotaro.md) | `reference` | Momotaro, from Ozaki's "Japanese Fairy Tales" — a child steps out of a peach |

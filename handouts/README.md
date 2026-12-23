@@ -105,6 +105,7 @@ All eleven hold the full text now.
 | [job 14 hope of a tree](job-14-hope-of-a-tree.md) | `reference` | Job 14 in the King James — a cut tree grows back, and a dead man does not rise |
 | [kronos and uranus](kronos-and-uranus.md) | `reference` | Hesiod, "Theogony," trans. Evelyn-White — the sickle, the blood, and the ash-tree nymphs |
 | [last kings lament](last-kings-lament.md) | `reference` | Lament of Amseh IV, the last king — given in the Tomb 4 inner chamber over the little coffins |
+| [life of saint longinus](life-of-saint-longinus.md) | `reference` | Caxton's 1483 Golden Legend — the knight who lanced Christ, was healed, and left chivalry |
 | [locksley hall vision](locksley-hall-vision.md) | `reference` | Tennyson, "Locksley Hall" — tomb inscription on Musa's watch-stone at the landing port |
 | [lysistrata the bear](lysistrata-the-bear.md) | `reference` | Aristophanes, "Lysistrata" 638-651, trans. Lindsay — a girl was a Bear at Brauron |
 | [momotaro](momotaro.md) | `reference` | Momotaro, from Ozaki's "Japanese Fairy Tales" — a child steps out of a peach |

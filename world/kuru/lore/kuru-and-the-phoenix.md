@@ -551,6 +551,10 @@ A Kuru-eye view; the master timeline is [world-history-timeline.md](../../nila/l
   **forged himself a new hand from it** (§3). The sentient godstone gave him power, the
   rebellion **won Kuru its freedom,** and from him descends the **Order of Sunne.** Kuru's
   whole identity — *the colonized who seized a god to throw off its master* — is set here.
+- **The war among the factions (during the Rebellion).** `[loose]` Kuru's own factions
+  fought each other before they united against the empire. A rival lord's soldier put a
+  lance in the founder's side, the founder forgave him, and the Church made the soldier a
+  saint ([the knight who was forgiven](the-knight-who-was-forgiven.md)).
 - **The Kalikhat Crusades (~1,400 → ~1,150 ya) — Kuru's *first* crusading era.** `[settled]`
   Independent now, the phoenix-cult pushed **colonies onto [Kalikhat](../../nila/lore/campaign-overview.md)**
   — whose poisoned surface had only lately become habitable again after ~3,000 years —
