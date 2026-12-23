@@ -707,6 +707,13 @@ has only the stone it already holds
 ([the economy of the stone](../../../kuru/lore/kuru-and-the-phoenix.md)). This stone
 comes from a different god, and it can make new warforged too.
 
+`[played]` The dragon asked the party to carry a piece of the stone to its brethren. It
+told them that only a very big piece keeps any of its mind.
+
+`[Will 12/23]` Pax sees the piece glow with the sky sense while the party are near the
+tree. Once they are far enough away, the glow stops
+([how far a god reaches](../../../kuru/lore/kuru-and-the-phoenix.md#how-far-the-phoenix-reaches)).
+
 `[OPEN]` what else is in the room.
 
 ---

@@ -360,9 +360,25 @@ This is the **Names & Ownership thesis at its bleakest** ([overview §2](../../n
 the worshippers of Kuru are being **owned and remade** — not by a conqueror with a
 true name, but by **their own god, with their own consent, one shard at a time.**
 🔒 It also means the Church keeps no secrets from itself and is very hard to turn
-or infiltrate (the stone hears what its bearers hear) — but a **mad** hub means the
+or infiltrate (inside its range the stone hears what its bearers hear) — but a **mad** hub means the
 whole hive can be misled, panicked, or commanded into something senseless by a
 god that no longer knows what it wants.
+
+### How far the phoenix reaches
+
+`[Will 12/23]` **The phoenix's mind has a limited range.** Close to the great stone in
+Kuru it speaks to its bearers and moves the bodies of the oldest warforged. Past that
+range a bearer hears silence, and a warforged whose own mind is gone stops moving. `[OPEN]`
+How far the range runs.
+
+`[Will 12/23]` **A piece of godstone needs to be very big to hold any of the god's
+mind.** A hand or a rib is too small. It gives its bearer strength, and the phoenix
+cannot see or hear through it from abroad. The same is true of the stone under
+[the hell-tree](../../suartleheim-eet/brauron/encounters/the-hell-tree.md).
+
+- **The oldest warforged stay in Kuru.** Taken out of range, they would stand still.
+- **Kuru has trouble holding its colonies.** The officers it sends to places such as the
+  Kurunatukas are out of the phoenix's hearing and decide for themselves.
 
 ### A finite god — the economy of the stone
 
