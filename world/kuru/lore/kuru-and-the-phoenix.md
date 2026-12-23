@@ -554,7 +554,9 @@ A Kuru-eye view; the master timeline is [world-history-timeline.md](../../nila/l
 - **The war among the factions (during the Rebellion).** `[loose]` Kuru's own factions
   fought each other before they united against the empire. A rival lord's soldier put a
   lance in the founder's side. The founder died, rose on the third day and forgave him,
-  and the Church made the soldier a saint. `[Will 12/23]` Both men are alive today ([the knight who was forgiven](the-knight-who-was-forgiven.md)).
+  and the Church made the soldier a saint. 🔒 `[Will 12/23]` The founder is
+  Warforged 1 and the soldier is Warforged 5, and the phoenix speaks through both
+  ([the knight who was forgiven](the-knight-who-was-forgiven.md)).
 - **The Kalikhat Crusades (~1,400 → ~1,150 ya) — Kuru's *first* crusading era.** `[settled]`
   Independent now, the phoenix-cult pushed **colonies onto [Kalikhat](../../nila/lore/campaign-overview.md)**
   — whose poisoned surface had only lately become habitable again after ~3,000 years —

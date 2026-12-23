@@ -15,7 +15,10 @@ They watch the play about Momotarō, the peach boy who founded the town. In a ma
 they make an enemy of [Halen](../characters/halen.md) of [the Ninth](../characters/the-ninth.md).
 
 They spend the rest of the day exploring the town. They sneak into the kennels, and Sarric
-charms ten giant hunting dogs with *Animal Friendship*. They take a long rest in the
+charms ten giant hunting dogs with *Animal Friendship*. Aniess goes to the house of a
+merchant, her contact in Brauron, and arranges for ropes and other climbing gear to be
+left outside the town walls. The party can climb back in with them if they find no deer
+and have to escape `[Will, 12/23]`. They take a long rest in the
 dormitories in Brauron, and go to the temple of Artemis the next morning `[Will, 12/8]`.
 There they are ritually transformed into stags, the prey of the sacred hunt.
 

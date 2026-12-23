@@ -50,11 +50,11 @@ a new one from the phoenix's stone. That made him the **first warforged**.
 6. The rival lord's soldiers put down their weapons and joined the founder. The other
    factions followed over the next years, and the united army drove the empire out.
 
-`[Will 12/23]` The founder's death and rising are taken from Jesus and the
-phoenix.
+`[Will 12/23]` The founder's death and rising are taken from Jesus and the phoenix.
 
-`[loose]` The stone in his side was his second godstone part, after the hand. The Church grants a warforged each new stone for a new wound, and
-its priests cite the wound in the founder's side as the first case.
+`[loose]` The stone in his side was his second godstone part, after the hand. The Church
+grants a warforged each new stone for a new wound, and its priests cite the wound in the
+founder's side as the first case.
 
 `[Will 12/23]` The name is the real one, **Longinus**. The source is John 19, King James
 Version, quoted word for word:
@@ -72,14 +72,26 @@ Caxton's *Golden Legend*, 1483 ([the full text](../../../handouts/life-of-saint-
 > touched his eyes, and anon he that had been tofore blind saw anon clearly, wherefore
 > he refused all chivalry and abode with the apostles
 
-`[Will 12/23]` **The founder and Longinus are both alive today.**
+---
 
-`[loose]` Longinus is a monk in a small house far from Ankalia, as in the *Life*. The
-company that fights under his name believes he died a soldier.
+## 3. 🔒 The phoenix speaks through both men
+
+`[Will 12/23]` **The founder is Warforged 1.** The man died of the lance.
+After three days the phoenix raised his body, and it has spoken through it ever since.
+The phoenix forgave Longinus, speaking through the founder's body.
+
+`[Will 12/23]` **Longinus is Warforged 5.** He fought on for the founder and took stone
+for each wound. By now nearly all of him is stone, and the phoenix speaks through him
+too.
+
+`[Will 12/23]` The two sit together in the fortress around the stone, and the Church
+brings its questions to them. `[OPEN]` Where the fortress is.
+
+`[loose]` The Church teaches that both men are alive and still themselves.
 
 ---
 
-## 3. What the Church teaches
+## 4. What the Church teaches
 
 `[loose]`
 
@@ -104,7 +116,7 @@ before a fight:
 > They shall look on him whom they pierced.
 
 The company is invented. In June 1098, days after Pirrus let the crusaders into Antioch
-(§7), a peasant named **Peter Bartholomew** said he had found Longinus's lance under the
+(§8), a peasant named **Peter Bartholomew** said he had found Longinus's lance under the
 floor of the church of Saint Peter there. The starving army marched out behind it and
 won. People doubted him, and in April 1099 he walked through fire to prove it and died
 soon after.
@@ -114,7 +126,7 @@ They first appear at Brauron
 
 ---
 
-## 4. The lances
+## 5. The lances
 
 `[loose]` Two temples each show a lance and say it is Longinus's.
 
@@ -129,7 +141,7 @@ They first appear at Brauron
 
 ---
 
-## 5. The barefoot
+## 6. The barefoot
 
 `[loose]` A crowd of poor pilgrims follows the Kuru army at Calaik. They walk barefoot,
 carry clubs and sharpened poles, and eat what they find. The knights camp upwind of them
@@ -144,11 +156,12 @@ d'Antioche*. Doug has given a talk on them.
 
 ---
 
-## 6. 🔒 What the Church leaves out
+## 7. 🔒 What the Church leaves out
 
 `[loose]` The priests read the *Life* aloud and stop after "saw anon clearly". The next
-words are **"wherefore he refused all chivalry"**. Once Longinus could see, he gave up
-being a knight and lived as a monk.
+words are **"wherefore he refused all chivalry"**. Longinus asked to put down
+his lance. The Order kept him fighting and kept giving him stone, until the phoenix
+spoke through him.
 
 Two sources have the whole sentence:
 
@@ -158,7 +171,7 @@ Two sources have the whole sentence:
 
 ---
 
-## 7. Pirrus and the ladder at Calaik
+## 8. Pirrus and the ladder at Calaik
 
 `[loose]` Kuru took Calaik with help from inside. **Pirrus**, an officer of the
 garrison, commanded three towers. He made friends with a Kuru commander and let
@@ -175,7 +188,7 @@ in a Kuru chronicle that the party can read:
 
 ---
 
-## 8. At the table
+## 9. At the table
 
 - **A painting.** An old soldier kneels with blood on his face and a lance on the ground
   beside him. The man standing over him has a stone hand pressed to his own side.
@@ -187,12 +200,11 @@ in a Kuru chronicle that the party can read:
 
 ---
 
-## 9. Open threads
+## 10. Open threads
 
-- `[OPEN]` The founder's name, and whether he is Warforged 1.
-- `[OPEN]` Where the founder is, and who in Kuru knows he is alive.
-- `[OPEN]` Whether Longinus took the stone himself. If he did, he may be one of the
-  surviving old guard.
+- `[OPEN]` The founder's name.
+- `[OPEN]` Who in Kuru knows that the phoenix speaks through both men.
+- `[OPEN]` Whether Longinus is still conscious in his body.
 - `[OPEN]` Which lord sent Longinus, and whether that family still holds land.
 - `[OPEN]` Doug's own argument about Longinus. Section 3 uses the medieval legend and
   the title of his dissertation, *The Knight God Forgave*. Revise it if we get to read

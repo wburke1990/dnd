@@ -12,7 +12,8 @@ status: draft
 >
 > Companions: [the knight who was forgiven](../../../kuru/lore/the-knight-who-was-forgiven.md)
 > (who Longinus is), [the godstone dagger](../../raand-copaa/encounters/the-godstone-dagger.md)
-> (the knife, and the Writ's numbers), [Beartholomew](../../../../characters/beartholomew.md).
+> (the knife, and the Writ's numbers), [session 16](../../../../sessions/session-16.md)
+> (the merchant).
 
 ---
 
@@ -28,8 +29,8 @@ Brauron. `[Will 12/23]` The Order sends soldiers for it.
 
 ## 1. The warning
 
-`[Will 12/23]` Before the attack, Aniess's contact tells her in Thieves' Cant that the
-soldiers are coming.
+`[Will 12/23]` Before the attack, the merchant who is Aniess's contact in Brauron tells
+her in Thieves' Cant that the soldiers are coming.
 
 `[loose]` He uses the first line of the countersign she already knows
 ([canting songs](../../../../handouts/canting-songs.md)). It means "go out, good women,
@@ -49,10 +50,19 @@ before they lower their lances:
 
 > They shall look on him whom they pierced.
 
-Their captain asks Setha for the knife once. If she refuses, they attack the Writ. He
-knows Aniess belongs to the Order and expects her to help.
+`[Will 12/23]` Their captain demands the knife from Setha in the name of Longinus's
+lance:
 
-`[OPEN]` How many soldiers, their numbers, and whether one is warforged.
+> "By the lance of Longinus, give me the knife."
+
+`[loose]` If she refuses, they attack the Writ. The captain knows Aniess belongs to the
+Order and expects her to help.
+
+`[loose]` **Every soldier here is flesh.** Godstone carries what its bearer sees back to
+the hive. If the captain had any, the Order would know at once what Aniess did, and the
+merchant's report would change nothing.
+
+`[OPEN]` How many soldiers, and their numbers.
 
 ---
 
@@ -68,7 +78,7 @@ escape. He reports her, and **Kuru's assassins hunt her from then on**.
 to explain herself.
 
 **She warns Setha beforehand.** `[loose]` The Writ are ready when the soldiers arrive.
-The captain sees the Writ armed and waiting. The contact knows Aniess warned them.
+The contact knows Aniess warned them.
 
 ---
 
@@ -79,18 +89,24 @@ The captain sees the Writ armed and waiting. The contact knows Aniess warned the
 `[loose]` Place him on high ground 600 feet off, with a horse. A character who looks for
 a watcher during the fight can spot him with a DC 18 Perception check.
 
-`[OPEN]` Who he is. Beartholomew is the only contact Aniess has met in play. He is
-her friend, and he is a bad liar, so he could not hide what he saw from the Order. If
-it is him, he has left his post at Aar.
+`[Will 12/23]` **He is the merchant in Brauron.** Aniess went to his house in
+[session 16](../../../../sessions/session-16.md), and he agreed to leave ropes and
+climbing gear outside the town walls for the party.
+
+`[loose]` He knows where the ropes are. If Aniess turns on the soldiers, he has them
+taken away.
+
+`[OPEN]` His name, and what he sells.
 
 ---
 
 ## 5. Afterwards
 
-- **The hunters.** `[loose]` The Order trained Aniess's cohort for this work. Olora, who
+- **The hunters.** `[loose]` The Order trained Aniess's cohort to hunt people
+  down. Olora, who
   dislikes her, could be the first one sent.
-- **The company's offer.** `[loose]` The company of Longinus takes soldiers who have killed
-  their own. Its priests would offer Aniess the same terms: serve, and be forgiven.
+- **The company's offer.** `[loose]` The company takes soldiers who have killed
+  people at home. Its priests would offer to forgive Aniess if she serves in it.
 
 ---
 
