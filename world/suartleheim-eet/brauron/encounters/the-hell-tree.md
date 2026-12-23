@@ -45,13 +45,14 @@ and the poison would kill anyone Preem sent to pick the fruit.
 Long ago, in the **first pass** (the first age of the world), a comet-stone fell here.
 A comet-stone normally grows into a god — a cosmic beast that a people descends from
 (see [lineages & afterlives](../../../nila/lore/lineages-and-afterlives.md)). The **True Giants** — the world's oldest people, who become mountains
-when they die — tore this one apart before it could land (see
-[Kronos and Uranus](../../../../handouts/kronos-and-uranus.md)). A tree grew up where the torn body fell, and its mind stayed
+when they die — tore this one apart before she could land (see
+[Kronos and Uranus](../../../../handouts/kronos-and-uranus.md)). A tree grew up where the torn body fell, and her mind stayed
 alive in the wood. 🔒 `[Will, 12/9]` **The god was a dragon.** The broken stone at the
-foot of the stair is what is left of its body, and the dragon the stone shows in its
-room shows the god when it was alive. Over thousands of years the roots grew down until they reached hell,
-and then the tree began to fruit. The god fell in
-the first pass, so it is older than the gnomes and the Muspel empire. `[OPEN]` exact date.
+foot of the stair is the remains of her body. The stone casts an illusion of a dragon in
+its room, and the illusion looks like the god when she was alive. 🔒 `[Will, 12/22]` **Her name is Orm Irian**, after a dragon in
+Ursula K. Le Guin's Earthsea books. The party touched her with the small Anubis and woke her
+([session 21](../../../../sessions/session-21.md)). Over thousands of years the roots grew down until they reached hell,
+and then the tree began to fruit. The god is older than the gnomes and the Muspel empire. `[OPEN]` exact date.
 
 ---
 
@@ -65,12 +66,12 @@ Brauron:
   [Kronos/Uranus](../../../../handouts/kronos-and-uranus.md).
 - **The tree is alive** — it talks. See the [Juniper Tree](../../../../handouts/the-juniper-tree.md)
   and **the muttering** in the run sheet. They hear it first from the
-  [mockingbird](the-game-preserve.md) on the approach, which learned to copy the
-  muttering — give the bird three or four lines from the
-  table, out of order, before they reach the tree.
-- **The myths match.** The stories they met in [Brauron](the-peach-town.md) — the
+  [mockingbird](the-game-preserve.md) on the approach, which copies the
+  muttering. Before they reach the tree, give the bird three or four lines from the
+  table, out of order.
+- **The stories in Brauron are about this tree.** The stories they met in [Brauron](the-peach-town.md) — the
   temple images, the statue, the fountain — and the texts on the shrines and the stair
-  are all about this tree: the giants killing the god, and a child coming out of a fruit.
+  tell of the giants killing the god, and a child coming out of a fruit.
 
 ---
 
@@ -594,7 +595,7 @@ force it out of a demon just before true death
 the first word it is called as its true name. If the party names the newborn, that name
 binds it like any other true name. No roll.
 
-**What steps out.** A child steps out of the fruit. Once it hardens it is a **Quasit** (CR 1); its shape after
+**The newborn's body.** A child steps out of the fruit. Once it hardens it is a **Quasit** (CR 1); its shape after
 that is the DM's call. See [the roster](../../../nila/bestiary/available-demons.md).
 
 **Fruit that already split.** Fruits split on their own, and split fruits lie on the
@@ -687,13 +688,13 @@ then their return is unto Hell.
 
 When the party come into the room, the stone casts ***Illusory Dragon***.
 🔒 `[Will, 12/9]` A Huge dragon lies curled where the stone is. Its head lies flat on
-the floor, turned so that the party see only one of its eyes. The upper lid hangs half down over the eye. A few scales shine in the party's
+the floor, turned to one side. The party see one eye, half closed. A few scales shine in the party's
 light, and the rest of the body is in the dark.
 ([The image prompt](../prompts/the-dragon-under-the-tree.md).)
 
 Pax sees the broken stone with the sky sense, large and glowing. The others see the
-dragon. When the illusion ends at the end of its minute, the stone casts it again on its
-next turn, and for that moment the others see the stone.
+dragon. The illusion lasts one minute, and the stone casts it again on its
+next turn. Between the two castings, the others see the stone.
 
 **What the dragon says.** The stone is insane. The dragon speaks only lines rolled on
 [the muttering](#the-muttering) table.
@@ -714,7 +715,27 @@ told them that only a very big piece keeps any of its mind.
 tree. Once they are far enough away, the glow stops
 ([how far a god reaches](../../../kuru/lore/kuru-and-the-phoenix.md#how-far-the-phoenix-reaches)).
 
-`[OPEN]` what else is in the room.
+🔒 `[Will, 12/23]` **Bodies, old armor and old weapons lie on the floor** between the stone and
+the staircase down into the Abyss. They are some of
+[Gendel's people](../../../kuru/lore/gendel-and-gorne.md), who came up the stair about 2,000
+years ago. The dragon burned them.
+
+**Pax's vision.** In the vision, Pax sees through the dragon's eyes. Andrew only listens. Pax sees the people only as
+shadows. Read it straight through:
+
+> *You are lying in the dark. You are very large, and you have no wings. You remember hands.*
+>
+> *There is a noise below you, metal on stone. It is coming up.*
+>
+> *Shadows come off the top of the stair. They run together and come apart, and you can't count
+> them.*
+>
+> *Your mouth opens. The room goes white.*
+>
+> *Metal falls on the floor. There are more shadows on the stair behind, and you breathe again.
+> Then the noise is going down, away from you, and it is quiet.*
+>
+> *You are Pax. Your foot is against something metal, and it rolls.*
 
 ---
 

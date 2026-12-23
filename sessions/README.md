@@ -27,6 +27,7 @@ the **rat man**, who's a real recurring antagonist but not yet statted).
 | [18](session-18.md) | The Ford | The game preserve | The first day in the preserve, and the fight at the ford |
 | [19](session-19.md) | Setha, the Shrines, and the Tree | The game preserve → the hell-tree | The ford fight ends; the party meet Setha, ride past the shrines, and open a peach. **Peach Boy** jumps out |
 | [20](session-20.md) | Down the Stair | The hell-tree | Pax sees the illusion on **Peach Boy**, and Aniess puts him to sleep. Sarric gives a dretch water, the manes and dretches come for it, and the party run for the stair. Aniess takes 20 on the landing and stays up. **The dragon opens one eye** |
+| [21](session-21.md) | Orm Irian | The hell-tree | The party touch the dragon with the small Anubis, and **she wakes** |
 
 ## Running threads
 
@@ -118,6 +119,7 @@ the **rat man**, who's a real recurring antagonist but not yet statted).
 | [session 18](session-18.md) | `draft` | The party's first day in the game preserve, and the fight at the ford |
 | [session 19](session-19.md) | `draft` | The ford fight ends, the party meet Setha, ride the shrines, and open a peach at the tree |
 | [session 20](session-20.md) | `draft` | The party see through Peach Boy's disguise, cut open a dretch's peach, and go down the stair |
+| [session 21](session-21.md) | `draft` | The small Anubis wakes the dragon, and Aniess finds Gendel's name in a cave below |
 | [player messages pax mushroom visions](player-messages-pax-mushroom-visions.md) | `played` | Will's chat with Andrew narrating Pax's mushroom visions after the fight with the Maalm lancers |
 | [session 01](session-01.md) | `played` | Meet Preem, take the names commission, and the rat man escapes |
 | [session 02](session-02.md) | `played` | The road to the Valley of the Kings, the Set-beast, and Tomb I cleared |

@@ -12,7 +12,7 @@ design doc, and [the atlas](world/nila/lore/nila-atlas.md) for where places are.
 |---|---|---|
 | [island-of-the-thinkers](world/island-of-the-thinkers/README.md) | 2 | The island of shrinking statues, out in the water north of Aar, and the hilltop fight on it. |
 | [kalikhat](world/kalikhat/README.md) | 1 | The north coast strip, and the gates of the underworld. |
-| [kuru](world/kuru/README.md) | 3 | The NE landmass, the Order of Sunne and the phoenix. |
+| [kuru](world/kuru/README.md) | 4 | The NE landmass, the Order of Sunne and the phoenix. |
 | [lonka](world/lonka/README.md) | 6 | Jotunheim, the dragonborn origin and the Bleeding Star. |
 | [musleheim](world/musleheim/README.md) | 5 | The fire island: the Muspel empire and the orc wars. |
 | [nila](world/nila/README.md) | 26 | The world itself: cosmology, history, rules, and the powers that span regions. |
@@ -51,6 +51,7 @@ The NE landmass, the Order of Sunne and the phoenix.
 
 | File | Status | What it is |
 |---|---|---|
+| [gendel and gorne](world/kuru/lore/gendel-and-gorne.md) | `draft` | Two brother kings of early Kuru, the Muspel wall, and the people who fled under the strait |
 | [the knight who was forgiven](world/kuru/lore/the-knight-who-was-forgiven.md) | `draft` | The soldier who lanced the first warforged, was forgiven, and became Sunne's knight-saint |
 | [kuru and the phoenix](world/kuru/lore/kuru-and-the-phoenix.md) | `reference` | Kuru's history and its comet-born phoenix, the one god that does not stay dead |
 | [the flame of ankalia](world/kuru/lore/the-flame-of-ankalia.md) | `reference` | The fire Kuru's priests keep burning, the purity law around it, and the birds they read |
@@ -428,6 +429,7 @@ Sailing, weather, fleets and what lives in the water.
 | [session 18](sessions/session-18.md) | `draft` | The party's first day in the game preserve, and the fight at the ford |
 | [session 19](sessions/session-19.md) | `draft` | The ford fight ends, the party meet Setha, ride the shrines, and open a peach at the tree |
 | [session 20](sessions/session-20.md) | `draft` | The party see through Peach Boy's disguise, cut open a dretch's peach, and go down the stair |
+| [session 21](sessions/session-21.md) | `draft` | The small Anubis wakes the dragon, and Aniess finds Gendel's name in a cave below |
 | [player messages pax mushroom visions](sessions/player-messages-pax-mushroom-visions.md) | `played` | Will's chat with Andrew narrating Pax's mushroom visions after the fight with the Maalm lancers |
 | [session 01](sessions/session-01.md) | `played` | Meet Preem, take the names commission, and the rat man escapes |
 | [session 02](sessions/session-02.md) | `played` | The road to the Valley of the Kings, the Set-beast, and Tomb I cleared |

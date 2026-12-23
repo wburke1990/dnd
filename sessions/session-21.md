@@ -1,0 +1,35 @@
+---
+summary: The small Anubis wakes the dragon, and Aniess finds Gendel's name in a cave below
+status: draft
+---
+
+# Session 21
+
+> Picks up from [session 20](session-20.md), in the room at the bottom of the stair.
+
+Run sheet: [the hell-tree](../world/suartleheim-eet/brauron/encounters/the-hell-tree.md).
+
+## The dragon under the tree
+
+- **The party touch the dragon with the
+  [small Anubis](../world/suartleheim-eet/raand-copaa/encounters/the-godstone-dagger.md), and she
+  wakes.** She had been asleep and dreaming, and close to death.
+- `[Will, 12/22]` **Her name is Orm Irian.**
+
+- **Bodies, old armor and old weapons lie on the floor** between the stone and the staircase
+  into the Abyss.
+
+## Below the dragon
+
+- **Aniess goes down the stair past the dragon.** The stair above is a
+  spiral. This one runs in straight flights that turn at odd angles.
+- **They pass a root with faces in it.**
+- **Two staircases down is a natural cave.** Words are roughly carved into the wall, in
+  Elvish, which Aniess reads:
+
+> "Them that go too deep find Gendel's children, and Gendel's children are always hungry.
+> There's naught to eat in the dark but flesh."
+
+`[quoted]` George R. R. Martin, *A Song of Ice and Fire*: Ygritte tells Jon Snow the story of
+Gendel and Gorne. Leave the line as written. Who Gendel was in
+Nila: [Gendel and Gorne](../world/kuru/lore/gendel-and-gorne.md).

@@ -85,6 +85,10 @@ If you learn something worth remembering across sessions, add it here.
   remembering. The player sheet links to its companion at the top; the
   companion links back. Migrate existing DM sections out of a sheet the
   next time you touch it.
+- **Story ideas should work on at least three levels.** `[Will, 12/23]` When
+  pitching lore, a scene or an encounter, look for real history and real myth
+  that match it, alongside what it does in the campaign's own story, and name
+  the sources so they can be used.
 - **Poetry is first-class campaign content.** The user loves poetry and
   uses poems throughout the Maalm/Nila campaign as in-world artifacts
   (grave inscriptions, "ancient scrolls"). Save pasted poems **verbatim**
