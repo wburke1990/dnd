@@ -555,7 +555,8 @@ A Kuru-eye view; the master timeline is [world-history-timeline.md](../../nila/l
   it off north of Sukkek. The people north of the wall crown two brothers,
   [Gendel and Gorne](gendel-and-gorne.md), who destroy a Muspel army on the Bone Road. The
   brothers then go under the wall through the tunnels, attack the south, and lose. Their people
-  swear never to crown another king. The empire needs several more generations to take the north. `[Will, 12/24]` The Church of Sunne later makes both brothers saints.
+  swear never to crown another king. The empire takes the north several
+  generations later. `[Will, 12/24]` The Church of Sunne later makes both brothers saints.
 - **The Muspel colony (~1,800 → ~1,600 ya).** Before this, Kuru-island was **sparsely and
   democratically settled** — a thin, leaderless people scattered on the phoenix-god's shore.
   Then the First-Foundation-led **[Muspel empire](../../musleheim/lore/the-muspel-empire.md)** spread outward and
@@ -625,6 +626,9 @@ A Kuru-eye view; the master timeline is [world-history-timeline.md](../../nila/l
   ([overview §5](../../nila/lore/campaign-overview.md)) — the gap [Sam's floating fleet](../../the-sea/lore/floating-fleet.md)
   will exploit. The phoenix is openly faltering. And the coming pass may be its **next
   death-and-rebirth** (§6; timing `[OPEN]`, §7).
+- **Annibel's old soldiers hold the south (now).** `[Will, 12/24]` They hold Sukkek and
+  everything south of the old Muspel wall ([the veterans at Sukkek](the-veterans-at-sukkek.md)). Kuru's
+  recruits guard the wall.
 - **The Musleheim front — the shaky alliance (now).** `[settled]` The orc war (above) is
   currently prosecuted by an **alliance of Kuru and [Noku Kurunatuka](../../nila/lore/campaign-overview.md)**
   against the **tribes of [Musleheim](../../musleheim/lore/musleheim.md)** — and it is **strained near

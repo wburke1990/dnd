@@ -25,11 +25,10 @@ of Sunne. The rest is `[draft]`.
 4. **The Bone Road.** The empire sent an army north through the wall to finish the conquest.
    The road ran through a forest, with a bog on one side. The brothers attacked the army there
    while it was strung out along the road, and killed nearly all of it over three days.
-5. **The attack.** Gorne knew the tunnels that ran under the wall. A few years after the victory, the brothers led
-   their fighters under the wall, with their families behind them, and came up in the south.
-   The Muspel force met them there, and Gorne was killed.
-6. **The Dahra caves.** The Muspel soldiers drove Gendel's people back into the caves they had
-   come out of. They piled wood at the mouths of the caves and burned it for a day and a night.
+5. **The attack.** Gorne knew the tunnels that ran under the wall. A few years after the
+   victory, the brothers led their fighters under it, with their families behind them, and came
+   up in the south, out of the Dahra caves. The Muspel force met them there, and Gorne was killed.
+6. **The Dahra caves.** The Muspel soldiers drove Gendel's people back into the caves. They piled wood at the mouths of the caves and burned it for a day and a night.
    Most of the people inside died of the smoke.
 7. **The turn south.** The survivors went deeper to get away from the smoke. Gendel meant
    to lead them north, back under the wall, and turned south by mistake. They walked under the
@@ -75,7 +74,9 @@ went down to look for them.
 `[Will, 12/24]` The Church canonized both brothers, though they died about 400 years before the
 founder. The Church teaches that Gendel foretold him, as
 John the Baptist foretold Jesus. Pilgrims visit the Bone Road and
-the Dahra caves. `[draft]` for everything below.
+the Dahra caves. The caves are south of the wall,
+and pilgrims going there pay a toll to
+[Annibel's old soldiers](the-veterans-at-sukkek.md) at the gate. `[draft]` for everything below.
 
 ### The prophecy
 
@@ -115,7 +116,7 @@ Give these words to Gendel, as written:
 
 🔒 Gendel's people are still down there. The carving that
 [Aniess](../../../characters/aniess.md) read in [session 21](../../../sessions/session-21.md)
-says that his children are always hungry. She was raised in the Order, so Greg can be told that
+says that Gendel's children are always hungry. She was raised in the Order, so Greg can be told that
 Gendel is one of her Church's saints, and that the priests say the founder brought all of his
 people out.
 

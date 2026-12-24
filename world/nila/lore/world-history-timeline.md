@@ -331,17 +331,16 @@ that thread quietly through all of it down to today.
   great crusade,** after the dark times of the orc wars (its first was on Kalikhat, §VI).
   The orcs are beaten back from most of their holdings — and the irony is total: **Kuru,
   the empire's own ancient rebel colony, now leads the conquest of its old homeland.**
-- **The half-orc Annibel/Hannibal (recent).** A generational **half-orc warlord** — Annibel/Hannibal's
-  campaign in **Viking/barbarian dress**, a people-in-arms rather than a merchant-state's
-  mercenaries — reversed the reversal: a stunning early victory at **Lake Trasimene**,
-  a **sea-crossing** that put his army ashore on the Kuru mainland, **~20 years** ravaging
-  colonizer ground, and a **siege of Anklia** that became legendary without ever cracking
-  the walls — before being broken at a **Zama fought at Ilka Mak**, where Kuru's own
-  stalled counter-offensive (dug in at Calaik) gives way to a decisive counter-landing by
-  its former colony **Noku Kurunatuka** — a transfer of power that was symbolic as
-  well as military. **At campaign start his resurgence has just collapsed and the tide has
-  swung back to the colonizers.** `[OPEN]` Exact timing; whether he falls, is hunted down,
+- **The half-orc Annibel/Hannibal (recent).** A **half-orc warlord**, modeled on Hannibal, led her
+  own people in arms against the colonizers. She won an early victory at **Lake Trasimene**, made a
+  **sea-crossing** that put her army ashore on the Kuru mainland, and raided there for
+  **~20 years**. She besieged **Anklia**, and the walls held. Kuru's counter-offensive stalled at
+  Calaik. Its former colony **Noku Kurunatuka** then landed an army on Musleheim and defeated her
+  at **Ilka Mak**, the Zama of this war. **At campaign start the colonizers are winning again.**
+  `[OPEN]` Exact timing; whether she falls, is hunted down,
   or vanishes; the missing fleet that sailed north.
+  `[Will, 12/24]` The soldiers she left in Kuru still hold Sukkek and the land south of the wall
+  ([the veterans at Sukkek](../../kuru/lore/the-veterans-at-sukkek.md)).
 - **The present war.** The fighting has reached **Musleheim itself**; the orcs are
   pushed back to their homeland and **Kuru leads the reconquest** — liberation,
   vengeance, or colonialism running the other way, the table can decide. Half-orcs,

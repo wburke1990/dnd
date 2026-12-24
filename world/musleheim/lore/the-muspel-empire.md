@@ -204,6 +204,9 @@ and carrying the war back onto their own ground.
   [Noku] gains" (see [Kuru & the phoenix §5](../../kuru/lore/kuru-and-the-phoenix.md)). `[OPEN]` Exact
   timing, and whether Annibel/Hannibal falls on the field, is hunted down after, or simply
   vanishes (see the tavern reveal, below).
+- **The soldiers she left behind.** `[Will, 12/24]` The old and wounded of her army stayed in Kuru.
+  They hold everything south of the old Muspel wall, with their town at Sukkek
+  ([the veterans at Sukkek](../../kuru/lore/the-veterans-at-sukkek.md)).
 - **The tavern reveal.** `[OPEN — seed, 7/2]` If she survives the Zama: her real-world
   analog spent his last years as a **hired military consultant** to whichever court
   would have him, hunted from place to place until he was finally cornered and took his
@@ -217,11 +220,10 @@ and carrying the war back onto their own ground.
   [the Haals runoff §4](../../suartleheim-eet/raand-copaa/encounters/the-haals-runoff.md). That job also writes
   her enmity toward the Company itself; her canon so far made her an enemy of
   Noku's armies alone.
-- **The missing fleet.** `[Will, 6/26]` **Annibel/Hannibal's fleet was never defeated.** After her
-  resurgence it **dropped her on the Kuru mainland** for the land war, then **sailed north
-  and vanished — nobody knows where.** Its destination is **north, toward the lost colonies
-  (§7)** — a Vinland / Greenland / Iceland, and a **big reveal** waiting for any party that
-  sails after it.
+- **The missing fleet.** `[Will, 6/26]` **Annibel/Hannibal's fleet is still intact.** It **dropped her
+  on the Kuru mainland** for the land war, then **sailed north toward the lost colonies (§7),**
+  which are modeled on Vinland, Greenland and Iceland. A party that sails after it can find it
+  there.
 - **How the orc sea fell — two legendary battles.** `[Will, 6/26]` The Muspel ruled Nila's
   water for ~300 years on their iron-riveted longships; two famous sea-fights broke that.
   **(1) the Battle of Svolder (~320 ya) — orc against orc:** the Muspel were never one people again after the Bad Pass (Ragnarok II) — its alchemical sickness mutated them into orcs, half-orcs, and worse, shattering their old unity — and

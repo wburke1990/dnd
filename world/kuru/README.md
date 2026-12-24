@@ -12,6 +12,7 @@ The NE landmass, the Order of Sunne and the phoenix.
 |---|---|---|
 | [gendel and gorne](lore/gendel-and-gorne.md) | `draft` | Two brother kings of early Kuru, the Bone Road, the flight under the strait, and their sainthood |
 | [the knight who was forgiven](lore/the-knight-who-was-forgiven.md) | `draft` | The soldier who lanced the first warforged, was forgiven, and became Sunne's knight-saint |
+| [the veterans at sukkek](lore/the-veterans-at-sukkek.md) | `draft` | The old soldiers Annibel left behind in Kuru, who hold Sukkek and the land south of the wall |
 | [kuru and the phoenix](lore/kuru-and-the-phoenix.md) | `reference` | Kuru's history and its comet-born phoenix, the one god that does not stay dead |
 | [the flame of ankalia](lore/the-flame-of-ankalia.md) | `reference` | The fire Kuru's priests keep burning, the purity law around it, and the birds they read |
 

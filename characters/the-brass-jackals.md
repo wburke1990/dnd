@@ -12,11 +12,8 @@ status: reference
 > with them at the Tally House in Aar in
 > [session 12](../sessions/session-12.md).
 >
-> **This sheet is the reference.** The scene material — appearance, hook lines,
-> the full backstory of each member, the DM-only paragraphs — is in
+> Appearance, hook lines, full backstories and the DM-only paragraphs are in
 > [the rival crews](../world/suartleheim-eet/maalm/encounters/tavern-rival-crews.md#the-brass-jackals--the-ones-it-costs).
-> This file is who they are in one page, plus everything that has passed between
-> them and the party.
 >
 > Legend: `[settled]` · `[loose]` · `[OPEN]` · 🔒 DM secret.
 
@@ -29,11 +26,10 @@ status: reference
   to strip battlefields and pick over ruined ports. They now rob tombs.
 - `[settled]` **Their dead.** Their founder, **Old Brakker**, went down with a
   salvage that flooded, which is how Veska came to lead a crew she did not found.
-  The most recent name in Hadda's book is **Riska**, their young scout, lost on the
-  road not long ago. Sefi took the scout's job.
-- `[settled]` **What they are for at the table.** They are not paired with the PCs
-  the way the [Lapis Writ](the-lapis-writ.md) are. They rob graves because the
-  alternative is starving. Loud and sneering in a group; alone, Hadda talks about
+  The last Jackal to die was **Riska**, their
+  young scout, on the road not long ago. Sefi took the scout's job.
+- `[settled]` **Why they rob graves.** The alternative is starving. In a group they are loud and
+  they sneer. Alone, Hadda talks about
   the pay being too high, Sefi about the dark, and Pim about his bottles.
 - `[settled]` **They are at the bottom of Preem's standings** and may drop out of
   them as the [Ashfoot](the-ashfoot.md) did
@@ -50,12 +46,13 @@ status: reference
 
 A poor Kuru girl with a talent for preaching who rose fast in the Church of Sunne,
 preaching the reconquest as holy work. Her job was the pogroms: she went ahead of the
-men who set the fires and worked a port's faithful into fury before the burning. It
-ended
+men who set the fires and preached to a port's faithful until they were ready to burn it. It ended
 at **Sukkek**, where she walked into the burned quarter at dawn to bless the ground
 and found town-born half-orc families, old people and children. She stole a
 rowboat and rowed to Raand alone. 🔒 The Church believes she died in that fire and
 she lets them. If she ever preaches against them, Kuru learns she survived Sukkek.
+🔒 `[draft]` [Annibel's old soldiers](../world/kuru/lore/the-veterans-at-sukkek.md) took the
+town the day she left, and they hold it now.
 She makes one cheap drink last all evening.
 
 **[Hadda Vimm](../world/suartleheim-eet/maalm/encounters/tavern-rival-crews.md#hadda-vimm--dwarf--brass-jackals-quartermaster)**
@@ -66,16 +63,15 @@ buried, by name, going back to the scavenging years. She prices
 everyone's gear out of habit. The pay on this job is too high for grave-robbing,
 Preem runs an odd number of crews at once, and the sites are a long way to send
 people. She has no proof. 🔒 She has started a second tally she
-shows nobody, listing what she cannot explain about this job. They are broke and
-there is no other work.
+shows nobody, listing what she cannot explain about this job. She stays because they are broke and
+this is the only work they can get.
 
 **[Sefi](../world/suartleheim-eet/maalm/encounters/tavern-rival-crews.md#sefi--halfling--brass-jackals-scout)**
 — lightfoot halfling, scout, Rogue 3 (Thief).
 
 A war-orphan the Jackals pulled out of a port wrecked in the reconquest, raised as
-the crew's kid. She admired Riska and pulled on the kit when Riska did not come
-back. She goes in first — down the shaft or the stairs, whatever comes first — and
-says so to anyone who will listen. She is the lowest level of anyone in either crew
+the crew's kid. She admired Riska and took the scout's job when Riska did not come
+back. She goes in first, down the shaft or the stairs, and says so to anyone who will listen. She is the lowest level of anyone in either crew
 and a level below the scout she replaced. Hadda waters her drink. 🔒 She has not been
 told that Riska died doing this job, and Veska wants to keep her alive.
 
@@ -84,8 +80,8 @@ told that Riska died doing this job, and Veska wants to keep her alive.
 Guardian).
 
 Every half-orc descends from the drowned Muspel, and Mogg tells the old sagas —
-Hjörungavágr, the king who would not strike his sail — because nobody else who knew
-them is alive. *A tale for a cup* is the standing deal.
+Hjörungavágr, the king who would not strike his sail — because he is the last
+person alive who knows them. *A tale for a cup* is the standing deal.
 He does the crew's violent work and says afterwards that it stays with him. When he rages
 the spirits of the dead Muspel come up around him. His kin died in the burnings the
 Writ's Doruk lit and Veska preached, and none of the three knows what the other two
@@ -102,8 +98,8 @@ did.
 A real alchemist once, who landed with the Jackals because grave-work pays and
 nothing else would take a nervous gnome. The work means going down first, alone,
 with his hands on the traps, so he mixes compounds to get through it: one
-to get down the shaft, one so his hands do not shake on a trigger-stone, one for
-the dreams after. 🔒 He knows what the bottles are doing to him and takes the next
+to get down the shaft, one so his hands do not shake on a trigger-stone, one
+to stop the bad dreams afterwards. 🔒 He knows what the bottles are doing to him and takes the next
 dose anyway. A long dark centipede he calls his lab familiar rides in a
 pocket and wanders off on its own.
 
@@ -192,8 +188,7 @@ Aar by sea. The Jackals are broke, have no berth, and are still there.
   who came up the stairs in session one, or that the centipede Pax met is the one
   they noticed that day.
 - **The Jackals have not asked the party who they work for** and nobody has told
-  them. The party and the Writ have told each other who they work for. The party and
-  the Jackals have not.
+  them. The party and the Writ have told each other who they work for.
 - 🔒 **Preem knows whatever the centipede saw at the Tally House.**
 
 ## Not yet run
@@ -202,8 +197,8 @@ Aar by sea. The Jackals are broke, have no berth, and are still there.
   of the room, and she has not yet.
 - **Hadda's suspicions.** She will start the thought about Preem's pay and stop
   herself. The party have not drawn it out.
-- **The brawl.** Doruk and Mogg is written and has not been run.
-- **The Hunt.** Whether the Jackals' tub survives the crossing to Brauron at all
+- **The brawl.** The fight between Doruk and Mogg is written.
+- **The Hunt.** The Jackals' boat may sink on the crossing to Brauron
   ([the game preserve](../world/suartleheim-eet/brauron/encounters/the-game-preserve.md)).
 
 ## Hooks
@@ -212,8 +207,9 @@ Aar by sea. The Jackals are broke, have no berth, and are still there.
    going down shafts she is not ready for. Veska wants to keep her alive.
 2. **Pim's mushroom.** Pax handed him something.
 3. **The boat.** Fix it, buy them passage, or leave them on the beach.
-4. **Work out what the centipede is.** Same thread as Calix's toad. Free it or kill
+4. **Work out what the centipede is.** Free it or kill
    it and Preem loses his spy on the crew he does not trust.
+   Calix's toad is another of Preem's familiars.
 5. **Veska's name.** Kuru's records list her as dead. Anyone who learns otherwise
    can give her to the Church.
 6. **Doruk, Mogg and Veska.** They drink twenty feet apart and none of the three

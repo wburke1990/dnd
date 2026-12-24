@@ -113,7 +113,9 @@ Type from marker colour: **C** = city (pink), **T** = town (purple),
 | Kenk Sa | V | 89, 45 |
 | Sukkek | T | 95, 61 |
 
-*(Sukkek is Kuru's **southern tip**.)*
+*(Sukkek is Kuru's **southern tip**. `[Will, 12/24]` The old Muspel wall crosses the narrow land
+between Kenk Sa and Sukkek, and
+[the last of Annibel's army](../../kuru/lore/the-veterans-at-sukkek.md) holds everything south of it.)*
 
 ### Musleheim (the whole center — mountains W, uncoloured interior center-E)
 | Name | Type | X, Y |
