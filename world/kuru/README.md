@@ -14,6 +14,6 @@ The NE landmass, the Order of Sunne and the phoenix.
 | [the knight who was forgiven](lore/the-knight-who-was-forgiven.md) | `draft` | The soldier who lanced the first warforged, was forgiven, and became Sunne's knight-saint |
 | [the veterans at sukkek](lore/the-veterans-at-sukkek.md) | `draft` | The old soldiers Annibel left behind in Kuru, who hold Sukkek and the land south of the wall |
 | [kuru and the phoenix](lore/kuru-and-the-phoenix.md) | `reference` | Kuru's history and its comet-born phoenix, the one god that does not stay dead |
-| [the flame of ankalia](lore/the-flame-of-ankalia.md) | `reference` | The fire Kuru's priests keep burning, the purity law around it, and the birds they read |
+| [the flame of anklia](lore/the-flame-of-anklia.md) | `reference` | The fire Kuru's priests keep burning, the purity law around it, and the birds they read |
 
 <!-- END GENERATED INDEX -->

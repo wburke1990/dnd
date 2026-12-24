@@ -190,7 +190,7 @@ and carrying the war back onto their own ground.
   could not possibly be — fitting an island world better than any Alps-analog.
 - **~20 years on colonizer ground.** She ravages Kuru's countryside for a generation,
   carrying the war back onto the ground her people were pushed off of.
-- **The siege of Ankalia.** She lays siege to **Ankalia**, Kuru's capital
+- **The siege of Anklia.** She lays siege to **Anklia**, Kuru's capital
   ([Nila atlas](../../nila/lore/nila-atlas.md)), as Hannibal marched on Rome. The walls hold.
 - **A Zama — at Ilka Mak (settled — 7/2).** Kuru's own counter-offensive stalls out
   under Annibel/Hannibal's hammering: its beachhead at **Calaik** goes in early and gets no

@@ -103,7 +103,7 @@ Type from marker colour: **C** = city (pink), **T** = town (purple),
 | Ekker | V | 82, 2 |
 | Merkia | V | 78, 6 |
 | Kambia | V | 74, 10 |
-| Ankalia | C | 89, 9 |
+| Anklia | C | 89, 9 |
 | Yok | V | 89, 20 |
 | Aglok | V | 95, 28 |
 | Sakok | V | 94, 33 |
@@ -113,8 +113,8 @@ Type from marker colour: **C** = city (pink), **T** = town (purple),
 | Kenk Sa | V | 89, 45 |
 | Sukkek | T | 95, 61 |
 
-*(Sukkek is Kuru's **southern tip**. `[Will, 12/24]` The old Muspel wall crosses the narrow land
-between Kenk Sa and Sukkek, and
+*(Sukkek is Kuru's **southern tip**. `[Will, 12/24]` The old Muspel wall crosses the narrow land just
+south of Kenk Sa, and
 [the last of Annibel's army](../../kuru/lore/the-veterans-at-sukkek.md) holds everything south of it.)*
 
 ### Musleheim (the whole center — mountains W, uncoloured interior center-E)

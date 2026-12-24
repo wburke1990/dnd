@@ -8,12 +8,12 @@ status: draft
 DM reference. `[Will, 12/24]` The last of
 [Annibel's](../../../characters/annibel.md) army holds all of Kuru south of the old Muspel wall.
 They are the aging orcs and half-orcs who crossed to Kuru with her and never took the capital,
-[Ankalia](../../nila/lore/nila-atlas.md). Everything after this paragraph is `[draft]`.
+[Anklia](../../nila/lore/nila-atlas.md). Everything after this paragraph is `[draft]`.
 
 ## How they came to hold the south
 
 1. **Twenty years in Kuru.** Annibel's fleet put her army ashore and sailed north. The army
-   lived off Kuru's farms for about 20 years, besieged Ankalia, and failed to take it.
+   lived off Kuru's farms for about 20 years, besieged Anklia, and failed to take it.
 2. **The recall.** Noku landed on Musleheim, and Annibel went home to fight. She had few ships.
    She took her best soldiers and told the old and the wounded that they were the garrison of
    the south.
@@ -49,7 +49,8 @@ They are the aging orcs and half-orcs who crossed to Kuru with her and never too
 
 ## The wall
 
-The Muspel empire built the wall 2,000 years ago to keep the people of Kuru out of the south.
+The wall is just south of the village of Kenk Sa. The Muspel empire built it 2,000 years ago to
+keep the people of Kuru out of the south.
 Kuru now holds it to keep the veterans in. Kuru's soldiers have dug a new ditch on the southern
 side, from sea to sea.
 

@@ -39,7 +39,7 @@ Her war follows Hannibal's, battle by battle. The rows marked `[draft]` can stil
 | **Trebia** (218 BC) | First big victory, a river ambush | **The Trebia** — she ambushed the first army sent against her at a river and destroyed it. `[draft]` |
 | **Lake Trasimene** (217 BC) | Ambush on the lake shore, an army lost whole | **Lake Trasimene** — she ambushed an army on the lake shore and destroyed it. `[settled]` |
 | **Cannae** (216 BC) | Double envelopment; a larger army surrounded and destroyed | **Cannae** — she lets her center give, folds the wings around a bigger force, and destroys it. Her worst blow to Kuru. `[draft]` |
-| **The march on Rome / *ad portas*** | The enemy at the gates | **The siege of Ankalia** — Kuru's capital, which she besieges. The walls hold. `[settled]` |
+| **The march on Rome / *ad portas*** | The enemy at the gates | **The siege of Anklia** — Kuru's capital, which she besieges. The walls hold. `[settled]` |
 | **~15 years in Italy** | Ravaging enemy ground, unbeaten in the field | **~20 years on Kuru's ground**, carrying the war back onto the people who pushed her own off theirs. `[settled]` |
 | **Zama** (202 BC) | Scipio invades Africa; Hannibal is beaten at last | Her **Zama**, fought at **Ilka Mak** — the stand-in for Carthage. **Noku**, not Kuru, invades her homeland as Scipio did and defeats her for good. Kuru resents that Noku won the battle, and the alliance is strained. `[settled]` |
 
@@ -80,7 +80,7 @@ Copaa. `[draft]` She believes they are dead
 
 ## Enemies and motive
 
-- **Kuru** — she beat its armies for about 20 years, raided its farms, and besieged Ankalia.
+- **Kuru** — she won against its armies for about 20 years, raided its farms, and besieged Anklia.
 - **Noku** — it defeated her at Ilka Mak.
 - 🔒 `[draft — new]` **The Company** — Noku's merchant arm, which ruins and buys out
   the orc towns her people were driven into. This is written at the Haals mine (§4

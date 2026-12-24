@@ -148,13 +148,13 @@ into the sky and the fields — rather than a seed.
 
 **The Wanderer** ([handout](../../../handouts/the-wanderer-lament.md)). *"Where is the
 horse gone? Where the rider? … How that time has passed away, dark under the cover
-of night, as if it had never been."* Taken at its word, the last line is
-literal: when everyone forgets a thing it is **unmade**, and then it never existed. Annibel, who
-besieged Ankalia and lost and can no longer say who she was, is being unmade too. Her cavalry and captains
+of night, as if it had never been."* In Nila the last line is literal: when everyone forgets a thing it is **unmade**, and then it never existed. Annibel, who
+besieged Anklia and lost and can no longer say who she was, is being
+unmade too. Her cavalry and captains
 died, and people are forgetting that they lived. The same is happening to the northern colonies. **Placement:**
 already used in Musleheim and for Annibel (see [the Muspel empire](../../musleheim/lore/the-muspel-empire.md));
-it applies to
-Musleheim's defeated army.
+the poem describes Musleheim's
+defeated army.
 
 ## 7. Guardrail
 

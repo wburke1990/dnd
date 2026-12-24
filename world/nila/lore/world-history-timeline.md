@@ -334,11 +334,10 @@ that thread quietly through all of it down to today.
 - **The half-orc Annibel/Hannibal (recent).** A **half-orc warlord**, modeled on Hannibal, led her
   own people in arms against the colonizers. She won an early victory at **Lake Trasimene**, made a
   **sea-crossing** that put her army ashore on the Kuru mainland, and raided there for
-  **~20 years**. She besieged **Ankalia**, and the walls held. Kuru's counter-offensive stalled at
+  **~20 years**. She besieged **Anklia**, and the walls held. Kuru's counter-offensive stalled at
   Calaik. Its former colony **Noku Kurunatuka** then landed an army on Musleheim and defeated her
-  at **Ilka Mak**, the Zama of this war. **At campaign start the colonizers are winning again.**
-  `[OPEN]` Exact timing; whether she falls, is hunted down,
-  or vanishes; the missing fleet that sailed north.
+  at **Ilka Mak**, modeled on Zama. **At campaign start the colonizers are winning again.**
+  `[OPEN]` Exact timing; whether she is killed there, is hunted down, or vanishes; the missing fleet that sailed north.
   `[Will, 12/24]` The soldiers she left in Kuru still hold Sukkek and the land south of the wall
   ([the veterans at Sukkek](../../kuru/lore/the-veterans-at-sukkek.md)).
 - **The present war.** The fighting has reached **Musleheim itself**; the orcs are

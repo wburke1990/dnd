@@ -3,7 +3,7 @@ summary: The fire Kuru's priests keep burning, the purity law around it, and the
 status: reference
 ---
 
-# The Flame of Ankalia — the Ealdfyr and the Bone House
+# The Flame of Anklia — the Ealdfyr and the Bone House
 
 > **DM reference.** Kuru's other clergy: the mortal fire-wardens of the capital,
 > the rules they keep, and how Kuru takes omens. Companion to
@@ -18,10 +18,10 @@ status: reference
 
 ## 1. What the fire is
 
-`[settled]` In the innermost room of the temple at **Ankalia** there is a fire in
-a brass urn on a stone plinth, and it has not gone out in about fourteen hundred
-years. Kuru calls it the **Ealdfyr** — the old fire. It was lit during the war of
-independence and has been fed by hand, day and night, ever since.
+`[settled]` In the innermost room of the temple at **Anklia** there is a fire in
+a brass urn on a stone plinth. Kuru calls it the **Ealdfyr** — the old fire. It was lit during
+the war of independence, and the wardens have fed it by hand, day and night, for about
+fourteen hundred years.
 
 `[loose]` 🔒 The Church teaches that the first coal came out of the phoenix's own
 ash-bed at its last rising, carried down off the mountain by the man with the
@@ -189,9 +189,9 @@ these before anyone explains them:
   wardens have begun leaving the chamber between watches, which they did not do
   before.
 
-This is the same failure as the erratic blessings and the contradicted omens in
+The phoenix is losing its mind, which also spoils the blessings and omens in
 [Kuru & the phoenix §4](kuru-and-the-phoenix.md). The Church keeps a written daily
-record of the fire, going back fourteen hundred years, in the temple at Ankalia.
+record of the fire, going back fourteen hundred years, in the temple at Anklia.
 `[OPEN]` whether it is a quest object.
 
 ---
@@ -212,7 +212,7 @@ open it. The ways that work:
   bier-men, and the bier-men will talk to anyone, because almost nobody else talks
   to them.
 - **Be there at a feeding.** The bell goes nine strokes three times. Whatever else
-  is happening in Ankalia stops.
+  is happening in Anklia stops.
 
 **Things that go wrong on their own.** A PC breathes on the fire. A PC hands wood
 to a warden with the same hand that touched a corpse an hour ago and does not

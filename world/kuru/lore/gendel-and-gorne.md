@@ -19,7 +19,8 @@ of Sunne. The rest is `[draft]`.
    [the hell-tree](../../suartleheim-eet/brauron/encounters/the-hell-tree.md) is in Elvish.
 2. **The landing.** The Muspel empire landed at Sukkek, on Kuru's southern tip, and took the
    south.
-3. **The wall.** The empire built a wall across the narrow land north of Sukkek. The free
+3. **The wall.** The empire built a wall across the narrow land north of Sukkek, just
+   south of where Kenk Sa is now. The free
    people of Kuru held everything north of it, and chose two brothers, Gendel and Gorne, as
    kings for the war.
 4. **The Bone Road.** The empire sent an army north through the wall to finish the conquest.
@@ -126,7 +127,7 @@ people out.
   each show a skull and say it is his. The skull at Sukkek has horns.
 - **Midsummer.** The brothers' feast is the longest day of the year. Farmers light fires of
   clean cattle bones the night before. The
-  [fire-wardens of Ankalia](the-flame-of-ankalia.md) preach against it, because their law
+  [fire-wardens of Anklia](the-flame-of-anklia.md) preach against it, because their law
   keeps dead things away from fire.
 
 ## What people say

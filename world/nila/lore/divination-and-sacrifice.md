@@ -13,7 +13,7 @@ status: reference
 > [overview §3D](campaign-overview.md)). Legend: `[settled]` · `[loose]` ·
 > `[OPEN]` · 🔒 DM secret.
 >
-> Kuru's system has its own file: [the Flame of Ankalia](../../kuru/lore/the-flame-of-ankalia.md).
+> Kuru's system has its own file: [the Flame of Anklia](../../kuru/lore/the-flame-of-anklia.md).
 > The sea's weather-omens have theirs:
 > [saga weather omens](../../the-sea/lore/saga-weather-omens.md).
 
@@ -84,7 +84,7 @@ sailing a hired hull gets one whether they asked or not.
 ## 3. Birds
 
 `[settled]` **Where:** Kuru (the corpse-towers — see
-[the Flame of Ankalia §4](../../kuru/lore/the-flame-of-ankalia.md)), Brauron, and the
+[the Flame of Anklia §4](../../kuru/lore/the-flame-of-anklia.md)), Brauron, and the
 Kurunatukas.
 
 ### The marked-out sky
@@ -255,7 +255,7 @@ session.
 - **The smoke.** Incense dropped on coals and the smoke read: which way it leans,
   whether it splits, whether it comes back down. Kuru's fire-wardens do this five
   times a day and write it down
-  ([the Flame of Ankalia §5](../../kuru/lore/the-flame-of-ankalia.md)).
+  ([the Flame of Anklia §5](../../kuru/lore/the-flame-of-anklia.md)).
 - **The barque.** Maalm's old practice, still done in the surviving temples: the
   god's image is carried out on poles on the shoulders of eight men, and the
   petitioner asks aloud. **The god lurches forward for yes and back for no.** Two
@@ -298,7 +298,7 @@ Musleheim blood-spatter have never been compared.
 - Livers are coming out with the head-lobe absent, over and over, across
   unconnected readings.
 - The birds come in from one quarter of sky no matter the question
-  ([the Flame of Ankalia §6](../../kuru/lore/the-flame-of-ankalia.md)).
+  ([the Flame of Anklia §6](../../kuru/lore/the-flame-of-anklia.md)).
 - The shoulder blades crack straight off the edge.
 - The blood does not reach the wall.
 - The chickens will not come out of the coop, on ships that have never met.
@@ -327,6 +327,6 @@ that travels this widely can sit through readings in two regions and compare the
 
 *Companions: [campaign overview](campaign-overview.md),
 [myth & poem as literal truth](myth-and-poem-as-literal-truth.md),
-[the Flame of Ankalia](../../kuru/lore/the-flame-of-ankalia.md),
+[the Flame of Anklia](../../kuru/lore/the-flame-of-anklia.md),
 [saga weather omens](../../the-sea/lore/saga-weather-omens.md),
 [spells as poems](spells-as-poems.md), [temple sites](../encounters/temple-sites.md).*

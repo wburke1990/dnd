@@ -134,7 +134,7 @@ They first appear at Brauron
 
 `[loose]` Two temples each show a lance and say it is Longinus's.
 
-- **Ankalia** has a long ash lance with an iron head. The shaft is stained brown for the
+- **Anklia** has a long ash lance with an iron head. The shaft is stained brown for the
   top two feet.
 - **Ekkek** has a broken lance head in a glass case. Pilgrims pay a silver piece to press
   a cloth to the glass, then hold the cloth to their eyes.
@@ -169,8 +169,8 @@ spoke through him.
 
 Two sources have the whole sentence:
 
-- An old copy of the *Life* that the fire-wardens keep at Ankalia
-  ([the Flame of Ankalia §5](the-flame-of-ankalia.md)).
+- An old copy of the *Life* that the fire-wardens keep at Anklia
+  ([the Flame of Anklia §5](the-flame-of-anklia.md)).
 - The songs of the barefoot.
 
 ---

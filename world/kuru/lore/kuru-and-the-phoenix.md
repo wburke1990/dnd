@@ -88,11 +88,11 @@ into the founder's wrist.
 
 - **"Sunne" is the phoenix.** `[loose]` The Order of Sunne and its crusader knights
   (the **Order of Emplere Cnihtas**, [Aniess](../../../characters/aniess.md)) venerate the
-  **sun that dies each night and rises each dawn** — which is, secretly, the literal
-  **phoenix that dies each age and rises again.** 🔒 Whether the rank-and-file know
-  their god is a *beast made of fallen stone* is a reveal to hold — but the leadership
-  (below) knows it intimately, because they are made of the same stone. Capital
-  **Ankalia**, commercial city **Ekkek** ([Aniess](../../../characters/aniess.md)).
+  **sun that dies each night and rises each dawn.** 🔒 Their sun is the
+  **phoenix, which dies each age and rises again.** 🔒 `[OPEN]` Whether the rank and file know
+  that their god is a
+  *beast made of fallen stone*. The leaders (below) know, because they are made of the same stone. Capital
+  **Anklia**, commercial city **Ekkek** ([Aniess](../../../characters/aniess.md)).
 - **The stone speaks.** `[settled]` **Anyone with a piece of the sentient stone
   embedded in their body hears voices** — which they take for **the voice of their
   god.** This is how Kuru receives revelation, prophecy, and command: not metaphor,
