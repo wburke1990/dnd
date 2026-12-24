@@ -2577,8 +2577,16 @@ end
 
 function getInitiativeFigures()
     figures = {}
+    -- One mini that errors (TTS 2.0 can hold a script for approval, or hand
+    -- back nil where 14.x gave a value) must not stop the roll for the rest.
+    -- Skip it and name it in chat so the DM can see which one.
     for _, mini in ipairs(getInitiativeMinis()) do
-        handleInitMiniature(mini)
+        local ok, err = pcall(handleInitMiniature, mini)
+        if not ok then
+            local name = "a mini"
+            pcall(function() name = mini.getName() .. " (" .. mini.getGUID() .. ")" end)
+            print("[ff9900]Initiative skipped " .. name .. ": " .. tostring(err) .. "[-]")
+        end
     end
     local figureSorter = function(figA, figB)
         -- Sort by initiative value
@@ -2600,6 +2608,9 @@ end
 function handleInitMiniature(miniature)
     -- Grab miniature options
     local objTable = miniature.getTable("options")
+    if type(objTable) ~= "table" then
+        error("no options table (is its script running?)")
+    end
     -- Only add minis that are initiative included
     if objTable.initSettingsIncluded == true then
         local player = miniature.getVar("player")
@@ -2632,18 +2643,24 @@ function handleInitMiniature(miniature)
         else
             colorTint = Color.White
         end
+        -- TTS 2.0 can return nil from a mini's UI.getAttribute, so nothing here
+        -- reads the mini's UI; the old unused nameHealth field did, and a nil
+        -- there threw "attempt to concatenate a nil value" and stopped the roll.
+        local health = miniature.getTable("health")
+        if type(health) ~= "table" then
+            health = { value = 0, max = 0 }
+        end
         local figure = {
-            nameHealth = miniature.getName() .. " " .. miniature.UI.getAttribute("hpText", "Text"),
             guidValue = miniature.getGUID(),
             initValue = tonumber(miniature.call("getInitiative", options.initActive)),
             initText = "",
-            initMod = tonumber(objTable.initSettingsMod),
+            initMod = tonumber(objTable.initSettingsMod) or 0,
             initRolling = objTable.initSettingsRolling,
             player = player,
             name = miniature.getName(),
             obj = miniature,
             options = objTable,
-            health = miniature.getTable("health"),
+            health = health,
             colorTint = colorTint,
             colorHex = tintToHex(colorTint)
         }
@@ -2652,6 +2669,9 @@ function handleInitMiniature(miniature)
         local manualInit = options.manualInits and options.manualInits[figure.guidValue]
         if manualInit ~= nil then
             figure.initValue = tonumber(manualInit)
+        end
+        if figure.initValue == nil then
+            error("no initiative value")
         end
         local initText = tostring(figure.initValue) .. ' ['
         if figure.initMod == 0 then
@@ -2985,8 +3005,26 @@ end
 function rebuildUI()
 
     local xmlUI = self.UI.getXmlTable()
+    -- Find the initiative panel by its id. The code used to assume it was the
+    -- second top-level element; TTS 2.0 rebuilds and reuses parsed XML, so the
+    -- id is the reliable handle. Fall back to the old position if no id matches.
+    local initPanel = nil
+    for i = 1, #xmlUI do
+        local node = xmlUI[i]
+        if type(node) == "table" and node.attributes and node.attributes.id == "initiativePanel" then
+            initPanel = node
+            break
+        end
+    end
+    if initPanel == nil then
+        initPanel = xmlUI[2]
+    end
+    if initPanel == nil then
+        print("[ff9900]Initiative panel not found in the tracker's XML.[-]")
+        return
+    end
     -- clear out existing figures
-    xmlUI[2].children = {}
+    initPanel.children = {}
 
     local allObjects = getAllObjects()
     local minilist = {
@@ -3212,7 +3250,7 @@ function rebuildUI()
     local calcHeight = 93 * creatureCount
     minilist.attributes.height = calcHeight..''
     minilist.attributes.minHeight = calcHeight..''
-    table.insert(xmlUI[2].children, {
+    table.insert(initPanel.children, {
         tag='Defaults', children={
             {tag='Text', attributes={color='#cccccc', fontSize='15', alignment='MiddleLeft', visibility='Black'}},
             {tag='InputField', attributes={fontSize='15', preferredHeight='60', visibility='Black'}},
@@ -3221,7 +3259,7 @@ function rebuildUI()
             {tag='Toggle', attributes={textColor='#cccccc', visibility='Black'}},
         }
     })
-    table.insert(xmlUI[2].children, {tag='Panel', attributes={ height=calcHeight..'', width='790', rectAlignment='UpperCenter'},
+    table.insert(initPanel.children, {tag='Panel', attributes={ height=calcHeight..'', width='790', rectAlignment='UpperCenter'},
         children={
             {tag='VerticalLayout', attributes={childForceExpandHeight=false, minHeight='0', spacing=10, rectAlignment='UpperCenter'}, children={
                 {tag='HorizontalLayout', attributes={preferredHeight=80, childForceExpandWidth=false, flexibleHeight=0, spacing=20, padding='10 10 10 10'}, children={}},

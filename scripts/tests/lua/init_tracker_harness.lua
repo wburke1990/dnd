@@ -427,6 +427,79 @@ do
     check(env.options.manualInits["dd0004"] == nil, "empty string should clear the entry")
 end
 
+------------------------------- focused: TTS 2.0 answers the tracker differently
+-- After the 2.0 update (Dec 2026) the tracker broke at the table. These are the
+-- ways 2.0 can answer the tracker that 14.x never did, and the tracker must
+-- still list and sort every working mini through all of them:
+--   * a mini's UI.getAttribute returns nil (2.0 reads attributes from a new
+--     store; the tracker used to concatenate the result straight into a string),
+--   * one mini's call() throws (its script held for approval, or erroring),
+--   * a mini hands back no health table,
+--   * getXmlTable returns the panels in another order, so the initiative panel
+--     is not at index 2.
+-- A failure in one mini must not stop the roll for the rest.
+do
+    local okA = makeMini({
+        guid = "a20001", name = "Alpha", player = false, rolling = true, mod = 1,
+        rolls = { 12 }, health = { value = 9, max = 9 },
+    })
+    local okB = makeMini({
+        guid = "b20002", name = "Beta", player = false, rolling = true, mod = 0,
+        rolls = { 4 }, health = { value = 9, max = 9 },
+    })
+    okA.UI = { getAttribute = function() return nil end }
+    okB.UI = { getAttribute = function() return nil end }
+    local throws = makeMini({
+        guid = "c20003", name = "Broken", player = false, rolling = true, mod = 0,
+        rolls = { 18 }, health = { value = 9, max = 9 },
+    })
+    throws.call = function() error("script not running") end
+    local noHealth = makeMini({
+        guid = "d20004", name = "NoHealth", player = false, rolling = true, mod = 0,
+        rolls = { 7 }, health = { value = 9, max = 9 },
+    })
+    local realGetTable = noHealth.getTable
+    noHealth.getTable = function(name)
+        if name == "health" then return nil end
+        return realGetTable(name)
+    end
+    registerMinis({ okA, throws, okB, noHealth })
+
+    local printed = {}
+    local savedPrint = env.print
+    env.print = function(msg) printed[#printed + 1] = tostring(msg) end
+    local initPanel = { tag = "Panel", attributes = { id = "initiativePanel" }, children = {} }
+    local settingsPanel = { tag = "Panel", attributes = {}, children = {} }
+    local wrote = nil
+    local savedUI = env.self.UI
+    env.self.UI = {
+        setAttribute = function() end,
+        getAttribute = function() return nil end,
+        getXmlTable = function() return { initPanel, settingsPanel } end,
+        setXmlTable = function(t) wrote = t end,
+    }
+
+    env.resetInitiative()
+    local ok, err = pcall(env.rollInitiative, nil)
+    check(ok, "2.0: rollInitiative must not throw: " .. tostring(err))
+    local names = {}
+    for _, f in ipairs(env.initFigures) do names[#names + 1] = f.name end
+    local joined = table.concat(names, ",")
+    check(joined == "Alpha,NoHealth,Beta",
+        "2.0: working minis listed and sorted, broken one skipped; got " .. joined)
+    check(wrote ~= nil, "2.0: tracker UI must be rebuilt")
+    check(#initPanel.children > 0, "2.0: figures must go into the panel with id initiativePanel")
+    check(#settingsPanel.children == 0, "2.0: settings panel must be left alone")
+    local warned = false
+    for _, line in ipairs(printed) do
+        if line:find("Broken", 1, true) then warned = true end
+    end
+    check(warned, "2.0: tracker must name the mini it skipped in chat")
+
+    env.self.UI = savedUI
+    env.print = savedPrint
+end
+
 if failures == 0 then
     print("ALL CHECKS PASSED")
     os.exit(0)
