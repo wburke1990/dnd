@@ -552,9 +552,10 @@ A Kuru-eye view; the master timeline is [world-history-timeline.md](../../nila/l
   from its ash while rival gods fall once and end. Kuru's self-image as **chosen**
   and **eternal** sets here. (`[OPEN]` its rebirth timing — §7.)
 - **The wall and the two kings (~2,000 ya).** `[draft]` The Muspel empire takes the south and walls
-  it off north of Sukkek. The brothers [Gendel and Gorne](gendel-and-gorne.md) attack from the
-  tunnels and lose, and the people north of the wall
-  swear never to crown another king.
+  it off north of Sukkek. The people north of the wall crown two brothers,
+  [Gendel and Gorne](gendel-and-gorne.md), who destroy a Muspel army on the Bone Road. The
+  brothers then go under the wall through the tunnels, attack the south, and lose. Their people
+  swear never to crown another king. The empire needs several more generations to take the north. `[Will, 12/24]` The Church of Sunne later makes both brothers saints.
 - **The Muspel colony (~1,800 → ~1,600 ya).** Before this, Kuru-island was **sparsely and
   democratically settled** — a thin, leaderless people scattered on the phoenix-god's shore.
   Then the First-Foundation-led **[Muspel empire](../../musleheim/lore/the-muspel-empire.md)** spread outward and

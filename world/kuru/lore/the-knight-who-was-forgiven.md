@@ -34,7 +34,7 @@ a new one from the phoenix's stone. That made him the **first warforged**.
 
 ## 2. The lance
 
-`[Will 12/23]` The first warforged was wounded by a man of Kuru.
+`[Will 12/23]` A man from Kuru wounded the first warforged.
 
 `[loose]` The story as the Church tells it:
 
@@ -50,21 +50,23 @@ a new one from the phoenix's stone. That made him the **first warforged**.
 6. The rival lord's soldiers put down their weapons and joined the founder. The other
    factions followed over the next years, and the united army drove the empire out.
 
-`[Will 12/23]` The founder's death and rising are taken from Jesus and the phoenix.
+`[Will 12/23]` The founder's death and rising are taken from Jesus and the phoenix. `[draft]` The
+Church says he spent the three days under the ground, freeing
+[Gendel and his people](gendel-and-gorne.md#under-the-earth).
 
-`[loose]` The stone in his side was his second godstone part, after the hand. The Church
+`[loose]` The stone in his side was his second godstone part. The first was his hand. The Church
 grants a warforged each new stone for a new wound, and its priests cite the wound in the
 founder's side as the first case.
 
-`[Will 12/23]` The name is the real one, **Longinus**. The source is John 19, King James
-Version, quoted word for word:
+`[Will 12/23]` **Longinus** is the traditional Christian name for the soldier. The
+source is John 19, King James Version, quoted word for word:
 
 > But one of the soldiers with a spear pierced his side, and forthwith came there out
 > blood and water. (19:34)
 >
 > And again another scripture saith, They shall look on him whom they pierced. (19:37)
 
-Kuru's priests read these two lines aloud on his feast day. The healing comes from
+Kuru's priests read these two lines aloud on Longinus's feast day. The healing comes from
 Caxton's *Golden Legend*, 1483 ([the full text](../../../handouts/life-of-saint-longinus.md)):
 
 > Some say that when he smote our Lord with the spear in the side, the precious blood

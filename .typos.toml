@@ -2,6 +2,8 @@
 # https://github.com/crate-ci/typos
 
 [default.extend-words]
+# Middle English "clean", in the verbatim Mirk quotation (gendel-and-gorne.md).
+clene = "clene"
 # OneWorld bag-name prefix "_OW_aBaG_" / "_OW_xBaG_": typos splits the
 # identifier as a/Ba/G and flags "Ba" as a typo of "By"/"Be". This
 # repeats in code, fixtures, and docs — whitelist the word once.
