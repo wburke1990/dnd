@@ -1364,9 +1364,29 @@ function createMoveToken(mcolor, mtoken)
     moveToken.setVar("className", "DNDMiniInjector_Mini_Move")
     moveToken.ignore_fog_of_war = player
     moveToken.interactable = false
-    local script = self.getLuaScript()
-    local newScript = script:sub(script:find("LUAMoveStart")+12, script:find("LUAMoveStop")-1)
-    moveToken.setLuaScript(newScript)
+    -- TTS 2.0 (Dec 2026) will not let an object script install a script that
+    -- itself writes scripts. The injector installs this mini script, so the
+    -- mini must not write the movement script itself: it asks the injector to.
+    local injector = getMiniInjector()
+    if injector ~= nil then
+        injector.call("installMoveScript", {token = moveToken})
+    else
+        print(self.getName() .. ": no DND Mini Injector on the table, so movement is not measured.")
+    end
+end
+
+function getMiniInjector()
+    if cachedMiniInjector ~= nil and cachedMiniInjector.getVar("className") == "MiniInjector" then
+        return cachedMiniInjector
+    end
+    cachedMiniInjector = nil
+    for _, obj in ipairs(getAllObjects()) do
+        if obj ~= nil and obj.getVar("className") == "MiniInjector" then
+            cachedMiniInjector = obj
+            break
+        end
+    end
+    return cachedMiniInjector
 end
 
 function reduceHP()
@@ -2494,6 +2514,21 @@ function injectToken(object)
     newScript = newScript:gsub('<Panel id="panel" position="0 0 -220"', '<Panel id="panel" position="0 0 ' .. object.getBounds().size.y / object.getScale().y * 110 .. '"')
     object.setLuaScript(newScript)
     object.reload()
+end
+
+-- Called by a mini when it is picked up, to put the movement script on the
+-- movement token it just spawned. The mini used to do this itself, but TTS 2.0
+-- (Dec 2026) blocks an object script from installing a script that writes
+-- scripts, so injecting a mini that carried that call failed. The movement
+-- script writes none, so the injector may install it.
+function installMoveScript(params)
+    local token = params and params.token
+    if token == nil then
+        return
+    end
+    local script = self.getLuaScript()
+    local moveScript = script:sub(script:find("LUAMoveStart")+12, script:find("LUAMoveStop")-1)
+    token.setLuaScript(moveScript)
 end
 
 function getOneWorldHub()

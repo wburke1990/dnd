@@ -22,6 +22,7 @@ from dnd_tools._lua_build import ensure_lua
 REPO_ROOT = Path(__file__).resolve().parents[2]
 HARNESS = REPO_ROOT / "scripts" / "tests" / "lua" / "init_tracker_harness.lua"
 REAL_HARNESS = REPO_ROOT / "scripts" / "tests" / "lua" / "real_reset_runtime.lua"
+INJECT_HARNESS = REPO_ROOT / "scripts" / "tests" / "lua" / "inject_runtime.lua"
 FIXTURES = REPO_ROOT / "scripts" / "tests" / "lua" / "fixtures"
 INJECTOR = REPO_ROOT / "tts" / "lua" / "TS_Save_19" / "f211ac.lua"
 
@@ -38,6 +39,29 @@ def test_initiative_tracker_three_combats() -> None:
     )
     combined = result.stdout + result.stderr
     assert result.returncode == 0, f"harness failed:\n{combined}"
+    assert "ALL CHECKS PASSED" in result.stdout, combined
+
+
+def test_injected_mini_writes_no_scripts() -> None:
+    """Inject a mini with the real injector and pick it up.
+
+    TTS 2.0 (Release 11, Dec 22 2026) blocks an object script from installing a
+    script that itself writes scripts. The harness runs the real injectToken,
+    loads the script it installs, and checks that neither the mini script nor
+    the movement script calls setLuaScript, and that the injector, not the mini,
+    installs the movement script.
+    """
+    lua = ensure_lua()
+    assert INJECTOR.exists(), f"injector script not present: {INJECTOR}"
+
+    result = subprocess.run(
+        [lua, str(INJECT_HARNESS), str(INJECTOR)],
+        capture_output=True,
+        text=True,
+        timeout=30,
+    )
+    combined = result.stdout + result.stderr
+    assert result.returncode == 0, f"injection harness failed:\n{combined}"
     assert "ALL CHECKS PASSED" in result.stdout, combined
 
 
