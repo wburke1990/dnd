@@ -85,6 +85,9 @@ version of it, word for word:
 > almost every mile, to purchase release at every gate of the city, at the entrance of the
 > churches and temples, at every side journey from place to place
 
+`[Will, 12/24]` Some of the veterans' grown children take an abbot of Sunne for ransom on the road to
+the caves ([the abbot at Sukkek](../encounters/the-abbot-at-sukkek.md)).
+
 ## 🔒 Under Sukkek
 
 The tunnels that Gendel's people walked run from the Dahra caves, under the strait, to
@@ -101,7 +104,8 @@ of the Dahra caves. They can also take a boat from Raand, across a strait with s
   he meets Annibel, he wants to ask her why she left him.
 - **The grown children** want to stay in Sukkek.
 - **The priests of Sunne** want Kuru to retake the caves and the temple.
-- **[Annibel](../../suartleheim-eet/raand-copaa/encounters/the-haals-runoff.md)** may be in a tavern near Copaa, on the other side of the strait. `[Will, 12/24]` She knows that
+- **[Annibel](../../suartleheim-eet/raand-copaa/encounters/the-haals-runoff.md)** may be in a
+  tavern near Copaa, on the other side of the strait. `[Will, 12/24]` She knows that
   her old soldiers hold Sukkek, and she could cross to them in a hired boat. She stays away because
   she ordered the killing in the temple. The party could persuade her to go.
 - **[The floating fleet](../../the-sea/lore/floating-fleet.md)** could carry 2,000 soldiers and

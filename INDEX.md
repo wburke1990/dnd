@@ -12,7 +12,7 @@ design doc, and [the atlas](world/nila/lore/nila-atlas.md) for where places are.
 |---|---|---|
 | [island-of-the-thinkers](world/island-of-the-thinkers/README.md) | 2 | The island of shrinking statues, out in the water north of Aar, and the hilltop fight on it. |
 | [kalikhat](world/kalikhat/README.md) | 1 | The north coast strip, and the gates of the underworld. |
-| [kuru](world/kuru/README.md) | 5 | The NE landmass, the Order of Sunne and the phoenix. |
+| [kuru](world/kuru/README.md) | 6 | The NE landmass, the Order of Sunne and the phoenix. |
 | [lonka](world/lonka/README.md) | 6 | Jotunheim, the dragonborn origin and the Bleeding Star. |
 | [musleheim](world/musleheim/README.md) | 5 | The fire island: the Muspel empire and the orc wars. |
 | [nila](world/nila/README.md) | 26 | The world itself: cosmology, history, rules, and the powers that span regions. |
@@ -56,6 +56,12 @@ The NE landmass, the Order of Sunne and the phoenix.
 | [the veterans at sukkek](world/kuru/lore/the-veterans-at-sukkek.md) | `draft` | The old soldiers Annibel left behind in Kuru, who hold Sukkek and the land south of the wall |
 | [kuru and the phoenix](world/kuru/lore/kuru-and-the-phoenix.md) | `reference` | Kuru's history and its comet-born phoenix, the one god that does not stay dead |
 | [the flame of anklia](world/kuru/lore/the-flame-of-anklia.md) | `reference` | The fire Kuru's priests keep burning, the purity law around it, and the birds they read |
+
+### Encounters
+
+| File | Status | What it is |
+|---|---|---|
+| [the abbot at sukkek](world/kuru/encounters/the-abbot-at-sukkek.md) | `idea` | Young soldiers at Sukkek take an abbot of Sunne for ransom, and Kuru gets ready to invade |
 
 ## lonka
 

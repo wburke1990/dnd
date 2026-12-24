@@ -16,4 +16,10 @@ The NE landmass, the Order of Sunne and the phoenix.
 | [kuru and the phoenix](lore/kuru-and-the-phoenix.md) | `reference` | Kuru's history and its comet-born phoenix, the one god that does not stay dead |
 | [the flame of anklia](lore/the-flame-of-anklia.md) | `reference` | The fire Kuru's priests keep burning, the purity law around it, and the birds they read |
 
+### Encounters
+
+| File | Status | What it is |
+|---|---|---|
+| [the abbot at sukkek](encounters/the-abbot-at-sukkek.md) | `idea` | Young soldiers at Sukkek take an abbot of Sunne for ransom, and Kuru gets ready to invade |
+
 <!-- END GENERATED INDEX -->
