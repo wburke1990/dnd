@@ -876,6 +876,10 @@ keeps only the must-know; load these on demand when the task touches them:
   (Player.log location, GET-probe-with-peek pattern, why HEAD requests
   miss HTML-content-wrong failures, cleanup approach). **Read this when
   cleaning broken assets out of a save.**
+- **`docs/tts-2-migration.md`** — What TTS 2.0 (Dec 2026) changed for our
+  scripts, the fixes made for it, and the manual tests still to run at the
+  table. Read this before touching any save script, and add to its test list
+  whenever a fix needs checking in the game.
 - **`docs/tts-virus.md`** — The Lua virus found in the saves on 9/23, how to
   find it, and `clean-tts-virus`. Read this when a save's scripts carry code
   the repo's `tts/lua/` copy does not, or after subscribing to a new Workshop
