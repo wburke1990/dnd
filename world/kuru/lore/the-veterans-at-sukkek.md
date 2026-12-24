@@ -17,11 +17,11 @@ They are the aging orcs and half-orcs who crossed to Kuru with her and never too
 2. **The recall.** Noku landed on Musleheim, and Annibel went home to fight. She had few ships.
    She took her best soldiers and told the old and the wounded that they were the garrison of
    the south.
-3. **The temple.** Some of the soldiers she chose refused to leave. They had wives and children
-   in Kuru. They went into the temple at Sukkek that shows
-   [Gorne's skull](gendel-and-gorne.md#the-head-and-the-feast) and asked for sanctuary. Annibel
-   had them killed there, so that they could not fight for Kuru. `[OPEN]` Will and David may want her
-   to be kinder than the real Hannibal was.
+3. **The temple.** `[Will, 12/24]` Some of the soldiers she chose refused to leave.
+   They had wives, husbands and children in Kuru. They went into the temple at Sukkek where
+   [Gorne's skull](gendel-and-gorne.md#the-head-and-the-feast) is on display, and asked for
+   sanctuary. Annibel had them killed there, so that they could not fight for Kuru. Some of their
+   widows, widowers and children still live in Sukkek.
 4. **Ilka Mak.** Annibel fought Noku at Ilka Mak and lost. The soldiers she had taken from Kuru
    stood in the rear line and died.
 5. **The fire.** Kuru took Sukkek back, and the Church of Sunne's preachers and powdermen burned

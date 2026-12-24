@@ -67,8 +67,10 @@ the giants are bred, and a stat block]`
 ## The soldiers she left in Kuru
 
 `[Will, 12/24]` When she was called home to fight Noku, she took her best soldiers and left the old
-and the wounded behind. They still hold Kuru south of the wall, at Sukkek, across the strait from
-Copaa. `[draft]` She believes they are dead
+and the wounded behind. Some of the soldiers she chose had families in Kuru and refused to go. They
+took sanctuary in a temple at Sukkek, and she had them killed there. The old and
+the wounded still hold Sukkek and everything south of the wall, across the strait from Copaa.
+`[draft]` She believes they are dead
 ([the veterans at Sukkek](../world/kuru/lore/the-veterans-at-sukkek.md)).
 
 ## The missing fleet
