@@ -6,20 +6,23 @@ status: idea
 # The Abbot at Sukkek
 
 DM reference. `[Will, 12/24]` An abbot of Sunne is held for ransom at Sukkek, as the
-raiders of Fraxinetum held the abbot of Cluny. The rest is `[draft]`. Companion: [the veterans at Sukkek](../lore/the-veterans-at-sukkek.md).
+raiders of Fraxinetum held the abbot of Cluny. The rest is `[draft]`. Companion:
+[the veterans at Sukkek](../lore/the-veterans-at-sukkek.md).
 
-## What happens before the party arrive
+`[Will, 12/24]` Run this if the party travel to southern Kuru. Day 1 is the day they arrive.
+
+## How it starts
 
 1. **The pilgrim.** Maiolus, abbot of the largest monastery in Kuru, goes on pilgrimage to the Dahra
    caves with twelve monks. He pays his silver piece at the gate in the wall. `[OPEN]` Whether to
    keep the historical name.
 2. **The capture.** Nine of the veterans' grown children stop him on the road to the caves. Their
-   leader is **Wynn**, a half-orc of about twenty. Wynn's father was one of the soldiers killed in the temple on Annibel's
-   orders. Her aunt died when Kuru burned the orc quarter.
+   leader is **Wynn**, a half-orc of about twenty. Wynn's father was one of the
+   soldiers killed in the temple on Annibel's orders. Her aunt died when Kuru burned the orc quarter.
 3. **The demand.** Wynn wants Kuru to pay 10,000 gp for the people it burned. She lets one monk
    go, with a letter from the abbot.
 4. **Hamilcar finds out.** The guards at the gate tell him, after the monk has gone north with
-   the letter. He moves the abbot to the temple with Gorne's skull and posts his own guards.
+   the letter. He moves the abbot to the temple where Gorne's skull is kept, and posts his own guards.
 
 ## The abbot's letter
 
@@ -43,9 +46,13 @@ scripture. These are Psalm 18:4-5, King James Version. Leave them as written:
 
 ## How the party get there
 
-- **Annibel** hears the news in the tavern near Copaa and asks them to take her across.
-- **The Order** tells [Aniess](../../../characters/aniess.md) to bring the abbot out.
-- **The tunnels** below the dragon lead to the Dahra caves, close to where the abbot was taken.
+- **By boat** from Raand, with or without Annibel. They land at Sukkek on the day of the capture.
+- **Through the tunnels** under [the hell-tree](../../suartleheim-eet/brauron/encounters/the-hell-tree.md). They come out of the Dahra caves, close to the road
+  where Wynn stops the abbot.
+- **Through the wall** from the north, at the same gate as the abbot and his monks.
+
+Once the letter reaches Ekkek, the Order may tell [Aniess](../../../characters/aniess.md) to bring
+the abbot out.
 
 ## Who wants what
 
