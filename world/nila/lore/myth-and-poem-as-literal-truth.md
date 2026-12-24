@@ -148,15 +148,13 @@ into the sky and the fields — rather than a seed.
 
 **The Wanderer** ([handout](../../../handouts/the-wanderer-lament.md)). *"Where is the
 horse gone? Where the rider? … How that time has passed away, dark under the cover
-of night, as if it had never been."* Taken at its word, the questions are not
-rhetorical and the last line is not a figure of speech: what passes out of glory
-and memory is **unmade** — deleted backward, so that it never stood. Renown holds
-a thing in existence; the night takes what renown no longer holds up. Annibel, who
-besieged Anklia and lost and can no longer say who she was, is going this way — her
-cavalry and captains dead, then ceasing ever to have been, and the silent
-northern colonies going quiet and then simply not being there. **Placement:**
-already seeded in Musleheim and on Annibel (see [the Muspel empire](../../musleheim/lore/the-muspel-empire.md));
-a regional truth carried by the fallen war-host, not a place to sail to.
+of night, as if it had never been."* Taken at its word, the last line is
+literal: when everyone forgets a thing it is **unmade**, and then it never existed. Annibel, who
+besieged Ankalia and lost and can no longer say who she was, is being unmade too. Her cavalry and captains
+died, and people are forgetting that they lived. The same is happening to the northern colonies. **Placement:**
+already used in Musleheim and for Annibel (see [the Muspel empire](../../musleheim/lore/the-muspel-empire.md));
+it applies to
+Musleheim's defeated army.
 
 ## 7. Guardrail
 

@@ -103,7 +103,7 @@ Type from marker colour: **C** = city (pink), **T** = town (purple),
 | Ekker | V | 82, 2 |
 | Merkia | V | 78, 6 |
 | Kambia | V | 74, 10 |
-| Anklia | C | 89, 9 |
+| Ankalia | C | 89, 9 |
 | Yok | V | 89, 20 |
 | Aglok | V | 95, 28 |
 | Sakok | V | 94, 33 |

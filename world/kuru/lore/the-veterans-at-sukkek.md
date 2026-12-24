@@ -8,12 +8,12 @@ status: draft
 DM reference. `[Will, 12/24]` The last of
 [Annibel's](../../../characters/annibel.md) army holds all of Kuru south of the old Muspel wall.
 They are the aging orcs and half-orcs who crossed to Kuru with her and never took the capital,
-[Anklia](../../nila/lore/nila-atlas.md). Everything after this paragraph is `[draft]`.
+[Ankalia](../../nila/lore/nila-atlas.md). Everything after this paragraph is `[draft]`.
 
 ## How they came to hold the south
 
 1. **Twenty years in Kuru.** Annibel's fleet put her army ashore and sailed north. The army
-   lived off Kuru's farms for about 20 years, besieged Anklia, and failed to take it.
+   lived off Kuru's farms for about 20 years, besieged Ankalia, and failed to take it.
 2. **The recall.** Noku landed on Musleheim, and Annibel went home to fight. She had few ships.
    She took her best soldiers and told the old and the wounded that they were the garrison of
    the south.
@@ -26,11 +26,10 @@ They are the aging orcs and half-orcs who crossed to Kuru with her and never too
    stood in the rear line and died.
 5. **The fire.** Kuru took Sukkek back, and the Church of Sunne's preachers and powdermen burned
    its orc quarter. The veterans were scattered in the farms and hills. They saw the smoke,
-   marched all night, and reached the town after the people of the quarter
-   were dead.
+   marched all night, and reached the town after the people of the quarter were dead.
    [Doruk Pell](../../../characters/the-lapis-writ.md) set the fire, and
-   [Veska Tull](../../../characters/the-brass-jackals.md) preached the sermon before it. She rowed away that
-   same morning.
+   [Veska Tull](../../../characters/the-brass-jackals.md) preached the sermon before it. She
+   rowed away that same morning.
 6. **The town.** The veterans drove out Kuru's garrison and buried the dead of the orc quarter.
    They have held Sukkek since. Kuru closed the gates of the wall.
 
