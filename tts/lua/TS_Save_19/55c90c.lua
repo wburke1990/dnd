@@ -357,6 +357,28 @@ local function cbTObj()
     )
 end
 
+-- Local edit (TTS 2.0, Dec 2026): reload() replaces a base with a new object
+-- under the same GUID and returns it. The Hub used to keep the old handle and
+-- call vBase.call("SetUIText") on it straight away, which TTS 14.x allowed and
+-- 2.0 may not. Keep the handle reload() returns, wait until both bases have
+-- finished spawning, then set the map name and run cbTObj. After 5 seconds it
+-- goes ahead anyway, so a slow load cannot leave the switch half done.
+local function reloadBases(reloadV, reloadW, setText, text)
+    if reloadV then vBase = vBase.reload() or getObjectFromGUID(baseVGUID) end
+    if reloadW then wBase = wBase.reload() or getObjectFromGUID(baseWGUID) end
+    local function ready()
+        local v, w = getObjectFromGUID(baseVGUID), getObjectFromGUID(baseWGUID)
+        return v ~= nil and w ~= nil and not v.spawning and not w.spawning
+    end
+    local function finish()
+        vBase = getObjectFromGUID(baseVGUID) or vBase
+        wBase = getObjectFromGUID(baseWGUID) or wBase
+        if setText then vBase.call("SetUIText", text) end
+        cbTObj()
+    end
+    Wait.condition(finish, ready, 5, finish)
+end
+
 function ClearSet(keepBase, delete)
     ButtonPack(delete, nil, nil, keepBase)
 end
@@ -386,9 +408,9 @@ function NoBase()
     wBase.setDescription("") wBase.setScale({sizeWPlate, 1, sizeWPlate})
     vBase.setScale({sizeVPlate, 1, sizeVPlate})
     local c = {image = CONFIG.IMAGE_ASSETS.DEFAULT_BASE}
-    vBase.setCustomObject(c) vBase.reload()
-    wBase.setCustomObject(c) wBase.reload()
-    vBase.call("SetUIText") cbTObj()
+    vBase.setCustomObject(c)
+    wBase.setCustomObject(c)
+    reloadBases(true, true, true, nil)
 end
 
 function GetBase(bGuid)
@@ -428,18 +450,20 @@ function cbGetBase(base)
     wBase.setPosition({selfPos[1], selfPos[2] + 0.05, selfPos[3] - (CONFIG.POSITIONS.WBASE_OFFSET_Z_FACTOR * r2)})
     RollBack(base.getGUID())
     local setImage = ""
+    local reloadW = false
     if wpx and wpx != wBase.getDescription() then
         setImage = base.getCustomObject().image
     else
-        wBase.setCustomObject({image = base.getCustomObject().image}) wBase.setScale(scalewBase) wBase.reload()
+        wBase.setCustomObject({image = base.getCustomObject().image}) wBase.setScale(scalewBase) reloadW = true
         if pxy then
             setImage = getObjectFromGUID(wpx).getCustomObject().image
         else
             setImage = base.getCustomObject().image
         end
     end
-    vBase.setCustomObject({image=setImage}) vBase.setScale(scalevBase) vBase.reload()
-    vBase.call("SetUIText", base.getName():sub(5)) SetUI() cbTObj()
+    vBase.setCustomObject({image=setImage}) vBase.setScale(scalevBase)
+    SetUI()
+    reloadBases(true, reloadW, true, base.getName():sub(5))
 end
 
 function isPVw() if wpx then broadcastToAll("Action Canceled While in Parent View.", CONFIG.UI_COLORS.YELLOW) return true end end
@@ -601,7 +625,8 @@ function ButtonParent()
             v.image = aBase.getCustomObject().image
             _, _, _, r1, r3, pxy, r90, lnk = ParceData(aBase.getGUID())
             pxy, wpx = nil, nil
-            vBase.call("SetUIText") wBase.setCustomObject(v) wBase.reload() cbTObj()
+            vBase.call("SetUIText") wBase.setCustomObject(v)
+            reloadBases(false, true, false, nil)
         else
             if tBag then
                 broadcastToAll("Pack or Clear Zone to Enter Parent View.", CONFIG.UI_COLORS.YELLOW)
@@ -613,7 +638,8 @@ function ButtonParent()
         end
     end
     if f then
-        JotBase() vBase.setCustomObject(v) vBase.reload() cbTObj()
+        JotBase() vBase.setCustomObject(v)
+        reloadBases(true, false, false, nil)
     end
     broadcastToAll(logInfo, CONFIG.UI_COLORS.GREEN)
     SetUI()

@@ -78,64 +78,69 @@ crashes / hides the Build button:
 ## Hub-fork edits (diverge from upstream Borbold OW)
 
 Both `tts/lua/TS_Save_18/55c90c.lua` (Nila) and
-`tts/lua/TS_Save_19/55c90c.lua` (staging) carry four local edits:
+`tts/lua/TS_Save_19/55c90c.lua` (staging) carry the first four local edits;
+staging also carries the fifth:
 
 1. `ButtonNew` spawns Custom_Token with a hard-coded URL
    (`raw.githubusercontent.com/ColColonCleaner/TTSOneWorld/main/table_wood.jpg`)
    instead of `CONFIG.IMAGE_ASSETS.NEW_MAP_TOKEN`.
 2. `TogleEnable`'s first-activate branch (`not vBaseOn`) pulls the home
    SBx out of `aBag` via `GetBase(homeGuid)` if PutVariable left
-   `aBase` nil. Fixes the upstream bug where Init lands in "no map"
+   `aBase` nil. Fixes the upstream bug where Init opens in the "no map"
    view when the home SBx is stowed.
 3. `ButtonHome` no-aBase branch defaults to `GetBase(homeGuid)`
    instead of `treeMap[2]` (which is just the first line of
    `aBag.LuaScript` — Tomb_2).
 4. `ButtonBack` no-aBase branch likewise defaults to home instead of
    the last `treeMap` entry.
+5. `reloadBases` (12/23, for TTS 2.0) replaces each `vBase.reload()` /
+   `wBase.reload()` in `NoBase`, `cbGetBase` and `ButtonParent`. It keeps the
+   handle that `reload()` returns, waits until both bases have finished
+   spawning, then calls `SetUIText` on the new vBase and runs `cbTObj`.
+   Upstream called `SetUIText` on the old handle on the next line, which TTS
+   14.x allowed. `scripts/tests/lua/hub_reload_runtime.lua` tests it. Copy it
+   to Nila after it has been tested in staging.
 
-`homeGuid` in all four edited branches is derived from
+`homeGuid` in edits 2 to 4 is derived from
 `aBag.Description` (format `_OW_aBaG_<guid>`):
 `local homeGuid = string.sub(aBag.getDescription(), 10)`.
 
-A fifth edit is in the mBag script (`tts/lua/TS_Save_19/c30535.lua`, 9/23):
+One more edit is in the mBag script (`tts/lua/TS_Save_19/c30535.lua`, 9/23):
 objects tagged **`noPack`** stay on the table through Build, Clear and switching
 maps. Upstream reads the tag only in the Hub's Pack-button zone scan; Clear and
-switch act only on the GUID list `ss` recorded at Build, and upstream does not
-check the tag there. `UnderPack` now leaves `noPack` objects out of `ss`, and
+switch act only on the GUID list `ss` recorded at Build. `UnderPack` now leaves `noPack` objects out of `ss`, and
 `DoClear`/`DoPack` skip them through `PackTarget`. The old PC copies were taken
-out of the Wizards_Tower map bag and its SBx manifest so a Build does not spawn
-duplicates. Copy this edit to Nila (`TS_Save_18`) after it has been tested in
+out of the Wizards_Tower map bag and its SBx manifest so a Build spawns
+one copy of each mini. Copy this edit to Nila (`TS_Save_18`) after it has been tested in
 staging.
 
 ### The script edit and the tag both have to be in the save
 
-**Tag each mini. Without the tag, the script edit does not keep a mini on the
-table.** Temp (`TS_Save_24`) was recorded on 9/23 as carrying the mBag edit. On
-9/29 it did not carry it: its Hub had `shouldPackItem`, its mBag was upstream — no
+**Tag each mini. The script edit keeps a mini on the table only if the mini
+carries the tag.** Temp (`TS_Save_24`) was recorded on 9/23 as carrying the mBag edit. On
+9/29 its mBag script was upstream: its Hub had `shouldPackItem`, its mBag was upstream — no
 `PackTarget`, no guard in `UnderPack` — and every PC mini carried an empty `Tags`
 array. Check the save rather than the note; a `grep` for `PackTarget` in the mBag
 script and for `noPack` in the minis' `Tags` shows whether both are present.
 
 **Clear reads the `ss` list and Pack scans the map zone, so Clear leaves an
-untagged mini alone and Pack takes it.** A mini placed by hand was never in `ss`,
+untagged mini on the table and Pack puts it in the map bag.** A mini placed by hand was never in `ss`,
 so Clear does not destroy it. The Hub's Pack button acts on every object in the
 zone, so Pack puts the mini in the map bag. A later Build re-spawns it through
-`UnderPack`, which writes it into `ss`, and the next Clear destroys it. The 9/29
-report describes this: the minis were left alone by Clear, were packed, and were
-destroyed by the next Clear.
+`UnderPack`, which writes it into `ss`, and the next Clear destroys it.
 
 **A mini that is already inside a map bag stays there until it is taken out.**
-Tagging it does not lift it out, and on the next Build of that map it spawns and
-skips `ss`, after which no Clear or Pack will remove it. Each Build adds another
+On the next Build of that map it spawns and is left out of `ss`, so it stays on
+the table through every Clear and Pack. Each Build adds another
 copy to the table. Take those copies out of the OWx bag and its SBx manifest, as
 the Wizards_Tower copies were taken out.
 
 If a future task asks to update the Hub Lua, edit the per-save file
 directly. The two save forks are kept in sync by copying staging → Nila
 after verification. **Don't re-derive a "clean" Hub from upstream** —
-you'll lose the four Hub edits above. The mBag edit lives in a different
-object and is not lost to a Hub re-derive, but it goes the same way if the
-mBag script is replaced from upstream.
+you'll lose the five Hub edits above. The mBag edit lives in a different
+object, so a Hub re-derive keeps it. Replacing the mBag script from upstream
+loses it.
 
 ## Importing a new OW map
 
