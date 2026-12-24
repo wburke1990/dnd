@@ -50,16 +50,25 @@ They are the aging orcs and half-orcs who crossed to Kuru with her and never too
 ## The wall
 
 The wall is just south of the village of Kenk Sa. The Muspel empire built it 2,000 years ago to
-keep the people of Kuru out of the south.
-Kuru now holds it to keep the veterans in. Kuru's soldiers have dug a new ditch on the southern
+keep the people of Kuru out of the south. Kuru now holds it to keep the veterans in, and its
+soldiers have dug a new ditch on the southern
 side, from sea to sea.
 
 Kuru has left the veterans alone because most of its army is in
 [Musleheim](../../musleheim/lore/the-muspel-empire.md). The soldiers on the wall are recruits and
 old men.
 
-The veterans once paid captains from Mukka to carry them home. The captains took the silver and
-sailed off.
+## Why they stay
+
+`[Will, 12/24]` Most of the veterans stay by choice. Their husbands, wives and children are from
+Kuru, and Musleheim is being invaded.
+
+`[draft]` Kuru hires its ships from Mukka and needs them all for the war, so boats can leave Sukkek
+safely. The fishing boats can cross to Raand with a few people at a time. Musleheim is much farther. The veterans once paid captains from
+Mukka to carry the ones who wanted to go home. The captains took the silver and sailed off.
+
+`[Will, 12/24]` Kuru's king refuses to make a treaty with them. The Church of Sunne controls the king, and it
+wants every orc out of Kuru.
 
 ## The holy places
 
@@ -88,12 +97,13 @@ of the Dahra caves. They can also take a boat from Raand, across a strait with s
 
 ## What people want
 
-- **Hamilcar** wants ships. If he learns that Annibel is alive, he wants to ask her why she left
-  him.
+- **Hamilcar** wants ships for himself and the few old soldiers who want to die in Musleheim. If
+  he meets Annibel, he wants to ask her why she left him.
 - **The grown children** want to stay in Sukkek.
 - **The priests of Sunne** want Kuru to retake the caves and the temple.
-- **[Annibel](../../suartleheim-eet/raand-copaa/encounters/the-haals-runoff.md)** may be in a
-  tavern near Copaa, on the other side of the strait. She believes the men she left are dead.
+- **[Annibel](../../suartleheim-eet/raand-copaa/encounters/the-haals-runoff.md)** may be in a tavern near Copaa, on the other side of the strait. `[Will, 12/24]` She knows that
+  her old soldiers hold Sukkek, and she could cross to them in a hired boat. She stays away because
+  she ordered the killing in the temple. The party could persuade her to go.
 - **[The floating fleet](../../the-sea/lore/floating-fleet.md)** could carry 2,000 soldiers and
   their families.
 
@@ -115,5 +125,8 @@ of the Dahra caves. They can also take a boat from Raand, across a strait with s
 - **Spartacus in the same toe of Italy, 71 BC.** Plutarch, *Crassus* 10: pirates took his presents
   and sailed off. Crassus then dug a ditch and built a wall "from sea to sea" to shut him in.
 - **Surus.** Roman writers name an elephant of Carthage called Surus, who had a broken tusk.
+- **Fraxinetum, about 887 to 973.** `[for Doug]` Muslim raiders held a base on the coast of
+  Provence for most of a century. In 972 they captured Maiolus, the abbot of Cluny, and ransomed
+  him. The count of Provence then drove them out. The dates vary by a year between sources.
 - **The First Crusade.** `[for Doug]` Part of Urban's sermon describes pilgrims to Jerusalem paying
   at the city gates.
