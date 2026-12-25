@@ -12,7 +12,7 @@ design doc, and [the atlas](world/nila/lore/nila-atlas.md) for where places are.
 |---|---|---|
 | [island-of-the-thinkers](world/island-of-the-thinkers/README.md) | 2 | The island of shrinking statues, out in the water north of Aar, and the hilltop fight on it. |
 | [kalikhat](world/kalikhat/README.md) | 1 | The north coast strip, and the gates of the underworld. |
-| [kuru](world/kuru/README.md) | 10 | The NE landmass, the Order of Sunne and the phoenix. |
+| [kuru](world/kuru/README.md) | 11 | The NE landmass, the Order of Sunne and the phoenix. |
 | [lonka](world/lonka/README.md) | 6 | Jotunheim, the dragonborn origin and the Bleeding Star. |
 | [musleheim](world/musleheim/README.md) | 5 | The fire island: the Muspel empire and the orc wars. |
 | [nila](world/nila/README.md) | 26 | The world itself: cosmology, history, rules, and the powers that span regions. |
@@ -62,7 +62,8 @@ The NE landmass, the Order of Sunne and the phoenix.
 
 | File | Status | What it is |
 |---|---|---|
-| [grendels mere](world/kuru/encounters/grendels-mere.md) | `draft` | The tidal pool near the Dahra caves, the Lusca in it, and the ghoul mother's hall beneath |
+| [grendels mere](world/kuru/encounters/grendels-mere.md) | `draft` | The tidal pool near the Dahra caves, with the ghoul mother's hall beneath it |
+| [the beast of nes](world/kuru/encounters/the-beast-of-nes.md) | `draft` | The Lusca nests in the lake called Nes, and a boy at Kenk Sa swims out for his family's boat |
 | [the abbot at sukkek](world/kuru/encounters/the-abbot-at-sukkek.md) | `idea` | Young soldiers at Sukkek take an abbot of Sunne for ransom, and Kuru gets ready to invade |
 | [the singer at sukkek](world/kuru/encounters/the-singer-at-sukkek.md) | `idea` | Ghouls take the tavern owner's daughter at Sukkek, and the party can go into the caves after her |
 

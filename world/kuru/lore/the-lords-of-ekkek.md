@@ -44,18 +44,21 @@ blood. Longinus went on fighting, and the Church replaced each part he lost with
 
 ## 🔒 The people sent down the tunnels
 
-`[Will, 12/25]` The house went on feeding the ghouls, as the commander had. Every winter it sent people down the tunnels
-to be eaten: debtors, prisoners, and townsfolk who had displeased the lord. The present lord
-stopped. `[draft]` He stopped two winters ago, the winter he inherited, because he could not bear to
-choose the names. The ghouls have been taking people from the farms in the south since then
+`[Will, 12/25]` The house went on feeding the ghouls, as the commander had. At the wall
+the commander sent people into the Dahra caves. At Ekkek the lords sent them into the woods east of the
+city, along the coast. The hills there are too steep to farm. An iron door is set into one of them, and
+it opens on the tunnels. Every winter the house sent people through it to be eaten: debtors, prisoners, and townsfolk who had displeased the lord. The present lord
+stopped. `[draft]` That was two winters ago, when he inherited. He could not bear to
+choose the names, and he locked the iron door. The ghouls have come up in the south and taken people
+from the farms since then
 ([the singer at Sukkek](../encounters/the-singer-at-sukkek.md)).
 
 ## 🔒 The piper
 
 `[draft]` Sixty years ago a village on Ekkek's land hid the people it was told to send. At midsummer,
 two days after [the brothers' feast](gendel-and-gorne.md#the-head-and-the-feast), a piper in a coat
-of many colors walked into the village and played. The children followed him into a hill, 130 of
-them. The lord of Ekkek had paid him. One boy was lame and fell behind. He is Old Wat now, and he
+of many colors walked into the village and played. The children followed him into the steep woods, 130 of them, and through
+the iron door. The lord of Ekkek had paid him. One boy was lame and fell behind. He is Old Wat now, and he
 lives at Sukkek.
 
 ## What the house says

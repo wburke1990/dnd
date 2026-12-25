@@ -32,13 +32,14 @@ Sukkek. `[draft]` for the details and the numbers.
   Gendel. When she dies they eat her, and the next mother takes the name.
   Her hall is under [the mere](../encounters/grendels-mere.md).
 
-- **What else they eat.** Blind fish, drowned sailors that the tide carried into
-  [Grendel's Mere](../encounters/grendels-mere.md) until the Lusca nested in the tunnel, and the people the
+- **What else they eat.** Blind fish, drowned sailors that the tide carries into
+  [Grendel's Mere](../encounters/grendels-mere.md), and the people the
   [lords of Ekkek](../lore/the-lords-of-ekkek.md) sent them each winter. `[Will, 12/25]` The present
   lord stopped sending people. Now the ghouls come up and take them.
 - **Where they come up.** `[Will, 12/25]` The dragon guards the stair to
-  [the hell-tree](../../suartleheim-eet/brauron/encounters/the-hell-tree.md), and they stay below
-  her. They come up through the Dahra caves, the tunnels near them, and the mere, in southern Kuru.
+  [the hell-tree](../../suartleheim-eet/brauron/encounters/the-hell-tree.md), and the ghouls keep to the
+  tunnels below her. They reach the surface in southern Kuru, through the Dahra caves, the tunnels
+  near them, and the mere.
 - **Grendel.** `[Will, 12/25]` People in southern Kuru tell stories about something that comes out of
   the earth and steals people to eat. `[draft]` They call it Grendel.
 

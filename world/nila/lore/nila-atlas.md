@@ -117,6 +117,10 @@ Type from marker colour: **C** = city (pink), **T** = town (purple),
 south of Kenk Sa, and
 [the last of Annibel's army](../../kuru/lore/the-veterans-at-sukkek.md) holds everything south of it.)*
 
+*(**Nes** is the lake between Kenk Sa and Ekkek ([the beast of Nes](../../kuru/encounters/the-beast-of-nes.md)).
+The wooded hills on the coast east of Ekkek are too steep to farm `[Will, 12/25]`
+([the lords of Ekkek](../../kuru/lore/the-lords-of-ekkek.md)).)*
+
 ### Musleheim (the whole center — mountains W, uncoloured interior center-E)
 | Name | Type | X, Y |
 |---|---|---|
