@@ -29,7 +29,7 @@ under the strait to Sukkek, and north under the wall to Ekkek. `[draft]` for the
   the dead relative's voice. To lure people in, they use other voices, including a crying child's.
 - **The mother.** One woman bears all the children, and the rest feed her. She is called
   Gendel. When she dies they eat her, and the next mother takes the name.
-  Her hall is under [Nes](../encounters/grendels-mere.md), and the others carry food to her there.
+  Her hall is under [Nes](../encounters/grendels-mere.md).
 - **What else they eat.** Blind fish, and the people the
   [lords of Ekkek](../lore/the-lords-of-ekkek.md) sent them each winter. `[Will, 12/25]` The present
   lord stopped sending people. `[draft]` The tide used to carry drowned sailors up the tunnel to Nes, until
@@ -43,7 +43,7 @@ under the strait to Sukkek, and north under the wall to Ekkek. `[draft]` for the
 
 ## What blood does
 
-`[draft]` In Nila, a person who takes in someone's blood takes on something of that person. The ghouls speak in the voices
+`[draft]` In Nila, a person who takes in someone's blood gains some of that person's traits. The ghouls speak in the voices
 of the people they eat, and they catch the shaking sickness
 from the bodies.
 [Longinus](../lore/the-knight-who-was-forgiven.md) took the founder's blood, and the phoenix in it
@@ -56,12 +56,12 @@ Use the [ghoul](https://dnd5e.wikidot.com/monster:ghoul) (CR 1) with these chang
 - **Type:** humanoid (elf). It is alive, so *Turn Undead* does nothing to it, and healing works
   on it.
 - **Senses:** blindsight 60 ft., blind beyond that.
-- **Claws:** the printed stat block already makes elves immune to the paralysis. `[DM]` Aniess was born an elf, so
+- **Claws:** elves are immune to the paralysis, as in the printed stat block. `[DM]` Aniess was born an elf, so
   rule that she is immune too.
 - **Voices:** it can copy any voice it has heard. A DC 14 Wisdom (Insight) check tells the copy
   from a real voice.
 
-`[OPEN]` The mother's stat block.
+Will sets the mother's stats just before the fight ([her hall](../encounters/grendels-mere.md#if-the-party-fight-her)).
 
 ## Sources
 

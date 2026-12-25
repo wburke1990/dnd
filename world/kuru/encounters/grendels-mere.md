@@ -59,7 +59,11 @@ send food again, and if one of them stays with her as a hostage until it comes. 
 If Sam is away for a while, the hostage is [Blackacre](../../../characters/blackacre.md). The
 mother will accept a winter's supply of meat instead of a hostage.
 
-`[OPEN]` Her stat block, if the party fight her.
+### If the party fight her
+
+`[Will, 12/25]` She can barely move. Ghouls run in from the tunnels to protect her, and they do most of
+the fighting. Will sets her stats and the number of ghouls just before the fight, to match the
+party's level.
 
 ## The ways out
 
