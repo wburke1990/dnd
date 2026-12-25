@@ -16,7 +16,9 @@ that falls during the battle. The rest is `[draft]`.
 ## What happened
 
 1. **The first people of Kuru.** They were elves, spread thinly over the island
-   `[Will, 12/24]`. The carving under
+   `[Will, 12/24]`. `[draft]` They descended from the few who lived through
+   [the first Ragnarok](kuru-and-the-phoenix.md#2-the-fall--how-the-phoenix-came-to-kuru). Those few had
+   sheltered in the tunnels, and their descendants still knew the way through them. The carving under
    [the hell-tree](../../suartleheim-eet/brauron/encounters/the-hell-tree.md) is in Elvish.
 2. **The landing.** The Muspel empire landed at Sukkek, on Kuru's southern tip, and took the
    south.
@@ -27,7 +29,7 @@ that falls during the battle. The rest is `[draft]`.
 4. **The Bone Road.** The empire sent an army north through the wall to finish the conquest.
    North of where Ekkek is now, the road ran through a forest, with a bog on one side. The brothers
    attacked the army there while it was marching in a long column, and killed nearly all of it over
-   three days. On the third day Gendel was killed. [The phoenix's stone](#the-stone-in-the-bog) flew
+   three days. On the third day Gendel was killed. [The phoenix](#the-stone-in-the-bog) flew
    over the battle, burning. A tiny piece broke off, landed on him, and brought him back to life.
 5. **The attack.** Gorne knew the tunnels that ran under the wall. A few years after the
    victory, the brothers led their fighters under it, with their families behind them. They went in
@@ -43,9 +45,11 @@ that falls during the battle. The rest is `[draft]`.
    dragon [Orm Irian](../../suartleheim-eet/brauron/encounters/the-hell-tree.md) burned them as
    they came off the top step. Their bodies, armor and weapons are on the floor of her room. The
    people behind them went back down the stair.
-9. **The oath.** The people north of the wall swore never to crown another king. Their
-   grandchildren and great-grandchildren went on fighting. The empire took the rest of the
-   island about 1,800 years ago.
+9. **The oath.** The people north of the wall swore never to crown another king.
+   `[Will, 12/25]` The wives and families of the dead soldiers were still alive there. The empire took the
+   rest of the island 200 years later. `[draft]` The empire sent human settlers, who
+   married into the elf families. Kuru is mostly human now, and many of its people have an elf
+   somewhere in the family.
 10. **The rebellion.** Kuru drove the empire out between about 1,600 and 1,450 years ago. The
     new Church of Sunne made the brothers saints.
 
@@ -66,23 +70,22 @@ end, north to the village of Sakok. `[draft]` for the details:
 
 ## The stone in the bog
 
-`[Will, 12/25]` The phoenix's stone flew over the battle on the Bone Road. A tiny piece of it landed on
+`[Will, 12/25]` The comet woke the phoenix after a long sleep, and it flew over the battle on the
+Bone Road. A tiny piece of its stone landed on
 one of the brothers, who was dead, and brought him back to life. He heard the phoenix's voice, found the
 rest of the stone, and gave [the prophecy](#the-prophecy). Then he went under the wall. The stone weighs
-about 40 tons and resists magic. [The fortress of the stone](the-knight-who-was-forgiven.md) stands where
-it fell. `[draft]` for the rest, and for the choice of Gendel over Gorne:
+about 40 tons and resists magic. [The fortress of the stone](the-knight-who-was-forgiven.md) stands where it came down. `[draft]` for the rest, and for the choice of Gendel over Gorne:
 
-- **The fall.** The stone crossed the sky from the south, burning. The Muspel column ran, and the
-  soldiers who were still alive stopped where Ekkek is now. The stone came down in a bog near Anklia, close to
-  the brothers' home.
+- **The flight.** The phoenix crossed the sky from the south, burning. The Muspel column ran, and the
+  soldiers who were still alive stopped where Ekkek is now. The phoenix came down in a bog near Anklia,
+  and turned to stone there. 
 - **Gendel.** He was lying dead on the road with a spear wound in his chest. A piece of the stone the
-  size of a grain of barley landed in the wound. He stood up. He is the first person known to have carried the
-  phoenix's stone, 400 years before the founder.
+  size of a grain of barley landed in the wound. He stood up. 
 - **The voice.** The phoenix called him north to the crater. The bog filled the crater with water and hid the stone.
   Gendel told only Gorne where it was, and both brothers were dead a few years later.
 - **The founder** of the Church found the stone 400 years later, when the water was low.
 
-🔒 In the prophecy below, Gendel is describing himself. He was raised from the dead by a stone.
+🔒 When Gendel says below that God can raise up children from stones, he means himself.
 
 ## Gendel's children
 

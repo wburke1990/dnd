@@ -34,14 +34,11 @@ leaving only [heart-stone shards](../../lonka/lore/lonka-jotunheim.md)), the god
 **Kuru's god is the exception.** Its beast is a **giant phoenix**, and the
 phoenix does not become an island and sleep — it **dies and is reborn,**
 rising from its own ash. The Church teaches that it is the oldest god and has outlived all the
-others. 🔒 `[Will, 12/25]` It is the youngest. It fell about 2,000 years ago (§2). Kuru believes
-that it is *chosen,* that its sun cannot set, and that it is owed the world.
+others. Kuru believes
+that the phoenix chose it, and that it has a right to rule the world.
 
-> `[OPEN]` **The rebirth's timing is not established.** How often the
-> phoenix dies and returns — whether strictly once per comet pass, or on some
-> other rhythm — which passes it has risen on, and whether the coming pass is one
-> of its rebirths, are all undecided (§7). Do not peg any dated event to a
-> phoenix rebirth on a fixed schedule.
+> `[Will, 12/25]` **A comet pass can wake it.** It rose at the pass ~2,000 years ago, after a long sleep
+> (§2). `[OPEN]` Whether the coming pass brings another rebirth (§7).
 
 **Each rebirth costs the phoenix some of its memory** (§4).
 
@@ -54,10 +51,18 @@ sky gods came, and the **phoenix-stone fell on it.** `[OPEN]` What made the isla
 choice is that it is the body of an ancient giant, because
 [giants become mountains when they die](../../nila/lore/lineages-and-afterlives.md).
 
-`[Will, 12/25]` **It fell ~2,000 years ago, in the fifth pass,** during
-[Gendel and Gorne's](gendel-and-gorne.md#the-stone-in-the-bog) battle with the Muspel army. It weighs
-about 40 tons and has never been moved. It lay under water for about 400 years, until the founder
-found it.
+`[Will, 12/25]` **The first religion of the phoenix died out,** and the god slept until Gendel's time.
+`[draft]` for the details:
+
+1. **~6,000 years ago.** The phoenix falls on Kuru. The first settlers, who are elves, worship it.
+2. **~5,000 years ago.** The Bleeding Star falls. This is the first Ragnarok. Years of winter kill most
+   of the people of Kuru, and their religion dies with them. The phoenix burns, and turns to stone.
+3. **~4,000 and ~3,000 years ago.** The comet passes twice, and the stone sleeps. `[OPEN]` Why. One
+   choice is that the phoenix needs a crowd of people close by before it can wake.
+4. **~2,000 years ago.** The comet passes a third time, and the phoenix wakes and is reborn. It flies
+   burning over [Gendel's battle](gendel-and-gorne.md#the-stone-in-the-bog), comes down near Anklia, and
+   turns to stone again. The stone weighs about 40 tons and has never been moved. It lies under water
+   for about 400 years, until the founder finds it.
 
 Nila's stories about phoenixes began with this one. The
 [Phoenix on the encounter table](../../suartleheim-eet/maalm/bestiary/egypt.md) is a smaller, wild
@@ -100,8 +105,8 @@ into the founder's wrist.
   Kuru's central relic (regalia / coronation object / the thing the High Order
   guards)? A natural quest object, and a natural thing for the party to be sent after.
 - **When the faith was founded** `[settled]` — in **Kuru's war of independence from the
-  Muspel empire (~1,600 → ~1,450 ya, §5).** The phoenix-*stone* fell ~400 years earlier (§2), but
-  the *cult* is younger: a **native, rebellion-born identity** that threw off the
+  Muspel empire (~1,600 → ~1,450 ya, §5).** The phoenix fell at Creation, and its first religion
+  died out ~5,000 ya (§2). The Church of Sunne is a **native, rebellion-born identity** that threw off the
   conquerors who had founded the colony — the reading that makes Kuru's whole story *the
   colonized seizing a god to break its master.*
 
@@ -510,9 +515,9 @@ In a world where **the name is the soul** and a true name lets you own and remak
 its bearer ([house rules](../../nila/lore/house-rules-and-world-mechanics.md), [overview §2](../../nila/lore/campaign-overview.md)),
 a god that **forgets its name loses part of its soul.**
 
-`[settled]` **In the present it is going mad.** `[draft]` It has been reborn once, in the bad
-pass ~1,000 years ago, and it has been **losing its grip on its sense of self, its memories, and its
-identity** since then. Signs the DM can seed:
+`[settled]` **In the present it is going mad.** `[draft]` Its worshippers used to tell it who
+it was after each rebirth. When it rose ~2,000 years ago, all of them were dead, and it woke without its
+name. The bad pass ~1,000 years ago burned away more of its memory. It is **forgetting who it is.** Signs the DM can seed:
 
 - The god's **blessings turn erratic and cruel** — harvests that burn, dawns that
   don't come, omens that contradict last year's. The Order works harder to
@@ -531,7 +536,7 @@ identity** since then. Signs the DM can seed:
 `[loose]` 🔒 **Why it's accelerating now.** The **~1,000-ya bad pass** that the
 [Second Foundation](../../nila/lore/the-second-foundation.md) sabotaged mutated the
 [Muspel](../../musleheim/lore/the-muspel-empire.md) into orcs and also **botched the phoenix's rebirth,**
-so the god came back broken. The decline has
+so the god came back worse than before. The decline has
 been steepening ever since. *(This gives Kuru a stake in the comet pass entirely
 separate from either Foundation's agenda.)*
 
@@ -544,7 +549,7 @@ A Kuru-eye view; the master timeline is [world-history-timeline.md](../../nila/l
 - **The wall and the two kings (~2,000 ya).** `[draft]` The Muspel empire takes the south and walls
   it off north of Sukkek. The people north of the wall crown two brothers,
   [Gendel and Gorne](gendel-and-gorne.md), who destroy a Muspel army on the Bone Road. `[Will, 12/25]` The
-  phoenix's stone falls during the battle. The brothers then go under the wall through the tunnels, attack the south, and lose. Their people
+  phoenix wakes and flies over the battle. The brothers then go under the wall through the tunnels, attack the south, and lose. Their people
   swear never to crown another king. The empire takes the north several
   generations later. `[Will, 12/24]` The Church of Sunne later makes both brothers saints.
 - **The Muspel colony (~1,800 → ~1,600 ya).** Before this, Kuru-island was **sparsely and
@@ -703,7 +708,8 @@ so whether this pass brings one is `[OPEN]`. The stakes:
 
 ## 7. Open threads
 
-- `[Will, 12/25]` **The stone fell ~2,000 years ago**, on an island that was already there (§2).
+- `[Will, 12/25]` **The first religion of the phoenix died out** after the Bleeding Star, and the god
+  slept until ~2,000 years ago (§2).
 - `[OPEN]` **What made the island of Kuru**, and whether giants had a part in it (§2).
 - `[OPEN]` **When the faith was founded** and **whether the founder's stone hand
   survives as Kuru's central relic** (§3).
@@ -715,13 +721,29 @@ so whether this pass brings one is `[OPEN]`. The stakes:
   rebirth and accelerate its decline (§4)?
 - `[OPEN]` **Puppet or person?** Whether the oldest warforged are still independent
   enemies or merely puppets of the phoenix godstone (§3).
+- `[OPEN]` **Where the first elves of Kuru carved the phoenix's name,** if they did.
 - `[OPEN]` **The phoenix's true name** as a recoverable, campaign-significant name (§6),
   and which ending it feeds.
-- `[OPEN]` **The rebirth's timing is not established.** How often the
-  phoenix dies and returns — whether strictly once per comet pass — which passes it
-  has risen on, and whether the coming pass is one of its rebirths, are all
-  undecided. The phoenix is the god that does not stay dead; the *schedule* of that
-  return is not fixed, so no dated event should be pegged to a phoenix rebirth.
+- `[OPEN]` **Whether the coming pass brings a rebirth** (§1).
+
+## 8. Sources
+
+- **The Simurgh.** The great bird of Persian legend. It is so old that it has
+  [seen the world destroyed three times](https://en.wikipedia.org/wiki/Simurgh).
+- **Yima's refuge.** In the Zoroastrian [Vendidad 2](https://www.avesta.org/vendidad/vd2sbe.htm), Ahura Mazda
+  warns Yima of a deadly winter, and Yima builds an enclosure to keep people, animals, plants and
+  fires alive. The bird Karshipta
+  [brings the religion into it](https://www.iranicaonline.org/?p=11614).
+- **Gochihr.** In the Zoroastrian [Bundahishn](https://avesta.org/pahlavi/bund29.html), a dragon or comet
+  [falls to earth](https://en.wikipedia.org/wiki/Gochihr_(Zoroastrianism)) at the end of the world, and the
+  metal in the mountains melts and runs over the ground.
+- **Herodotus,** *Histories* 2.73. The phoenix comes to Heliopolis every five hundred years,
+  [carrying its dead father](https://www.livius.org/articles/mythology/phoenix) in an egg of myrrh to the temple of the
+  Sun.
+- **The Phoenix.** An [Old English poem](https://en.wikipedia.org/wiki/The_Phoenix_(Old_English_poem)) of 677 lines
+  in the Exeter Book, adapted from a Latin poem by Lactantius. Its second half compares the bird's rebirth to the
+  resurrection. `[OPEN]` Check whether the bird in the poem lives a thousand years. Our comet passes
+  every thousand years.
 
 ---
 

@@ -89,7 +89,8 @@ too.
 
 `[Will 12/23]` The two sit together in the fortress around the phoenix's stone, and the Church
 brings its questions to them. `[Will, 12/25]` The fortress is near Anklia, on the spot where
-[the stone fell](gendel-and-gorne.md#the-stone-in-the-bog). They stay there because the phoenix can only move them close to the stone
+[the phoenix came down](gendel-and-gorne.md#the-stone-in-the-bog). They stay there because the phoenix can
+move their bodies only while they are near the stone
 ([how far the phoenix reaches](kuru-and-the-phoenix.md#how-far-the-phoenix-reaches)).
 
 `[loose]` The Church teaches that both men are alive and still themselves.
