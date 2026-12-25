@@ -18,7 +18,7 @@ that falls during the battle. The rest is `[draft]`.
 1. **The first people of Kuru.** They descended from elves, and were spread thinly over the island
    `[Will, 12/24]`. A few elves had lived through
    [the first Ragnarok](kuru-and-the-phoenix.md#2-the-fall--how-the-phoenix-came-to-kuru) in the tunnels,
-   and their descendants [changed there](#the-people-of-the-brothers). The carving under
+   and their descendants [changed there](#the-pekk). The carving under
    [the hell-tree](../../suartleheim-eet/brauron/encounters/the-hell-tree.md) is in Elvish.
 2. **The landing.** The Muspel empire landed at Sukkek, on Kuru's southern tip, and took the
    south.
@@ -52,24 +52,26 @@ that falls during the battle. The rest is `[draft]`.
 10. **The rebellion.** Kuru drove the empire out between about 1,600 and 1,450 years ago. The
     new Church of Sunne made the brothers saints.
 
-## The people of the brothers
+## The Pekk
 
-`[Will, 12/25]` Some elves of Kuru lived underground after the Bleeding Star. Their descendants were a different people when they
-came up, because bodies change quickly on Nila. Gendel and Gorne belonged to that people. `[draft]`
-for the details:
+`[Will, 12/25]` Some elves of Kuru lived underground after the Bleeding Star. Bodies change
+quickly on Nila, and their descendants were small and pale when they came up. They were called the **Pekk**, and
+Gendel and Gorne were two of them. `[draft]` for the details:
 
 - **How long.** They spent about a thousand years in the tunnels, and came up about 4,000 years ago.
 - **How they looked.** They were under five feet tall and pale, with large eyes. They painted their skin
   blue.
 - **How they lived.** They worked at dawn and dusk. Noon light hurt their eyes and tired them, and they
   slept through it in stone houses under the ground.
-- **How they fought.** They attacked at night. The battle on the Bone Road lasted three nights.
+- **How they fought.** They attacked at night.
 - **The families.** Women and children went under the wall with the fighters. The survivors
   stayed below, and their descendants are the [ghouls](../bestiary/gendels-children.md).
 - **The ones who stayed north** married the empire's settlers. Some people in northern Kuru still have
   the large pale eyes, and close their shutters at noon.
 
-`[OPEN]` The name of this people.
+**Playing one.** D&D has no stat block for the Pekk. For one in a vision or a dream, use the
+[drow](https://dnd5e.wikidot.com/monster:drow) (CR 1/4) without its spells or its poison. Keep its
+darkvision and *Sunlight Sensitivity*.
 
 ## The Bone Road
 
@@ -197,6 +199,9 @@ people out.
   morning and evening, lost their strength at midday, and hid in small houses under the ground. Bede says that when the kingship was in doubt, they chose a king from the female royal line.
   Historians
   [disagree about whether he is right](https://www.pure.ed.ac.uk/ws/portalfiles/portal/12600759/Royal_succession_and_kingship_among_the_Picts.pdf).
+- **The Pechs.** Small builders in Scottish folklore, named after the Picts. D&D has a
+  [pech](https://greyhawkonline.com/greyhawkwiki/Pech) too, a small creature from the Elemental Plane of
+  Earth that first appeared in *The Lost Caverns of Tsojcanth* (1982).
 - **Calgacus.** In Tacitus, *Agricola* 30, he speaks to the Caledonians before they fight Rome:
   "ubi solitudinem faciunt, pacem appellant" (where they make a desert, they call it peace).
 - **The Dahra caves, Algeria, June 1845.** Members of the Ouled Riah tribe sheltered in caves

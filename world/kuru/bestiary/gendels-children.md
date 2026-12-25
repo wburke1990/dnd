@@ -5,10 +5,9 @@ status: draft
 
 # Gendel's Children
 
-`[Will, 12/24]` The ghouls of Nila. They are alive. They descend from
-[Gendel's people](../lore/gendel-and-gorne.md#the-people-of-the-brothers), who fled under the strait with
-their families about 2,000 years ago. Gendel's people were descended from elves who had
-lived underground. The ghouls live in the tunnels that run from [the hell-tree](../../suartleheim-eet/brauron/encounters/the-hell-tree.md)
+`[Will, 12/24]` Gendel's children are the ghouls of Nila. They are alive. They descend from
+Gendel's people, [the Pekk](../lore/gendel-and-gorne.md#the-pekk), who fled under the strait with
+their families about 2,000 years ago. The ghouls live in the tunnels that run from [the hell-tree](../../suartleheim-eet/brauron/encounters/the-hell-tree.md)
 under the strait to Sukkek, and north under the wall to Ekkek. `[draft]` for the details and the numbers.
 
 ## What the party see and hear
