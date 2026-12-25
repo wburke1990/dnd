@@ -370,13 +370,14 @@ How far the range runs.
 
 `[Will 12/23]` **A piece of godstone needs to be very big to hold any of the god's
 mind.** A hand or a rib is too small. It gives its bearer strength, and the phoenix
-cannot see or hear through it from abroad. A small piece of the stone under
-[the hell-tree](../../suartleheim-eet/brauron/encounters/the-hell-tree.md) also holds none of
-its god's mind.
+cannot see or hear through it from abroad. The same is true of a small piece broken off the stone under
+[the hell-tree](../../suartleheim-eet/brauron/encounters/the-hell-tree.md). `[Will, 12/25]` The
+small Anubis holds a little of a dead god's mind. The dragon felt it in
+[session 21](../../../sessions/session-21.md).
 
 - **The oldest warforged stay in Kuru.** Taken out of range, they would stand still.
 - **Kuru has trouble holding its colonies.** The officers it sends to places such as the
-  Kurunatukas are out of the phoenix's hearing and decide for themselves.
+  Kurunatukas are out of the phoenix's range and decide for themselves.
 
 ### A finite god — the economy of the stone
 

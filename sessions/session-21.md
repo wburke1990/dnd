@@ -14,6 +14,11 @@ Run sheet: [the hell-tree](../world/suartleheim-eet/brauron/encounters/the-hell-
 - **The party touch the dragon with the
   [small Anubis](../world/suartleheim-eet/raand-copaa/encounters/the-godstone-dagger.md), and she
   wakes.** She had been asleep and dreaming, and close to death.
+  `[Will, 12/25]` The touch calms her, and she is awake for a short time.
+- `[Will, 12/25]` **She says the statue woke her.** It was once part of a god who is long dead, and
+  she can feel a little of that god's mind inside it.
+- `[Will, 12/25]` **She asks the party to take pieces of her stone.** Each of them takes a piece about
+  the size of a softball.
 - `[Will, 12/22]` **Her name is Orm Irian.**
 
 - `[Will, 12/25]` **The stone weighs about 40 tons.** It is split into two pieces of about 20 tons

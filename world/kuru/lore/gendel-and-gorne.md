@@ -27,7 +27,8 @@ that falls during the battle. The rest is `[draft]`.
 4. **The Bone Road.** The empire sent an army north through the wall to finish the conquest.
    North of where Ekkek is now, the road ran through a forest, with a bog on one side. The brothers
    attacked the army there while it was strung out along the road, and killed nearly all of it over
-   three days. On the third day [the phoenix's stone](#the-stone-in-the-bog) fell.
+   three days. On the third day [the phoenix's stone](#the-stone-in-the-bog) passed over them,
+   burning, and fell in the north.
 5. **The attack.** Gorne knew the tunnels that ran under the wall. A few years after the
    victory, the brothers led their fighters under it, with their families behind them. They went in
    by [a door Gorne had made](../encounters/grendels-mere.md), which is now at the bottom of the lake called Nes, and came
@@ -49,10 +50,11 @@ that falls during the battle. The rest is `[draft]`.
 
 ## The Bone Road
 
-`[Will, 12/24]` The Muspel dead still lie on the road. `[Will, 12/25]` It runs north from Ekkek, which was founded at its southern end. `[draft]` for the details:
+`[Will, 12/24]` The Muspel dead still lie on the road. `[Will, 12/25]` It runs from Ekkek, at its southern
+end, north to the village of Sakok. `[draft]` for the details:
 
-- The road is a causeway of split logs with bog on one side and trees on the other. Its north end
-  is at the fortress around the stone, near Anklia.
+- The road is a causeway of split logs with bog on one side and trees on the other. Splinters
+  of the phoenix's stone lie in the bog beside it.
 - The bones are white and dry. They lie in heaps where soldiers stood together, and singly
   where they ran. Horse bones and broken javelins lie among them.
 - Skulls are nailed to the trees. The bark has grown around the nails and over some of the jaws.
@@ -60,25 +62,26 @@ that falls during the battle. The rest is `[draft]`.
 - Bones that are carried off are back on the road by the next morning.
 - Pilgrims walk the road barefoot at midsummer.
 
-`[OPEN]` What keeps the bones there. One choice is the phoenix's stone at the end of the road.
+`[OPEN]` What returns the bones to the road. One choice is the splinters of the phoenix's
+stone in the bog.
 
 ## The stone in the bog
 
 `[Will, 12/25]` The phoenix's stone fell during the battle, and Gendel was the
-first to know what it was. It weighs about 40 tons, it resists magic, and it has never been moved.
+first to learn that it can raise the dead. It weighs about 40 tons, it resists magic, and it has never been moved.
 [The fortress of the stone](the-knight-who-was-forgiven.md) stands where it fell. `[draft]` for the rest:
 
-- **The fall.** It came down burning in the bog at the head of the Muspel column. The blast threw down
-  the trees around it. The column broke and ran south, and the soldiers who were still alive stopped
-  where Ekkek is now.
-- **What Gendel saw.** He walked to the edge of the crater. A dead man lay there with a splinter of the
-  stone in his chest. The dead man stood up.
+- **The fall.** It flew over the road from the south, burning, and splinters broke off it and fell among
+  the soldiers. The Muspel column ran south, and the soldiers who were still alive stopped where
+  Ekkek is now. The stone came down in a bog near Anklia, close to the brothers' home.
+- **What Gendel saw.** A dead man lay on the road with a splinter of the stone in his chest. The dead
+  man stood up. Gendel went home to the north and found the crater.
 - **The lake.** The bog filled the crater with water and hid the stone. Gendel told only Gorne
   about the stone and the dead man. Both brothers were dead a few years later.
 - **The founder** of the Church found the stone 400 years later, when the water was low.
 
-🔒 The prophecy below describes the dead man standing up. `[OPEN]` Whether the ghoul mothers, who each take his
-name, have passed down the story of the dead man.
+🔒 The prophecy below describes the dead man standing up. `[OPEN]` Whether the ghoul mothers have passed down the
+story of the dead man. Each of them takes the name Gendel.
 
 ## Gendel's children
 
