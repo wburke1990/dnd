@@ -12,6 +12,7 @@ The NE landmass, the Order of Sunne and the phoenix.
 |---|---|---|
 | [gendel and gorne](lore/gendel-and-gorne.md) | `draft` | Two brother kings of early Kuru, the Bone Road, the flight under the strait, and their sainthood |
 | [the knight who was forgiven](lore/the-knight-who-was-forgiven.md) | `draft` | The soldier who lanced the first warforged, was forgiven, and became Sunne's knight-saint |
+| [the lords of ekkek](lore/the-lords-of-ekkek.md) | `draft` | The ruling house of Ekkek descends from a child of Gendel who walked out of the caves |
 | [the veterans at sukkek](lore/the-veterans-at-sukkek.md) | `draft` | The old soldiers Annibel left behind in Kuru, who hold Sukkek and the land south of the wall |
 | [kuru and the phoenix](lore/kuru-and-the-phoenix.md) | `reference` | Kuru's history and its comet-born phoenix, the one god that does not stay dead |
 | [the flame of anklia](lore/the-flame-of-anklia.md) | `reference` | The fire Kuru's priests keep burning, the purity law around it, and the birds they read |
@@ -21,5 +22,11 @@ The NE landmass, the Order of Sunne and the phoenix.
 | File | Status | What it is |
 |---|---|---|
 | [the abbot at sukkek](encounters/the-abbot-at-sukkek.md) | `idea` | Young soldiers at Sukkek take an abbot of Sunne for ransom, and Kuru gets ready to invade |
+
+### Bestiary
+
+| File | Status | What it is |
+|---|---|---|
+| [gendels children](bestiary/gendels-children.md) | `draft` | The ghouls under the strait, a living people descended from the elves who fled with Gendel |
 
 <!-- END GENERATED INDEX -->

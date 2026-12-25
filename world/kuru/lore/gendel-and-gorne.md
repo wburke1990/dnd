@@ -14,8 +14,8 @@ of Sunne. The rest is `[draft]`.
 
 ## What happened
 
-1. **The first people of Kuru.** They were elves, spread thinly over the island. `[OPEN]` Will
-   has not confirmed that they were elves. The carving under
+1. **The first people of Kuru.** They were elves, spread thinly over the island
+   `[Will, 12/24]`. The carving under
    [the hell-tree](../../suartleheim-eet/brauron/encounters/the-hell-tree.md) is in Elvish.
 2. **The landing.** The Muspel empire landed at Sukkek, on Kuru's southern tip, and took the
    south.
@@ -63,9 +63,10 @@ road.
 
 ## Gendel's children
 
-Descendants of the survivors live in the tunnels under the strait, between
-the hell-tree and Sukkek. They eat flesh. Their bodies have changed in the 2,000 years since. `[OPEN]` What
-they look like now, and whether they can still talk.
+Descendants of the survivors live in the tunnels under the strait, between the hell-tree and
+Sukkek. `[Will, 12/24]` They are Nila's ghouls: blind, alive, and speaking an old Elvish
+([Gendel's children](../bestiary/gendels-children.md)). One of them came up out of the Dahra caves
+and married into [the lords of Ekkek](the-lords-of-ekkek.md).
 
 `[OPEN]` Who carved the warning in the cave below the tree. One choice is someone from Kuru who
 went down to look for them.
@@ -115,7 +116,7 @@ Give these words to Gendel, as written:
 
 > and am descended for to show to you that he cometh soon to visit you
 
-🔒 Gendel's people are still down there. The carving that
+🔒 Gendel's people still live in the tunnels under the strait. The carving that
 [Aniess](../../../characters/aniess.md) read in [session 21](../../../sessions/session-21.md)
 says that Gendel's children are always hungry. She was raised in the Order, so Greg can be told that
 Gendel is one of her Church's saints, and that the priests say the founder brought all of his
