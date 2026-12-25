@@ -26,7 +26,7 @@
 
 | Handout | In-world placement |
 |---|---|
-| [the-ruin](the-ruin.md) | Bard's lay / inscription over the [giants' abandoned northern halls](../world/suartleheim-eet/lore/the-southern-land.md); the whole poem is cut on the wall of [the old baths at Anklia](../world/kuru/lore/the-flame-of-anklia.md#the-old-baths) |
+| [the-ruin](the-ruin.md) | Cut on the wall of [the old baths at Anklia](../world/kuru/lore/the-flame-of-anklia.md#the-old-baths) |
 | [yasna-44](yasna-44.md) | Hymn sung by [the fire-wardens of Anklia](../world/kuru/lore/the-flame-of-anklia.md#the-hymn) |
 | [yasna-62](yasna-62.md) | Prayer said over the midwinter ember at [Ukria](../world/kuru/lore/ancient-kuru.md#ukria) |
 | [the-old-english-phoenix](the-old-english-phoenix.md) | Song at [Ukria](../world/kuru/lore/ancient-kuru.md#ukria), and a Church reading at [the fortress of the stone](../world/kuru/lore/the-knight-who-was-forgiven.md) |
@@ -132,7 +132,7 @@ All eleven hold the full text now.
 | [the lapis writ ledger](the-lapis-writ-ledger.md) | `reference` | The Lapis Writ's copy of every name in the Valley of the Kings, handed over in the Maalm tavern |
 | [the old english phoenix](the-old-english-phoenix.md) | `reference` | Old English "The Phoenix," trans. Gollancz — the thousand years, the burning, the flight home |
 | [the other tiger](the-other-tiger.md) | `reference` | Borges, "The Other Tiger" — a man in a library writing about a tiger he has never seen |
-| [the ruin](the-ruin.md) | `reference` | Old English "The Ruin," for the giants' halls in Weet and the old baths at Anklia |
+| [the ruin](the-ruin.md) | `reference` | The whole of Old English "The Ruin," cut on the wall of the old baths at Anklia |
 | [the second coming](the-second-coming.md) | `reference` | Yeats, "The Second Coming" — cut into Musa's watch-stone; incantation for a portent spell |
 | [the three citrons](the-three-citrons.md) | `reference` | Basile, "The Three Citrons," trans. Burton — a maiden bursts from a cut citron |
 | [the tide rises the tide falls](the-tide-rises-the-tide-falls.md) | `reference` | Longfellow, "The Tide Rises, the Tide Falls" — grave inscription, placement open |

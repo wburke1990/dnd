@@ -1,34 +1,23 @@
 ---
-summary: Old English "The Ruin," for the giants' halls in Weet and the old baths at Anklia
+summary: The whole of Old English "The Ruin," cut on the wall of the old baths at Anklia
 status: reference
 ---
 
-# The Ruin — the Work of Giants (Player Handout)
+# The Ruin
 
-*A bard's song about the giants' abandoned halls in [Suartleheim Weet](../world/nila/lore/nila-atlas.md), or an inscription carved on them. The dwarves live among the halls, which were built by the [giants of antiquity](../world/suartleheim-eet/lore/the-southern-land.md) before they withdrew south. This is the opening of the poem.*
+> **Handout — inscription.** `[Will, 12/25]` The poem is used word for word at Anklia, the capital of Kuru.
+> `[draft]` It is cut on the wall of
+> [the old baths](../world/kuru/lore/the-flame-of-anklia.md#the-old-baths). Fire damaged the stone and
+> destroyed some of the letters.
+>
+> The poem is from the Exeter Book, copied in the late 900s. Most scholars think it describes the Roman ruins at
+> Bath. "The work of giants" is *enta geweorc* in Old English, and Tolkien took the name of the Ents from the
+> word for giants.
 
-*Real-world anchor: the **Dorian Greeks among the Mycenaean ruins.** After the Bronze Age Collapse the Dark Age Greeks lived among Mycenaean "Cyclopean" walls they could no longer build and credited them to the **Cyclopes**, who were giants. The Old English poet also credits ruins to giants: *enta geweorc*, "the work of giants." In Weet, giants built the halls. The dwarves moved in after the giants left. In [Suartleheim Eet](../world/suartleheim-eet/raand-copaa/lore/the-fallen-gnome-kingdom.md), refugee gnomes took the Firbolgs' land by holy war.*
+## In Old English
 
-*Real-world source: Old English "The Ruin" (Exeter Book, c. 8th–10th c.), opening lines, in Richard Fahey's translation ("The Ruins of Time"). The phrase "the work of giants" is the one Tolkien borrowed for the Ents. Excerpt; translations vary.*
-
----
-
-```
-Wondrous are these wall-stones, broken by fortune,
-the citadels crumbled, the work of giants ruined.
-The roofs are collapsed, the towers tumbled,
-the pillars bereft. Ice on the arch
-scarred the storm-wall, old, eroded,
-weathered and worn.
-```
-
-## The whole poem, at Anklia
-
-`[Will, 12/25]` The poem is used word for word at Anklia, the capital of Kuru. `[draft]` It is cut on the
-wall of [the old baths](../world/kuru/lore/the-flame-of-anklia.md#the-old-baths). Fire damaged the stone, and letters are missing where the text breaks.
-
-The Old English is the text printed on [Wikipedia](https://en.wikipedia.org/wiki/The_Ruin). The poem survives in
-one manuscript, the Exeter Book, and a burning brand damaged those pages. The dots are the lost words.
+The text is the one printed on [Wikipedia](https://en.wikipedia.org/wiki/The_Ruin). The Exeter Book is the only
+manuscript, and a burning brand damaged those pages. The dots are the lost words.
 
 ```
 Wrætlic is þes wealstan, · wyrde gebræcon;
@@ -82,7 +71,9 @@ un...
 huse ...... · burg....
 ```
 
-Read this one aloud. It is Nora Kershaw Chadwick's prose translation, from
+## To read aloud
+
+This is Nora Kershaw Chadwick's prose translation, from
 [*Anglo-Saxon and Norse Poems*](https://archive.org/details/anglosaxonnorsep00chadrich) (1922, public
 domain). She left the damaged lines out.
 
@@ -109,4 +100,17 @@ wine. He gazed upon the treasure, the silver, the precious stones, upon wealth, 
 pearls, upon this splendid citadel of a broad domain. There stood courts of stone, and a
 stream gushed forth in rippling floods of hot water. The wall enfolded within its bright bosom
 the whole place which contained the hot flood of the baths
+```
+
+## Another translation of the opening
+
+By Richard Fahey, from "The Ruins of Time".
+
+```
+Wondrous are these wall-stones, broken by fortune,
+the citadels crumbled, the work of giants ruined.
+The roofs are collapsed, the towers tumbled,
+the pillars bereft. Ice on the arch
+scarred the storm-wall, old, eroded,
+weathered and worn.
 ```

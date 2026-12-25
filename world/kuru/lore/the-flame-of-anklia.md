@@ -235,7 +235,7 @@ standing in.
 ## 7. The city underneath
 
 `[Will, 12/25]` Anklia is built on the ruins of a town of [the first elves](ancient-kuru.md), who were
-modeled on Persia. `[draft]` for the rest:
+modeled on Persia. The bullets below are `[draft]`:
 
 - **The holy city.** The elves worshiped the phoenix here. When it woke ~2,000 years ago it flew back to
   this place, and [came down in a bog nearby](gendel-and-gorne.md#the-stone-in-the-bog).
@@ -268,7 +268,7 @@ that the fire speaks this language. 🔒 The hymn is in old Elvish.
   [temple beside a round lake](https://en.wikipedia.org/wiki/Takht-e_Soleyman) fed by a hot spring. The
   lake is about 80 meters across and more than 60 meters deep. The fire belonged to the warriors, and
   kings made pilgrimages to it.
-- ***The Ruin*.** Many readers think it describes the Roman baths at Bath.
+- ***The Ruin*.** Most scholars think it describes the Roman baths at Bath.
 - **Avestan.** The hymns of Zoroaster were passed on by voice for centuries before they were written
   down, and priests still recite them in Avestan, which is now used only in worship.
 

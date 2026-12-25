@@ -48,21 +48,21 @@ status: idea
 > **Maltravieso** cave hand-stencils (the oldest are Neanderthal — our La Cava prints); the
 > **conquest of Canaan (Exodus / Joshua)** — a prophet leads refugees into a promised land taken
 > by *ḥerem*. The [Copaa Lament](../../../../handouts/copaa-lament.md) adds the **Admonitions of Ipuwer**:
-> "the **nomes** are laid waste" reads as the **gnomes** laid waste, and its "the river is blood"
-> rhymes with the Exodus plagues. The peaceful counterpart across Suartleheim is
-> [Weet](../../../../handouts/the-ruin.md): the **Dorians among the Mycenaean ruins**, dwarves inheriting
-> the giants' emptied halls — inheritance where Eet is conquest.
+> "the **nomes** are laid waste" reads as the **gnomes** laid waste, and its line "the river is blood"
+> matches the first plague in Exodus. Across Suartleheim, in
+> [Weet](../../lore/the-southern-land.md), the model is the **Dorians among the Mycenaean ruins**: the dwarves moved
+> into the giants' empty halls.
 >
 > **The full Book-of-Invasions mapping:** **Fir Bolg → Firbolgs, Tuatha Dé
-> Danann → gnomes, Milesians → Mughals, the English → the Company.** The gnomes take the
-> Tuatha Dé's *later* folk identity, not the epic one — in the medieval texts the Tuatha
+> Danann → gnomes, Milesians → Mughals, the English → the Company.** The gnomes are based
+> on the Tuatha Dé of later folklore. In the medieval texts the Tuatha
 > are tall god-warriors, but after their defeat by the Milesians they withdraw into the **sídhe**
 > (the fairy mounds — our [Raand](../../../nila/lore/nila-atlas.md)) and dwindle over centuries into the
 > **aos sí**, the fairies, the Little People of the hills. Their political form is the
 > Irish **túath**: pre-conquest Ireland was ~150 small kingdoms, each a petty king, never
-> one realm — which is why the gnomes are scattered city-kingdoms, not an empire. The gnomes' slow ruin is the
-> **Fomorian blight** (famine out of the earth); the Mughals' coming is **Babur** — driven across
-> the mountains by war, seizing a weakened realm; the Company's conquest draws on **both the Bengal
+> one realm — which is why the gnomes are scattered city-kingdoms, not an empire. The gnomes' long
+> famine is modeled on the **Fomorian blight**, in which the crops fail. The Mughal invasion is modeled on
+> **Babur**, who was driven across the mountains by war and seized a weakened realm. The Company's conquest draws on **both the Bengal
 > (1770) and Irish (1845) famines;** and the Bad Pass's **mini ice age** (a volcanic winter, the
 > Year Without a Summer) is what sets off the southern wars that send the Mughals north.
 - **The túatha that fell — the blight from the graves.** `[Will 7/29; refined w/ Will; dated 8/15]`
@@ -154,23 +154,20 @@ people they took it from.
 The gnome túatha were **alone** for their first ~900 years — the Dark Age, no trading partners,
 agriculture only slowly recovering on tired ground. That solitary stretch is also the túatha's
 whole prosperity: the ten generations Musa was shown, ending in the digging at ~4,000 ya (above).
-The neighbours below meet a people already going down.
 
-- **The wandering dragonborn — the one outside tie.** Their **founder's own people** ([the
-  prophet](../../../../handouts/locksley-hall-vision.md) was one), and through the Dark Age the **only sailors
-  afloat** — so the lone wandering dragonborn were the gnomes' **single link to the world,** bringing
-  goods no one else could. Welcome here as everywhere (see [the traders](../../../the-sea/lore/wandering-dragonborn.md)).
+
+- **The wandering dragonborn.** Their **founder's own people** ([the
+  prophet](../../../../handouts/locksley-hall-vision.md) was one). Through the Dark Age **only the dragonborn had ships**, and all the gnomes' foreign
+  goods came from them. Welcome here as everywhere (see [the traders](../../../the-sea/lore/wandering-dragonborn.md)).
 - **[Maalm](../../maalm/lore/maalm-the-elven-stronghold.md), the rich neighbour.** From ~4,100 ya the desert
   waystation caught the water and the coastal trade and grew rich — within a century of the gnomes
-  breaking into the graves. The two run opposite from there: Maalm rising, the gnomes with their own
-  watershed but poisoned exhausted soil and no trade position, the **poorer neighbour** — modest
-  provisions and craft into Maalm's stop, never an equal and never a target. For Maalm's whole
+  breaking into the graves. Maalm kept growing richer. The gnomes had their own
+  watershed, but their soil was poisoned and the trade routes passed them by. They sold some food and craft goods to Maalm. For Maalm's whole
   history the gnomes have been a declining country.
-- **The dwarves of [Weet](../../../../handouts/the-ruin.md) — kin in the giants' land.** The other half of
+- **The dwarves of [Weet](../../lore/the-southern-land.md) — kin in the giants' land.** The other half of
   Suartleheim, two small stone-folk living among the withdrawn giants' works; real trade came
   **late,** once commerce revived — dwarf metal and stone for gnome craft.
-- **The Firbolgs, south.** Beyond the mountains lay the people the gnomes had dispossessed
-  ([driven south](../../lore/the-southern-land.md)) — the people the gnomes wronged, living just over the range.
+- **The Firbolgs, south.** The Firbolgs whom the gnomes [drove out](../../lore/the-southern-land.md) live beyond the mountains.
 
 ## Open threads
 
