@@ -21,8 +21,8 @@ Bostar bars the door before she starts.
 - Hild asks the party where they have sailed and what songs people sing there. If a
   party member sings her a song, she learns it and sings it back.
 - **The names on the beam.** Eleven names are cut into the beam over the bar. They are the people who have
-  gone missing from the farms in the last two winters.
-- **Grendel.** The farmers say Grendel took them. He comes up out of the ground at night, takes
+  gone missing from the marsh villages in the last two winters.
+- **Grendel.** The marsh people say Grendel took them. He comes up out of the ground at night, takes
   people from their beds, and carries them home to his mother, under the water of Nes. Bostar says
   Kuru's soldiers took them.
 - **Old Wat** sits by the fire with a crutch. He tells the story of
@@ -53,7 +53,7 @@ If the party are out that night, they come back to a broken floor and Bostar wit
 
 ## Afterward
 
-The ghouls name the lords of Ekkek. The house sent them people every winter until the present
+The ghouls name the lords of Ekkek. The lords sent them people every winter until the present
 lord stopped ([the lords of Ekkek](../lore/the-lords-of-ekkek.md)). `[OPEN]` How the party can feed the ghouls without anyone
 else being eaten.
 

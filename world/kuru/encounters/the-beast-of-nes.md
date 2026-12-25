@@ -17,7 +17,8 @@ the road and skip this encounter. They see the stag and the swimmer from the roa
 
 ## The burial
 
-The party reach Kenk Sa as the village is burying a man. He was **Aldo**, the ferryman. There are
+The party reach Kenk Sa as the village is burying **Aldo**, the ferryman. Burial is against the law in
+the north. [The people of the south](../lore/the-lords-of-ekkek.md#the-customs-of-the-south) bury their dead. There are
 round marks the size of plates on his arms and chest. His boat drifted across the lake and is lying
 on the east shore. The village says that a beast came into the lake three winters ago.
 

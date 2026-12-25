@@ -49,22 +49,22 @@ But **each rebirth has a price** — and the bill is finally coming due (§4).
 
 ---
 
-## 2. The Fall — how the phoenix made Kuru
+## 2. The Fall — how the phoenix came to Kuru
 
-`[settled]` The **phoenix-stone fell long ago and became the land of Kuru
-itself.** The island *is* the god in its sleeping, hardened-stone phase; the
-living phoenix is that same stone woken to fire.
+`[Will, 12/25]` **The island is older than the phoenix.** Kuru was already there when the
+sky gods came, and the **phoenix-stone fell on it.** `[OPEN]` What made the island. One
+choice is that it is the body of an ancient giant, because
+[giants become mountains when they die](../../nila/lore/lineages-and-afterlives.md).
 
 `[settled]` **It fell at the first drop, ~6,000 ya** — the same opening pass as **Taniyn
-the primordial dragon.** The two great primordial comet-gods fell together: Taniyn became
+the primordial dragon.** Taniyn became
 holy **Lonka** and seeded the dragon-blooded peoples ([campaign overview §5](../../nila/lore/campaign-overview.md));
-the phoenix became **Kuru.** So Kuru and Lonka are **sibling first-lands**, and Kuru's
-claim to primacy runs as deep as the dragonborn's — a god of **creation, not catastrophe.**
+the phoenix came down on **Kuru.**
 
-The phoenix is the **"original of the phoenix myth"** — the great beast of which
-the wild [Phoenix on the encounter table](../../suartleheim-eet/maalm/bestiary/egypt.md) is only a small,
-feral echo (same trick at small scale: at 0 HP it bursts into fire and reforms
-from its ashes in days). The god does it at the scale of an age.
+Nila's stories about phoenixes began with this one. The
+[Phoenix on the encounter table](../../suartleheim-eet/maalm/bestiary/egypt.md) is a smaller, wild
+one. At 0 HP it bursts into fire, and it reforms from its ashes in days. The god also burns
+and rises from its ashes.
 
 ---
 
@@ -72,7 +72,7 @@ from its ashes in days). The god does it at the scale of an age.
 
 `[settled]` **The faith begins with an injured man** — likely a **lord** — who
 **loses a hand in Kuru's rebellion against the Muspel empire** (§5). He **finds the
-stone** (a shard of the phoenix-god, for the island of Kuru *is* the god) and
+stone** (a shard of the phoenix-god, which fell on Kuru) and
 **fashions himself a new hand from it, a prosthetic.** Because the stone is
 **sentient — a piece of a living god — the hand gives him power.** He is the first
 to wear the god in his own flesh; with it the rebellion **wins Kuru its freedom,**
@@ -547,7 +547,7 @@ separate from either Foundation's agenda.)*
 A Kuru-eye view; the master timeline is [world-history-timeline.md](../../nila/lore/world-history-timeline.md).
 
 - **The Fall (~6,000 ya).** `[settled]` Phoenix-stone falls at the first drop, alongside
-  Taniyn; becomes the island of Kuru. Sibling-land to Taniyn's [Lonka](../../lonka/lore/taniyn-and-lonka.md). §2.
+  [Taniyn](../../lonka/lore/taniyn-and-lonka.md), and lands on Kuru, which was already an island. §2.
 - **The undying ages.** Age after age, the phoenix dies and rises
   from its ash while rival gods fall once and end. Kuru's self-image as **chosen**
   and **eternal** sets here. (`[OPEN]` its rebirth timing — §7.)
@@ -558,7 +558,7 @@ A Kuru-eye view; the master timeline is [world-history-timeline.md](../../nila/l
   swear never to crown another king. The empire takes the north several
   generations later. `[Will, 12/24]` The Church of Sunne later makes both brothers saints.
 - **The Muspel colony (~1,800 → ~1,600 ya).** Before this, Kuru-island was **sparsely and
-  democratically settled** — a thin, leaderless people scattered on the phoenix-god's shore.
+  democratically settled** — a thin, leaderless people scattered along the coast.
   Then the First-Foundation-led **[Muspel empire](../../musleheim/lore/the-muspel-empire.md)** spread outward and
   **planted a colony over them.** Crucially this came **after the empire's dragonborn had
   walked home to Jotunheim** (~1,900 ya; [Lonka §4](../../lonka/lore/lonka-jotunheim.md)) — so the colonists
@@ -568,12 +568,11 @@ A Kuru-eye view; the master timeline is [world-history-timeline.md](../../nila/l
   Kuru's whole political arc bends here: **a sparse democracy → a (human) colony → (after the
   rebellion) a warforged-steered monarchy** — self-rule lost twice over, the second time to
   its own god.
-- **The Rebellion & the stone hand (~1,600 → ~1,450 ya) — the faith is born.** `[settled]`
+- **The Rebellion & the stone hand (~1,600 → ~1,450 ya).** `[settled]`
   Kuru **rebelled against the Muspel empire,** and in that war its founder — a lord —
-  **lost a hand,** found a **shard of the phoenix-god** in the god-island's own stone, and
+  **lost a hand,** found a **shard of the phoenix-god** in the ground, and
   **forged himself a new hand from it** (§3). The sentient godstone gave him power, the
-  rebellion **won Kuru its freedom,** and from him descends the **Order of Sunne.** Kuru's
-  whole identity — *the colonized who seized a god to throw off its master* — is set here.
+  rebellion **won Kuru its freedom,** and from him descends the **Order of Sunne.**
 - **The war among the factions (during the Rebellion).** `[loose]` Kuru's own factions
   fought each other before they united against the empire. A son of the lord of Ekkek put a
   lance in the founder's side. The founder died, rose on the third day and forgave him,
@@ -714,7 +713,8 @@ so whether this pass brings one is `[OPEN]`. The stakes:
 
 ## 7. Open threads
 
-- `[settled]` **The stone fell at Creation (~6,000 ya)** — Kuru and Lonka sibling first-lands (§2).
+- `[settled]` **The stone fell at Creation (~6,000 ya)**, on an island that was already there (§2).
+- `[OPEN]` **What made the island of Kuru**, and whether giants had a part in it (§2).
 - `[OPEN]` **When the faith was founded** and **whether the founder's stone hand
   survives as Kuru's central relic** (§3).
 - `[OPEN]` **Do the Order's clergy know their god is a comet-beast?** (§3, §4) — and

@@ -234,11 +234,7 @@ than as something they watch.
   question it.
 - **The one god you can stab.** In Homer a mortal can wound a god —
   Diomedes spears both Aphrodite and Ares (Book 5). Here the **only
-  woundable god is the Phoenix:** Kuru's god is a physical thing — the
-  island *is* the god sleeping as stone, and the living phoenix is that
-  same stone woken to fire (see [Kuru & the phoenix](../../kuru/lore/kuru-and-the-phoenix.md)).
-  So the Diomedes moment is on the table **if the party fights on the orc
-  side** — striking the enemy's living god. It carries real weight: the
-  Phoenix is already going mad, and wounding a god is not free (Diomedes'
-  gods took it out of him later). `[OPEN]` a campaign-scale question — the
-  consequences want their own thought.
+  woundable god is the Phoenix:** Kuru's god is a living bird
+  made of fallen stone (see [Kuru & the phoenix](../../kuru/lore/kuru-and-the-phoenix.md)).
+  A PC can wound it **if the party fights on the orc side.** The Phoenix is
+  already going mad. `[OPEN]` What happens after a PC wounds it.

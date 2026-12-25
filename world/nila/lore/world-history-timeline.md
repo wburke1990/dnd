@@ -62,7 +62,7 @@ Kuru's undying phoenix** (see [Kuru & the phoenix](../../kuru/lore/kuru-and-the-
 
 | Pass / event | When | What it did |
 |---|---|---|
-| 1st — Creation | ~6,000 ya | Taniyn falls; the **island of Lonka** is made — the holy dragonborn homeland (later Jotunheim); the common ancestor seeds **nearly all** races: the **dragonborn** arise some time after and **most races descend from them,** while a few older lineages predate the dragonborn and don't descend from them (demons alone are the power apart; see the Manichean note). The **phoenix-stone** falls in the same pass and becomes **Kuru** — the one comet-god that will *die and be reborn* every pass after (see [Kuru & the phoenix](../../kuru/lore/kuru-and-the-phoenix.md)). |
+| 1st — Creation | ~6,000 ya | Taniyn falls; the **island of Lonka** is made — the holy dragonborn homeland (later Jotunheim); the common ancestor seeds **nearly all** races: the **dragonborn** arise some time after and **most races descend from them,** while a few older lineages predate the dragonborn and don't descend from them (demons alone are the power apart; see the Manichean note). The **phoenix-stone** falls in the same pass on **Kuru**, an island that was already there `[Will, 12/25]` — the one comet-god that dies and is reborn (see [Kuru & the phoenix](../../kuru/lore/kuru-and-the-phoenix.md)). |
 | 2nd — **The Bleeding Star / Ragnarok I** | ~5,000 ya | Krakatoa-analog eruption ends the Amseh empire; **obliterates Golden Lonka into a caldera** (→ Jotunheim) and drives **Kalikhat** underground. |
 | *(Maalm founded)* | *~4,100 ya* | *In the trough between passes — the world at its emptiest, before new land returns (see §IV).* |
 | *(the **First Foundation** founded)* | *~4,100 ya* | *Men and dragonborn **— and demons —** learn to **steer a comet-pass into controlled, land-building eruptions** rather than catastrophe; they ride the **hot spot** southeast and become the inner circle of what will be the Muspel empire (see [First Foundation](the-first-foundation.md)).* |
@@ -103,11 +103,10 @@ Kuru's undying phoenix** (see [Kuru & the phoenix](../../kuru/lore/kuru-and-the-
   the Bleeding Star (§II) and end as the caldera of **Jotunheim** — the full arc in
   [Lonka / Jotunheim](../../lonka/lore/lonka-jotunheim.md).
 
-- **The sibling fall — the phoenix.** `[settled]` In the same first pass a second great
-  stone falls and becomes **Kuru.** Where Taniyn became an island and one day *ended*,
-  Kuru's beast is a **phoenix that dies and rises again rather than ending** — so the **god of
-  Kuru outlives every other god,** at the price of its own mind. Its worshippers chase
-  the same immortality, replacing their flesh with god-stone until they become the
+- **The phoenix falls on Kuru.** `[settled]` In the same first pass a second great
+  stone falls on **Kuru**, an older island. Taniyn became an island and later ended. Kuru's
+  beast is a **phoenix that dies and is reborn,** and it has outlived every other god. Each
+  rebirth burns away some of its memory. Its worshippers also want to live forever, replacing their flesh with god-stone until they become the
   near-immortal **warforged** who lead the Church of Sunne. The phoenix is now going
   mad; the **coming pass (§VIII) may bring its next, most dangerous rebirth** — its
   rebirth timing is `[OPEN]` (see [Kuru & the phoenix §7](../../kuru/lore/kuru-and-the-phoenix.md)),

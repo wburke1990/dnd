@@ -49,8 +49,8 @@ the commander sent people into the Dahra caves. At Ekkek the lords sent them int
 city, along the coast. The hills there are too steep to farm. An iron door is set into one of them, and
 it opens on the tunnels. Every winter the house sent people through it to be eaten: debtors, prisoners, and townsfolk who had displeased the lord. The present lord
 stopped. `[draft]` That was two winters ago, when he inherited. He could not bear to
-choose the names, and he locked the iron door. The ghouls have come up in the south and taken people
-from the farms since then
+choose the names, and he locked the iron door. Since then the ghouls have come up in the south and taken villagers
+from their houses
 ([the singer at Sukkek](../encounters/the-singer-at-sukkek.md)).
 
 ## 🔒 The piper
@@ -65,12 +65,22 @@ lives at Sukkek.
 
 - **The pale girl.** The house says that two pale children walked out of the
   [Dahra caves](gendel-and-gorne.md) at harvest time, long ago. The boy died. The girl
-  grew up and married a lord of Ekkek. The house tells it to hide its descent from the commander.
+  grew up and married a lord of Ekkek. The house tells this story to hide that it descends from the commander.
 - **Two saints.** The house says she was of Saint Gendel's people, and it names Longinus as a son
   of the family. Pilgrims pay to see her cup and
   [his lance head](the-knight-who-was-forgiven.md#5-the-lances).
 - **The Church's teaching.** The founder led all of Gendel's people out from under the ground
   ([under the earth](gendel-and-gorne.md#under-the-earth)).
+
+## The customs of the south
+
+`[Will, 12/25]` The country around Ekkek is wild and marshy. The farms begin north of the city. The
+lords of Ekkek descend from the Muspel empire's people, and the south has customs that break the
+law of Kuru.
+
+- **Burial.** `[draft]` People in the south bury their dead in the ground. The
+  [fire-wardens of Anklia](the-flame-of-anklia.md) forbid it, because they teach that a corpse fouls
+  the earth.
 
 ## What the house hides
 

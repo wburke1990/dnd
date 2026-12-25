@@ -44,8 +44,8 @@ They are the aging orcs and half-orcs who crossed to Kuru with her and never too
   Whether to keep the historical name.
 - **Surus**, the last of the [war-oliphaunts](../../../characters/annibel.md) in Kuru. He has one
   tusk. He hauls stone and fishing boats.
-- **What they eat.** Fish, goats, and barley from the farms south of the wall. The farmers pay
-  them a tenth of the crop, which is less than Kuru took.
+- **What they eat.** Fish and goats. The goatherds south of the wall pay
+  them a tenth of the herd, which is less than Kuru took.
 
 ## The wall
 
@@ -90,10 +90,10 @@ the caves ([the abbot at Sukkek](../encounters/the-abbot-at-sukkek.md)).
 
 ## 🔒 Under Sukkek
 
-The tunnels that Gendel's people walked run from the Dahra caves, under the strait, to
+Gendel's people walked through the tunnels here. They run from the Dahra caves, under the strait, to
 [the hell-tree](../../suartleheim-eet/brauron/encounters/the-hell-tree.md). The veterans found the
 cave mouths open and goats missing. They have filled the mouths with stones. In the morning some
-of the stones have been moved, from the inside.
+of the stones have been pushed out from inside the caves.
 
 The party can reach Sukkek this way: down the stair below the dragon, through the tunnels, and out
 of the Dahra caves. They can also take a boat from Raand, across a strait with strong currents.
