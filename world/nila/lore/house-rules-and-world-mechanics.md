@@ -33,30 +33,32 @@ use left when the binding is cast, the binding fails. Full mechanics in
 
 ## Who can be bound — and who can't
 
-The rule reaches **only beings of extraplanar nature** — celestials, elementals, fey, and fiends. **Ordinary mortals have no bindable true name.** A human, elf, dwarf, or halfling cannot be planar-bound no matter who learns what they are called — and neither can someone who has merely been *transformed*: **Aniess**, remade by the Order into a Yuan-ti, is still a mortal at root, so **no one can own her by name** (and, in fact, no one knows it). Her wound is the Order's physical-and-mental remaking, not name-ownership — a different mechanic entirely.
+The rule reaches **only beings of extraplanar nature** — celestials, elementals, fey, and fiends. **Ordinary mortals have no bindable true name.** A human, elf, dwarf, or halfling cannot be planar-bound no matter who learns what they are called — and neither can someone who has merely been *transformed*: **Aniess**, remade by the Order into a Yuan-ti, is still a mortal, so she cannot be planar-bound.
 
-The one exception among the party is **Pax**: an **aasimar** carries true celestial nature, so he *does* have a bindable true name and *can be enslaved* — the only PC who can be. (He's been warned.) A bindable name belongs only to a **living** extraplanar being, so most of what a name-hunt turns up **binds** nothing — the names of the dead, and of mortals, enslave no one. But a living mortal's name is not worthless: it grounds a **geas** (below).
+The one exception among the party is **Pax**: an **aasimar** carries true celestial nature, so he *does* have a bindable true name and *can be enslaved* — the only PC who can be. (He's been warned.) Planar Binding works only on a **living** extraplanar being. Most names the crews find belong to the dead or to mortals. A living mortal's true name can be used for a **geas** (below).
 
-## Geas — the true name's hold on mortals
+`[Will, 12/25]` **Dragons, and the dragon gods, cannot be planar-bound.** The spell takes a celestial, elemental, fey or fiend, and a dragon has its own creature type. The dragon gods are also too powerful for it. This covers the phoenix and [Orm Irian](../../suartleheim-eet/brauron/encounters/the-hell-tree.md).
 
-Mortals cannot be *bound* — but they can be *geas'd*, and the true name is what makes it absolute. **Speaking a living mortal's true name makes Geas auto-succeed: no Wisdom save, and the charge cannot be lifted by ordinary magic** — only by the caster's release, or by the breaking of the name itself. Where a demon's true name makes a **slave**, a mortal's true name makes a **geis**.
+## Geas: using a mortal's true name
+
+Mortals cannot be *bound* — but they can be *geas'd*, and the true name is what makes it absolute. **Speaking a living mortal's true name makes Geas auto-succeed: no Wisdom save, and the charge cannot be lifted by ordinary magic** — only by the caster's release, or by the breaking of the name itself. 
 
 Run it as the **geis of Celtic myth**: a strange, specific prohibition or sworn charge whose breaking brings ruin (*"you shall never refuse a feast set before you," "you shall not lift a weapon against your own blood"*). Phrase the charge the way the myths do, where you can; with the true name behind it, the geis simply **holds**.
 
-**So the party is exposed after all.** Every living one of them has a true name and can be geas'd by anyone who learns it — Pax is not the only one exposed (he alone can be *enslaved*). Their shield is **secrecy, not immunity:** true names are hidden and hard to come by (see *True Names in the World*, below), which is why they are safe in practice and not in principle. **Aniess** is the sharp case — remade into a Yuan-ti, she still **can't be owned** (no bindable name), but like any living mortal she *could* be geas'd if her true name were known; it isn't. `[None of them have been warned they can be geas'd — DM's call whether and when they find out.]`
+**Anyone who learns a living party member's true name can geas them.** Only Pax can also be *enslaved*. True names are secret and hard to find (see *True Names in the World*, below). **Aniess** can be geas'd too, though she cannot be planar-bound. Her true name is still secret. `[None of them have been warned they can be geas'd — DM's call whether and when they find out.]`
 
-## Breaking your own name — the last door
+## Changing your own true name
 
-A hold through the true name can be slipped from the inside, by **changing your own true name** so the stolen key turns nothing — this is the "breaking of the name" that ends a geas (above). The price is total, and it differs by what you are:
+A mortal or demon can end a hold on their true name by **changing that name**. This is the "breaking of the name" that ends a geas (above). The cost depends on what they are:
 
 - A **demon** that changes its name is **unmade** by the act — for a demon, escape and self-destruction are the same thing (see [demons & the hotspot](demons-and-the-hotspot.md)).
-- A **mortal** lives through it — body and **afterlife both intact** — but **loses all of their abilities.** Everything they had made themselves into was carried in the name they shed; change it and you keep your soul and your place in the Duat, yet walk away stripped of all you could do.
+- A **mortal** survives it and keeps their soul and their place in the Duat, but **loses all of their abilities.**
 
-The door is real for both. Neither walks through it whole.
+
 
 ## Implications
 
-This transforms true names from flavor into the most powerful resource in the campaign. A true name is a key that locks a being into permanent servitude for as long as the caster is willing to spend the material component (a jewel worth 1,000gp or more, consumed on casting).
+A caster who knows a being's true name can keep it bound for as long as they keep paying for the material component (a jewel worth 1,000gp or more, consumed on casting).
 
 At higher spell slot levels:
 - 6th level: 10 days
@@ -73,13 +75,13 @@ A true name is secret in life, and always was. The living — mortal, demon, or 
 - Takeable fresh only at the edge of true death (the Isis-and-Ra method)
 - Written down in exactly one kind of place: the funerary texts sealed into tombs — the covenant names the keepers of the dead's road gave the line-gods as sureties, handed down through the gods' death-rites, in the age before binding existed (see [Demons, the Hotspot, and the Deep Cities](demons-and-the-hotspot.md))
 
-The wizard has collected a number of true names over the years — the foundation of his demon army. But he has **not visited the sites on his own map;** he sends crews out to **prospect** them — a fishing expedition for the rare usable name, with no guarantee any given dig turns one up. Most hauls disappoint: gods that are gone, kings that were mortal, keepers five millennia dead whose gates have new wards — names that bind nothing. The **Valley of the Kings tombs gave up mostly that** — but Amseh II's royal tomb carries a full roll of the hours, the twelve keepers of the dead's road (see [the Valley of the Kings](../../suartleheim-eet/maalm/encounters/valley-of-the-kings.md)); which of those twelve still live and still hold their gates is exactly what Preem pays to find out. The party is unknowingly prospecting demon-binding fuel for him — and, without knowing it, the road down (see [the quest](demons-and-the-hotspot.md#the-quest--and-why-the-hunt-is-running-now)).
+The wizard has collected a number of true names over the years — the foundation of his demon army. But he has **not visited the sites on his own map;** he sends crews out to search them for usable names. Most of the names they bring back are useless to him: gods that are gone, kings that were mortal, keepers five millennia dead whose gates have new wards — names that bind nothing. The **Valley of the Kings tombs gave up mostly that** — but Amseh II's royal tomb carries a full roll of the hours, the twelve keepers of the dead's road (see [the Valley of the Kings](../../suartleheim-eet/maalm/encounters/valley-of-the-kings.md)); which of those twelve still live and still hold their gates is exactly what Preem pays to find out. The party does not know that he will use the names they bring him to bind demons, or that the same names lead to the road down (see [the quest](demons-and-the-hotspot.md#the-quest--and-why-the-hunt-is-running-now)).
 
 ## Changing a true name — the only escape
 
-A true name *can* be changed — but it is the most expensive act in the world, and almost no one pays it. To shed the name that binds you, you must **remake yourself from the root**: a conscious, deliberate **transformation into something other**, which means the **destruction of the self you were** and the **loss of every magical power you held**. What walks away is alive and free and *new* — but it is not you, and it is powerless.
+A being can change its true name by deliberately **transforming into a different being**. It is then free of the binding, and it **loses every magical power it held**.
 
-This is the one door out of a true-name binding. A demon held an age can take it: faced with eternal servitude, it can **unmake the demon it was** — and the bound thing collapses into a drift of **ash that lifts on the breeze and is gone**, the binding closing on nothing. Freedom bought with self-erasure. *(A set-piece worth saving for when the quest reaches [Muspelheim](../../musleheim/lore/the-muspel-empire.md) and the stakes are highest.)*
+This is the one door out of a true-name binding. A demon held an age can take it: faced with eternal servitude, it can **unmake the demon it was** — and the bound thing collapses into a drift of **ash that lifts on the breeze and is gone**, the binding closing on nothing.  Possible use: a demon does this when the quest reaches [Muspelheim](../../musleheim/lore/the-muspel-empire.md).
 
 Mortals effectively never do this — they have little magic to lose and no bindable true name to begin with. It is a thing of **gods, demons, and the desperate ancient powers** the party is learning to chain.
 

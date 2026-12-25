@@ -506,39 +506,33 @@ is *possible* — the road not taken by the Church of Sunne.
 
 ## 4. The price — a god going mad 🔒
 
-`[settled]` **A rebirth costs the phoenix something,** and what it loses is
-**itself.** The fire that remakes the body also **burns the memory.** After a rebirth the god remembers less — forgetting the age it just lived, then the
+`[settled]` **A rebirth costs the phoenix some of its memory.** It forgets the age it just lived, then the
 worshippers it loved, then its own deeds, and at last 🔒 **its own true name
 (its [Ren](../../suartleheim-eet/maalm/lore/egyptian-afterlife-mythology.md)).**
 
-In a world where **the name is the soul** and a true name lets you own and remake
-its bearer ([house rules](../../nila/lore/house-rules-and-world-mechanics.md), [overview §2](../../nila/lore/campaign-overview.md)),
-a god that **forgets its name loses part of its soul.**
+The name is part of the soul, so a god that **forgets its name loses part of its soul.** `[Will, 12/25]` The
+phoenix is a dragon god, and Planar Binding cannot hold it
+([house rules](../../nila/lore/house-rules-and-world-mechanics.md#who-can-be-bound--and-who-cant)).
 
 `[settled]` **In the present it is going mad.** `[draft]` Its worshippers used to tell it who
 it was after each rebirth. When it rose ~2,000 years ago, all of them were dead, and it woke without its
 name. The bad pass ~1,000 years ago burned away more of its memory. It is **forgetting who it is.** Signs the DM can seed:
 
-- The god's **blessings turn erratic and cruel** — harvests that burn, dawns that
-  don't come, omens that contradict last year's. The Order works harder to
+- The god's **blessings turn erratic and cruel** — harvests that burn, late dawns,
+  omens that contradict last year's. The Order works harder to
   explain them away. 🔒
 - The phoenix **mistakes the living for the long dead** — addresses new priests by
-  the names of worshippers dead for a thousand years; demands rites no one remembers the
-  reason for; grieves people no one can identify.
-- The **crusade as symptom.** `[loose]` Kuru's aggression — the [reconquest of
+  the names of worshippers dead for a thousand years; demands the rites of its first religion;
+  grieves for people who died long ago.
+- **The crusade may come from the god's madness.** `[loose]` Kuru's aggression — the [reconquest of
   Musleheim](../../musleheim/lore/the-muspel-empire.md), the colonies on the Kurunatukas, the
-  beachheads — reads on the map as ordinary empire, but underneath it may be a
-  **mad god's hunger**: a sun-god that no longer remembers *why* it conquers, only
-  that it must, demanding more land, more fire, more names. *The same colonial
-  operation as everyone else ([overview §3A](../../nila/lore/campaign-overview.md)) — but with a
-  failing god at the bottom of it.*
+  beachheads — looks like ordinary empire ([overview §3A](../../nila/lore/campaign-overview.md)). The
+  phoenix may be ordering the conquests. It has forgotten why it started them, and it keeps demanding more land.
 
 `[loose]` 🔒 **Why it's accelerating now.** The **~1,000-ya bad pass** that the
 [Second Foundation](../../nila/lore/the-second-foundation.md) sabotaged mutated the
 [Muspel](../../musleheim/lore/the-muspel-empire.md) into orcs and also **botched the phoenix's rebirth,**
-so the god came back worse than before. The decline has
-been steepening ever since. *(This gives Kuru a stake in the comet pass entirely
-separate from either Foundation's agenda.)*
+so the god came back worse than before. 
 
 ---
 
@@ -677,32 +671,18 @@ degraded than ever. Its rebirth **timing is not established** (§7),
 so whether this pass brings one is `[OPEN]`. The stakes:
 
 - **A rebirth that fails.** 🔒 If the god dies into this pass too far gone, it may
-  **not come back as itself** — or not come back at all. A sun that does not rise is
-  Kuru's private **Ragnarok,** running underneath the world-ending one the
-  [Foundations](../../nila/lore/the-second-foundation.md) are fighting over.
+  **not come back as itself** — or not come back at all. 
 - **The hot spot has arrived under Moku Kurunatuka.** `[settled]` The pass's **biggest
   comet fragment is pulled to the hot spot's current seat, over Moku Kurunatuka**
   ([overview §5–6](../../nila/lore/campaign-overview.md)) — which is why **demons are now appearing there,
-  with rumors of dragons too:** both primordial forces converge wherever the hot spot is
-  (*dragons and demons follow the hot spot*, [overview §5](../../nila/lore/campaign-overview.md)). The
-  newest land is becoming the **stage of the coming dragon-vs-demon contest** — the same
+  with rumors of dragons too:** dragons and demons both go to the hot spot
+  ([overview §5](../../nila/lore/campaign-overview.md)). They will **fight on Moku Kurunatuka** — the same
   kind of clash that once shattered [Lonka](../../lonka/lore/lonka-jotunheim.md) — and Kuru's client-state
   Moku is sitting on top of it (and secretly in [Second Foundation](../../nila/lore/the-second-foundation.md)
   hands).
-- **The lost name as the dangerous name.** The thesis promises the party will be
-  "handed that power — **over a god,** a demon, maybe a person" ([overview §2](../../nila/lore/campaign-overview.md)).
-  🔒 The phoenix's **forgotten true name** is a strong candidate for that name. Whoever
-  recovers it could:
-  - **bind it** — own the undying god outright (the [Planar-Binding horror](../../nila/lore/house-rules-and-world-mechanics.md)
-    aimed at a *deity*);
-  - **restore it** — *give the god back its own name and self,* the campaign's redemptive
-    **chosen-transformation** counterweight to all the inflicted kinds ([overview §3B](../../nila/lore/campaign-overview.md));
-  - **claim it / take its fire** — extend the stone-hand founder's bargain to its limit.
-  `[OPEN]` whether this is a side climax or feeds the main Moku Kurunatuka finale.
-- **The boon/curse, writ large.** `[loose]` The wild phoenix gives a **boon to those
+- **Boon and curse.** `[loose]` The wild phoenix gives a **boon to those
   who take its tears** and a **curse to those who kill it** ([bestiary](../../suartleheim-eet/maalm/bestiary/egypt.md)).
-  The god-scale version is a fair model for what the party earns by mercy vs. murder
-  at its deathbed.
+  If the party spares the dying god, it gives them a boon. If they kill it, it curses them.
 
 ---
 
@@ -715,15 +695,12 @@ so whether this pass brings one is `[OPEN]`. The stakes:
   survives as Kuru's central relic** (§3).
 - `[OPEN]` **Do the Order's clergy know their god is a comet-beast?** (§3, §4) — and
   how much of the madness is hidden vs. denied.
-- `[loose]` **Crusade-as-symptom:** how much of Kuru's reconquest is the mad god's
-  hunger vs. ordinary empire (§4).
-- `[loose]` 🔒 **Bad-pass link:** did the ~1,000-ya sabotage botch the phoenix's
+- `[loose]` **The crusade:** how much of the reconquest the phoenix orders, and how much is
+  ordinary empire (§4).
+- `[loose]` 🔒 **The sabotaged pass:** did the ~1,000-ya sabotage botch the phoenix's
   rebirth and accelerate its decline (§4)?
 - `[OPEN]` **Puppet or person?** Whether the oldest warforged are still independent
   enemies or merely puppets of the phoenix godstone (§3).
-- `[OPEN]` **Where the first elves of Kuru carved the phoenix's name,** if they did.
-- `[OPEN]` **The phoenix's true name** as a recoverable, campaign-significant name (§6),
-  and which ending it feeds.
 - `[OPEN]` **Whether the coming pass brings a rebirth** (§1).
 
 ## 8. Sources

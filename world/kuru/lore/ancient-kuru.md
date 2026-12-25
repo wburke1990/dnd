@@ -6,8 +6,8 @@ status: draft
 # Ancient Kuru
 
 DM reference. `[Will, 12/25]` The first elves of Kuru are modeled on Persia, and their ruins are all over
-the island. The [Pekk](gendel-and-gorne.md#the-pekk) are modeled on the Picts. They built a henge, and one
-village of them is left in the far north. The rest is `[draft]`.
+the island. The [Pekk](gendel-and-gorne.md#the-pekk) are modeled on the Picts. They built a henge, and their last
+village is in the far north. The rest is `[draft]`.
 
 | Years ago | What happened |
 |---|---|
@@ -28,19 +28,18 @@ village of them is left in the far north. The rest is `[draft]`.
   on it. A stairway goes up one side. Carved on the stairway are rows of people from many
   countries, and each row carries gifts: a ram, a bowl, a folded cloth. Farmers have taken the smaller
   stones for barns.
-- **The fire temples.** They are square stone towers with one high door and one empty room. Ash is
+- **The fire temples.** They are square stone towers, each with one high door and one room. Ash is
   packed hard on the floor.
 - **The writing on the cliff.** A king is carved high on a cliff, facing a bird with its wings
-  spread. Under it the same text is cut in three scripts. One of them is the old Elvish that
-  [Aniess](../../../characters/aniess.md) can follow slowly. 🔒 `[OPEN]` Whether the text gives the
-  phoenix's true name.
+  spread. Under it the same text is cut in three scripts. One of them is the old Elvish, which
+  [Aniess](../../../characters/aniess.md) can read slowly.
 
 ## What the Pekk built
 
 - **The henge.** Twenty-seven tall, thin stones stand in a ring near Ukria, inside a ditch cut into the
   rock. The Pekk met there at dusk.
-- **The house of the dead.** A grass mound stands beside the ring. A low stone passage runs into it. At
-  sunset on the shortest day of the year, light comes down the passage and falls on the back wall.
+- **The tomb.** A grass mound stands beside the ring. A low stone passage runs into it. At
+  sunset on the shortest day of the year, sunlight shines down the passage onto the back wall.
 - **The carved stones.** Slabs carved with animals, a crescent, a mirror and a comb stand in fields across
   the north.
 - **The stone houses.** They are sunk into the ground and joined by covered passages. Each has a
@@ -54,9 +53,9 @@ village of them is left in the far north. The rest is `[draft]`.
 - They keep a fire that has been burning for longer than [the Ealdfyr](the-flame-of-anklia.md) has. They cover their
   mouths when they feed it.
 - 🔒 The fire-wardens of Anklia learned their rites from the Pekk, and those rites come from the
-  first elves. The wardens believe the Church invented them.
-- They have a song about a bird. At one point the singer stops and hums. They say the bird's name
-  used to be sung there.
+  first elves. The wardens believe the Church invented the rites.
+- They have a song about a bird. At one point the singer stops and hums. They say the
+  singer used to sing the bird's name at that point.
 
 ## Sources
 
@@ -66,7 +65,7 @@ village of them is left in the far north. The rest is `[draft]`.
   1830s and 1840s Henry Rawlinson climbed up to copy it, and
   scholars used his copy to learn to read cuneiform.
 - **Qanats.** Persian water tunnels, marked on the surface by lines of shafts.
-- **The Kaaba of Zoroaster.** A square stone tower near Persepolis. Its purpose is still argued over.
+- **The Kaaba of Zoroaster.** A square stone tower near Persepolis. 
 - **Yima's refuge.** See [the phoenix's sources](kuru-and-the-phoenix.md#8-sources).
 - **Orkney.** The Ring of Brodgar, a stone circle in a rock-cut ditch. Maeshowe, a tomb lit by the
   setting sun at midwinter. Skara Brae, a village of sunken stone houses with stone beds and

@@ -384,43 +384,36 @@ half-forgotten.
 ## VIII. The Campaign's "Now" — ~1,000 years into the current cycle 🔒
 
 - The **Second Foundation** reckons the **next Ragnarok ~1 year away.**
-- 🔒 The wider **Second Foundation** already intends to **let** the coming pass fall as
-  Ragnarok and ride out the wreck of its rivals — the orc tribes, the Kuru/Noku armies on
-  Musleheim — rather than steer it safe the way the **First Foundation** would. **Preem,**
+- 🔒 The wider **Second Foundation** plans to **let** the coming pass become a
+  Ragnarok, which will destroy its rivals: the orc tribes and the Kuru/Noku armies on
+  Musleheim. The **First Foundation** would try to prevent that. **Preem,**
   the order's current **First Chair,** cannot change *when* the comet passes, nor summon or
-  prevent it — the ~1-year clock is fixed and outside anyone's hand — but he goes further
-  than his own order: not content to merely survive the catastrophe, he means to **master**
-  it. By **binding a volcano-demon with its true name** he would seize the pass's
-  **outcome** for himself, rather than leave even the wreckage to chance. He steers the
-  *result*, not the timing.
-- 🔒 The **party is the harvest crew.** Working for Preem out of Maalm, they are
-  collecting names from the **Valley of the Kings** tombs — believing them trophies.
-  They are **keys**, and the party is being taught, one job at a time, what a key does
-  to a soul, so that when the most dangerous name in the world is finally handed to
-  them, the choice to use it is *entirely their own.*
+  prevent it. He plans to **bind a volcano-demon with its true name** and use it to decide
+  how the pass ends.
+- 🔒 The **party collects names for Preem.** They work out of Maalm and take the names from
+  the **Valley of the Kings** tombs, believing them trophies. Each job shows the party what a
+  true name does to a soul. Later they are given the volcano-demon's name and decide
+  whether to use it.
 - Out in the valley, the 5,000-year-old mummy **Kethara / Farseh-ti** still tends the
   lepers sheltering in Tomb 1.
 - 🔒 **The hot spot has reached Moku Kurunatuka.** The coming pass's great
   **dragon-vs-demon contest** will be fought *there*, on the newest land — demons are
   already surfacing, with rumors of dragons. Moku is Kuru's client-state, and secretly the
   **Second Foundation's** finale ground.
-- 🔒 **Kuru's private apocalypse.** The **phoenix may again die and be reborn** more
+- 🔒 **The phoenix at Kuru.** The **phoenix may again die and be reborn** more
   degraded than ever — it may not return as itself (its rebirth timing is
-  `[OPEN]`; see [Kuru & the phoenix §7](../../kuru/lore/kuru-and-the-phoenix.md)). Its **forgotten true name** is a prime
-  candidate for the "most dangerous name" the party could be handed: to **bind**,
-  **restore**, or **claim** an undying god (see [Kuru & the phoenix §6](../../kuru/lore/kuru-and-the-phoenix.md)).
+  `[OPEN]`; see [Kuru & the phoenix §7](../../kuru/lore/kuru-and-the-phoenix.md)).
 
-> **The arc:** complicity → recognition → choice. The empire, the Order of Sunne, and
-> Preem are the **same operation at different scales** — *the power to name is the
-> power to own and remake.* The cycle that opened with Taniyn choosing to become an
-> island is about to close on the party choosing what to do with a god's, or a demon's,
-> or a person's, true name.
+> **The arc:** The party collects names for Preem, learns what he uses them for, and
+> decides whether to go on. The empire, the Order of Sunne, and Preem each take or change
+> names to control people. The party will decide what to do with a true name, a demon's or
+> a person's.
 
 *Sources: [the Second Foundation](the-second-foundation.md), [campaign overview](campaign-overview.md), [Valley of the Kings](../../suartleheim-eet/maalm/encounters/valley-of-the-kings.md), [character: Preem](../../../characters/preem.md).*
 
 ---
 
-### Loose ends worth a DM's attention
+### Open and settled questions
 - `[OPEN]` The First and Second Foundation's true in-world names.
 - `[OPEN]` Whether the ~1,000-ya "bad pass" and a formal "Ragnarok" count are the same event.
 - `[OPEN]` Fate of the Snake Island after the Bleeding Star (damaged? destroyed? still out there?).
@@ -428,9 +421,8 @@ half-forgotten.
 - `[OPEN]` Where half-orc loyalties fall in the present war, and whether the party's path ever crosses the northern front.
 - `[OPEN]` The half-orc Annibel/Hannibal's name (feminine, mirrors Hannibal — spelling settling) and register; exact timing of her Zama (fought at Ilka Mak — settled) and whether she survives it; where her missing fleet went.
 - `[OPEN]` Whether any northern colony survives, what's out on the ice, and how the two Punic threads (orc Annibel/Hannibal vs. dragonborn Lost Tribes) relate.
-- `[settled — 7/21]` **Manichean Ragnarok** — each pass a contest of **magma demon vs. sky dragon** decided by **pace**: slow magma **builds land**, a fast clash **explodes** (Krakatoa; the **Dragon Turtle** in Lonka's caldera implies the dragon won there). Demons are a power *apart* from the dragon-descended (the exception to the common-ancestor rule). The contest is **the pact under strain** — the two poles began as partners raising land from the empty water world. (See [Demons, the Hotspot, and the Deep Cities](demons-and-the-hotspot.md) for the pact, the magma-force-vs-demon-people distinction, the deep cities, and how true names are taken.)
+- `[settled — 7/21]` **Manichean Ragnarok** — each pass a contest of **magma demon vs. sky dragon** decided by **pace**: slow magma **builds land**, a fast clash **explodes** (Krakatoa; the **Dragon Turtle** in Lonka's caldera implies the dragon won there). Demons are a power *apart* from the dragon-descended (the exception to the common-ancestor rule). The demons and dragons first worked together, raising land from the water. (See [Demons, the Hotspot, and the Deep Cities](demons-and-the-hotspot.md) for the pact, the magma-force-vs-demon-people distinction, the deep cities, and how true names are taken.)
 - `[OPEN]` When **mortals first allied with demons** (Kalikhat ~5,000 ya is the candidate), and reconciling **Kalikhat** as the place the Underdark peoples came from with the Suartleheim/Svartalfheim guess.
 - `[OPEN]` What the **heart-stone shards** of the primordial dragon, buried under drowned Jotunheim, actually do.
-- `[draft]` The **phoenix's forgotten true name** as the campaign's candidate "most dangerous name" — bind, restore, or claim the undying god (§VIII).
 
 *Companion docs: [campaign overview](campaign-overview.md) is the top-level index; this file is the chronological read of it.*
