@@ -26,16 +26,19 @@ Sukkek. `[draft]` for the details and the numbers.
   legs, then the laughing starts, and the person dies within a year or two. Their word for the
   shaking is *kuru*. `[OPEN]` Whether the island took its name from it.
 - **The voices.** They copy the voices of people they have eaten. They speak in a dead relative's voice at
-  the funeral, and they copy voices to lure people in. A child crying in the dark can be a sick child, a mourner or bait.
+  the funeral, and they copy voices to lure people in. One of the voices
+  they copy is a crying child.
 - **The mother.** One woman bears all the children, and the rest feed her. She is called
   Gendel. When she dies they eat her, and the next mother takes the name.
+  Her hall is under [the mere](../encounters/grendels-mere.md).
 
-- **What else they eat.** Blind fish, drowned sailors, and the people the
+- **What else they eat.** Blind fish, drowned sailors that the tide carries into
+  [Grendel's Mere](../encounters/grendels-mere.md), and the people the
   [lords of Ekkek](../lore/the-lords-of-ekkek.md) sent them each winter. `[Will, 12/25]` The present
   lord stopped sending people. Now the ghouls come up and take them.
 - **Where they come up.** `[Will, 12/25]` The dragon guards the stair to
   [the hell-tree](../../suartleheim-eet/brauron/encounters/the-hell-tree.md), and they stay below
-  her. Their way to the surface is the Dahra caves and the tunnels near them, in southern Kuru.
+  her. They come up through the Dahra caves, the tunnels near them, and the mere, in southern Kuru.
 - **Grendel.** `[Will, 12/25]` People in southern Kuru tell stories about something that comes out of
   the earth and steals people to eat. `[draft]` They call it Grendel.
 

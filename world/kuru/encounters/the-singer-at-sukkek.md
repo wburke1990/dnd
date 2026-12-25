@@ -38,12 +38,14 @@ If the party are out that night, they come back to a broken floor and Bostar wit
 
 ## In the caves
 
+- **Two ways in.** The party can walk down through the Dahra caves, past the other ghouls, or dive
+  into [Grendel's Mere](grendels-mere.md) and come up beside the mother.
 - **Her voice.** The party hear Hild singing the song they taught her. It comes from two tunnels at
   once. One is Hild. The other is a ghoul that has learned her voice.
 - **How long she has.** The ghouls keep a person alive for three days, until the whole family has
   gathered to eat.
-- **What they want.** The people Ekkek used to send have stopped coming, and the children are
-  starving. A ghoul will say so to anyone who speaks Elvish.
+- **What they want.** The lords of Ekkek used to send them people to eat, and have
+  stopped. The ghouls are starving. A ghoul will say so to anyone who speaks Elvish.
 - **How the party can free Hild.** The party can carry her off by force, trade enough meat for her, or
   promise to go to Ekkek.
 

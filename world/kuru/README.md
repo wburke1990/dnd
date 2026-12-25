@@ -21,6 +21,7 @@ The NE landmass, the Order of Sunne and the phoenix.
 
 | File | Status | What it is |
 |---|---|---|
+| [grendels mere](encounters/grendels-mere.md) | `draft` | The tidal pool near the Dahra caves, the Lusca in it, and the ghoul mother's hall beneath |
 | [the abbot at sukkek](encounters/the-abbot-at-sukkek.md) | `idea` | Young soldiers at Sukkek take an abbot of Sunne for ransom, and Kuru gets ready to invade |
 | [the singer at sukkek](encounters/the-singer-at-sukkek.md) | `idea` | Ghouls take the tavern owner's daughter at Sukkek, and the party can go into the caves after her |
 
