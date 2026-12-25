@@ -33,7 +33,7 @@ under the strait to Sukkek, and north under the wall to Ekkek. `[draft]` for the
   in his chest. His people ate him. Each new mother eats the dead mother's heart and swallows the stone
   with it.
   The present mother's hall is under [Nes](../encounters/grendels-mere.md).
-- **What else they eat.** Blind fish, and the people the
+- **What else they eat.** They eat blind fish. They also ate the people the
   [lords of Ekkek](../lore/the-lords-of-ekkek.md) sent them each winter. `[Will, 12/25]` The present
   lord stopped sending people. `[draft]` The tide used to carry drowned sailors up the tunnel to Nes, until
   [the Lusca](../encounters/the-beast-of-nes.md) nested in it. Now the ghouls climb to the surface and catch people to eat.
@@ -65,10 +65,11 @@ Use the [ghoul](https://dnd5e.wikidot.com/monster:ghoul) (CR 1) with these chang
   from a real voice.
 
 Will sets the mother's stats just before the fight ([her hall](../encounters/grendels-mere.md#if-the-party-fight-her)).
+The party may need [the giants' sword](../encounters/grendels-mere.md#the-giants-sword) to kill her.
 
 ## Sources
 
-- **Kuru, Papua New Guinea.** The Fore people ate their dead in mourning, and it spread a fatal
+- **Kuru, Papua New Guinea.** The Fore people ate their dead in mourning. The practice spread a fatal
   brain disease that they called kuru, after the shaking. Some of the sick laughed. Most were
   women and children. It faded after the practice ended around 1960.
 - **Naked mole-rats.** They are nearly blind and live in tunnels. One queen bears all the young.
