@@ -24,6 +24,7 @@ The NE landmass, the Order of Sunne and the phoenix.
 | [grendels mere](encounters/grendels-mere.md) | `draft` | The door at the bottom of Nes, its Elvish password, and the ghoul mother's hall behind it |
 | [the beast of nes](encounters/the-beast-of-nes.md) | `draft` | The Lusca nests in the lake called Nes, and a boy at Kenk Sa swims out for his family's boat |
 | [the abbot at sukkek](encounters/the-abbot-at-sukkek.md) | `idea` | Young soldiers at Sukkek take an abbot of Sunne for ransom, and Kuru gets ready to invade |
+| [the burning harvest](encounters/the-burning-harvest.md) | `idea` | The Church's blessed fields burn at Merkia, and a widow is tried for using an older rite |
 | [the singer at sukkek](encounters/the-singer-at-sukkek.md) | `idea` | Ghouls take the tavern owner's daughter at Sukkek, and the party can go into the caves after her |
 
 ### Bestiary
