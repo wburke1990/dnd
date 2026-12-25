@@ -42,7 +42,7 @@ octopus and half dragon, and she is guarding her eggs. `[draft]` for the numbers
 
 She came in from the strait three winters ago and laid her eggs in the flooded tunnel. They hang from
 the roof in white strings, thousands of them. She has fasted since then. She
-is thin, and her skin is pale and torn. When the eggs hatch she will die. `[OPEN]` When that is.
+is thin, and her skin is pale and torn. When the eggs hatch she will die. `[OPEN]` The date the eggs hatch.
 
 **What the party see first.** Ribs of boats, an anchor and human bones are piled across the mouth of
 the tunnel. She built the pile. Then an arm comes out over the top of it and feels along the rock.
@@ -60,8 +60,15 @@ the tunnel. She built the pile. Then an arm comes out over the top of it and fee
 - **The nest.** She stays within 60 feet of her eggs. She lets go of anyone she holds to
   protect them, and she stops fighting once the party are past.
 
-**The food.** The ghouls lost the drowned sailors about a year before the lord of Ekkek stopped sending people.
-If the tunnel is cleared, the tide feeds the ghouls again. It feeds about a third of them.
+**Calming her.** `[Will, 12/25]` [Blackacre](../../../characters/blackacre.md) can calm her with druid
+magic. `[draft]` *Speak with Animals* or *Animal Friendship* works on her, and so does a DC 14 Wisdom
+(Animal Handling) check from a druid. She puts one arm around him and keeps it there. The others can
+swim past at half speed while he stays beside her. If anyone touches the eggs, she attacks.
+
+**The food.** The ghouls ate the drowned sailors that the tide carried in. The Lusca's pile blocked
+the tunnel about a year before the lord of Ekkek stopped sending people.
+If the tunnel is cleared, the tide carries in bodies again, enough to feed about a
+third of the ghouls.
 
 ## The dive
 
