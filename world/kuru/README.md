@@ -10,6 +10,7 @@ The NE landmass, the Order of Sunne and the phoenix.
 
 | File | Status | What it is |
 |---|---|---|
+| [ancient kuru](lore/ancient-kuru.md) | `draft` | The Persian ruins of Kuru's first elves, and the henge and stone houses of the Pekk |
 | [gendel and gorne](lore/gendel-and-gorne.md) | `draft` | Two brother kings of early Kuru, the Bone Road, the flight under the strait, and their sainthood |
 | [the knight who was forgiven](lore/the-knight-who-was-forgiven.md) | `draft` | The soldier who lanced the first warforged, was forgiven, and became Sunne's knight-saint |
 | [the lords of ekkek](lore/the-lords-of-ekkek.md) | `draft` | The house of Ekkek descends from a Muspel commander, his ghoul queen, and Longinus's father |

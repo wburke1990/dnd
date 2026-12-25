@@ -12,7 +12,7 @@ design doc, and [the atlas](world/nila/lore/nila-atlas.md) for where places are.
 |---|---|---|
 | [island-of-the-thinkers](world/island-of-the-thinkers/README.md) | 2 | The island of shrinking statues, out in the water north of Aar, and the hilltop fight on it. |
 | [kalikhat](world/kalikhat/README.md) | 1 | The north coast strip, and the gates of the underworld. |
-| [kuru](world/kuru/README.md) | 12 | The NE landmass, the Order of Sunne and the phoenix. |
+| [kuru](world/kuru/README.md) | 13 | The NE landmass, the Order of Sunne and the phoenix. |
 | [lonka](world/lonka/README.md) | 6 | Jotunheim, the dragonborn origin and the Bleeding Star. |
 | [musleheim](world/musleheim/README.md) | 5 | The fire island: the Muspel empire and the orc wars. |
 | [nila](world/nila/README.md) | 26 | The world itself: cosmology, history, rules, and the powers that span regions. |
@@ -51,6 +51,7 @@ The NE landmass, the Order of Sunne and the phoenix.
 
 | File | Status | What it is |
 |---|---|---|
+| [ancient kuru](world/kuru/lore/ancient-kuru.md) | `draft` | The Persian ruins of Kuru's first elves, and the henge and stone houses of the Pekk |
 | [gendel and gorne](world/kuru/lore/gendel-and-gorne.md) | `draft` | Two brother kings of early Kuru, the Bone Road, the flight under the strait, and their sainthood |
 | [the knight who was forgiven](world/kuru/lore/the-knight-who-was-forgiven.md) | `draft` | The soldier who lanced the first warforged, was forgiven, and became Sunne's knight-saint |
 | [the lords of ekkek](world/kuru/lore/the-lords-of-ekkek.md) | `draft` | The house of Ekkek descends from a Muspel commander, his ghoul queen, and Longinus's father |

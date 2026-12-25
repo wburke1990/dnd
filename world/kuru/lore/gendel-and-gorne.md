@@ -54,8 +54,9 @@ that falls during the battle. The rest is `[draft]`.
 
 ## The Pekk
 
-`[Will, 12/25]` Some elves of Kuru lived underground after the Bleeding Star. Bodies change
-quickly on Nila, and their descendants were small and pale when they came up. They were called the **Pekk**, and
+`[Will, 12/25]` Some elves of Kuru lived underground after the first Ragnarok. Bodies change
+quickly on Nila, and their descendants were small and pale when they came up
+to the surface. They were called the **Pekk**, and
 Gendel and Gorne were two of them. `[draft]` for the details:
 
 - **How long.** They spent about a thousand years in the tunnels, and came up about 4,000 years ago.
@@ -64,10 +65,12 @@ Gendel and Gorne were two of them. `[draft]` for the details:
 - **How they lived.** They worked at dawn and dusk. Noon light hurt their eyes and tired them, and they
   slept through it in stone houses under the ground.
 - **How they fought.** They attacked at night.
-- **The families.** Women and children went under the wall with the fighters. The survivors
-  stayed below, and their descendants are the [ghouls](../bestiary/gendels-children.md).
+- **The families.** Women and children went under the wall with the fighters. The ones who lived
+  through the fire at the Dahra caves stayed underground, and their descendants are the [ghouls](../bestiary/gendels-children.md).
+- **What they built.** [A henge, tombs and stone houses](ancient-kuru.md#what-the-pekk-built).
 - **The ones who stayed north** married the empire's settlers. Some people in northern Kuru still have
-  the large pale eyes, and close their shutters at noon.
+  the large pale eyes, and close their shutters at noon. `[Will, 12/25]` One village of Pekk is left, at
+  [Ukria](ancient-kuru.md#ukria).
 
 **Playing one.** D&D has no stat block for the Pekk. For one in a vision or a dream, use the
 [drow](https://dnd5e.wikidot.com/monster:drow) (CR 1/4) without its spells or its poison. Keep its
