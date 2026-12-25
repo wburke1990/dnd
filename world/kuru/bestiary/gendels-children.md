@@ -25,10 +25,27 @@ Sukkek. `[draft]` for the details and the numbers.
 - **The shaking sickness.** It comes from eating the dead. It starts in the hands, then the
   legs, then the laughing starts, and the person dies within a year or two. Their word for the
   shaking is *kuru*. `[OPEN]` Whether the island took its name from it.
-- **The voices.** They copy the voices of people they have eaten. They use this to grieve, and
-  they also use it to hunt. A child crying in the dark can be a sick child, a mourner or bait.
+- **The voices.** They copy the voices of people they have eaten. They speak in a dead relative's voice at
+  the funeral, and they copy voices to lure people in. A child crying in the dark can be a sick child, a mourner or bait.
 - **The mother.** One woman bears all the children, and the rest feed her. She is called
   Gendel. When she dies they eat her, and the next mother takes the name.
+
+- **What else they eat.** Blind fish, drowned sailors, and the people the
+  [lords of Ekkek](../lore/the-lords-of-ekkek.md) sent them each winter. `[Will, 12/25]` The present
+  lord stopped sending people. Now the ghouls come up and take them.
+- **Where they come up.** `[Will, 12/25]` The dragon guards the stair to
+  [the hell-tree](../../suartleheim-eet/brauron/encounters/the-hell-tree.md), and they stay below
+  her. Their way to the surface is the Dahra caves and the tunnels near them, in southern Kuru.
+- **Grendel.** `[Will, 12/25]` People in southern Kuru tell stories about something that comes out of
+  the earth and steals people to eat. `[draft]` They call it Grendel.
+
+## What blood does
+
+`[draft]` In Nila, a person who takes in someone's blood takes on something of that person. The ghouls speak in the voices
+of the people they eat, and they catch the shaking sickness
+from the bodies.
+[Longinus](../lore/the-knight-who-was-forgiven.md) took the founder's blood, and the phoenix in it
+cured him. The phoenix now speaks through him.
 
 ## Playing one
 

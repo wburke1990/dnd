@@ -7,9 +7,8 @@ status: draft
 
 `[Will, 12/24]` The lords who rule Ekkek, Kuru's commercial city, have the blood of
 [Gendel's children](../bestiary/gendels-children.md). `[Will, 12/25]` They descend from a Muspel
-commander on [the wall](gendel-and-gorne.md) and one of Gendel's children, whom he
-married, and
-[Longinus](the-knight-who-was-forgiven.md) was a second son of the house. `[draft]` for the
+commander on [the wall](gendel-and-gorne.md) and his wife, who was one of
+Gendel's children. [Longinus](the-knight-who-was-forgiven.md) was a second son of the house. `[draft]` for the
 details.
 
 ## 🔒 The commander on the wall
@@ -24,11 +23,12 @@ details.
    tunnels, and her people ate them.
 4. **The truce.** The Muspel empire and the free people of Kuru stopped fighting each other long
    enough to kill him. They cut his name off every stone on the wall. The chisel marks are still on
-   the stones. [Preem](../../../characters/preem.md) would pay for the name.
+   the stones. 
 5. **The son.** Loyal officers hid the couple's son. Some forty years later he and his men
    crossed the wall with the empire's army, and the empire gave him Ekkek.
 
-`[OPEN]` The commander's name, and what happened to the woman.
+`[OPEN]` The commander's name, which [Preem](../../../characters/preem.md) would pay for, and what
+happened to the woman.
 
 ## 🔒 The second son
 
@@ -39,14 +39,30 @@ was going blind. His father sent him to kill the founder and kept the heir at ho
 The founder's blood ran onto Longinus's hands, he wiped his eyes, and he could see. The founder
 forgave him, and the soldiers of Ekkek changed sides that day. The house kept its city.
 
-`[OPEN]` Whether the blood cured him because it was the founder's, or because he was one of
-Gendel's children.
+`[Will, 12/25]` The phoenix cured him. The founder already had a stone hand, and the phoenix was in his
+blood. Longinus went on fighting, and the Church replaced each part he lost with godstone.
+
+## 🔒 The people sent down the tunnels
+
+`[Will, 12/25]` The house went on feeding the ghouls, as the commander had. Every winter it sent people down the tunnels
+to be eaten: debtors, prisoners, and townsfolk who had displeased the lord. The present lord
+stopped. `[draft]` He stopped two winters ago, the winter he inherited, because he could not bear to
+choose the names. The ghouls have been taking people from the farms in the south since then
+([the singer at Sukkek](../encounters/the-singer-at-sukkek.md)).
+
+## 🔒 The piper
+
+`[draft]` Sixty years ago a village on Ekkek's land hid the people it was told to send. At midsummer,
+two days after [the brothers' feast](gendel-and-gorne.md#the-head-and-the-feast), a piper in a coat
+of many colors walked into the village and played. The children followed him into a hill, 130 of
+them. The lord of Ekkek had paid him. One boy was lame and fell behind. He is Old Wat now, and he
+lives at Sukkek.
 
 ## What the house says
 
 - **The pale girl.** The house says that two pale children walked out of the
   [Dahra caves](gendel-and-gorne.md) at harvest time, long ago. The boy died. The girl
-  grew up and married a lord of Ekkek. The house made this story up to hide the commander.
+  grew up and married a lord of Ekkek. The house tells it to hide its descent from the commander.
 - **Two saints.** The house says she was of Saint Gendel's people, and it names Longinus as a son
   of the family. Pilgrims pay to see her cup and
   [his lance head](the-knight-who-was-forgiven.md#5-the-lances).
@@ -64,6 +80,8 @@ Gendel's children.
 
 ## The political plot
 
+- **The present lord** has to choose between sending people again and letting the ghouls take
+  them from the south.
 - **The lords of Ekkek** want the secret kept. Gendel's people are still under the strait, so the
   Church's teaching about the founder is wrong, and the house can prove it.
 - **The Church and its warforged** would threaten to tell the secret unless the house
@@ -76,6 +94,8 @@ Gendel's children.
 
 ## Sources
 
+- **The Pied Piper of Hamelin.** The town's records say that 130 children were led away on 26 June
+  1284. In Browning's poem a lame boy is left behind.
 - **The Night's King.** George R. R. Martin, *A Storm of Swords*: a commander of the Night's Watch
   sees a pale woman from the top of the Wall, marries her, and rules for thirteen years. His
   enemies join to bring him down, and his name is destroyed.

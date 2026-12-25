@@ -22,6 +22,7 @@ The NE landmass, the Order of Sunne and the phoenix.
 | File | Status | What it is |
 |---|---|---|
 | [the abbot at sukkek](encounters/the-abbot-at-sukkek.md) | `idea` | Young soldiers at Sukkek take an abbot of Sunne for ransom, and Kuru gets ready to invade |
+| [the singer at sukkek](encounters/the-singer-at-sukkek.md) | `idea` | Ghouls take the tavern owner's daughter at Sukkek, and the party can go into the caves after her |
 
 ### Bestiary
 

@@ -69,6 +69,9 @@ Sukkek. `[Will, 12/24]` They are Nila's ghouls: blind, alive, and speaking an ol
 wall and married its Muspel commander. [The lords of Ekkek](the-lords-of-ekkek.md) descend from
 their son.
 
+`[Will, 12/25]` They cannot reach the hell-tree, because Orm Irian guards the stair. The cave with
+the carving is below her.
+
 `[OPEN]` Who carved the warning in the cave below the tree. One choice is someone from Kuru who
 went down to look for them.
 

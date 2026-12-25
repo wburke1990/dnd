@@ -711,7 +711,7 @@ comes from a different god, and it can make new warforged too.
 `[played]` The dragon asked the party to carry a piece of the stone to its brethren. It
 told them that only a very big piece keeps any of its mind.
 
-`[Will 12/23]` Pax sees the piece glow with the sky sense while the party are near the
+`[Will 12/23]` With the sky sense, Pax sees the piece glow while the party are near the
 tree. Once they are far enough away, the glow stops
 ([how far a god reaches](../../../kuru/lore/kuru-and-the-phoenix.md#how-far-the-phoenix-reaches)).
 
@@ -719,9 +719,11 @@ tree. Once they are far enough away, the glow stops
 the staircase down into the Abyss. They are some of
 [Gendel's people](../../../kuru/lore/gendel-and-gorne.md), who came up the stair about 2,000
 years ago. The dragon burned them.
+`[Will, 12/25]` She still guards the stair, and
+[their descendants](../../../kuru/bestiary/gendels-children.md) stay below her.
 
-**Pax's vision.** In the vision, Pax sees through the dragon's eyes. Andrew only listens. Pax sees the people only as
-shadows. Read it straight through:
+**Pax's vision.** Pax sees through the dragon's eyes, and the people are shadows. Andrew only
+listens. Read it straight through:
 
 > *You are lying in the dark. You are very large, and you have no wings. You remember hands.*
 >
