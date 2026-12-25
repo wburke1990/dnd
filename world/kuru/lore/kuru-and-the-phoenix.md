@@ -506,8 +506,8 @@ is *possible* — the road not taken by the Church of Sunne.
 
 ## 4. The price — a god going mad 🔒
 
-`[settled]` **A rebirth costs the phoenix some of its memory.** It forgets the age it just lived, then the
-worshippers it loved, then its own deeds, and at last 🔒 **its own true name
+`[settled]` **A rebirth costs the phoenix some of its memory.** It forgets the age it just lived, then its
+worshippers, then its own deeds, and at last 🔒 **its own true name
 (its [Ren](../../suartleheim-eet/maalm/lore/egyptian-afterlife-mythology.md)).**
 
 The name is part of the soul, so a god that **forgets its name loses part of its soul.** `[Will, 12/25]` The
@@ -516,11 +516,11 @@ phoenix is a dragon god, and Planar Binding cannot hold it
 
 `[settled]` **In the present it is going mad.** `[draft]` Its worshippers used to tell it who
 it was after each rebirth. When it rose ~2,000 years ago, all of them were dead, and it woke without its
-name. The bad pass ~1,000 years ago burned away more of its memory. It is **forgetting who it is.** Signs the DM can seed:
+name. At the bad pass ~1,000 years ago it lost more of its memory. It is **forgetting who it is.** Signs the DM can seed:
 
 - The god's **blessings turn erratic and cruel** — harvests that burn, late dawns,
-  omens that contradict last year's. The Order works harder to
-  explain them away. 🔒
+  omens that contradict last year's. The Order's priests give a new
+  explanation for each one. 🔒
 - The phoenix **mistakes the living for the long dead** — addresses new priests by
   the names of worshippers dead for a thousand years; demands the rites of its first religion;
   grieves for people who died long ago.
@@ -665,13 +665,11 @@ A Kuru-eye view; the master timeline is [world-history-timeline.md](../../nila/l
 
 ## 6. The coming pass — the phoenix's next death 🔒
 
-The campaign opens **~1 year before the next comet pass** ([overview §5](../../nila/lore/campaign-overview.md))
-— which for Kuru may mean **another of the phoenix's deaths and rebirths,** more
-degraded than ever. Its rebirth **timing is not established** (§7),
-so whether this pass brings one is `[OPEN]`. The stakes:
+The campaign opens **~1 year before the next comet pass** ([overview §5](../../nila/lore/campaign-overview.md)).
+In Kuru the phoenix may **die and be reborn again,** and lose
+more of its memory. `[OPEN]` Whether this pass brings a rebirth (§7).
 
-- **A rebirth that fails.** 🔒 If the god dies into this pass too far gone, it may
-  **not come back as itself** — or not come back at all. 
+- **A rebirth that fails.** 🔒 If the phoenix dies in this pass, it may **be reborn with no memory**, or stay dead. 
 - **The hot spot has arrived under Moku Kurunatuka.** `[settled]` The pass's **biggest
   comet fragment is pulled to the hot spot's current seat, over Moku Kurunatuka**
   ([overview §5–6](../../nila/lore/campaign-overview.md)) — which is why **demons are now appearing there,
@@ -706,7 +704,12 @@ so whether this pass brings one is `[OPEN]`. The stakes:
 ## 8. Sources
 
 - **The Simurgh.** The great bird of Persian legend. It is so old that it has
-  [seen the world destroyed three times](https://en.wikipedia.org/wiki/Simurgh).
+  [seen the world destroyed three times](https://en.wikipedia.org/wiki/Simurgh). In the *Shahnameh*, the
+  hero Rostam is wounded by arrows. His father burns one of the bird's feathers to call it, and it
+  [draws out the arrowheads](https://shahnameh.fitzmuseum.cam.ac.uk/explore/objects/no-77-the-simorgh-heals-rakhsh)
+  and heals him by stroking the wounds with a feather. The phoenix's stone heals
+  [Gendel](gendel-and-gorne.md#the-stone-in-the-bog) and
+  [the founder](the-knight-who-was-forgiven.md#2-the-lance).
 - **Yima's refuge.** In the Zoroastrian [Vendidad 2](https://www.avesta.org/vendidad/vd2sbe.htm), Ahura Mazda
   warns Yima of a deadly winter, and Yima builds an enclosure to keep people, animals, plants and
   fires alive. The bird Karshipta
@@ -719,8 +722,11 @@ so whether this pass brings one is `[OPEN]`. The stakes:
   Sun.
 - **The Phoenix.** An [Old English poem](https://en.wikipedia.org/wiki/The_Phoenix_(Old_English_poem)) of 677 lines
   in the Exeter Book, adapted from a Latin poem by Lactantius. Its second half compares the bird's rebirth to the
-  resurrection. `[OPEN]` Check whether the bird in the poem lives a thousand years. Our comet passes
-  every thousand years.
+  resurrection. The bird lives a thousand years, then flies to another country, burns, and carries its own
+  ashes home. Our comet passes every thousand years. `[Will, 12/25]` The poem is used word for word in Kuru
+  ([the text](../../../handouts/the-old-english-phoenix.md)), along with [*The Ruin*](../../../handouts/the-ruin.md)
+  and two Zoroastrian hymns ([Yasna 44](../../../handouts/yasna-44.md) and
+  [Yasna 62](../../../handouts/yasna-62.md)).
 
 ---
 

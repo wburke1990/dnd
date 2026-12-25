@@ -91,13 +91,13 @@ godstone containing the remains of the man he was
 by the fire-wardens' own law, **the high clergy of the Order of Sunne cannot enter
 the room where the Ealdfyr burns.**
 
-`[settled]` Neither side says the rule out loud.
+
 
 - **The Order's position:** the stone is the god. Where the god is, there is no
   pollution. The question does not arise.
 - **The fire-wardens' position:** no warforged goes in.
 - **In practice:** warforged stand in the outer room with the laity at every rank,
-  general included. Nobody has forced the question.
+  general included. 
 
 `[loose]` 🔒 The fire-wardens are therefore the only body in Kuru that can call the
 warforged unclean without it being heresy, and the only clergy with no godstone in
@@ -216,8 +216,7 @@ open it. The ways that work:
 
 **Things that go wrong on their own.** A PC breathes on the fire. A PC hands wood
 to a warden with the same hand that touched a corpse an hour ago and does not
-mention it. A PC walks into the tower ring to recover something off a body. Each
-of these is a serious crime in Kuru, and nothing in the moment marks it as one.
+mention it. A PC walks into the tower ring to recover something off a body. Each of these is a serious crime in Kuru.
 
 **A warforged in the party.** Shepard is dead flesh in godstone
 ([Shepard](../../../characters/shepard.md)) and every rule in §3 and §4 applies to
@@ -229,11 +228,53 @@ attends a reading for a stranger, and the warden reads left eye first, and names
 the quarter the bird came from. He says nothing else. `[loose]` 🔒 One tower reading made over
 any corpse right now gives the same answer no matter the question, and the wardens
 have stopped asking it: the bird comes in from the quarter of the sky the comet is
-standing in. Nobody has connected the two.
+standing in. 
 
 ---
 
-## 7. Open threads
+## 7. The city underneath
+
+`[Will, 12/25]` Anklia is built on the ruins of a town of [the first elves](ancient-kuru.md), who were
+modeled on Persia. `[draft]` for the rest:
+
+- **The holy city.** The elves worshiped the phoenix here. When it woke ~2,000 years ago it flew back to
+  this place, and [came down in a bog nearby](gendel-and-gorne.md#the-stone-in-the-bog).
+- **The lower room.** A stair behind the temple goes down to a square stone room, directly under the
+  Ealdfyr. It has one high door. The floor is packed ash, three feet deep. A bird with spread wings is carved
+  on the back wall. The wardens store sandalwood there, and call it the cellar.
+- **In the town.** Carved stones from the old city are built into house walls: a row of men carrying
+  bowls, a bull's head, half a wing.
+
+### The old baths
+
+A round pool of hot water lies in the middle of Anklia. It is about 80 yards across, and a sounding line of 200
+feet does not reach the bottom. The broken walls of a bathhouse stand around it, and the townspeople
+wash their clothes there in winter. They say that giants built it.
+
+`[Will, 12/25]` The Old English poem *[The Ruin](../../../handouts/the-ruin.md)* is used word for word at
+Anklia. `[draft]` One of the first Kuru settlers cut it on the bathhouse wall. Part of the wall has been burned, and
+letters are missing there.
+
+### The hymn
+
+The wardens sing at the midnight feeding. They learned the words by ear from their fathers, and believe
+that the fire speaks this language. 🔒 The hymn is in old Elvish.
+[Aniess](../../../characters/aniess.md) can follow it from the outer room. Read her
+[Yasna 44](../../../handouts/yasna-44.md).
+
+### Sources
+
+- **Takht-e Soleyman, Iran.** One of the three great fires of Persia, Adur Gushnasp, burned in a
+  [temple beside a round lake](https://en.wikipedia.org/wiki/Takht-e_Soleyman) fed by a hot spring. The
+  lake is about 80 meters across and more than 60 meters deep. The fire belonged to the warriors, and
+  kings made pilgrimages to it.
+- ***The Ruin*.** Many readers think it describes the Roman baths at Bath.
+- **Avestan.** The hymns of Zoroaster were passed on by voice for centuries before they were written
+  down, and priests still recite them in Avestan, which is now used only in worship.
+
+---
+
+## 8. Open threads
 
 - `[OPEN]` What a bird that lands and does not feed means (§4).
 - `[OPEN]` Whether a faction of fire-wardens has diagnosed the god (§3).

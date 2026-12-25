@@ -99,11 +99,18 @@ one of the brothers, who was dead, and brought him back to life. He heard the ph
 rest of the stone, and gave [the prophecy](#the-prophecy). Then he went under the wall. The stone weighs
 about 40 tons and resists magic. [The fortress of the stone](the-knight-who-was-forgiven.md) stands where it came down. `[draft]` for the rest, and for the choice of Gendel over Gorne:
 
-- **The flight.** The phoenix crossed the sky from the south, burning. The Muspel column ran, and the
-  soldiers who were still alive stopped where Ekkek is now. The phoenix came down in a bog near Anklia,
+- **The flight.** The phoenix crossed the sky from the south, burning. The Muspel soldiers
+  who were still alive ran south, and stopped where Ekkek is now. The phoenix came down in a bog near Anklia,
   and turned to stone there. 
 - **Gendel.** He was lying dead on the road with a spear wound in his chest. A piece of the stone the
   size of a grain of barley landed in the wound. He stood up. 
+- **The method.** `[Will, 12/25]` The [founder of the Church](the-knight-who-was-forgiven.md#2-the-lance)
+  was raised the same way 400 years later, with stone in a spear wound. Gendel's
+  soldiers saw the stone land in his wound and saw him stand up. The Pekk healers passed the story down.
+- **How much stone.** Gendel had one grain. He heard the phoenix's voice and kept control of his own body. The founder
+  had a stone hand and a wound packed with stone, and the phoenix took over his body.
+- **The way home.** The phoenix was flying to [Anklia](the-flame-of-anklia.md#7-the-city-underneath), where the first elves had
+  worshiped it.
 - **The voice.** The phoenix called him north to the crater. The bog filled the crater with water and hid the stone.
   Gendel told only Gorne where it was, and both brothers were dead a few years later.
 - **The founder** of the Church found the stone 400 years later, when the water was low.

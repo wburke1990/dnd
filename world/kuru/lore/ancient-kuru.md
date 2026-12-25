@@ -19,6 +19,10 @@ village is in the far north. The rest is `[draft]`.
 
 ## The ruins of the first elves
 
+- **Anklia.** `[Will, 12/25]` The capital is built on the ruins of an elven town. `[draft]` It was the
+  elves' holy city, and [an older fire room](the-flame-of-anklia.md#7-the-city-underneath) lies under the
+  temple.
+
 - **The water tunnels.** The elves dug long tunnels from the hills to bring water to their fields. A line of
   round shafts marks each one on the surface. The survivors of Ragnarok climbed down the shafts to reach the natural caves
   underneath.
@@ -54,8 +58,21 @@ village is in the far north. The rest is `[draft]`.
   mouths when they feed it.
 - 🔒 The fire-wardens of Anklia learned their rites from the Pekk, and those rites come from the
   first elves. The wardens believe the Church invented the rites.
-- They have a song about a bird. At one point the singer stops and hums. They say the
-  singer used to sing the bird's name at that point.
+- **The burning barrel.** On midwinter night they fill half a barrel with tar and wood, set it alight, and
+  carry it around the village on a man's shoulders. They take turns. Each house gets an ember to light its own fire,
+  and says [the prayer to the fire](../../../handouts/yasna-62.md) over it. At the end
+  they set the barrel on a mound by the shore and let it burn out.
+- **The crescent and the broken spear.** The sign is carved on their stones and over their doors. They say
+  it is the spear that killed [Gendel](gendel-and-gorne.md).
+- **The bulls.** Slabs carved with bulls stand around the mound.
+- **The white stone.** Their healer has a white pebble from the river that runs out of
+  [Nes](../encounters/grendels-mere.md). It floats. She puts it in a cup of water, and the sick person drinks the water. She keeps it in a box. When a
+  sick person is going to die, she opens the box and the pebble is gone.
+- **The stone in the wound.** The healers know that a piece of the phoenix's stone in his spear wound brought
+  Gendel back to life. One of them told
+  [the founder's men](the-knight-who-was-forgiven.md#2-the-lance) what to do.
+- They have [a song about a bird that burns](../../../handouts/the-old-english-phoenix.md#the-burning-lines-216-to-242).
+  The singer hums in one place, where the bird's name used to be.
 
 ## Sources
 
@@ -70,4 +87,15 @@ village is in the far north. The rest is `[draft]`.
 - **Orkney.** The Ring of Brodgar, a stone circle in a rock-cut ditch. Maeshowe, a tomb lit by the
   setting sun at midwinter. Skara Brae, a village of sunken stone houses with stone beds and
   dressers. All three were built at least 2,000 years before the Picts.
-- **Pictish symbol stones.** They show animals, crescents, mirrors and combs. 
+- **Pictish symbol stones.** They show animals, crescents, mirrors and combs. The crescent is often crossed by a
+  V-shaped rod, which is [usually read as a bent or broken arrow](https://straylight.cs.st-andrews.ac.uk/omeka/items/show/354).
+  
+- **Burghead, Scotland.** It was probably a major Pictish fort, and
+  slabs carved with bulls were found there. On January 11 the town carries
+  [the Clavie](https://en.wikipedia.org/wiki/Burghead), a burning half barrel of tar, through the streets, and
+  gives out embers for luck. The earliest record of the custom is from 1689.
+- **Columba's pebble.** Adomnán's [*Life of Columba*](https://sourcebooks.fordham.edu/basis/columba-e.asp),
+  book 2, in William Reeves's translation. Columba takes a white pebble from "the river Nesa (the Ness)" at the court of
+  the Pictish king Brude. It "floated on the water like a nut or an apple", and the king's druid drinks
+  from it and recovers. "When this same stone was sought for by those sick persons whose term of life
+  had arrived, it could not be found." 

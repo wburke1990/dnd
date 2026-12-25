@@ -45,13 +45,17 @@ a new one from the phoenix's stone. That made him the **first warforged**.
    flesh.
 3. The blood ran down the shaft onto Longinus's hands. He wiped his eyes with them, and
    he could see.
-4. The founder died of the wound. His men laid godstone in it.
+4. The founder died of the wound. His men laid godstone in it. 🔒 `[Will, 12/25]` A healer of
+   [the Pekk](gendel-and-gorne.md#the-pekk) told them to. Her people remembered that
+   [Gendel](gendel-and-gorne.md#the-stone-in-the-bog) had come back to life with a piece of the stone in his
+   spear wound. `[draft]` In the Church's version, his men think of it themselves.
 5. On the third day he rose. Longinus knelt, and the founder forgave him in front of
    both armies.
 6. The soldiers of Ekkek put down their weapons and joined the founder. The other
    factions followed over the next years, and the united army drove the empire out.
 
-`[Will 12/23]` The founder's death and rising are taken from Jesus and the phoenix. `[draft]` The
+`[Will 12/23]` The founder's death and rising are modeled on the resurrection of Jesus and the
+rebirth of the phoenix. `[draft]` The
 Church says he spent the three days under the ground, freeing
 [Gendel and his people](gendel-and-gorne.md#under-the-earth).
 
@@ -101,6 +105,9 @@ move their bodies only while they are near the stone
 
 `[loose]`
 
+- **The phoenix rises again.** The priests read a passage of
+  [*The Phoenix*](../../../handouts/the-old-english-phoenix.md#the-flight-home-lines-274-to-287) at the fortress, when a
+  soldier gets his first piece of the stone.
 - **Longinus is the soldiers' saint.** Knights of the Order of Emplere Cnihtas pray to him
   the night before a battle. He is painted kneeling, with blood on his face and his eyes
   open.

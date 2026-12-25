@@ -421,8 +421,9 @@ Sailing, weather, fleets and what lives in the water.
 | [the juniper tree](handouts/the-juniper-tree.md) | `reference` | The Brothers Grimm, "The Juniper-Tree," trans. Hunt — the buried boy who rises as a bird |
 | [the kraken](handouts/the-kraken.md) | `reference` | Tennyson, "The Kraken" — the sleeper who rises once and dies; it describes Balor under Haals |
 | [the lapis writ ledger](handouts/the-lapis-writ-ledger.md) | `reference` | The Lapis Writ's copy of every name in the Valley of the Kings, handed over in the Maalm tavern |
+| [the old english phoenix](handouts/the-old-english-phoenix.md) | `reference` | Old English "The Phoenix," trans. Gollancz — the thousand years, the burning, the flight home |
 | [the other tiger](handouts/the-other-tiger.md) | `reference` | Borges, "The Other Tiger" — a man in a library writing about a tiger he has never seen |
-| [the ruin](handouts/the-ruin.md) | `reference` | Old English "The Ruin," trans. Fahey — a lay over the giants' abandoned halls in Weet |
+| [the ruin](handouts/the-ruin.md) | `reference` | Old English "The Ruin," for the giants' halls in Weet and the old baths at Anklia |
 | [the second coming](handouts/the-second-coming.md) | `reference` | Yeats, "The Second Coming" — cut into Musa's watch-stone; incantation for a portent spell |
 | [the three citrons](handouts/the-three-citrons.md) | `reference` | Basile, "The Three Citrons," trans. Burton — a maiden bursts from a cut citron |
 | [the tide rises the tide falls](handouts/the-tide-rises-the-tide-falls.md) | `reference` | Longfellow, "The Tide Rises, the Tide Falls" — grave inscription, placement open |
@@ -438,6 +439,8 @@ Sailing, weather, fleets and what lives in the water.
 | [who has seen the wind](handouts/who-has-seen-the-wind.md) | `reference` | Christina Rossetti, "Who Has Seen the Wind?" — inscription for a temple with unseen guardians |
 | [wynken blynken and nod](handouts/wynken-blynken-and-nod.md) | `reference` | Eugene Field, "Wynken, Blynken, and Nod" — incantation for Dream of the Blue Veil |
 | [xenophon on hunting](handouts/xenophon-on-hunting.md) | `reference` | Xenophon, "Cynegeticus," trans. Dakyns — hunting as a gift of Apollo and Artemis |
+| [yasna 44](handouts/yasna-44.md) | `reference` | Three stanzas of a Zoroastrian hymn, sung by the fire-wardens of Anklia |
+| [yasna 62](handouts/yasna-62.md) | `reference` | A Zoroastrian prayer to the fire, said over the hearths of Ukria at midwinter |
 
 ## sessions
 

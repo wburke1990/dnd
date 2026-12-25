@@ -26,7 +26,10 @@
 
 | Handout | In-world placement |
 |---|---|
-| [the-ruin](the-ruin.md) | Bard's lay / inscription over the [giants' abandoned northern halls](../world/suartleheim-eet/lore/the-southern-land.md) |
+| [the-ruin](the-ruin.md) | Bard's lay / inscription over the [giants' abandoned northern halls](../world/suartleheim-eet/lore/the-southern-land.md); the whole poem is cut on the wall of [the old baths at Anklia](../world/kuru/lore/the-flame-of-anklia.md#the-old-baths) |
+| [yasna-44](yasna-44.md) | Hymn sung by [the fire-wardens of Anklia](../world/kuru/lore/the-flame-of-anklia.md#the-hymn) |
+| [yasna-62](yasna-62.md) | Prayer said over the midwinter ember at [Ukria](../world/kuru/lore/ancient-kuru.md#ukria) |
+| [the-old-english-phoenix](the-old-english-phoenix.md) | Song at [Ukria](../world/kuru/lore/ancient-kuru.md#ukria), and a Church reading at [the fortress of the stone](../world/kuru/lore/the-knight-who-was-forgiven.md) |
 | [copaa-lament](copaa-lament.md) | Scroll / elders' dirge for poisoned [Copaa](../world/suartleheim-eet/raand-copaa/lore/the-fallen-gnome-kingdom.md) (Admonitions of Ipuwer) |
 | [the-wanderer-lament](the-wanderer-lament.md) | Musleheim elegy; recited by [Annibel/Hannibal](../world/musleheim/lore/the-muspel-empire.md) in her cups |
 | [recessional](recessional.md) | Over the drowned [Lonka / Jotunheim](../world/lonka/lore/lonka-jotunheim.md) caldera (the aftermath) |
@@ -127,8 +130,9 @@ All eleven hold the full text now.
 | [the juniper tree](the-juniper-tree.md) | `reference` | The Brothers Grimm, "The Juniper-Tree," trans. Hunt — the buried boy who rises as a bird |
 | [the kraken](the-kraken.md) | `reference` | Tennyson, "The Kraken" — the sleeper who rises once and dies; it describes Balor under Haals |
 | [the lapis writ ledger](the-lapis-writ-ledger.md) | `reference` | The Lapis Writ's copy of every name in the Valley of the Kings, handed over in the Maalm tavern |
+| [the old english phoenix](the-old-english-phoenix.md) | `reference` | Old English "The Phoenix," trans. Gollancz — the thousand years, the burning, the flight home |
 | [the other tiger](the-other-tiger.md) | `reference` | Borges, "The Other Tiger" — a man in a library writing about a tiger he has never seen |
-| [the ruin](the-ruin.md) | `reference` | Old English "The Ruin," trans. Fahey — a lay over the giants' abandoned halls in Weet |
+| [the ruin](the-ruin.md) | `reference` | Old English "The Ruin," for the giants' halls in Weet and the old baths at Anklia |
 | [the second coming](the-second-coming.md) | `reference` | Yeats, "The Second Coming" — cut into Musa's watch-stone; incantation for a portent spell |
 | [the three citrons](the-three-citrons.md) | `reference` | Basile, "The Three Citrons," trans. Burton — a maiden bursts from a cut citron |
 | [the tide rises the tide falls](the-tide-rises-the-tide-falls.md) | `reference` | Longfellow, "The Tide Rises, the Tide Falls" — grave inscription, placement open |
@@ -144,5 +148,7 @@ All eleven hold the full text now.
 | [who has seen the wind](who-has-seen-the-wind.md) | `reference` | Christina Rossetti, "Who Has Seen the Wind?" — inscription for a temple with unseen guardians |
 | [wynken blynken and nod](wynken-blynken-and-nod.md) | `reference` | Eugene Field, "Wynken, Blynken, and Nod" — incantation for Dream of the Blue Veil |
 | [xenophon on hunting](xenophon-on-hunting.md) | `reference` | Xenophon, "Cynegeticus," trans. Dakyns — hunting as a gift of Apollo and Artemis |
+| [yasna 44](yasna-44.md) | `reference` | Three stanzas of a Zoroastrian hymn, sung by the fire-wardens of Anklia |
+| [yasna 62](yasna-62.md) | `reference` | A Zoroastrian prayer to the fire, said over the hearths of Ukria at midwinter |
 
 <!-- END GENERATED INDEX -->

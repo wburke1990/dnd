@@ -84,6 +84,8 @@ wou = "wou"  # Garth/Dryden elision: "wou'd have pray'd"
 believ = "believ"  # Cary elision: "as it seem'd, believ'd"
 describ = "describ"  # Cary elision: "in my verse describ'd"
 issu = "issu"  # Cary elision: "From whom they might have issu'd"
+ond = "ond"  # Old English "and", The Ruin — handouts/the-ruin.md
+ofer = "ofer"  # Old English "over", The Ruin: "ofer harne stan"
 
 [default.extend-identifiers]
 # TTS / Lua identifiers.
