@@ -15,10 +15,10 @@ that falls during the battle. The rest is `[draft]`.
 
 ## What happened
 
-1. **The first people of Kuru.** They were elves, spread thinly over the island
-   `[Will, 12/24]`. `[draft]` They descended from the few who lived through
-   [the first Ragnarok](kuru-and-the-phoenix.md#2-the-fall--how-the-phoenix-came-to-kuru). Those few had
-   sheltered in the tunnels, and their descendants still knew the way through them. The carving under
+1. **The first people of Kuru.** They descended from elves, and were spread thinly over the island
+   `[Will, 12/24]`. A few elves had lived through
+   [the first Ragnarok](kuru-and-the-phoenix.md#2-the-fall--how-the-phoenix-came-to-kuru) in the tunnels,
+   and their descendants [changed there](#the-people-of-the-brothers). The carving under
    [the hell-tree](../../suartleheim-eet/brauron/encounters/the-hell-tree.md) is in Elvish.
 2. **The landing.** The Muspel empire landed at Sukkek, on Kuru's southern tip, and took the
    south.
@@ -29,7 +29,7 @@ that falls during the battle. The rest is `[draft]`.
 4. **The Bone Road.** The empire sent an army north through the wall to finish the conquest.
    North of where Ekkek is now, the road ran through a forest, with a bog on one side. The brothers
    attacked the army there while it was marching in a long column, and killed nearly all of it over
-   three days. On the third day Gendel was killed. [The phoenix](#the-stone-in-the-bog) flew
+   three nights. On the third night Gendel was killed. [The phoenix](#the-stone-in-the-bog) flew
    over the battle, burning. A tiny piece broke off, landed on him, and brought him back to life.
 5. **The attack.** Gorne knew the tunnels that ran under the wall. A few years after the
    victory, the brothers led their fighters under it, with their families behind them. They went in
@@ -46,12 +46,30 @@ that falls during the battle. The rest is `[draft]`.
    they came off the top step. Their bodies, armor and weapons are on the floor of her room. The
    people behind them went back down the stair.
 9. **The oath.** The people north of the wall swore never to crown another king.
-   `[Will, 12/25]` The wives and families of the dead soldiers were still alive there. The empire took the
+   `[Will, 12/25]` Many of the families had stayed north of the wall. The empire took the
    rest of the island 200 years later. `[draft]` The empire sent human settlers, who
-   married into the elf families. Kuru is mostly human now, and many of its people have an elf
-   somewhere in the family.
+   married into those families. Kuru is mostly human now.
 10. **The rebellion.** Kuru drove the empire out between about 1,600 and 1,450 years ago. The
     new Church of Sunne made the brothers saints.
+
+## The people of the brothers
+
+`[Will, 12/25]` Some elves of Kuru lived underground after the Bleeding Star. Their descendants were a different people when they
+came up, because bodies change quickly on Nila. Gendel and Gorne belonged to that people. `[draft]`
+for the details:
+
+- **How long.** They spent about a thousand years in the tunnels, and came up about 4,000 years ago.
+- **How they looked.** They were under five feet tall and pale, with large eyes. They painted their skin
+  blue.
+- **How they lived.** They worked at dawn and dusk. Noon light hurt their eyes and tired them, and they
+  slept through it in stone houses under the ground.
+- **How they fought.** They attacked at night. The battle on the Bone Road lasted three nights.
+- **The families.** Women and children went under the wall with the fighters. The survivors
+  stayed below, and their descendants are the [ghouls](../bestiary/gendels-children.md).
+- **The ones who stayed north** married the empire's settlers. Some people in northern Kuru still have
+  the large pale eyes, and close their shutters at noon.
+
+`[OPEN]` The name of this people.
 
 ## The Bone Road
 
@@ -173,6 +191,12 @@ people out.
   Gorne, and the Wall.
 - **The Roman conquest of Britain.** Claudius invaded in AD 43. Hadrian's Wall was begun in
   AD 122 across the narrow north of the island.
+- **The Picts.** They lived north of Hadrian's Wall. The *Historia Norwegie*, an anonymous Norwegian
+  chronicle from around 1200,
+  [says](https://quivis.uk/orkney/picts.html) that they were little bigger than pygmies. It says they built wonders in the
+  morning and evening, lost their strength at midday, and hid in small houses under the ground. Bede says that when the kingship was in doubt, they chose a king from the female royal line.
+  Historians
+  [disagree about whether he is right](https://www.pure.ed.ac.uk/ws/portalfiles/portal/12600759/Royal_succession_and_kingship_among_the_Picts.pdf).
 - **Calgacus.** In Tacitus, *Agricola* 30, he speaks to the Caledonians before they fight Rome:
   "ubi solitudinem faciunt, pacem appellant" (where they make a desert, they call it peace).
 - **The Dahra caves, Algeria, June 1845.** Members of the Ouled Riah tribe sheltered in caves
