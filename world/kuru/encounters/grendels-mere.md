@@ -59,6 +59,20 @@ send food again, and if one of them stays with her as a hostage until it comes. 
 If Sam is away for a while, the hostage is [Blackacre](../../../characters/blackacre.md). The
 mother will accept a winter's supply of meat instead of a hostage.
 
+### 🔒 The voice she hears
+
+`[Will, 12/25]` She hears the phoenix, faintly. `[draft]` for the rest:
+
+- **The stone.** Gendel's piece of the phoenix's stone is in her body. It is the size of a grain of
+  barley.
+- **What she believes.** She thinks the voice is the first Gendel, calling his people home. She moved her
+  hall north to Nes because the voice is louder there.
+- **What the party can notice.** She stops in the middle of a sentence and turns her head to the north.
+  *Detect Magic* shows an aura in her chest. It has no school, because
+  [godstone has none](../lore/kuru-and-the-phoenix.md#what-godstone-looks-like-to-detect-magic-settled--825).
+- **What she can tell them.** Her family tells a story about a stone that fell from the sky
+  and raised Gendel from the dead.
+
 ### If the party fight her
 
 `[Will, 12/25]` She can barely move. Ghouls run in from the tunnels to protect her, and they do most of

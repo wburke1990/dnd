@@ -29,7 +29,10 @@ under the strait to Sukkek, and north under the wall to Ekkek. `[draft]` for the
   the dead relative's voice. To lure people in, they use other voices, including a crying child's.
 - **The mother.** One woman bears all the children, and the rest feed her. She is called
   Gendel. When she dies they eat her, and the next mother takes the name.
-  Her hall is under [Nes](../encounters/grendels-mere.md).
+  🔒 `[draft]` The first Gendel had [a piece of the phoenix's stone](../lore/gendel-and-gorne.md#the-stone-in-the-bog)
+  in his chest. His people ate him. Each new mother eats the dead mother's heart and swallows the stone
+  with it.
+  The present mother's hall is under [Nes](../encounters/grendels-mere.md).
 - **What else they eat.** Blind fish, and the people the
   [lords of Ekkek](../lore/the-lords-of-ekkek.md) sent them each winter. `[Will, 12/25]` The present
   lord stopped sending people. `[draft]` The tide used to carry drowned sailors up the tunnel to Nes, until
