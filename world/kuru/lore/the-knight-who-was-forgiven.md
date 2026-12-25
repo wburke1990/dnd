@@ -38,8 +38,9 @@ a new one from the phoenix's stone. That made him the **first warforged**.
 
 `[loose]` The story as the Church tells it:
 
-1. A rival lord sent his soldiers against the founder. One of them was **Longinus**, an
-   old lancer who was going blind.
+1. The lord of Ekkek sent his soldiers against the founder. One of them was **Longinus**, his
+   second son, a lancer who was going blind `[Will, 12/25]`
+   ([the second son](the-lords-of-ekkek.md#-the-second-son)).
 2. Longinus put his lance into the founder's side, under the ribs, where he was still
    flesh.
 3. The blood ran down the shaft onto Longinus's hands. He wiped his eyes with them, and
@@ -47,7 +48,7 @@ a new one from the phoenix's stone. That made him the **first warforged**.
 4. The founder died of the wound. His men laid godstone in it.
 5. On the third day he rose. Longinus knelt, and the founder forgave him in front of
    both armies.
-6. The rival lord's soldiers put down their weapons and joined the founder. The other
+6. The soldiers of Ekkek put down their weapons and joined the founder. The other
    factions followed over the next years, and the united army drove the empire out.
 
 `[Will 12/23]` The founder's death and rising are taken from Jesus and the phoenix. `[draft]` The
@@ -125,7 +126,7 @@ floor of the church of Saint Peter there. The starving army marched out behind i
 won. People doubted him, and in April 1099 he walked through fire to prove it and died
 soon after.
 
-They first appear at Brauron
+The company first appears at Brauron
 ([the company at Brauron](../../suartleheim-eet/brauron/encounters/the-company-of-longinus.md)).
 
 ---
@@ -209,7 +210,6 @@ in a Kuru chronicle that the party can read:
 - `[OPEN]` The founder's name.
 - `[OPEN]` Who in Kuru knows that the phoenix speaks through both men.
 - `[OPEN]` Whether Longinus is still conscious in his body.
-- `[OPEN]` Which lord sent Longinus, and whether that family still holds land.
 - `[OPEN]` Doug's own argument about Longinus. Section 3 uses the medieval legend and
   the title of his dissertation, *The Knight God Forgave*. Revise it if we get to read
   the text.

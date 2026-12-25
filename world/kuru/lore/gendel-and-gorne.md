@@ -65,8 +65,9 @@ road.
 
 Descendants of the survivors live in the tunnels under the strait, between the hell-tree and
 Sukkek. `[Will, 12/24]` They are Nila's ghouls: blind, alive, and speaking an old Elvish
-([Gendel's children](../bestiary/gendels-children.md)). One of them came up out of the Dahra caves
-and married into [the lords of Ekkek](the-lords-of-ekkek.md).
+([Gendel's children](../bestiary/gendels-children.md)). One of them came up north of the
+wall and married its Muspel commander. [The lords of Ekkek](the-lords-of-ekkek.md) descend from
+their son.
 
 `[OPEN]` Who carved the warning in the cave below the tree. One choice is someone from Kuru who
 went down to look for them.

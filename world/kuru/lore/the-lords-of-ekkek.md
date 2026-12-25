@@ -1,26 +1,57 @@
 ---
-summary: The ruling house of Ekkek descends from a child of Gendel who walked out of the caves
+summary: The house of Ekkek descends from a Muspel commander, his ghoul queen, and Longinus's father
 status: draft
 ---
 
 # The Lords of Ekkek
 
-`[Will, 12/24]` The lords who rule Ekkek, Kuru's commercial city, married into
-[Gendel's children](../bestiary/gendels-children.md). `[draft]` for the details.
+`[Will, 12/24]` The lords who rule Ekkek, Kuru's commercial city, have the blood of
+[Gendel's children](../bestiary/gendels-children.md). `[Will, 12/25]` They descend from a Muspel
+commander on [the wall](gendel-and-gorne.md) and one of Gendel's children, whom he
+married, and
+[Longinus](the-knight-who-was-forgiven.md) was a second son of the house. `[draft]` for the
+details.
 
-## The pale girl
+## 🔒 The commander on the wall
 
-About 1,200 years ago, two children walked out of the
-[Dahra caves](gendel-and-gorne.md) at harvest time. Their skin was white, they kept their
-eyes shut, and they spoke a language the farmers did not know. They refused bread and ate raw
-meat. The boy died that winter. The girl learned to speak and to eat at a table, and a lord of
-Ekkek married her. Every lord of Ekkek since then descends from her.
+1. **The wall, about 1,850 years ago.** The dragonborn had left the Muspel army and marched to
+   [Lonka](../../lonka/lore/lonka-jotunheim.md), and half the posts on the wall were empty.
+2. **The woman.** One night the commander looked north from the top of the wall and saw a woman
+   walking in the snow. Her skin was white and her eyes were closed. She was one of Gendel's
+   children, and she had come up through Gorne's old tunnels.
+3. **The king.** He went out through the gate after her, brought her back, and called her his
+   queen. He ruled the wall as a king for thirteen years. Each winter he sent soldiers down the
+   tunnels, and her people ate them.
+4. **The truce.** The Muspel empire and the free people of Kuru stopped fighting each other long
+   enough to kill him. They cut his name off every stone on the wall. The chisel marks are still on
+   the stones. [Preem](../../../characters/preem.md) would pay for the name.
+5. **The son.** Loyal officers hid the couple's son. Some forty years later he and his men
+   crossed the wall with the empire's army, and the empire gave him Ekkek.
+
+`[OPEN]` The commander's name, and what happened to the woman.
+
+## 🔒 The second son
+
+`[Will, 12/25]` During the rebellion the lord of Ekkek had two sons. The elder was the heir.
+The second was **Longinus**, a lancer of about forty. The family sickness had aged him early, and he
+was going blind. His father sent him to kill the founder and kept the heir at home.
+
+The founder's blood ran onto Longinus's hands, he wiped his eyes, and he could see. The founder
+forgave him, and the soldiers of Ekkek changed sides that day. The house kept its city.
+
+`[OPEN]` Whether the blood cured him because it was the founder's, or because he was one of
+Gendel's children.
 
 ## What the house says
 
-The house says she came from Saint Gendel's people, and that the lords of Ekkek carry a saint's
-blood. The Church teaches that the founder led all of Gendel's people out from under the ground
-([under the earth](gendel-and-gorne.md#under-the-earth)). Pilgrims pay to see her cup.
+- **The pale girl.** The house says that two pale children walked out of the
+  [Dahra caves](gendel-and-gorne.md) at harvest time, long ago. The boy died. The girl
+  grew up and married a lord of Ekkek. The house made this story up to hide the commander.
+- **Two saints.** The house says she was of Saint Gendel's people, and it names Longinus as a son
+  of the family. Pilgrims pay to see her cup and
+  [his lance head](the-knight-who-was-forgiven.md#5-the-lances).
+- **The Church's teaching.** The founder led all of Gendel's people out from under the ground
+  ([under the earth](gendel-and-gorne.md#under-the-earth)).
 
 ## What the house hides
 
@@ -29,7 +60,7 @@ blood. The Church teaches that the founder led all of Gendel's people out from u
   cellars until they die.
 - **The meat.** The lords eat their meat raw, behind a closed door. The heir eats a piece of the
   dead lord at the funeral.
-- **The eyes.** They keep their shutters closed by day. They hear very well.
+- **The eyes and ears.** They keep their shutters closed by day. They hear very well.
 
 ## The political plot
 
@@ -45,11 +76,21 @@ blood. The Church teaches that the founder led all of Gendel's people out from u
 
 ## Sources
 
+- **The Night's King.** George R. R. Martin, *A Storm of Swords*: a commander of the Night's Watch
+  sees a pale woman from the top of the Wall, marries her, and rules for thirteen years. His
+  enemies join to bring him down, and his name is destroyed.
+- **Magnus Maximus.** A Roman general in Britain. His troops made him emperor in 383, and Welsh
+  kings later claimed him as an ancestor. In the Welsh tale *The Dream of Macsen Wledig* he dreams
+  of a woman and marries her.
+- **Geta.** After Caracalla had his brother Geta killed in 211, Geta's name was cut off
+  monuments across the Roman empire.
+- `[for Doug]` **Melusine.** The house of Lusignan claimed descent from a woman who was a serpent
+  from the waist down one day a week. Lusignans were crusader kings of Jerusalem and Cyprus.
 - **The Green Children of Woolpit.** William of Newburgh and Ralph of Coggeshall wrote about them
   around 1200. Two green children were found by the wolf pits of a Suffolk village at harvest. They
   spoke an unknown language and ate only beans. The boy died. The girl learned English, and
   in William's account she married.
 - **Fatal familial insomnia.** An inherited brain disease, related to kuru, that has run in a
   Venetian family since the 1700s.
-- **Ratna.** The Mughal line has a mother from under the ground too
+- **Ratna.** An ancestor of the Mughal line, who came from under the ground
   ([the Mughal founding](../../suartleheim-eet/raand-copaa/lore/the-mughal-founding.md)).

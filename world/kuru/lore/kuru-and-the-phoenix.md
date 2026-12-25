@@ -575,7 +575,7 @@ A Kuru-eye view; the master timeline is [world-history-timeline.md](../../nila/l
   rebellion **won Kuru its freedom,** and from him descends the **Order of Sunne.** Kuru's
   whole identity — *the colonized who seized a god to throw off its master* — is set here.
 - **The war among the factions (during the Rebellion).** `[loose]` Kuru's own factions
-  fought each other before they united against the empire. A rival lord's soldier put a
+  fought each other before they united against the empire. A son of the lord of Ekkek put a
   lance in the founder's side. The founder died, rose on the third day and forgave him,
   and the Church made the soldier a saint. 🔒 `[Will 12/23]` The founder is
   Warforged 1 and the soldier is Warforged 5, and the phoenix speaks through both
