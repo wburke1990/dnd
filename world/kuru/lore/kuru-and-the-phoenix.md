@@ -80,16 +80,8 @@ stone** (a shard of the phoenix-god, which fell on Kuru) and
 to wear the god in his own flesh; with it the rebellion **wins Kuru its freedom,**
 and from him the **[Order of Sunne](../../nila/lore/campaign-overview.md)** descends.
 
-This is the **Names & Ownership thesis in one image** ([overview §2](../../nila/lore/campaign-overview.md)):
-to gain power he **takes a piece of a god into his own body** — *owning* a
-fragment of the divine, *remaking* himself with it. The whole campaign's
-question — *what kind of power is the power to take and remake?* — is written
-into the founder's wrist.
-
-**What this seeds:**
-
 - **"Sunne" is the phoenix.** `[loose]` The Order of Sunne and its crusader knights
-  (the **Order of Emplere Cnihtas**, [Aniess](../../../characters/aniess.md)) venerate the
+  ([two orders](the-church-and-its-orders.md#in-musleheim)) venerate the
   **sun that dies each night and rises each dawn.** 🔒 Their sun is the
   **phoenix, which dies each age and rises again.** 🔒 `[OPEN]` Whether the rank and file know
   that their god is a
@@ -97,40 +89,28 @@ into the founder's wrist.
   **Anklia**, commercial city **Ekkek** ([Aniess](../../../characters/aniess.md)).
 - **The stone speaks.** `[settled]` **Anyone with a piece of the sentient stone
   embedded in their body hears voices** — which they take for **the voice of their
-  god.** This is how Kuru receives revelation, prophecy, and command: not metaphor,
-  but the **living god-stone whispering through the flesh of those who carry it.**
+  god.** Kuru takes its prophecies and orders from these voices.
   🔒 And because the phoenix is going mad (§4), what the stone whispers is getting
   *worse* — the Church hears a failing mind.
-- **The relic-hand itself** `[OPEN]` — does the original god-stone hand survive as
-  Kuru's central relic (regalia / coronation object / the thing the High Order
-  guards)? A natural quest object, and a natural thing for the party to be sent after.
+- **The hand.** `[Will, 12/25]` The founder still wears it. He takes it off for a few minutes when the priests
+  [scold it](the-church-and-its-orders.md#the-scolding-of-the-hand).
 - **When the faith was founded** `[settled]` — in **Kuru's war of independence from the
   Muspel empire (~1,600 → ~1,450 ya, §5).** The phoenix fell at Creation, and its first religion
-  died out ~5,000 ya (§2). The Church of Sunne is a **native, rebellion-born identity** that threw off the
-  conquerors who had founded the colony — the reading that makes Kuru's whole story *the
-  colonized seizing a god to break its master.*
+  died out ~5,000 ya (§2). The Church of Sunne **began among the rebels**.
 
 ### The faithful become the god — the warforged of Sunne
 
-`[settled]` The founder's bargain is the **template for the whole religion.** Just
-as the phoenix seeks **a kind of mortality through transformation** — surviving by
-being remade — **its worshippers seek the same.** Over a lifetime, the devout
+`[settled]` Devout worshippers do what the founder did. Over a lifetime, the devout
 **replace their flesh, piece by piece, with parts of the stone — parts of their
 god.** They become **warforged** ([races of Nila](../../nila/lore/races-of-nila.md) places them in
-Kuru): not manufactured soldiers but **converts who have transformed all the way
-in.** The **warforged are the leaders of the Church of Sunne,** and they are
+Kuru): they are **converts who have replaced nearly all of their bodies with the stone.** The **warforged are the leaders of the Church of Sunne,** and they are
 **nearly immortal.**
 
-This is dense with the campaign's themes:
-
-- **Chosen transformation — for once.** Everywhere else on Nila, transformation is a
+- **The warforged choose it.** Everywhere else on Nila, transformation is a
   *violation* done *to* people ([Aniess](../../../characters/aniess.md)'s snake-merging, the
-  bound demons, the Order's rituals; [overview §3B](../../nila/lore/campaign-overview.md)). The
-  warforged choose it for themselves. `[settled]` But **the immortality transformation
+  bound demons, the Order's rituals; [overview §3B](../../nila/lore/campaign-overview.md)). `[settled]` But **the immortality transformation
   comes with a cost: just like their god, the warforged lose their identity.** The
-  more stone replaces flesh, the more they forget who they were — trading away their
-  humanity, their memory, their *self* for endurance, on the same terms the phoenix
-  pays at the scale of an age. The Order **does to outsiders exactly what its leaders
+  more stone replaces flesh, the more they forget who they were. The Order **does to outsiders exactly what its leaders
   do to themselves** — which is why it can do it with a clear conscience.
 - **They hear the god loudest.** The more stone you carry, the more of the god's voice
   you hear — so the warforged leadership lives **inside the phoenix's mind.** 🔒 As that
@@ -689,8 +669,7 @@ more of its memory. `[OPEN]` Whether this pass brings a rebirth (§7).
 - `[Will, 12/25]` **The first religion of the phoenix died out** after the Bleeding Star, and the god
   slept until ~2,000 years ago (§2).
 - `[OPEN]` **What made the island of Kuru**, and whether giants had a part in it (§2).
-- `[OPEN]` **When the faith was founded** and **whether the founder's stone hand
-  survives as Kuru's central relic** (§3).
+
 - `[OPEN]` **Do the Order's clergy know their god is a comet-beast?** (§3, §4) — and
   how much of the madness is hidden vs. denied.
 - `[loose]` **The crusade:** how much of the reconquest the phoenix orders, and how much is

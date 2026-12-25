@@ -8,7 +8,8 @@ status: reference
 > **Handout — inscription.** `[Will, 12/25]` The poem is used word for word at Anklia, the capital of Kuru.
 > `[draft]` It is cut on the wall of
 > [the old baths](../world/kuru/lore/the-flame-of-anklia.md#the-old-baths). Fire damaged the stone and
-> destroyed some of the letters.
+> destroyed some of the letters. In Kuru,
+> [giants built the baths](../world/kuru/lore/ancient-kuru.md#the-halls-of-the-giants).
 >
 > The poem is from the Exeter Book, copied in the late 900s. Most scholars think it describes the Roman ruins at
 > Bath. "The work of giants" is *enta geweorc* in Old English, and Tolkien took the name of the Ents from the

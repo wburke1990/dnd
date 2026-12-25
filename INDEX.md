@@ -12,7 +12,7 @@ design doc, and [the atlas](world/nila/lore/nila-atlas.md) for where places are.
 |---|---|---|
 | [island-of-the-thinkers](world/island-of-the-thinkers/README.md) | 2 | The island of shrinking statues, out in the water north of Aar, and the hilltop fight on it. |
 | [kalikhat](world/kalikhat/README.md) | 1 | The north coast strip, and the gates of the underworld. |
-| [kuru](world/kuru/README.md) | 13 | The NE landmass, the Order of Sunne and the phoenix. |
+| [kuru](world/kuru/README.md) | 14 | The NE landmass, the Order of Sunne and the phoenix. |
 | [lonka](world/lonka/README.md) | 6 | Jotunheim, the dragonborn origin and the Bleeding Star. |
 | [musleheim](world/musleheim/README.md) | 5 | The fire island: the Muspel empire and the orc wars. |
 | [nila](world/nila/README.md) | 26 | The world itself: cosmology, history, rules, and the powers that span regions. |
@@ -53,6 +53,7 @@ The NE landmass, the Order of Sunne and the phoenix.
 |---|---|---|
 | [ancient kuru](world/kuru/lore/ancient-kuru.md) | `draft` | The Persian ruins of Kuru's first elves, and the henge and stone houses of the Pekk |
 | [gendel and gorne](world/kuru/lore/gendel-and-gorne.md) | `draft` | Two brother kings of early Kuru, the Bone Road, the flight under the strait, and their sainthood |
+| [the church and its orders](world/kuru/lore/the-church-and-its-orders.md) | `draft` | Kuru's Church of Sunne, its two crusader orders, its secret assassins, and its penances |
 | [the knight who was forgiven](world/kuru/lore/the-knight-who-was-forgiven.md) | `draft` | The soldier who lanced the first warforged, was forgiven, and became Sunne's knight-saint |
 | [the lords of ekkek](world/kuru/lore/the-lords-of-ekkek.md) | `draft` | The house of Ekkek descends from a Muspel commander, his ghoul queen, and Longinus's father |
 | [the veterans at sukkek](world/kuru/lore/the-veterans-at-sukkek.md) | `draft` | The old soldiers Annibel left behind in Kuru, who hold Sukkek and the land south of the wall |
@@ -331,7 +332,8 @@ Sailing, weather, fleets and what lives in the water.
 | [peach boy dm notes](characters/peach-boy-dm-notes.md) | `draft` | DM notes on Peach Boy, covering his true name, Batrick, and arc options Will gave David |
 | [peach boy](characters/peach-boy.md) | `draft` | Player character (David), a newborn demon who emerged from a peach at the hell-tree |
 | [the ashfoot](characters/the-ashfoot.md) | `draft` | Preem's crew that has been out among the scattered sites too long, held for a later city |
-| [aniess](characters/aniess.md) | `reference` | Player character (Greg) — a yuan-ti rogue-cleric of Kuru's crusader order |
+| [aniess dm notes](characters/aniess-dm-notes.md) | `reference` | DM notes on Aniess — her secret order, the ritual's source, and how the world plays off her |
+| [aniess](characters/aniess.md) | `reference` | Player character (Greg) — a yuan-ti rogue-cleric from a secret order in Kuru's Church |
 | [annibel](characters/annibel.md) | `reference` | The half-orc general who reversed Kuru's reconquest and was defeated at Ilka Mak |
 | [arishat](characters/arishat.md) | `reference` | A dragonborn zealot at Jotunheim who keeps the caldera's books |
 | [blackacre dm notes](characters/blackacre-dm-notes.md) | `reference` | DM notes on Blackacre — the zealots and the nomads, and how the world plays off him |

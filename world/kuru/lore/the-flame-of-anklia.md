@@ -249,7 +249,8 @@ modeled on Persia. The bullets below are `[draft]`:
 
 A round pool of hot water lies in the middle of Anklia. It is about 80 yards across, and a sounding line of 200
 feet does not reach the bottom. The broken walls of a bathhouse stand around it, and the townspeople
-wash their clothes there in winter. They say that giants built it.
+wash their clothes there in winter. `[Will, 12/25]` Giants built it, and it is one of
+[their halls](ancient-kuru.md#the-halls-of-the-giants).
 
 `[Will, 12/25]` The Old English poem *[The Ruin](../../../handouts/the-ruin.md)* is used word for word at
 Anklia. `[draft]` One of the first Kuru settlers cut it on the bathhouse wall. Part of the wall has been burned, and

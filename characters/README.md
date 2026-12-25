@@ -10,7 +10,8 @@
 | [peach boy dm notes](peach-boy-dm-notes.md) | `draft` | DM notes on Peach Boy, covering his true name, Batrick, and arc options Will gave David |
 | [peach boy](peach-boy.md) | `draft` | Player character (David), a newborn demon who emerged from a peach at the hell-tree |
 | [the ashfoot](the-ashfoot.md) | `draft` | Preem's crew that has been out among the scattered sites too long, held for a later city |
-| [aniess](aniess.md) | `reference` | Player character (Greg) — a yuan-ti rogue-cleric of Kuru's crusader order |
+| [aniess dm notes](aniess-dm-notes.md) | `reference` | DM notes on Aniess — her secret order, the ritual's source, and how the world plays off her |
+| [aniess](aniess.md) | `reference` | Player character (Greg) — a yuan-ti rogue-cleric from a secret order in Kuru's Church |
 | [annibel](annibel.md) | `reference` | The half-orc general who reversed Kuru's reconquest and was defeated at Ilka Mak |
 | [arishat](arishat.md) | `reference` | A dragonborn zealot at Jotunheim who keeps the caldera's books |
 | [blackacre dm notes](blackacre-dm-notes.md) | `reference` | DM notes on Blackacre — the zealots and the nomads, and how the world plays off him |

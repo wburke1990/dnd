@@ -45,7 +45,8 @@ The cave is twenty feet across. A stone door with letters cut into it is set in 
 
 ## The mother's hall
 
-The door opens into a dry cave with a high roof. The floor is swept. Ship's timbers have been
+The door opens into a high stone hall. `[draft]` [Giants](../lore/ancient-kuru.md#the-halls-of-the-giants) built it, and the lake
+covered it later. A handprint three feet across is pressed into the back wall. The floor is swept. Ship's timbers have been
 set along the walls as benches. Blind fish hang on lines to dry.
 
 The mother sits at the far end. She is very large, she is blind, and her hands shake. Ghouls bring
@@ -95,7 +96,7 @@ run from the hall to three other exits:
 
 ## Later
 
-`[Will, 12/25]` Giants may have lived in Kuru before the elves. `[OPEN]` In
+`[OPEN]` In
 *Beowulf* a sword made by giants hangs in the mother's hall. Will may give one to
 [Sarric](../../../characters/sarric.md). 
 

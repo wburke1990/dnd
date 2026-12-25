@@ -6,7 +6,7 @@ status: draft
 # Beartholomew — Aniess's friend from the cohort `[draft / new — Will 8/25]`
 
 > **DM reference.** The bear-infused Echo Knight from [Aniess](aniess.md)'s training
-> cohort in the **Order of the Emplere Cnihtas**. Greg named him, set the friendship, and
+> cohort in the Church of Sunne's secret order. Greg named him, set the friendship, and
 > said the two of them drink together; everything below is DM material built on that. He
 > is the NPC who makes the ask in
 > [the godstone dagger](../world/suartleheim-eet/raand-copaa/encounters/the-godstone-dagger.md).
@@ -14,7 +14,7 @@ status: draft
 
 **Race:** human, merged with a bear
 **Class:** Rogue 1 / Fighter 3 (Echo Knight)
-**Affiliation:** the Order of the Emplere Cnihtas — the same covert arm as Aniess
+**Affiliation:** the [secret order of assassins](../world/kuru/lore/the-church-and-its-orders.md#-the-secret-order) in the Church of Sunne, the same as Aniess
 **Where he is:** [Aar](../world/suartleheim-eet/raand-copaa/lore/aar.md), on the Company's
 books as an ore guard
 
@@ -25,7 +25,7 @@ books as an ore guard
 Seven feet, and wide. Brown fur over most of him, a bear's head, a man's hands. He wears a
 Company guard's coat that does not fit him. He speaks slowly and finishes his sentences.
 
-He came up with Aniess. They were taken off the street in the same year, trained together,
+He and Aniess were taken off the street in the same year, trained together,
 and put through the rite in the same season — she with a snake, he with a bear. He carried
 her back to the compound after the rite when she could not walk.
 
@@ -34,8 +34,7 @@ posts instead.
 
 ## The cover `[settling]`
 
-**The Company book has him as "Bear."** One word. It is what the dock crews called him on
-his first morning and nobody has needed more since.
+**The Company book has him as "Bear."** The dock crews called him that on his first morning.
 
 He was hired at the shed on the basin four months ago the same way as every other man in
 Aar: he could lift, so he was put on. The port is twenty years old and full of men who came

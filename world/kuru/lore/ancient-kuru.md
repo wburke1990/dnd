@@ -11,13 +11,32 @@ village is in the far north. The rest is `[draft]`.
 
 | Years ago | What happened |
 |---|---|
+| Before ~6,000 | [Giants](#the-halls-of-the-giants) live in Kuru. |
 | ~6,000 | [The phoenix](kuru-and-the-phoenix.md#2-the-fall--how-the-phoenix-came-to-kuru) falls on Kuru. |
 | ~5,500 | Elves arrive on the backs of dragons, and worship the phoenix. |
 | ~5,000 | The first Ragnarok. Most of the elves die. A few live on in the caves. |
 | ~4,000 | Their descendants, the Pekk, come up to the surface. |
 | ~2,000 | The Muspel empire lands. Gendel and Gorne fight it. |
 
+## The halls of the giants
+
+`[Will, 12/25]` Giants lived in Kuru before the first settlers came. Their halls were standing empty when the
+elves arrived. `[draft]` for the details:
+
+- **How they look.** The walls are gray blocks the size of a cart, set without mortar. The doorways are twenty
+  feet high. Each stair comes up to a man's waist.
+- **At Anklia.** The [bathhouse around the hot pool](the-flame-of-anklia.md#the-old-baths) is a giants' hall. The elves built their
+  town around it.
+- **At the palace.** The columns of the elves' palace stand on a floor that the giants laid.
+- **Under Nes.** Giants built the [ghoul mother's hall](../encounters/grendels-mere.md#the-mothers-hall).
+- **The handprint.** Each hall has one handprint pressed into the rock, three feet across. A giant
+  [presses a hand to the rock](../../nila/lore/lineages-and-afterlives.md) before lying down to become stone.
+  [Sarric](../../../characters/sarric.md) is a Firbolg, and his people have the same custom.
+
+`[OPEN]` Whether the island of Kuru is the body of the first of them.
+
 ## The ruins of the first elves
+
 
 - **Anklia.** `[Will, 12/25]` The capital is built on the ruins of an elven town. `[draft]` It was the
   elves' holy city, and [an older fire room](the-flame-of-anklia.md#7-the-city-underneath) lies under the
@@ -81,6 +100,8 @@ village is in the far north. The rest is `[draft]`.
 - **The Behistun inscription.** Darius had his victories carved on a cliff in three languages. In the
   1830s and 1840s Henry Rawlinson climbed up to copy it, and
   scholars used his copy to learn to read cuneiform.
+- **The work of giants.** In Old English poems, old stone ruins are *enta geweorc*, the work of giants.
+  [*The Ruin*](../../../handouts/the-ruin.md) says this about the baths.
 - **Qanats.** Persian water tunnels, marked on the surface by lines of shafts.
 - **The Kaaba of Zoroaster.** A square stone tower near Persepolis. 
 - **Yima's refuge.** See [the phoenix's sources](kuru-and-the-phoenix.md#8-sources).

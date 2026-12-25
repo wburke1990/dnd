@@ -144,17 +144,17 @@ raider's version of trade.)*
 
 ## 4. The Turn — constant war hardens the raided (~300 ya → present)
 
-The Viking parallel carries through to the end. The lands the orcs raided were
-**transformed by the very wars waged on them**: scattered peoples unified, militarized,
-and built the institutions that could finally answer Musleheim.
+The peoples the orcs raided **united, raised armies, and fought back**, as the peoples of Europe did
+against the Vikings.
 
 - Foremost among them is **Kuru** — *itself a former Muspel colony* — and its crusader
   **Order of the Emplere Cnihtas**, the militant arm of the religion of **Sunne**, run
-  behind the scenes by its Warforged leadership (see [Aniess](../../../characters/aniess.md)).
+  behind the scenes by its Warforged leadership. `[Will, 12/25]` A second crusader order, the Ospitalere, fights
+  here too ([the Church and its orders](../../kuru/lore/the-church-and-its-orders.md#in-musleheim)).
 - Over the last few centuries the orcs have been **beaten back from most of their
-  holdings**, their reach contracting island by island toward home.
+  holdings**, one island at a time.
 
-The colonized became the reconqueror — and the reconquest is, in its turn, colonial.
+Kuru now takes land from the orcs and settles it.
 
 ---
 
