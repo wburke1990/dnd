@@ -16,8 +16,9 @@ hundred feet across. Trees lean over it, and a stream runs in on the north side.
 
 - **The water is salt.** It rises and falls four feet with the tide. A flooded tunnel joins it to
   the strait.
-- **The tide** carries planks, rope and drowned sailors into the mere. The
-  [ghouls](../bestiary/gendels-children.md) come out at night and take the bodies.
+- **The tide** used to carry planks, rope and drowned sailors into the mere, and the
+  [ghouls](../bestiary/gendels-children.md) came out at night to take the bodies. The Lusca's nest
+  stops them now.
 - **Fire on the water.** After dark the water glows blue where it is touched. A thrown stone makes
   a ring of light, and a swimmer leaves a bright trail. Tiny sea creatures make the light.
 
@@ -30,22 +31,37 @@ Play this in daylight, before the party know what the mere is.
 > looks at the water, turns around, and lowers its antlers at the dogs.*
 
 Four farmers come up behind the dogs with spears. They want the meat. They stay thirty feet
-back from the water, and they call the dogs away from it. They say that a deer will die on the bank before
-it swims there, and that Grendel lives at the bottom.
+back from the water, and they call the dogs away from it. They say that a deer will die on the bank
+before it swims there, and that Grendel lives at the bottom. They say the tide is the Lusca
+breathing.
 
 ## The Lusca
 
-The Lusca lives in the flooded tunnel. The front half is a shark and the back half is an octopus. The farmers say the tide is the
-Lusca breathing.
+`[Will, 12/25]` The Lusca is a wild animal, separate from the ghouls and their mother. She is half
+octopus and half dragon, and she is guarding her eggs. `[draft]` for the numbers.
 
-Use the [giant shark](https://dnd5e.wikidot.com/monster:giant-shark) (CR 5), and give it the
-tentacles of the [giant octopus](https://dnd5e.wikidot.com/monster:giant-octopus).
+She came in from the strait three winters ago and laid her eggs in the flooded tunnel. They hang from
+the roof in white strings, thousands of them. She has fasted since then. She
+is thin, and her skin is pale and torn. When the eggs hatch she will die. `[OPEN]` When that is.
 
-- It holds one swimmer with its tentacles and bites the next.
-- It stays in deep water. A swimmer who reaches the shallows or the hall is out of its reach.
-- It comes to light. Each round, it goes for the swimmer who has moved the farthest, because that
+**What the party see first.** Ribs of boats, an anchor and human bones are piled across the mouth of
+the tunnel. She built the pile. Then an arm comes out over the top of it and feels along the rock.
+
+- **AC** 13, **HP** 120, **swim** 60 ft. **Str** save +8, **Dex** +3, **Con** +6, **Wis** +4.
+- **Hands.** Three attacks a turn, +8, reach 30 ft., 10 (1d10 + 5) bludgeoning. The target is
+  grappled (escape DC 16).
+- **Drag.** As a bonus action she pulls every creature she holds 30 feet toward the bottom. She can do
+  this only while she is anchored.
+- **Bite.** One creature she holds, +8, 21 (3d10 + 5) piercing.
+- **The anchor.** One arm grips the rock. It has AC 15 and 25 HP, and a DC 16 Strength
+  (Athletics) check pries it loose. She spends an action to grip again.
+- **The light.** She grabs for the swimmer who moved the farthest that round, because that
   swimmer leaves the brightest trail.
-- A dead deer or a side of beef thrown in at the far bank keeps it busy for ten minutes.
+- **The nest.** She stays within 60 feet of her eggs. She lets go of anyone she holds to
+  protect them, and she stops fighting once the party are past.
+
+**The food.** The ghouls lost the drowned sailors about a year before the lord of Ekkek stopped sending people.
+If the tunnel is cleared, the tide feeds the ghouls again. It feeds about a third of them.
 
 ## The dive
 
@@ -67,13 +83,14 @@ has come in by the water, because everyone she knows comes in by the caves.
 
 She will bargain. She wants food for her children, and she knows which house in Ekkek stopped
 sending it. She gives up Hild if the party promise to make Ekkek
-send food again and leave a hostage until it comes. She also takes enough meat to last the winter.
+send food again and leave a hostage until it comes. `[Will, 12/25]`
+If Sam is away for a while, the hostage is [Blackacre](../../../characters/blackacre.md). She also takes enough meat to last the winter.
 
 `[OPEN]` Her stat block, if the party fight her.
 
 ## Later
 
-`[Will, 12/25]` Kuru is old land, and giants may have lived here before the elves. `[OPEN]` In
+`[Will, 12/25]` Giants may have lived in Kuru before the elves. `[OPEN]` In
 *Beowulf* a sword made by giants hangs in the mother's hall. Will may give one to
 [Sarric](../../../characters/sarric.md). 
 
@@ -82,7 +99,12 @@ send food again and leave a hostage until it comes. She also takes enough meat t
 - **Beowulf.** Grendel's mother lives under a mere in the fens. A stream runs down into the ground
   there, fire shows on the water at night, and a stag chased by hounds will die on the bank before
   it goes in. Beowulf swims down to a dry hall. The poem uses words for both a lake and the sea.
-- **The Lusca.** In stories from Andros in the Bahamas, a half shark and half octopus lives in the
-  blue holes and drags people down. Tides run in and out of the holes.
+- **The Lusca.** In stories from Andros in the Bahamas she lives in the blue holes, which are full of
+  wrecks and skeletons. She is a giant octopus, or half octopus and half dragon. She is also called
+  Him of the Hands. She stops a ship by the rudder and feels around the deck for the sailors, and
+  she has to hold the sea floor to pull anyone down
+  ([A Book of Creatures](https://abookofcreatures.com/2020/06/15/lusca/)).
+- **Octopus mothers.** They stop eating to guard their eggs, and die when the eggs hatch. One
+  deep-sea octopus off California guarded hers for more than four years.
 - **Anchialine pools.** Inland pools joined to the sea through the rock. They rise and
   fall with the tide, and some hold blind fish and shrimp.

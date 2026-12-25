@@ -22,8 +22,8 @@ Sukkek. `[draft]` for the details and the numbers.
 - **They eat their dead.** The first survivors had no ground to dig and no wood to burn. They
   ate their dead so that the dead would stay with the family. They still do this at every
   funeral, and the whole family eats.
-- **The shaking sickness.** It comes from eating the dead. It starts in the hands, then the
-  legs, then the laughing starts, and the person dies within a year or two. Their word for the
+- **The shaking sickness.** It comes from eating the dead. The hands shake
+  first, then the legs. Later the person laughs and cannot stop. They die within a year or two. Their word for the
   shaking is *kuru*. `[OPEN]` Whether the island took its name from it.
 - **The voices.** They copy the voices of people they have eaten. They speak in a dead relative's voice at
   the funeral, and they copy voices to lure people in. One of the voices
@@ -32,8 +32,8 @@ Sukkek. `[draft]` for the details and the numbers.
   Gendel. When she dies they eat her, and the next mother takes the name.
   Her hall is under [the mere](../encounters/grendels-mere.md).
 
-- **What else they eat.** Blind fish, drowned sailors that the tide carries into
-  [Grendel's Mere](../encounters/grendels-mere.md), and the people the
+- **What else they eat.** Blind fish, drowned sailors that the tide carried into
+  [Grendel's Mere](../encounters/grendels-mere.md) until the Lusca nested in the tunnel, and the people the
   [lords of Ekkek](../lore/the-lords-of-ekkek.md) sent them each winter. `[Will, 12/25]` The present
   lord stopped sending people. Now the ghouls come up and take them.
 - **Where they come up.** `[Will, 12/25]` The dragon guards the stair to
