@@ -1,51 +1,79 @@
 ---
-summary: The tidal pool near the Dahra caves, with the ghoul mother's hall beneath it
+summary: The door at the bottom of Nes, its Elvish password, and the ghoul mother's hall behind it
 status: draft
 ---
 
 # Grendel's Mere
 
-DM reference. `[Will, 12/25]` for the pool joined to the sea and the
-fire on the water. The rest is `[draft]`. It is the second way into the caves in
+DM reference. `[Will, 12/25]` The mere is [Nes](the-beast-of-nes.md), the lake north of
+[the wall](../lore/gendel-and-gorne.md). The ghoul mother's hall is under it, and the way in is a door
+modeled on the west door of Moria. The rest is `[draft]`. The door is the second way to reach Hild in
 [the singer at Sukkek](the-singer-at-sukkek.md).
 
-## The pool
+## Who made the door
 
-The mere is in a marsh in southern Kuru, three miles inland, close to the Dahra caves. It is a
-hundred feet across. Trees lean over it, and a stream runs in on the north side.
-
-- **The water is salt.** It rises and falls four feet with the tide. A flooded tunnel joins it to
-  the strait.
-- **The tide** carries planks, rope and drowned sailors into the mere. The
-  [ghouls](../bestiary/gendels-children.md) come out at night to take the bodies.
-- **Fire on the water.** After dark the water glows blue where it is touched. A thrown stone makes
-  a ring of light, and a swimmer leaves a bright trail. Tiny sea creatures make the light.
+Gorne made it, about 2,000 years ago, to take his fighters and their families under the wall. The lake
+was lower then, and the door stood on dry ground.
 
 ## The dive
 
-The hall is 200 feet from the bank: 60 feet down, then along the tunnel, then up.
+A flooded tunnel opens at the bottom of the lake, 60 feet down, and runs to the strait. The
+[Lusca](the-beast-of-nes.md#the-lusca) has hung her eggs from the roof at the tunnel entrance. The party
+swim under the eggs for 40 feet to a side passage. It climbs another 40 feet to a cave with air in
+it.
 
-- **Falling tide.** The water pulls toward the sea. A swimmer makes a DC 13 Strength
-  (Athletics) check at the mouth of the tunnel, or is carried 30 feet past the hall.
-- **Rising tide.** The water pushes toward the bank, and swimming down costs double movement.
-- **Slack water.** It lasts twenty minutes, four times a day. The farmers know the times.
+- **The Lusca.** The party can calm her, fight her, or slip past her.
+- **Falling tide.** The water in the tunnel pulls toward the sea. A swimmer makes a DC 13 Strength
+  (Athletics) check at the side passage, or is carried 30 feet past it.
+- **Rising tide.** The water pushes out into the lake, and swimming in costs double movement.
+- **Slack water.** It lasts twenty minutes, four times a day. The fishermen at Kenk Sa know the
+  times.
+
+## The door
+
+The cave is twenty feet across. A stone door with letters cut into it is set in the far wall.
+
+- **The letters.** They glow blue where a wet hand touches them.
+- **The question.** The letters are Elvish, and [Aniess](../../../characters/aniess.md) can read them:
+  *"Whose children are you?"*
+- **The password.** The answer is *"Gendel's"*, spoken aloud in Elvish. Gorne set his
+  brother's name as the password. Aniess has already read it in the cave under
+  [the hell-tree](../../suartleheim-eet/brauron/encounters/the-hell-tree.md).
+- **A wrong answer.** `[Will, 12/25]` The door stays shut, and the party can keep guessing.
+- **From the inside** the door opens with a push. The ghouls used to go out through it to collect
+  drowned sailors. The tide carried the bodies up the tunnel. The ghouls stopped when the Lusca came.
 
 ## The mother's hall
 
-The tunnel comes up inside a dry cave with a high roof. The floor is swept. Ship's timbers have been
+The door opens into a dry cave with a high roof. The floor is swept. Ship's timbers have been
 set along the walls as benches. Blind fish hang on lines to dry.
 
 The mother sits at the far end. She is very large, she is blind, and her hands shake. Ghouls bring
-her food and wait for her to eat first. She speaks old Elvish, and she speaks first. She asks who
-has come in by the water, because everyone she knows comes in by the caves.
+her food and wait for her to eat first. She speaks old Elvish. Before the party say
+anything, she asks who has come in by the water. Her children were the last to use the door, three
+winters ago.
 
 She will bargain. She wants food for her children, and she knows which house in Ekkek stopped
 sending it. She gives up Hild if the party promise to make Ekkek
-send food again and leave a hostage until it comes. `[Will, 12/25]`
-If Sam is away for a while, the hostage is [Blackacre](../../../characters/blackacre.md). She
-will accept a winter's supply of meat instead of a hostage.
+send food again, and if one of them stays with her as a hostage until it comes. `[Will, 12/25]`
+If Sam is away for a while, the hostage is [Blackacre](../../../characters/blackacre.md). The
+mother will accept a winter's supply of meat instead of a hostage.
 
 `[OPEN]` Her stat block, if the party fight her.
+
+## The ways out
+
+If the party fought the Lusca or touched her eggs, and the Lusca is still alive, she reaches up the side
+passage after them and pulls the roof down. The fallen rock blocks the way back to the lake. Tunnels
+run from the hall to three other exits:
+
+- **The Dahra caves.** The tunnel goes south under the wall, through the caves where the other
+  ghouls live.
+- **[The iron door](../lore/the-lords-of-ekkek.md#-the-people-sent-down-the-tunnels).** The tunnel
+  goes north to the steep woods east of Ekkek. The lord of Ekkek locked the door from the outside. A
+  party that breaks it open comes out on his land.
+- **The hell-tree.** The tunnel goes on past the Dahra caves and under the strait, to the
+  stair that Orm Irian guards.
 
 ## Later
 
@@ -56,7 +84,10 @@ will accept a winter's supply of meat instead of a hostage.
 ## Sources
 
 - **Beowulf.** Grendel's mother lives under a mere in the fens. A stream runs down into the ground
-  there, and fire shows on the water at night. Beowulf swims down to a dry hall. The poem calls
-  the mere both a lake and a sea.
-- **Anchialine pools.** Inland pools joined to the sea through the rock. They rise and
-  fall with the tide, and some hold blind fish and shrimp.
+  there, and fire shows on the water at night. Beowulf swims down to a dry hall.
+- **The west door of Moria.** J. R. R. Tolkien, *The Fellowship of the Ring*: the door stands
+  beside a dammed lake. Its Elvish letters show in moonlight, and it opens to a password.
+  The Watcher in the Water grabs at the company and shuts the door behind them.
+- **Shibboleth.** In Judges 12 the men of Gilead hold the fords of the Jordan and ask each man who
+  crosses to say one word. They kill those who say it wrong.
+- **Loch Ness.** The Caledonian Canal raised the level of the loch in the 1800s.

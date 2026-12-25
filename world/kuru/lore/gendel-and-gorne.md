@@ -27,7 +27,8 @@ of Sunne. The rest is `[draft]`.
    The road ran through a forest, with a bog on one side. The brothers attacked the army there
    while it was strung out along the road, and killed nearly all of it over three days.
 5. **The attack.** Gorne knew the tunnels that ran under the wall. A few years after the
-   victory, the brothers led their fighters under it, with their families behind them, and came
+   victory, the brothers led their fighters under it, with their families behind them. They went in
+   by [a door Gorne had made](../encounters/grendels-mere.md), which is now at the bottom of Nes, and came
    up in the south, out of the Dahra caves. The Muspel force met them there, and Gorne was killed.
 6. **The Dahra caves.** The Muspel soldiers drove Gendel's people back into the caves. They piled wood at the mouths of the caves and burned it for a day and a night.
    Most of the people inside died of the smoke.
@@ -54,17 +55,17 @@ it. `[draft]` for the details:
 - The bones are white and dry. They lie in heaps where soldiers stood together, and singly
   where they ran. Horse bones and broken javelins lie among them.
 - Skulls are nailed to the trees. The bark has grown around the nails and over some of the jaws.
-- Some of the skulls have horns. The empire's army still had dragonborn in it then.
+- Some of the skulls have horns, from the dragonborn in the empire's army.
 - Bones that are carried off are back on the road by the next morning.
 - Pilgrims walk the nine miles barefoot at midsummer.
 
-`[OPEN]` What keeps the bones there. One choice is the phoenix's stone in the ground under the
+`[OPEN]` What keeps the bones there. One choice is that the phoenix's stone is buried under the
 road.
 
 ## Gendel's children
 
-Descendants of the survivors live in the tunnels under the strait, between the hell-tree and
-Sukkek. `[Will, 12/24]` They are Nila's ghouls: blind, alive, and speaking an old Elvish
+Descendants of the survivors live in the tunnels, from the hell-tree under the strait to Sukkek
+and north to Ekkek. `[Will, 12/24]` They are the ghouls of Nila: blind, alive, and speaking an old Elvish
 ([Gendel's children](../bestiary/gendels-children.md)). One of them came up north of the
 wall and married its Muspel commander. [The lords of Ekkek](the-lords-of-ekkek.md) descend from
 their son.
@@ -104,7 +105,7 @@ At the table, read from "God is able" and from "he that cometh after me", and sa
 - **The fire** is the phoenix.
 - **The children raised from stones** are the warforged.
 
-🔒 `[OPEN]` Whether Gendel said it. The oldest copy was written after the rebellion.
+🔒 `[OPEN]` Whether Gendel said these words. The oldest copy of the prophecy was written after the rebellion.
 
 ### Under the earth
 
@@ -112,7 +113,7 @@ The founder lay dead for three days ([the lance](the-knight-who-was-forgiven.md#
 The Church teaches that he spent them under the ground, where Gendel was waiting in the dark
 with his people. The founder came down with a light the color of the sun and led them all out.
 
-This is the Harrowing of Hell. In the Gospel of Nicodemus, John the Baptist is already in hell
+The story is modeled on the Harrowing of Hell. In the Gospel of Nicodemus, John the Baptist is already in hell
 when Jesus comes, and tells the others who is on his way. Caxton's *Golden Legend* (1483) includes the scene.
 Give these words to Gendel, as written:
 
@@ -163,9 +164,8 @@ people out.
   head. Walon de Sarton, on the Fourth Crusade, brought one from Constantinople to Amiens in 1206.
 - **Saint John's Eve.** John Mirk's *Festial* (late 1300s) describes the midsummer fire as "clene
   bones & no wode", and calls it a "bone fyre".
-- `[for Doug]` **The Gospel of Nicodemus.** It holds the Harrowing of Hell, it was translated into
-  Old English, and it
-  gives the name Longinus to the soldier who held the lance.
+- `[for Doug]` **The Gospel of Nicodemus.** It tells the story of the Harrowing of Hell, and gives the name
+  Longinus to the soldier who held the lance. It was translated into Old English.
 - `[for Doug]` **King Oswald of Northumbria.** He was killed in battle in 642. Bede says people
   carried off the dust of the place to cure the sick until "a hole was made as deep as the height
   of a man" (*Ecclesiastical History* 3.9).

@@ -7,8 +7,8 @@ status: draft
 
 `[Will, 12/24]` The ghouls of Nila. They are alive. They descend from the elves who fled under the
 strait with [Gendel](../lore/gendel-and-gorne.md) about 2,000 years ago, and they live in the
-tunnels between [the hell-tree](../../suartleheim-eet/brauron/encounters/the-hell-tree.md) and
-Sukkek. `[draft]` for the details and the numbers.
+tunnels that run from [the hell-tree](../../suartleheim-eet/brauron/encounters/the-hell-tree.md)
+under the strait to Sukkek, and north under the wall to Ekkek. `[draft]` for the details and the numbers.
 
 ## What the party see and hear
 
@@ -25,21 +25,19 @@ Sukkek. `[draft]` for the details and the numbers.
 - **The shaking sickness.** It comes from eating the dead. The hands shake
   first, then the legs. Later the person laughs and cannot stop. They die within a year or two. Their word for the
   shaking is *kuru*. `[OPEN]` Whether the island took its name from it.
-- **The voices.** They copy the voices of people they have eaten. They speak in a dead relative's voice at
-  the funeral, and they copy voices to lure people in. One of the voices
-  they copy is a crying child.
+- **The voices.** They copy the voices of people they have eaten. At a funeral they speak in
+  the dead relative's voice. To lure people in, they use other voices, including a crying child's.
 - **The mother.** One woman bears all the children, and the rest feed her. She is called
   Gendel. When she dies they eat her, and the next mother takes the name.
-  Her hall is under [the mere](../encounters/grendels-mere.md).
-
-- **What else they eat.** Blind fish, drowned sailors that the tide carries into
-  [Grendel's Mere](../encounters/grendels-mere.md), and the people the
+  Her hall is under [Nes](../encounters/grendels-mere.md), and the others carry food to her there.
+- **What else they eat.** Blind fish, and the people the
   [lords of Ekkek](../lore/the-lords-of-ekkek.md) sent them each winter. `[Will, 12/25]` The present
-  lord stopped sending people. Now the ghouls come up and take them.
-- **Where they come up.** `[Will, 12/25]` The dragon guards the stair to
+  lord stopped sending people. `[draft]` The tide used to carry drowned sailors up the tunnel to Nes, until
+  [the Lusca](../encounters/the-beast-of-nes.md) nested in it. Now the ghouls climb to the surface and catch people to eat.
+- **Where they come up.** `[Will, 12/25]` The dragon Orm Irian guards the stair to
   [the hell-tree](../../suartleheim-eet/brauron/encounters/the-hell-tree.md), and the ghouls keep to the
-  tunnels below her. They reach the surface in southern Kuru, through the Dahra caves, the tunnels
-  near them, and the mere.
+  tunnels below her. They reach the surface in southern Kuru, through the Dahra caves and the tunnels
+  near them.
 - **Grendel.** `[Will, 12/25]` People in southern Kuru tell stories about something that comes out of
   the earth and steals people to eat. `[draft]` They call it Grendel.
 
@@ -58,7 +56,7 @@ Use the [ghoul](https://dnd5e.wikidot.com/monster:ghoul) (CR 1) with these chang
 - **Type:** humanoid (elf). It is alive, so *Turn Undead* does nothing to it, and healing works
   on it.
 - **Senses:** blindsight 60 ft., blind beyond that.
-- **Claws:** the paralysis does not work on elves, as printed. `[DM]` Aniess was born an elf, so
+- **Claws:** the printed stat block already makes elves immune to the paralysis. `[DM]` Aniess was born an elf, so
   rule that she is immune too.
 - **Voices:** it can copy any voice it has heard. A DC 14 Wisdom (Insight) check tells the copy
   from a real voice.

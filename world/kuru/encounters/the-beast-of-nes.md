@@ -9,8 +9,11 @@ DM reference. `[Will, 12/25]` The Lusca lives in Nes, the lake south of Ekkek an
 [the wall](../lore/the-veterans-at-sukkek.md). The village of Kenk Sa is just southwest of it. The
 stag at the bank is Will's too. The rest is `[draft]`.
 
-The road from Kenk Sa to Ekkek runs along the west shore. The party can walk past the
-lake. They see the stag and the swimmer from the road.
+Nes is also [Grendel's Mere](grendels-mere.md). The door to the ghoul mother's hall is past the
+Lusca's nest.
+
+The road from Kenk Sa to Ekkek runs along the west shore. The party can stay on
+the road and skip this encounter. They see the stag and the swimmer from the road.
 
 ## The burial
 
@@ -31,8 +34,8 @@ they call the dogs away from it.
 
 ## The swimmer
 
-Aldo's son **Luke** is fourteen. The boat is the family's living, and the villagers are busy with the
-deer hunt. He takes off his shoes and swims for the east shore.
+Aldo's son **Luke** is fourteen. The family earns its living with the boat. The villagers are hunting
+the deer, so he goes alone. He takes off his shoes and swims for the east shore.
 
 The party see him when he is halfway across. The boat lies on the shore above the nest. He is two
 hundred feet from the party and one hundred feet from the boat. An arm comes up out of the water
@@ -45,13 +48,12 @@ behind him.
 ## The Lusca
 
 She is a wild animal. She is half octopus and half dragon, and she is guarding her eggs. A flooded
-tunnel at the bottom of the lake runs to the strait. She came in by it three winters ago and laid
+tunnel at the bottom of the lake runs to the strait. She swam in through it three winters ago and laid
 her eggs in its mouth. They hang from the roof in white strings, thousands of them. She has fasted
 since then. She is thin, and her skin is pale and torn. When the eggs hatch she will die. `[OPEN]`
 The date the eggs hatch.
 
-Ribs of boats, an anchor and human bones are piled in front of the nest. She built the pile. After
-dark the water glows blue where it is touched.
+She has piled ribs of boats, an anchor and human bones in front of the nest.
 
 - **AC** 13, **HP** 120, **swim** 60 ft. **Str** save +8, **Dex** +3, **Con** +6, **Wis** +4.
 - **Hands.** Three attacks a turn, +8, reach 30 ft., 10 (1d10 + 5) bludgeoning. The target is
@@ -62,7 +64,7 @@ dark the water glows blue where it is touched.
 - **The anchor.** One arm grips the rock. It has AC 15 and 25 HP, and a DC 16 Strength
   (Athletics) check pries it loose. She spends an action to grip again.
 - **The light.** She grabs for the swimmer who moved the farthest that round. By day she feels the
-  movement. After dark she follows the brightest trail.
+  movement. After dark the water glows blue where it is touched, and she follows the brightest trail.
 - **The nest.** She stays within 150 feet of her eggs. She lets go of anyone she holds to
   protect them, and she stops fighting once everyone is out of the water.
 
@@ -71,8 +73,8 @@ magic. `[draft]` *Speak with Animals* or *Animal Friendship* works on her, and s
 (Animal Handling) check from a druid. She puts one arm around him and keeps it there. The others can
 swim over the nest at half speed while he stays beside her. If anyone touches the eggs, she attacks.
 
-`[DM]` If Blackacre has stayed behind as a hostage ([the mere](grendels-mere.md)), someone else has to
-go in after the boy.
+`[DM]` If Blackacre stays with the ghoul mother as a hostage ([the mere](grendels-mere.md)), the
+others have to pass the Lusca without him on the way out.
 
 ## Sources
 
