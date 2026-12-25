@@ -699,12 +699,12 @@ next turn. Between the two castings, the others see the stone.
 **What the dragon says.** The stone is insane. The dragon speaks only lines rolled on
 [the muttering](#the-muttering) table.
 
-Pieces broken off the stone lie on the floor around it. They are the only things of
+`[Will, 12/25]` The stone is in two halves of about 20 tons each, and it resists magic. *Mending* and
+elemental magic both failed on it in session 21. Pieces broken off it lie on the floor. They are the only things of
 value under the tree. Taking one angers the stone (below).
 
 🔒 `[Will, 12/9]` **The pieces are godstone.** They can be made into magic items, and
-into warforged. Kuru's warforged are made from the phoenix's stone, and the Church
-has only the stone it already holds
+into warforged. Kuru's warforged are made from the phoenix's stone, and the Church's supply of that stone is fixed
 ([the economy of the stone](../../../kuru/lore/kuru-and-the-phoenix.md)). This stone
 comes from a different god, and it can make new warforged too.
 

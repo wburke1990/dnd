@@ -22,10 +22,10 @@ details.
    queen. He ruled the wall as a king for thirteen years. Each winter he sent soldiers down the
    tunnels, and her people ate them.
 4. **The truce.** The Muspel empire and the free people of Kuru stopped fighting each other long
-   enough to kill him. They cut his name off every stone on the wall. The chisel marks are still on
-   the stones. 
+   enough to kill him. They cut his name off every stone on the wall. The chisel marks are still there. 
 5. **The son.** Loyal officers hid the couple's son. Some forty years later he and his men
-   crossed the wall with the empire's army, and the empire gave him Ekkek.
+   crossed the wall with the empire's army, and the empire gave him Ekkek. `[Will, 12/25]` The city
+   stands at the southern end of [the Bone Road](gendel-and-gorne.md#the-bone-road).
 
 `[OPEN]` The commander's name, which [Preem](../../../characters/preem.md) would pay for, and what
 happened to the woman.

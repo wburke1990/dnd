@@ -10,7 +10,8 @@ DM reference. Gendel and Gorne lived about 2,000 years ago. The Muspel empire to
 dragonborn walked under the sea to [Lonka](../../lonka/lore/lonka-jotunheim.md) one century
 after the brothers died. `[Will, 12/23]` for the wall, the caves and the survivors who turn
 south. `[Will, 12/24]` for the victory in the forest, the Bone Road, and the brothers as saints
-of Sunne. The rest is `[draft]`.
+of Sunne. `[Will, 12/25]` for the brothers' home near Anklia, the road north of Ekkek, and the stone
+that falls during the battle. The rest is `[draft]`.
 
 ## What happened
 
@@ -22,13 +23,14 @@ of Sunne. The rest is `[draft]`.
 3. **The wall.** The empire built a wall across the narrow land north of Sukkek, just
    south of where Kenk Sa is now. The free
    people of Kuru held everything north of it, and chose two brothers, Gendel and Gorne, as
-   kings for the war.
+   kings for the war. The brothers came from the north, near Anklia.
 4. **The Bone Road.** The empire sent an army north through the wall to finish the conquest.
-   The road ran through a forest, with a bog on one side. The brothers attacked the army there
-   while it was strung out along the road, and killed nearly all of it over three days.
+   North of where Ekkek is now, the road ran through a forest, with a bog on one side. The brothers
+   attacked the army there while it was strung out along the road, and killed nearly all of it over
+   three days. On the third day [the phoenix's stone](#the-stone-in-the-bog) fell.
 5. **The attack.** Gorne knew the tunnels that ran under the wall. A few years after the
    victory, the brothers led their fighters under it, with their families behind them. They went in
-   by [a door Gorne had made](../encounters/grendels-mere.md), which is now at the bottom of Nes, and came
+   by [a door Gorne had made](../encounters/grendels-mere.md), which is now at the bottom of the lake called Nes, and came
    up in the south, out of the Dahra caves. The Muspel force met them there, and Gorne was killed.
 6. **The Dahra caves.** The Muspel soldiers drove Gendel's people back into the caves. They piled wood at the mouths of the caves and burned it for a day and a night.
    Most of the people inside died of the smoke.
@@ -47,20 +49,36 @@ of Sunne. The rest is `[draft]`.
 
 ## The Bone Road
 
-`[Will, 12/24]` The road is still there, north of the wall, and the Muspel dead are still lying on
-it. `[draft]` for the details:
+`[Will, 12/24]` The Muspel dead still lie on the road. `[Will, 12/25]` It runs north from Ekkek, which was founded at its southern end. `[draft]` for the details:
 
-- The road is a causeway of split logs with bog on one side and trees on the other. It runs
-  for nine miles.
+- The road is a causeway of split logs with bog on one side and trees on the other. Its north end
+  is at the fortress around the stone, near Anklia.
 - The bones are white and dry. They lie in heaps where soldiers stood together, and singly
   where they ran. Horse bones and broken javelins lie among them.
 - Skulls are nailed to the trees. The bark has grown around the nails and over some of the jaws.
 - Some of the skulls have horns, from the dragonborn in the empire's army.
 - Bones that are carried off are back on the road by the next morning.
-- Pilgrims walk the nine miles barefoot at midsummer.
+- Pilgrims walk the road barefoot at midsummer.
 
-`[OPEN]` What keeps the bones there. One choice is that the phoenix's stone is buried under the
-road.
+`[OPEN]` What keeps the bones there. One choice is the phoenix's stone at the end of the road.
+
+## The stone in the bog
+
+`[Will, 12/25]` The phoenix's stone fell during the battle, and Gendel was the
+first to know what it was. It weighs about 40 tons, it resists magic, and it has never been moved.
+[The fortress of the stone](the-knight-who-was-forgiven.md) stands where it fell. `[draft]` for the rest:
+
+- **The fall.** It came down burning in the bog at the head of the Muspel column. The blast threw down
+  the trees around it. The column broke and ran south, and the soldiers who were still alive stopped
+  where Ekkek is now.
+- **What Gendel saw.** He walked to the edge of the crater. A dead man lay there with a splinter of the
+  stone in his chest. The dead man stood up.
+- **The lake.** The bog filled the crater with water and hid the stone. Gendel told only Gorne
+  about the stone and the dead man. Both brothers were dead a few years later.
+- **The founder** of the Church found the stone 400 years later, when the water was low.
+
+🔒 The prophecy below describes the dead man standing up. `[OPEN]` Whether the ghoul mothers, who each take his
+name, have passed down the story of the dead man.
 
 ## Gendel's children
 
@@ -158,6 +176,13 @@ people out.
   "In the open fields lay their bones all bleached and bare, some separate, some on heaps; just as
   they had happened to fall, flying for their lives, or resisting unto death." And: "the trunks
   of trees bore the skulls of men."
+- **A stone falls between two armies.** Plutarch, *Lucullus* 8: the Romans and the army of Mithridates
+  were about to fight when the sky opened and a burning body fell between them. Both sides
+  withdrew.
+- **Kaali, Estonia.** A meteorite made a round lake on the island of Saaremaa. People later built a
+  wall around it and left animal bones there.
+- **Hoba, Namibia.** The largest known meteorite, about 60 tons. A farmer found it while plowing, and
+  it has never been moved.
 - **The death of Arminius.** He "aimed at royalty", and "fell by the treachery of his own kindred"
   (*Annals* 2.88, Gordon).
 - **John the Baptist.** Matthew 3. Herod had him beheaded, and several churches have claimed the

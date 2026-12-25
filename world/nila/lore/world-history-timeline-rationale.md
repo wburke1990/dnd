@@ -39,7 +39,7 @@ status: reference
 
 | Event | When (ya) | Why then |
 |---|---|---|
-| Creation — Taniyn & the Phoenix fall | ~6,000 | One comet cycle before the Bleeding Star; the first drop. |
+| Creation — Taniyn falls | ~6,000 | One comet cycle before the Bleeding Star; the first drop. |
 | Golden Lonka's golden age | 6,000–5,000 | The first full cycle, before the Bleeding Star ends it. |
 | Amseh dynasty | 5,550–4,960 | Reckoned from the Bleeding Star (Amseh III's Yr 100) along the reign-lengths. |
 | **Bleeding Star (Ragnarok I)** | **~5,000** | **The anchor** — comet pass 2; ends Amseh, shatters Lonka, sickens Kalikhat, collapses the Bronze Age. |

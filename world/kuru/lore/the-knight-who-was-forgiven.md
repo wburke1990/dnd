@@ -87,9 +87,9 @@ The phoenix forgave Longinus, speaking through the founder's body.
 for each wound. By now nearly all of him is stone, and the phoenix speaks through him
 too.
 
-`[Will 12/23]` The two sit together in the fortress around the stone, and the Church
-brings its questions to them. `[OPEN]` Where the fortress is. They
-stay there because the phoenix can only move them close to the stone
+`[Will 12/23]` The two sit together in the fortress around the phoenix's stone, and the Church
+brings its questions to them. `[Will, 12/25]` The fortress is near Anklia, on the spot where
+[the stone fell](gendel-and-gorne.md#the-stone-in-the-bog). They stay there because the phoenix can only move them close to the stone
 ([how far the phoenix reaches](kuru-and-the-phoenix.md#how-far-the-phoenix-reaches)).
 
 `[loose]` The Church teaches that both men are alive and still themselves.

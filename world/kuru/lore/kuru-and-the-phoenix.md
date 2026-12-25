@@ -28,16 +28,14 @@ wake them again (the [comet cycle](../../nila/lore/world-history-timeline.md); c
 Lonka**, [Taniyn & Lonka](../../lonka/lore/taniyn-and-lonka.md)). Each region's "god" is one of
 these beasts.
 
-Almost all of them are **one-life gods.** They fall, they reign, they become
-land — and when the land breaks (as Taniyn's did at the [Bleeding Star](../../suartleheim-eet/maalm/lore/amseh-dynasty.md),
-leaving only [heart-stone shards](../../lonka/lore/lonka-jotunheim.md)), the god is simply *gone.*
+Almost all of them **live once and then become land.** When the land breaks (as Taniyn's did at the [Bleeding Star](../../suartleheim-eet/maalm/lore/amseh-dynasty.md),
+leaving only [heart-stone shards](../../lonka/lore/lonka-jotunheim.md)), the god is dead.
 
 **Kuru's god is the exception.** Its beast is a **giant phoenix**, and the
 phoenix does not become an island and sleep — it **dies and is reborn,**
-rising from its own ash. So while every rival god has lived
-once and ended, **the god of Kuru has outlived them all.** That undying
-continuity is the root of everything Kuru believes about
-itself: that it is *chosen,* that its sun cannot set, that it is owed the world.
+rising from its own ash. The Church teaches that it is the oldest god and has outlived all the
+others. 🔒 `[Will, 12/25]` It is the youngest. It fell about 2,000 years ago (§2). Kuru believes
+that it is *chosen,* that its sun cannot set, and that it is owed the world.
 
 > `[OPEN]` **The rebirth's timing is not established.** How often the
 > phoenix dies and returns — whether strictly once per comet pass, or on some
@@ -45,7 +43,7 @@ itself: that it is *chosen,* that its sun cannot set, that it is owed the world.
 > of its rebirths, are all undecided (§7). Do not peg any dated event to a
 > phoenix rebirth on a fixed schedule.
 
-But **each rebirth has a price** — and the bill is finally coming due (§4).
+**Each rebirth costs the phoenix some of its memory** (§4).
 
 ---
 
@@ -56,15 +54,14 @@ sky gods came, and the **phoenix-stone fell on it.** `[OPEN]` What made the isla
 choice is that it is the body of an ancient giant, because
 [giants become mountains when they die](../../nila/lore/lineages-and-afterlives.md).
 
-`[settled]` **It fell at the first drop, ~6,000 ya** — the same opening pass as **Taniyn
-the primordial dragon.** Taniyn became
-holy **Lonka** and seeded the dragon-blooded peoples ([campaign overview §5](../../nila/lore/campaign-overview.md));
-the phoenix came down on **Kuru.**
+`[Will, 12/25]` **It fell ~2,000 years ago, in the fifth pass,** during
+[Gendel and Gorne's](gendel-and-gorne.md#the-stone-in-the-bog) battle with the Muspel army. It weighs
+about 40 tons and has never been moved. It lay under water for about 400 years, until the founder
+found it.
 
 Nila's stories about phoenixes began with this one. The
 [Phoenix on the encounter table](../../suartleheim-eet/maalm/bestiary/egypt.md) is a smaller, wild
-one. At 0 HP it bursts into fire, and it reforms from its ashes in days. The god also burns
-and rises from its ashes.
+one. At 0 HP it bursts into fire, and it reforms from its ashes in days. 
 
 ---
 
@@ -103,7 +100,7 @@ into the founder's wrist.
   Kuru's central relic (regalia / coronation object / the thing the High Order
   guards)? A natural quest object, and a natural thing for the party to be sent after.
 - **When the faith was founded** `[settled]` — in **Kuru's war of independence from the
-  Muspel empire (~1,600 → ~1,450 ya, §5).** The phoenix-*stone* fell at Creation (§2), but
+  Muspel empire (~1,600 → ~1,450 ya, §5).** The phoenix-*stone* fell ~400 years earlier (§2), but
   the *cult* is younger: a **native, rebellion-born identity** that threw off the
   conquerors who had founded the colony — the reading that makes Kuru's whole story *the
   colonized seizing a god to break its master.*
@@ -503,27 +500,24 @@ is *possible* — the road not taken by the Church of Sunne.
 
 ## 4. The price — a god going mad 🔒
 
-`[settled]` **Every rebirth costs the phoenix something,** and what it loses is
-**itself.** The fire that remakes the body also **burns the memory.** Each cycle
-the god wakes a little emptier — forgetting the age it just lived, then the
+`[settled]` **A rebirth costs the phoenix something,** and what it loses is
+**itself.** The fire that remakes the body also **burns the memory.** After a rebirth the god remembers less — forgetting the age it just lived, then the
 worshippers it loved, then its own deeds, and at last 🔒 **its own true name
 (its [Ren](../../suartleheim-eet/maalm/lore/egyptian-afterlife-mythology.md)).**
 
 In a world where **the name is the soul** and a true name lets you own and remake
 its bearer ([house rules](../../nila/lore/house-rules-and-world-mechanics.md), [overview §2](../../nila/lore/campaign-overview.md)),
-a god that is **forgetting its own name is losing its soul piecemeal, by fire, on
-schedule.** That is the phoenix's curse, and the exact **inverse of the name
-quest** — where the party *gathers* names, the phoenix is *shedding* its own.
+a god that **forgets its name loses part of its soul.**
 
-`[settled]` **In the present it is going mad.** It is ancient now, many rebirths
-deep, and **losing its grip on its sense of self, its memories, and its
-identity.** Signs the DM can seed:
+`[settled]` **In the present it is going mad.** `[draft]` It has been reborn once, in the bad
+pass ~1,000 years ago, and it has been **losing its grip on its sense of self, its memories, and its
+identity** since then. Signs the DM can seed:
 
 - The god's **blessings turn erratic and cruel** — harvests that burn, dawns that
   don't come, omens that contradict last year's. The Order works harder to
   explain them away. 🔒
 - The phoenix **mistakes the living for the long dead** — addresses new priests by
-  the names of worshippers ash for millennia; demands rites no one remembers the
+  the names of worshippers dead for a thousand years; demands rites no one remembers the
   reason for; grieves people no one can identify.
 - The **crusade as symptom.** `[loose]` Kuru's aggression — the [reconquest of
   Musleheim](../../musleheim/lore/the-muspel-empire.md), the colonies on the Kurunatukas, the
@@ -536,7 +530,7 @@ identity.** Signs the DM can seed:
 `[loose]` 🔒 **Why it's accelerating now.** The **~1,000-ya bad pass** that the
 [Second Foundation](../../nila/lore/the-second-foundation.md) sabotaged mutated the
 [Muspel](../../musleheim/lore/the-muspel-empire.md) into orcs and also **botched the phoenix's rebirth,**
-so the god came back from that cycle more broken than any before. The decline has
+so the god came back broken. The decline has
 been steepening ever since. *(This gives Kuru a stake in the comet pass entirely
 separate from either Foundation's agenda.)*
 
@@ -546,15 +540,10 @@ separate from either Foundation's agenda.)*
 
 A Kuru-eye view; the master timeline is [world-history-timeline.md](../../nila/lore/world-history-timeline.md).
 
-- **The Fall (~6,000 ya).** `[settled]` Phoenix-stone falls at the first drop, alongside
-  [Taniyn](../../lonka/lore/taniyn-and-lonka.md), and lands on Kuru, which was already an island. §2.
-- **The undying ages.** Age after age, the phoenix dies and rises
-  from its ash while rival gods fall once and end. Kuru's self-image as **chosen**
-  and **eternal** sets here. (`[OPEN]` its rebirth timing — §7.)
 - **The wall and the two kings (~2,000 ya).** `[draft]` The Muspel empire takes the south and walls
   it off north of Sukkek. The people north of the wall crown two brothers,
-  [Gendel and Gorne](gendel-and-gorne.md), who destroy a Muspel army on the Bone Road. The
-  brothers then go under the wall through the tunnels, attack the south, and lose. Their people
+  [Gendel and Gorne](gendel-and-gorne.md), who destroy a Muspel army on the Bone Road. `[Will, 12/25]` The
+  phoenix's stone falls during the battle. The brothers then go under the wall through the tunnels, attack the south, and lose. Their people
   swear never to crown another king. The empire takes the north several
   generations later. `[Will, 12/24]` The Church of Sunne later makes both brothers saints.
 - **The Muspel colony (~1,800 → ~1,600 ya).** Before this, Kuru-island was **sparsely and
@@ -713,7 +702,7 @@ so whether this pass brings one is `[OPEN]`. The stakes:
 
 ## 7. Open threads
 
-- `[settled]` **The stone fell at Creation (~6,000 ya)**, on an island that was already there (§2).
+- `[Will, 12/25]` **The stone fell ~2,000 years ago**, on an island that was already there (§2).
 - `[OPEN]` **What made the island of Kuru**, and whether giants had a part in it (§2).
 - `[OPEN]` **When the faith was founded** and **whether the founder's stone hand
   survives as Kuru's central relic** (§3).

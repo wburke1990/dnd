@@ -16,6 +16,10 @@ Run sheet: [the hell-tree](../world/suartleheim-eet/brauron/encounters/the-hell-
   wakes.** She had been asleep and dreaming, and close to death.
 - `[Will, 12/22]` **Her name is Orm Irian.**
 
+- `[Will, 12/25]` **The stone weighs about 40 tons.** It is split into two pieces of about 20 tons
+  each, with shards scattered around the room.
+- `[Will, 12/25, from memory]` **Pax tries to fuse the pieces back together** with elemental magic, and Aniess tries
+  *Mending*. Both fail.
 - **Bodies, old armor and old weapons lie on the floor** between the stone and the staircase
   into the Abyss.
 
@@ -24,7 +28,7 @@ Run sheet: [the hell-tree](../world/suartleheim-eet/brauron/encounters/the-hell-
 - **Aniess goes down the stair past the dragon.** The stair above is a
   spiral. This one runs in straight flights that turn at odd angles.
 - **They pass a root with faces in it.**
-- **Two staircases down is a natural cave.** Words are roughly carved into the wall, in
+- **After two staircases they reach a natural cave.** Words are roughly carved into the wall, in
   Elvish, which Aniess reads:
 
 > "Them that go too deep find Gendel's children, and Gendel's children are always hungry.

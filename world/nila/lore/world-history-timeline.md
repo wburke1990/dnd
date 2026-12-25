@@ -62,12 +62,12 @@ Kuru's undying phoenix** (see [Kuru & the phoenix](../../kuru/lore/kuru-and-the-
 
 | Pass / event | When | What it did |
 |---|---|---|
-| 1st — Creation | ~6,000 ya | Taniyn falls; the **island of Lonka** is made — the holy dragonborn homeland (later Jotunheim); the common ancestor seeds **nearly all** races: the **dragonborn** arise some time after and **most races descend from them,** while a few older lineages predate the dragonborn and don't descend from them (demons alone are the power apart; see the Manichean note). The **phoenix-stone** falls in the same pass on **Kuru**, an island that was already there `[Will, 12/25]` — the one comet-god that dies and is reborn (see [Kuru & the phoenix](../../kuru/lore/kuru-and-the-phoenix.md)). |
+| 1st — Creation | ~6,000 ya | Taniyn falls; the **island of Lonka** is made — the holy dragonborn homeland (later Jotunheim); the common ancestor seeds **nearly all** races: the **dragonborn** arise some time after and **most races descend from them,** while a few older lineages predate the dragonborn and don't descend from them (demons alone are the power apart; see the Manichean note). |
 | 2nd — **The Bleeding Star / Ragnarok I** | ~5,000 ya | Krakatoa-analog eruption ends the Amseh empire; **obliterates Golden Lonka into a caldera** (→ Jotunheim) and drives **Kalikhat** underground. |
 | *(Maalm founded)* | *~4,100 ya* | *In the trough between passes — the world at its emptiest, before new land returns (see §IV).* |
 | *(the **First Foundation** founded)* | *~4,100 ya* | *Men and dragonborn **— and demons —** learn to **steer a comet-pass into controlled, land-building eruptions** rather than catastrophe; they ride the **hot spot** southeast and become the inner circle of what will be the Muspel empire (see [First Foundation](the-first-foundation.md)).* |
 | 3rd–5th | ~4,000 / 3,000 / 2,000 ya | Successive volcanism **builds the whole island of Musleheim** and the new islands. `[Will 8/16]` **The dragons leave after the 5th, ~2,000 ya.** They had attended passes 1 through 5. They left [Lonka](../../lonka/lore/lonka-jotunheim.md) around 4,000 ya because the hot spot moved and they followed it; they leave **Muspelheim** because the dragonborn there had begun **sacrificing people**, and the dragons refuse people as offerings (see [lineages §4](lineages-and-afterlives.md)). **They stay away one thousand years** — the stretch covering the zealot massacre and the Time of Troubles — **then return for the 6th pass**, and they are on Moku Kurunatuka now. For the dragonborn the dragons were gone within one lifetime; the sacrifices grow larger and more frequent, and they leave for Lonka a century later ([Lonka / Jotunheim §4](../../lonka/lore/lonka-jotunheim.md)). |
-| *(**Gendel and Gorne**)* | *~2,000 ya* | *The Muspel empire takes the south of Kuru and builds a wall north of Sukkek. Two brother kings destroy a Muspel army on the Bone Road, then attack the south through tunnels under the wall and lose. The survivors flee south under the strait, and the people north of the wall swear never to crown another king (see [Gendel and Gorne](../../kuru/lore/gendel-and-gorne.md)).* |
+| *(**Gendel and Gorne**)* | *~2,000 ya* | *The Muspel empire takes the south of Kuru and builds a wall north of Sukkek. Two brother kings destroy a Muspel army on the Bone Road. `[Will, 12/25]` The phoenix's stone falls in the 5th pass, during the battle. The brothers then attack the south through tunnels under the wall and lose. The survivors flee south under the strait, and the people north of the wall swear never to crown another king (see [Gendel and Gorne](../../kuru/lore/gendel-and-gorne.md)).* |
 | *(**Jotunheim** retaken — the dragonborn Zealots)* | *~1,900 ya* | *Maalm colonists (**elves and men**) had resettled the Bleeding Star's caldera as **Jotunheim** (~2,000) only a short while before; the empire's **humans balk at massacring them,** so its zealot **dragonborn break away,** walk the Abyss tunnels under the sea, and **seize the holy island back** alone (rhyming with Ravana's seizure of Lanka). This parting **opens the Time of Troubles** (§VI). They hold it still — insular and feared, a **Dragon Turtle** guarding its bay (see [Lonka / Jotunheim](../../lonka/lore/lonka-jotunheim.md)).* |
 | *(the **Second Foundation** founded)* | *~1,850 ya* | *In the wake of the Jotunheim massacre, Maalm's elven elite form their **secret order** against the demon-powered Muspel empire, **inventing demon-binding by true name** (see [the Second Foundation](the-second-foundation.md)). 🔒 Its real aim is the campaign's engine (§VIII).* |
 | *(**the commander on the wall**)* | *~1,850 ya* | *🔒 A Muspel commander marries one of Gendel's children and rules the wall as a king for thirteen years. The empire and the free people of Kuru join to kill him, and cut his name off the wall. His son is later given Ekkek (see [the lords of Ekkek](../../kuru/lore/the-lords-of-ekkek.md)).* |
@@ -102,16 +102,6 @@ Kuru's undying phoenix** (see [Kuru & the phoenix](../../kuru/lore/kuru-and-the-
   Phoenician **Tyre** — **trade-partner of the Amseh empire (§II)** across the Bronze-Age sea — where the dragons themselves dwell. It will be **obliterated** by
   the Bleeding Star (§II) and end as the caldera of **Jotunheim** — the full arc in
   [Lonka / Jotunheim](../../lonka/lore/lonka-jotunheim.md).
-
-- **The phoenix falls on Kuru.** `[settled]` In the same first pass a second great
-  stone falls on **Kuru**, an older island. Taniyn became an island and later ended. Kuru's
-  beast is a **phoenix that dies and is reborn,** and it has outlived every other god. Each
-  rebirth burns away some of its memory. Its worshippers also want to live forever, replacing their flesh with god-stone until they become the
-  near-immortal **warforged** who lead the Church of Sunne. The phoenix is now going
-  mad; the **coming pass (§VIII) may bring its next, most dangerous rebirth** — its
-  rebirth timing is `[OPEN]` (see [Kuru & the phoenix §7](../../kuru/lore/kuru-and-the-phoenix.md)),
-  so no dated event is pegged to a phoenix rebirth. Full arc:
-  [Kuru & the phoenix](../../kuru/lore/kuru-and-the-phoenix.md).
 
 *Sources: [Taniyn & Lonka](../../lonka/lore/taniyn-and-lonka.md), [Kuru & the phoenix](../../kuru/lore/kuru-and-the-phoenix.md), [campaign overview §5](campaign-overview.md).*
 
@@ -274,15 +264,15 @@ older than either ("older than the oldest elves," remembering the world's foundi
 [Demons, the Hotspot, and the Deep Cities](demons-and-the-hotspot.md).*
 
 ### Kuru and the undying phoenix — the revolt and the first crusades
-Kuru's god — the **phoenix** that fell at Creation (§I) — is the **one comet-beast that dies and
+Kuru's god — the **phoenix** that fell ~2,000 years ago, during Gendel's war — is the **one comet-beast that dies and
 is reborn** instead of ending, so Kuru believes itself **chosen** and owed the world. Kuru
-**began as a colony of the Muspel empire** (founded ~1,800 ya — *after* the empire's dragonborn
+**began as a colony of the Muspel empire** (the empire took the south ~2,000 ya and the whole island ~1,800 ya — *after* the empire's dragonborn
 had left, so nearly all-human) — until it **rebelled** (~1,600), and in that war a lord **lost a
 hand**, found a shard of the god's **sentient stone**, and forged a new hand from it. The
 rebellion won Kuru its freedom and birthed the **Order of Sunne**, whose most devout replace
 their flesh with god-stone until they become the near-immortal **warforged** who secretly run
-the kingdom (a hive mind sharing the god's voice). Every rebirth **burns the phoenix's memory**,
-and it is now **going mad.**
+the kingdom (a hive mind sharing the god's voice). Each rebirth **burns away some of the phoenix's memory**,
+and it is now **going mad.** Its next rebirth may come in the coming pass (§VIII); the timing is `[OPEN]`.
 
 - **The Kalikhat Crusades (~1,400 → ~1,150 ya) — Kuru's first crusading era,** after
   independence and well before the orc wars. Kuru planted **surface colonies on Kalikhat**
