@@ -50,7 +50,6 @@ The door opens into a high stone hall. `[draft]` [Giants](../lore/ancient-kuru.m
 covered it later. A handprint three feet across is pressed into the back wall. The floor is swept. Ship's timbers have been
 set along the walls as benches. Blind fish hang on lines to dry. [A sword](#the-giants-sword) taller than a man hangs on the wall behind the mother's seat.
 
-
 The mother sits at the far end. She is very large, she is blind, and her hands shake. Ghouls bring
 her food and wait for her to eat first. She speaks old Elvish. Before the party say
 anything, she asks who has come in by the water. Her children were the last to use the door, three
@@ -90,17 +89,11 @@ party may need it to kill the mother. `[draft]` for the details:
 - **The sword.** The blade is seven feet long, gray, and free of rust. The hilt is gold. Rows of small
   figures on it show giants lying down and turning into hills. The ghouls hung it there because
   it is too heavy for them to use.
-- **Why it is needed.** 🔒 The grain of phoenix stone in her chest closes her wounds. The same stone brought
-  Gendel back to life. At 0 hit points she lies still for one round and then gets up. The giants made the sword before the
-  phoenix came to Nila, and a wound from it stays open.
-- **How the party can learn this.** A cut closes while they watch. The ghouls move to stand between the party and the wall. If
-  someone asks, the mother says that the first Gendel forbade his children to touch the sword.
+- **Why it is needed.** Her hide is thick, and ordinary blades slide off it. The giants' sword cuts it.
+- **How the party can learn this.** The first blow that hits her leaves a white scratch. The ghouls move to stand between
+  the party and the sword. If someone asks, the mother says that the first Gendel forbade his children to touch the sword.
 - **Who can lift it.** [Sarric](../../../characters/sarric.md) can, because he is a Firbolg. Anyone else needs Strength
   18 or a second person to help lift it.
-- **Another way.** A party that cuts the grain out of her body kills her too. Whoever carries the grain near
-  Anklia hears the phoenix.
-- **Afterward.** `[OPEN]` In *Beowulf* the blade melts in the blood and the hero brings home the hilt. Will decides whether
-  Sarric keeps the whole sword or the hilt.
 
 When Sarric sees it, read these lines from *Beowulf* (Francis Gummere's translation, 1910). Leave them as written:
 
@@ -110,7 +103,6 @@ When Sarric sees it, read these lines from *Beowulf* (Francis Gummere's translat
 > — save only 'twas more than other men
 > to bandy-of-battle could bear at all —
 > as the giants had wrought it, ready and keen.
-
 
 ## The ways out
 

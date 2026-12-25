@@ -686,7 +686,7 @@ more of its memory. `[OPEN]` Whether this pass brings a rebirth (§7).
   [seen the world destroyed three times](https://en.wikipedia.org/wiki/Simurgh). In the *Shahnameh*, the
   hero Rostam is wounded by arrows. His father burns one of the bird's feathers to call it, and it
   [draws out the arrowheads](https://shahnameh.fitzmuseum.cam.ac.uk/explore/objects/no-77-the-simorgh-heals-rakhsh)
-  and heals him by stroking the wounds with a feather. The phoenix's stone heals
+  and heals him by stroking the wounds with a feather. Used for the phoenix's stone, which brings back
   [Gendel](gendel-and-gorne.md#the-stone-in-the-bog) and
   [the founder](the-knight-who-was-forgiven.md#2-the-lance).
 - **Yima's refuge.** In the Zoroastrian [Vendidad 2](https://www.avesta.org/vendidad/vd2sbe.htm), Ahura Mazda
@@ -713,7 +713,7 @@ more of its memory. `[OPEN]` Whether this pass brings a rebirth (§7).
 Ownership thesis; comet cycle; Kuru as dominant power),
 [world-history-timeline.md](../../nila/lore/world-history-timeline.md) (comet cycle & passes),
 [Taniyn & Lonka](../../lonka/lore/taniyn-and-lonka.md) / [Lonka — Jotunheim](../../lonka/lore/lonka-jotunheim.md)
-(the one-life god that ended), [the Muspel empire](../../musleheim/lore/the-muspel-empire.md)
+(the god who lived once and died), [the Muspel empire](../../musleheim/lore/the-muspel-empire.md)
 (colonization & reconquest), [the First Foundation](../../nila/lore/the-first-foundation.md)
 (who founded Kuru), [house rules](../../nila/lore/house-rules-and-world-mechanics.md) (true
 names), [Phoenix stat block](../../suartleheim-eet/maalm/bestiary/egypt.md).*
