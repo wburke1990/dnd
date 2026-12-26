@@ -142,12 +142,11 @@ Two flavors, many kin within each:
 ### The cycle — how the nameless are made
 
 `[Will, 12/26]` This is about the earth people. Demons and the weather-people are beings of chaos and have no
-souls. The souls of the earth people are all pieces of one first soul, and the number left in the land is falling, because the souls of the dragon people go to the comet. How giants are born when the land has none
+souls. Celestials have none either. The souls of the earth people are all pieces of one first soul, and the number left in the land is falling, because the souls of the dragon people go to the comet. How giants are born when the land has none
 to give is in [the first soul and the giants](the-first-soul-and-the-giants.md).
 
 **New earth people are made from the dead.** The body goes
-into the land as material. The soul goes back into a **common stock**, and new souls are drawn from it. Same cloth, distinct people — a new giant is made
-of what the old giants were, and is nobody who came before.
+into the land as material. The soul goes back into a **common stock**, and new souls are drawn from it. A new giant has the soul of a dead one, and is a new person.
 
 **They reproduce ordinarily.** Bodies are conceived and born the usual way;
 it is the **soul** that is drawn from the stock, not the child. Sarric has a
@@ -193,7 +192,7 @@ been sitting there waiting to be read this way: **the ushabti** — figurines pu
 the tomb to perform labour for the dead — are the demons, and everything in the
 tomb with them is what they are being paid.
 
-> **So every tomb the party opens is a demon's unpaid wages.** And
+> **The grave goods in each tomb are the wages of the demons who serve its dead.** And
 > [Preem](../../../characters/preem.md) is doing something worse than slaving. He takes
 > demon service by name-binding, which cuts the dragons out of their own
 > arrangement and takes the labour without the goods that were meant to buy it —
@@ -288,8 +287,7 @@ about a thing that was done to them. The second is the current preference.
 **What survives is memory, not the person.** A soul cut from cloth that was
 other people carries their residue — scraps of lives reaching back thousands
 of years, with no self attached. Nobody remembers *being* you; someone else
-simply carries your memory of a hillside. The memory outlives the rememberer,
-and that is the whole of it. **This is what earth-nameless dreaming is** —
+simply carries your memory of a hillside.  **This is what earth-nameless dreaming is** —
 see §11, which is also where the table mechanic lives.
 
 **The hand on the wall, explained.** If nothing individual survives the

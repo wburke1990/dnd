@@ -340,8 +340,7 @@ god that no longer knows what it wants.
 ### Where the souls of the faithful go
 
 `[Will, 12/26]` The other sky peoples send their souls to [the comet](../../nila/lore/the-first-soul-and-the-giants.md#2-the-comets-soul)
-when they die. They are judged there, and the good live forever in the afterworld. The phoenix broke away from
-that bargain and offers one of its own. It promises eternal life on Nila, through rebirth, in a body changed to
+when they die. They are judged there, and the good live forever in the afterworld. The phoenix has broken away from the comet. It promises its worshippers eternal life on Nila, through rebirth, in a body changed to
 stone.
 
 - **The thread.** Every sky person has [a thread running from the heart](../../suartleheim-eet/brauron/encounters/the-hell-tree.md#the-sky-people)
@@ -355,16 +354,16 @@ stone.
 
 **What it does with the souls.** `[Will, 12/26]` The phoenix grows stronger. It puts more soul into each
 fragment of its stone, so its power stays the same or grows while the stone is cut into smaller pieces.
-`[draft]` for what follows from this:
 
-- **The newer warforged have more soul in their stone than the first hundred had.** The phoenix controls them from the
-  moment they wake. The first hundred were given stone with little soul in it, and kept their personalities.
-- **A lost warforged costs the phoenix more now.** The soul in the stone is lost to it along with the stone,
+- **The newer warforged have more soul in each piece of stone than the first hundred had.** A smaller amount of
+  stone is enough for the phoenix to control them, and it does so from the moment they wake. The first hundred
+  were given stone with little soul in it, and kept their personalities.
+- `[draft]` **A lost warforged costs the phoenix more now.** The soul in the stone is lost to it along with the stone,
   until the Church brings the body home.
-- **A small piece gives its bearer more strength than it used to.** It still takes a very big piece to hold
-  any of [the god's mind](#how-far-the-phoenix-reaches).
+- `[draft]` **The phoenix's range has not grown.** Outside [the phoenix's range](#how-far-the-phoenix-reaches), a small piece gives its bearer
+  strength, and the phoenix cannot see or hear through it.
 
-`[OPEN]` What the phoenix means to do with this strength. `[OPEN]` When it broke with the comet, and whether its first
+`[Will, 12/26]` The phoenix is mad, and it keeps seeking more power. `[OPEN]` When it broke with the comet, and whether its first
 worshippers, before the Bleeding Star, went to the comet.
 
 **On three levels:**
@@ -519,7 +518,7 @@ worshippers, then its own deeds, and at last 🔒 **its own true name
 (its [Ren](../../suartleheim-eet/maalm/lore/egyptian-afterlife-mythology.md)).**
 
 `[Will, 12/26]` **The phoenix's own soul stays whole.** A [soul lasts forever](../../nila/lore/the-first-soul-and-the-giants.md),
-even in a fire. `[draft]` Every soul the stone consumes brings its memories with it. The
+even in a fire. Every soul the stone consumes brings its memories with it. The
 phoenix now has the memories of everyone who has died worshipping it, and it can no longer tell which are its own.
 
 `[Will, 12/25]` The

@@ -15,8 +15,9 @@ status: draft
 souls of the giants and their kin on the ground: the Firbolgs and
 [Pax's mother's forest people](lineages-and-afterlives.md).
 
-**Demons and the elementals of the air are beings of chaos, and they have no souls.** They lived on Nila from the
-start, as the giants did, and the three are distant kin. The dragon under
+**Demons and the elementals of the air are beings of chaos, and they have no souls.** Celestials
+have none either. The demons, the air elementals and the giants have all lived on Nila from the start, and they are
+distant kin. The dragon under
 [the hell-tree](../../suartleheim-eet/brauron/encounters/the-hell-tree.md) called the demons Sarric's
 cousins for this reason.
 
@@ -48,7 +49,7 @@ die. The dead are judged there, in an afterworld inside the comet.
 
 ### How the sky people get their souls
 
-`[draft]` The first people to join the pact had pieces of the world soul. Every sky person since has a piece
+`[Will, 12/26]` The first people to join the pact had pieces of the world soul. Every sky person since has a piece
 of one of those. A baby's soul is broken off from its parents' souls, so the sky people can have children
 anywhere, including Musleheim, where giants have never lived. Their souls are smaller each generation.
 Elves live long and have few children, so their souls have been divided fewer times.
@@ -114,8 +115,7 @@ Every soul that goes to the comet leaves one fewer in the land. More parents hav
 
 ### The child born without a soul
 
-`[Will, 12/26]` A child who gets a soul in none of these three ways is born without one. `[draft]` for the
-details:
+`[Will, 12/26]` A child who gets a soul in none of these three ways is born without one:
 
 - **As a baby** it is healthy, strong and quiet.
 - **As a child** it sleeps without dreaming. Other earth people wake with
@@ -131,7 +131,7 @@ details:
 ## 5. The giants' cattle
 
 `[Will, 12/26]` The giants keep cattle, and the cattle chew bones. The grass in the southern land grows on
-worn-out soil, and the cows are short of what bones contain. `[draft]` A traveler coming over the
+worn-out soil, and is short of phosphorus, so the cows chew bones to get it. `[draft]` A traveler coming over the
 mountains first sees a herd standing in a dry stream bed, each cow with a long bone sticking out of its
 mouth. Some of the cows lie on their sides, breathing, with their legs limp. The sick cows have chewed bones with rotten meat on them.
 
@@ -228,12 +228,18 @@ he sleeps without a dream. `[draft]` In northwest Musleheim he dreams again, bec
 - **Bone-chewing cattle.** In South Africa in the 1920s
   [Arnold Theiler](https://repository.up.ac.za/handle/2263/13209) showed that cattle chew bones when the soil is
   short of phosphorus. The rotten ones gave them botulism, which the farmers called *lamsiekte*.
-- **Bones from the battlefields.** The chemist Justus von Liebig, as quoted
-  [here](https://dustyheaps.blogspot.com/2014/07); the original book is still to be checked. Historians dispute how much
-  of it happened.
+- **Bones from the battlefields.** Justus von Liebig, *Die Chemie in ihrer Anwendung auf Agricultur und Physiologie*,
+  7th edition (1862), introduction, [page 133](https://archive.org/details/diechemieinihre05liebgoog). Historians
+  dispute how much of it happened. The German, then our translation:
 
-  > England is robbing all other countries of their fertility. Already in her eagerness for bones she has
-  > turned up the battlefields of Leipsic and Waterloo and of the Crimea
+  > Großbritannien raubt allen Ländern die Bedingungen ihrer Fruchtbarkeit, es hat die Schlachtfelder von
+  > Leipzig, Waterloo und der Krim bereits nach Knochen umgewühlt
+
+  > Great Britain robs all countries of the conditions of their fertility; it has already dug through the
+  > battlefields of Leipzig, Waterloo and the Crimea for bones
+
+  The version usually quoted in English ("England is robbing all other countries of their fertility") is a
+  freer translation of this passage.
 
 - **Small elephants.** Full-sized elephants reached Sicily, and their descendants there stood about
   [three feet high](https://en.wikipedia.org/wiki/Palaeoloxodon_falconeri). Cyprus had its own small species. The people of the
@@ -242,4 +248,4 @@ he sleeps without a dream. `[draft]` In northwest Musleheim he dreams again, bec
 ## 9. Open questions
 
 - `[OPEN]` When the comet made the first of the new dragons, and which living dragons are new (§2).
-- `[OPEN]` Where the celestials' souls came from.
+
