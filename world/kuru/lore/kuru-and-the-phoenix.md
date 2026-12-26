@@ -119,7 +119,7 @@ Kuru): they are **converts who have replaced nearly all of their bodies with the
   dying god's confusion, relayed as holy war by priests who can no longer tell.
 - **Mortality through transformation, at two scales.** The phoenix cheats death by
   burning and rising; the warforged cheat it by **becoming the imperishable stone.**
-  Both pay the same price in the same coin — **the self.** The
+   The
   Church teaches that its members will not die. The warforged lose their identities.
 - **The rot underneath.** `[settled]` The conversion is **never complete** — the
   **biological pieces that remain still decay, only slowly.** The **oldest
@@ -321,8 +321,7 @@ and **the degree of membership is proportional to the amount of stone in the
 body.** A pilgrim with a chip in a finger feels only a faint pull and the
 occasional whisper; a half-converted knight shares much of the god's sense and
 will; an ancient warforged elder is **almost wholly subsumed** — which is exactly
-why it's unclear whether anyone is still home (above). To take the stone is to
-**join the chorus,** and to take more is to **dissolve into it.**
+why it's unclear whether anyone is still home (above). A person who takes more stone loses more of their own will.
 
 `[settled]` **The bond has soured.** It **began symbiotic** — the stone gave its
 bearers power and a god's guidance; the bearers gave the god worship, continuity,
@@ -331,13 +330,52 @@ phoenix declines (§4), it **takes more than it gives** — drawing the memory, 
 and self out of its faithful to shore up its own failing mind. The hive no longer
 serves its members; **the phoenix takes memory and will from its members.**
 
-This is the **Names & Ownership thesis at its bleakest** ([overview §2](../../nila/lore/campaign-overview.md)):
-the worshippers of Kuru are being **owned and remade** — not by a conqueror with a
+The worshippers of Kuru are being **owned and remade** — not by a conqueror with a
 true name, but by **their own god, with their own consent, one shard at a time.**
 🔒 It also means the Church keeps no secrets from itself and is very hard to turn
 or infiltrate (inside its range the stone hears what its bearers hear) — but a **mad** hub means the
 whole hive can be misled, panicked, or commanded into something senseless by a
 god that no longer knows what it wants.
+
+### Where the souls of the faithful go
+
+`[Will, 12/26]` The other sky peoples send their souls to [the comet](../../nila/lore/the-first-soul-and-the-giants.md#2-the-comets-soul)
+when they die. They are judged there, and the good live forever in the afterworld. The phoenix broke away from
+that bargain and offers one of its own. It promises eternal life on Nila, through rebirth, in a body changed to
+stone.
+
+- **The thread.** Every sky person has [a thread running from the heart](../../suartleheim-eet/brauron/encounters/the-hell-tree.md#the-sky-people)
+  up to the comet. The thread of someone who worships the phoenix runs to the great stone in Kuru. When the
+  worshipper dies, the stone consumes the soul.
+- **The warforged.** They are the only worshippers who get any kind of rebirth. The soul stays in the body as
+  long as some of the soft parts are alive. When the last soft part dies and stone replaces it, the soul leaves
+  the body and the stone consumes it. The body can go on moving.
+- **What the Church says.** `[draft]` The priests teach that the dead are waiting to be reborn, and that the
+  warforged are the first of them.
+
+**What it does with the souls.** `[Will, 12/26]` The phoenix grows stronger. It puts more soul into each
+fragment of its stone, so its power stays the same or grows while the stone is cut into smaller pieces.
+`[draft]` for what follows from this:
+
+- **The newer warforged have more soul in their stone than the first hundred had.** The phoenix controls them from the
+  moment they wake. The first hundred were given stone with little soul in it, and kept their personalities.
+- **A lost warforged costs the phoenix more now.** The soul in the stone is lost to it along with the stone,
+  until the Church brings the body home.
+- **A small piece gives its bearer more strength than it used to.** It still takes a very big piece to hold
+  any of [the god's mind](#how-far-the-phoenix-reaches).
+
+`[OPEN]` What the phoenix means to do with this strength. `[OPEN]` When it broke with the comet, and whether its first
+worshippers, before the Bleeding Star, went to the comet.
+
+**On three levels:**
+
+- **History.** Catholic altars held relics of the saints, and the dying were given a last communion. The
+  Church of Sunne keeps pieces of its god and puts them into the bodies of the faithful.
+- **Myth and religion.** Early Christians used the phoenix as proof that the dead will rise. Jesus tells his
+  followers to eat his flesh and live forever. In Kuru the god eats the worshippers. Tithonus was given
+  eternal life and went on aging, and the oldest warforged still have flesh that rots.
+- **Campaign.** The Church promises that its members will live forever. The body of a warforged can go on moving after its last flesh dies, and the phoenix consumes the
+  soul.
 
 ### How far the phoenix reaches
 
@@ -480,7 +518,11 @@ the hive took, but kept *themselves.*
 worshippers, then its own deeds, and at last 🔒 **its own true name
 (its [Ren](../../suartleheim-eet/maalm/lore/egyptian-afterlife-mythology.md)).**
 
-The name is part of the soul, so a god that **forgets its name loses part of its soul.** `[Will, 12/25]` The
+`[Will, 12/26]` **The phoenix's own soul stays whole.** A [soul lasts forever](../../nila/lore/the-first-soul-and-the-giants.md),
+even in a fire. `[draft]` Every soul the stone consumes brings its memories with it. The
+phoenix now has the memories of everyone who has died worshipping it, and it can no longer tell which are its own.
+
+`[Will, 12/25]` The
 phoenix is a dragon god, and Planar Binding cannot hold it
 ([house rules](../../nila/lore/house-rules-and-world-mechanics.md#who-can-be-bound--and-who-cant)).
 
@@ -493,7 +535,8 @@ name. At the bad pass ~1,000 years ago it lost more of its memory. It is **forge
   explanation for each one. 🔒
 - The phoenix **mistakes the living for the long dead** — addresses new priests by
   the names of worshippers dead for a thousand years; demands the rites of its first religion;
-  grieves for people who died long ago.
+  grieves for people who died long ago. Some of this grief belongs to the worshippers it has consumed: it asks
+  after a farmer's children by name.
 - **The crusade may come from the god's madness.** `[loose]` Kuru's aggression — the [reconquest of
   Musleheim](../../musleheim/lore/the-muspel-empire.md), the colonies on the Kurunatukas, the
   beachheads — looks like ordinary empire ([overview §3A](../../nila/lore/campaign-overview.md)). The
@@ -668,6 +711,29 @@ more of its memory. `[OPEN]` Whether this pass brings a rebirth (§7).
 - `[OPEN]` **Whether the coming pass brings a rebirth** (§1).
 
 ## 8. Sources
+
+- **The First Epistle of Clement,** chapter 25 (late 1st century), in the
+  [Ante-Nicene Fathers translation](https://bkv.unifr.ch/en/works/cpg-1001/versions/clem-1clem-anf/divisions/26).
+  Clement gives the phoenix as a sign of the resurrection. Used for what the Church promises (§3).
+
+  > There is a certain bird which is called a phoenix. This is the only one of its kind, and lives five hundred
+  > years. And when the time of its dissolution draws near that it must die, it builds itself a nest of
+  > frankincense, and myrrh, and other spices, into which, when the time is fulfilled, it enters and dies.
+
+- **John 6:54,** King James Version. In Kuru the god eats the worshippers (§3).
+
+  > Whoso eateth my flesh, and drinketh my blood, hath eternal life; and I will raise him up at the last day.
+
+- **Tithonus.** *Homeric Hymn to Aphrodite*, trans. Hugh G. Evelyn-White (1914). The dawn goddess asks Zeus to
+  make her lover immortal, and forgets to ask that he stay young. Used for the oldest warforged (§3).
+
+  > But when loathsome old age pressed full upon him, and he could not move nor lift his limbs, this seemed to
+  > her in her heart the best counsel: she laid him in a room and put to the shining doors. There he babbles
+  > endlessly, and no more has strength at all, such as once he had in his supple limbs.
+
+- **Relics in altars.** The Second Council of Nicaea (787) required
+  [relics of the saints](https://fitzmuseum.cam.ac.uk/objects-and-artworks/highlights/context/function/relics-and-reliquaries)
+  in every church altar. The last communion given to the dying is called *viaticum*, provisions for a journey.
 
 - **The Simurgh.** The great bird of Persian legend. It is so old that it has
   [seen the world destroyed three times](https://en.wikipedia.org/wiki/Simurgh). In the *Shahnameh*, the

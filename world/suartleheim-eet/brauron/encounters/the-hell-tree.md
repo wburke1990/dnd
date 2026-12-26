@@ -445,8 +445,9 @@ theirs against him.
 Then tell him whose heart each one is, by where each person stands.
 
 `[DM]` **Threads run only from hearts** `[Will, 12/4]`. The pact sends the dragon
-people's souls to the comet when they die. `[OPEN]` whether the dragons or the demons
-have souls or an afterlife. Under the sky sense Pax senses the stone's pieces, and only
+people's souls to the comet when they die. `[Will, 12/26]` A demon
+has no soul, so it has no thread ([the first soul](../../../nila/lore/the-first-soul-and-the-giants.md)). The
+thread of someone who worships the phoenix runs to its stone in Kuru. Under the sky sense Pax senses the stone's pieces, and only
 the hearts have threads.
 
 ### Read aloud — earth sense, for Pax only
@@ -603,8 +604,7 @@ that is the DM's call. See [the roster](../../../nila/bestiary/available-demons.
 ground. The demons that came out of them hardened days or years ago into **Manes** (CR
 1/8) and **Dretches** (CR 1/4). They sit in the branches and among the roots. The party fights them at the tree.
 
-**More than one fruit.** Preem pays for one name. Each fruit past the first lets another
-demon loose in the world. `[OPEN]` whether a loose demon comes back to the tree.
+**More than one fruit.** Preem pays for one name. Each extra fruit the party opens releases another demon. `[OPEN]` whether a loose demon comes back to the tree.
 
 **Brauron's founder was born from a fruit of this tree.** A fruit fell in the river and
 floated down out of the deadland to an old gnome couple, who gave the child water and raised

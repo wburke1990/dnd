@@ -23,7 +23,11 @@ cousins for this reason.
 - **A new soul is made by breaking a larger one.** The pieces stay broken, so over the ages there are
   more souls and each is smaller.
 - **A larger soul has more power.** The first giants were the most powerful, and their descendants have less.
-- **Bodies change size by evolution.** The size of a body and the size of the soul in it are separate. The
+- **Power has other sources.** `[draft]` It can be inherited, learned or trained.
+  [Pax](../../../characters/pax.md) has it from his celestial parent,
+  [Blackacre](../../../characters/blackacre.md) learned from his parents, who were druids, and `[Will, 12/26]`
+  [Jasper](../../../characters/jasper.md) is powerful because he is huge.
+- **Bodies change size over many generations, by evolution.** The size of a body and the size of the soul in it are separate. The
   people of [the Island of the Thinkers](../../island-of-the-thinkers/encounters/island-of-the-thinkers.md)
   grew huge on one island and shrank on the next, and they are unrelated to the True Giants.
 
@@ -39,8 +43,22 @@ die. The dead are judged there, in an afterworld inside the comet.
 `[loose]` `[Will, 12/26]` The judgment has two outcomes:
 
 - **Those who lived a good life** pass the judgment and live there forever.
-- **Those who fail** are sent to the comet to be made into new dragons. It can then make dragons without
-  breaking its own soul.
+- **Those who fail** are made into new dragons, so the comet can make dragons without breaking its own
+  soul.
+
+### How the sky people get their souls
+
+`[draft]` The first people to join the pact had pieces of the world soul. Every sky person since has a piece
+of one of those. A baby's soul is broken off from its parents' souls, so the sky people can have children
+anywhere, including Musleheim, where giants have never lived. Their souls are smaller each generation.
+Elves live long and have few children, so their souls have been divided fewer times.
+
+`[Will, 12/26]` Almost everyone in the archipelago now is one of the sky people.
+
+### The phoenix
+
+`[Will, 12/26]` The phoenix has broken away from the comet. When its worshippers in Kuru die,
+[its stone consumes their souls](../../kuru/lore/kuru-and-the-phoenix.md#where-the-souls-of-the-faithful-go).
 
 ### Ammit
 
@@ -75,10 +93,9 @@ is very old now, the volcanoes have slowed, and little new land rises. The old s
 | **What it costs** | Rain carries some soil out to sea each year, so the land slowly fails | The land has fewer souls each generation |
 
 A mountain breaks into boulders, then gravel, then soil.
-Crops grow in the soil.
 
-A True Giant who dies becomes a mountain, and that mountain wears down into soil. The giants
-came after the land did. Sarric's people believe that
+
+A True Giant who dies becomes a mountain, and that mountain wears down into soil. Sarric's people believe that
 [the first giant became all the land](../../../handouts/creation-sarric.md).
 
 ## 4. How a giant is born
@@ -121,7 +138,7 @@ mouth. Some of the cows lie on their sides, breathing, with their legs limp. The
 ## 6. Why the giants hate the dragons
 
 `[Will, 12/26]` The giants see fewer children born, and they know where the souls are going. They live in
-families and small groups, without kings or armies. Each family hates the dragons and teaches its children to.
+families and small groups, without kings or armies. Each family hates the dragons and teaches its children to hate them.
 
 **The god they killed.** `[draft]` A god fell from the comet onto ground where a few giants were living. They
 killed it before it could rise, and [the hell-tree](../../suartleheim-eet/brauron/encounters/the-hell-tree.md)

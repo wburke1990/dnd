@@ -147,7 +147,7 @@ along the reign lengths below.)*
 
 The empire's ruin lies silent. **Ammit** — crocodile head, lion fore, hippo
 hindquarters — dwells in the dark tunnels beneath the dead city, the tombs sealed
-with their records intact. This is the world at its lowest ebb: the Bleeding Star
+with their records intact. At this time the Bleeding Star
 has thinned the land and scattered or drowned what peoples remained, and the comet
 has **not yet returned** to raise new ground from the sea. The age runs the better
 part of a thousand years, until Bedraageon.
@@ -266,7 +266,7 @@ had left, so nearly all-human) — until it **rebelled** (~1,600), and in that w
 hand**, found a shard of the god's **sentient stone**, and forged a new hand from it. The
 rebellion won Kuru its freedom and birthed the **Order of Sunne**, whose most devout replace
 their flesh with god-stone until they become the near-immortal **warforged** who secretly run
-the kingdom (a hive mind sharing the god's voice). Each rebirth **burns away some of the phoenix's memory**,
+the kingdom (a hive mind sharing the god's voice). Each rebirth **costs the phoenix some of its memory**,
 and it is now **going mad.** Its next rebirth may come in the coming pass (§VIII); the timing is `[OPEN]`.
 
 - **The Kalikhat Crusades (~1,400 → ~1,150 ya) — Kuru's first crusading era,** after
@@ -305,9 +305,7 @@ that thread quietly through all of it down to today.
   Bleeding Star (§III) — until, by **~700 ya**, the orcs and half-orcs have fully emerged
   and turn outward (below).
 - **The raiding age (~700 → ~300 ya).** Like the **Vikings**: a few hundred *good
-  years* of fast ships, raids, and conquests across the islands. Not villains —
-  plague-survivors fighting for land in a zero-sum world — but the raids were predation
-  too. Both at once.
+  years* of fast ships, raids, and conquests across the islands. The raiders were plague survivors who needed land, and they killed and robbed the people they raided.
 - **The turn (~300 ya → now) — Kuru's *second* crusade.** Constant war **hardened the
   raided** into unified, militarized powers — chief among them **Kuru**, *itself a former
   Muspel colony*, whose phoenix-faith had reasserted once the bad pass freed it from Musleheim's domination of the archipelago. Risen
