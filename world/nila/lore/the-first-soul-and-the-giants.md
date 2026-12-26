@@ -29,20 +29,39 @@ cousins for this reason.
 
 ## 2. The comet's soul
 
-`[Will, 12/26]` The comet has one soul too, and it is a small one. Each dragon is a piece of it. Every
-dragon it makes leaves it smaller, so it divides itself as little as it can and takes souls from Nila instead.
+`[Will, 12/26]` The comet has one soul too, and it is a small one. Each of the first dragons is a piece of it. Every
+dragon it makes this way leaves it smaller, so it divides itself as little as it can and takes souls from Nila instead.
 
 The dragons made a pact with the demons and with some of the people who lived on the surface. The dragons
 and demons raise new land, and the people who pledge themselves send their souls to the comet when they
-die. The dead are judged there, in an afterworld inside the comet. 
+die. The dead are judged there, in an afterworld inside the comet.
 
 `[loose]` `[Will, 12/26]` The judgment has two outcomes:
 
 - **Those who lived a good life** pass the judgment and live there forever.
-- **Those who fail** go into a common pool, and the comet makes new dragons out of it. It can then make
-  dragons without breaking its own soul.
+- **Those who fail** are sent to the comet to be made into new dragons. It can then make dragons without
+  breaking its own soul.
 
-The comet goes on doing this for as long as people die and are judged.
+### Ammit
+
+`[Will, 12/26]` A great demon has more than one aspect. Ammit has one in the physical world and one in the
+afterworld.
+
+- **The physical Ammit** rose from the ruins under Maalm, and
+  [Bedraageon](../../suartleheim-eet/maalm/lore/maalm-founding.md) fought her. She is dead and lies in her tomb.
+- **The Ammit of the afterworld** stands beside the scales, and her work is to pass judgment. When she eats a
+  soul that has failed, the soul goes to the comet and is made into a new dragon.
+
+The party has seen both: she stood at the scales in
+[the dream quest](../../suartleheim-eet/maalm/encounters/the-dream-quest.md), and she is painted fighting Bedraageon on a wall in
+[the hall where they met V.](../../suartleheim-eet/maalm/encounters/v-second-contact.md)
+
+### The old dragons and the new ones
+
+`[idea]` `[Will, 12/26]` The old dragons are pieces of the comet's own soul. The new ones are made of the souls
+that failed the judgment, and they are crueler. The white dragon that falls at
+[the last pass](campaign-overview.md) is one of these, and it is evil. Musa's prophecy of
+[the pale horse](../../../handouts/revelation-6-pale-horse.md) is about it.
 
 ## 3. Souls and soil
 
@@ -58,7 +77,7 @@ is very old now, the volcanoes have slowed, and little new land rises. The old s
 A mountain breaks into boulders, then gravel, then soil.
 Crops grow in the soil.
 
-A True Giant who dies becomes a mountain, and that mountain wears down into soil in its turn. The giants
+A True Giant who dies becomes a mountain, and that mountain wears down into soil. The giants
 came after the land did. Sarric's people believe that
 [the first giant became all the land](../../../handouts/creation-sarric.md).
 
@@ -74,22 +93,23 @@ are three ways for it to get one.
    is born with it, and has as much power as that soul had. `[draft]` A soul taken this way was pledged to the comet,
    and the comet loses it.
 
-Every soul that goes to the comet leaves one fewer in the land. More parents have to choose between the
-second way and the third.
+Every soul that goes to the comet leaves one fewer in the land. More parents have to choose between breaking their own soul and eating someone.
 
 ### The child born without a soul
 
-`[Will, 12/26]` A child who gets no soul from the land, a parent or a meal is born without one. `[draft]` for the
+`[Will, 12/26]` A child who gets a soul in none of these three ways is born without one. `[draft]` for the
 details:
 
 - **As a baby** it is healthy, strong and quiet.
 - **As a child** it sleeps without dreaming. Other earth people wake with
   [memories from the land](lineages-and-afterlives.md) and know where the water is. This child has to be
   taught where the water is.
-- **Grown,** it is hungry all the time. When it eats a person, bones and all, it dreams that person's
-  memories for one night. Some of them go on killing people for the dreams. Others live quietly with
-  their families and ask everyone at breakfast what they dreamed.
-- **At death** its body rots in the ground where it lies.
+- **Grown,** it is hungry all the time. `[Will, 12/26]` If it eats a person, bones and all, it has that person's
+  memories forever. Some soulless giants go on killing people to get more memories. Others live quietly with their families and
+  ask everyone at breakfast what they dreamed.
+- **At death** its body rots in the ground where it lies. Any souls it has eaten go into the land.
+
+`[Will, 12/26]` A soul lasts forever, even after it is broken, eaten, or sent to the comet.
 
 ## 5. The giants' cattle
 
@@ -204,6 +224,5 @@ he sleeps without a dream. `[draft]` In northwest Musleheim he dreams again, bec
 
 ## 9. Open questions
 
-- `[OPEN]` In Maalm, Ammit eats the hearts that fail the judgment. How those souls reach the comet's pool
-  (§2).
+- `[OPEN]` When the comet made the first of the new dragons, and which living dragons are new (§2).
 - `[OPEN]` Where the celestials' souls came from.

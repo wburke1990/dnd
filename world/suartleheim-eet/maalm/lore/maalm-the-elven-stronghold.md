@@ -104,10 +104,8 @@ dead river whose flash floods the city still harvests (see
 **The oasis — green within, dead without.** **[settled]** Despite the desert, Maalm is
 **lush** — an **engineered oasis** fed by kilometres of **underground water
 infrastructure** (the cisterns and channels below) and **guano fertility.** Picture
-**manicured fruit trees a thousand years old, ancient vines smothering the brick
-facades, perfectly tended gardens in every home.** That standing canopy makes its **own
-cool, damp microclimate** — and with the **sea breeze** off the peninsula it keeps the
-city green where the land has no business being. So the green **stops abruptly at the
+**manicured fruit trees a thousand years old, old vines covering the brick facades, perfectly tended gardens in every home.** That standing canopy makes its **own
+cool, damp microclimate** — and with the **sea breeze** off the peninsula it keeps the city green. So the green **stops abruptly at the
 city's edge** (a "San Francisco" line): step past the gardens and the **dead,
 rain-shadowed desert** of [the drying of the valley](the-drying-of-the-valley.md)
 resumes at once. **Maalm is a human-made island of life in a dead land** — which is
@@ -149,7 +147,8 @@ the **Abyss tunnel-network that honeycombs Nila** ([house rules](../../../nila/l
   cistern-keepers' guards, and below it all the forbidden reaches of the **Abyss** — the
   deep tunnels themselves — and, at the bottom of them, **Ammit's tomb.** To approach a
   cistern is to approach the underworld. **[loose]**
-- `[settled]` **Ammit is dead — and stays dead.** **Bedraageon killed it** (a mutual
+- `[settled]` **Ammit is dead — and stays dead.** `[Will, 12/26]` This is her physical aspect; the one that
+  [judges the dead](../../../nila/lore/the-first-soul-and-the-giants.md#ammit) still stands at the scales. **Bedraageon killed it** (a mutual
   ending, [maalm-founding](maalm-founding.md)), and it lies **entombed** in the deep; there
   are **no sightings**, and the gods of Maalm being dead, it does **not** rise. The danger
   is the **tomb, not the god:** a warded, guarded Amseh burial at the bottom of the deep,
@@ -337,7 +336,7 @@ cuts both ways, admirable and damning at once.)*
 - **Maalm is the most ecologically sophisticated society in the world** — a genuine
   **circular economy:** nothing wasted, water and nutrients kept in cycle, terraces
   greening a desert. On its face, a **green marvel** an eco-PC would admire. **[settled]**
-- **…and it is enforced at knifepoint, and built on ruin.** That sustainability rests on
+- **The law is brutal and the land is spent.** That sustainability rests on
   **brutal law, a rigid caste,** and the fact that they **already exhausted their land** —
   Maalm clings to spent soil by sheer ruthless control. **Stewardship or desperation?** is
   the question to put to the table. **[settled]**
@@ -354,10 +353,9 @@ cuts both ways, admirable and damning at once.)*
   overfished waters, a comet-cycle climate swing, or the dragons/demons drawn to the
   [shifting hot spot](../../../nila/lore/campaign-overview.md) — would **starve Maalm.** A ready existential
   quest the eco-party would *care* about. **[loose]**
-- **The cautionary ghost underfoot.** Maalm is built **atop the [Amseh](amseh-dynasty.md),
+- **The Amseh tombs.** Maalm is built **atop the [Amseh](amseh-dynasty.md),
   whose own tombs record yields falling to zero before they collapsed** — a civilization
-  that died when its ecology failed. Maalm is **repeating the pattern on tireder land,**
-  and doesn't see it: a haunting parable for players who think in systems. **[settled]**
+  that died when its ecology failed. Maalm is **doing the same on land that is even more worn out.** **[settled]**
 - **What an eco-PC can do.** Defend the seabird colonies; expose or break the water caste's
   monopoly; broker (or sabotage) the guano trade; or decide whether Maalm is a **model
   worth protecting or a regime worth toppling.** Sarric's *"Restoring our Clean Kingdom"*

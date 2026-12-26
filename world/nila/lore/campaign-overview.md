@@ -245,8 +245,7 @@ hit as many as fit, not all of them every time.
     so **more resources and food production** — but less land.
 
   Land and food are effectively a zero-sum trade. This is fertile ground for the
-  no-easy-choices, anti-colonial resource-competition themes above: whoever wants
-  more land is wishing for everyone to have less to eat, and vice versa.
+  no-easy-choices, anti-colonial resource-competition themes above: a colder world has more land and less food, and a warmer one has less land and more food.
 **Regions & their mythologies** — `[OPEN — confirm/correct; decoded from the map
 names, strongly suggestive but unconfirmed]`:
 
@@ -282,8 +281,7 @@ before the next pass — see "The clock" above.)*
 **The through-line** (the campaign's shape): **complicity → recognition →
 choice.** The party works for Preem (Act 1: the tombs / name-gathering), gradually
 discovers what names and binding really *are* (the dream quest shows them what binding does), uncovers
-Preem's demon army, and is finally handed the **volcano-demon's true name** — and must
-decide what kind of power to be. *(Sandbox caveat: this is the through-line if they pull on it,
+Preem's demon army, and is finally handed the **volcano-demon's true name** — and must decide whether to use it. *(Sandbox caveat: this is the through-line if they pull on it,
 not a track they're forced down — see §4.)*
 
 **The ending image / choice:** the climax falls on **Moku Kurunatuka** — newest of the
@@ -303,7 +301,9 @@ also massacre the colonists is [Blackacre's](../../../characters/blackacre-dm-no
 **The comet at the end is pale.** `[idea]` The concluding comet fall is a white
 comet, and the beast it drops is white — a giant pegasus or a white dragon. It
 fulfills Musa's [Pale Horse](../../../handouts/revelation-6-pale-horse.md) prophecy: the
-pale rider arriving as a white winged beast, falling at the last pass.
+pale rider arriving as a white winged beast, falling at the last pass. `[Will, 12/26]` It may be a new
+dragon, made of the souls that failed the judgment, and evil
+([the first soul](the-first-soul-and-the-giants.md#the-old-dragons-and-the-new-ones)).
 
 **The closing poem (planned).** `[idea]` Walter de la Mare's **"Nod"** — the old shepherd
 folding his flock at nightfall — read over the very end: **the dragons returning, the

@@ -12,7 +12,7 @@ status: completed
 
 The Egyptian afterlife belief system evolved over approximately 3,000 years and changed dramatically between periods. The dream quest draws primarily from New Kingdom sources — the Book of the Dead, the Amduat, the Book of Gates — but the tombs in the Valley of the Kings reference all three major periods. Understanding the evolution helps you answer player questions consistently and adds depth to how you describe what the party encounters.
 
-The thing to understand: Egyptian afterlife belief was not a fixed system. It changed constantly, it contradicted itself, and different texts reflect different theological schools sometimes operating simultaneously. This is a feature, not a bug — it means you have enormous flexibility in how you present things at the table.
+The thing to understand: Egyptian afterlife belief was not a fixed system. It changed constantly, it contradicted itself, and different texts reflect different theological schools sometimes operating simultaneously. You have enormous flexibility in how you present things at the table.
 
 ---
 
@@ -146,7 +146,7 @@ The Egyptians understood the soul as multiple distinct components, not a single 
 | Sah | Spiritual body | Can interact with other spiritual beings in the afterlife. |
 | Shut | Shadow | A component of the soul, less understood. |
 
-**What this means for your campaign:** The Ren — the name — is the component that connects Egyptian soul theology directly to the Planar Binding mechanic. The wizard collects names. Names are power over souls. The dead man's true name appears in the sending stone reports alongside kings and gods. This is not accidental.
+**What this means for your campaign:** The Ren — the name — is the component that connects Egyptian soul theology directly to the Planar Binding mechanic. The wizard collects names. Names are power over souls. The dead man's true name appears in the sending stone reports alongside kings and gods.
 
 ---
 
@@ -220,10 +220,13 @@ Anubis places the heart (Ib) on one pan of the golden scales. The Feather of Ma'
 - **Heart lighter than or equal to the feather:** The soul is declared *maa-kheru* — "true of voice" — and admitted to paradise.
 - **Heart heavier than the feather:** Ammit devours the heart. The soul ceases to exist entirely. This is the "second death" — total annihilation, not punishment or hell.
 
+`[Will, 12/26]` **In Nila the soul survives.** Ammit is a great demon whose work is to pass judgment. A soul she
+eats is sent to the comet and made into a new dragon ([the first soul](../../../nila/lore/the-first-soul-and-the-giants.md#ammit)).
+
 Thoth records the verdict. The result is announced to the assembled gods.
 
 **Ammit:**
-Part lion (front), part hippopotamus (rear), part crocodile (head). She does not move until she moves. She has never once been disappointed — whatever she waits for always arrives eventually. She is not evil in the Egyptian conception — she is a function of justice. She destroys what cannot be redeemed.
+Part lion (front), part hippopotamus (rear), part crocodile (head). She is not evil in the Egyptian conception — she is a function of justice. She destroys what cannot be redeemed.
 
 ### After Judgment
 
@@ -321,12 +324,11 @@ Kethara remained in the valley. The gods did not.
 **Ammit and Maalm:**
 Ammit took up permanent residence in the ruins beneath what is now Maalm after a thousand years of condemned dead and the uneaten hearts of ten thousand innocent children. The founding of Maalm is directly connected to Egyptian afterlife mythology — Bedraageon fought the maddened devourer goddess and the city was built above them both.
 
-The party walks on ground where Ammit sleeps. Or sleeps and something else, now. This has not yet been made explicit to them.
+The Ammit who fought Bedraageon was her physical aspect, and it is dead in its tomb under the city. Her other
+aspect still stands beside the scales. The party has not been told this.
 
 **The dream quest as rehearsal:**
-The party shepherds one soul through a version of this journey. The campaign will eventually ask them to make decisions about binding, slavery, and the power of names on a much larger scale. Everything they experience in the dream quest — what it costs to be named, what it means to be bound, what Osiris weighs — is preparation for that decision.
-
-They don't know that yet.
+The party shepherds one soul through a version of this journey. The campaign will eventually ask them to make decisions about binding, slavery, and the power of names on a much larger scale. In the dream quest they see a soul named, bound and judged.
 
 ---
 
