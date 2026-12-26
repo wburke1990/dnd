@@ -33,7 +33,8 @@ elves arrived. `[draft]` for the details:
   [presses a hand to the rock](../../nila/lore/lineages-and-afterlives.md) before lying down to become stone.
   [Sarric](../../../characters/sarric.md) is a Firbolg, and his people have the same custom.
 
-`[OPEN]` Whether the island of Kuru is the body of the first of them.
+`[draft]` The giants used up the soil and went [south](../../suartleheim-eet/lore/the-southern-land.md) before the
+phoenix fell. Some of Kuru's mountains are their dead.
 
 ## The ruins of the first elves
 
@@ -85,13 +86,13 @@ elves arrived. `[draft]` for the details:
   it is the spear that killed [Gendel](gendel-and-gorne.md).
 - **The bulls.** Slabs carved with bulls stand around the mound.
 - **The white stone.** Their healer has a white pebble from the river that runs out of
-  [Nes](../encounters/grendels-mere.md). It floats. She puts it in a cup of water, and the sick person drinks the water. She keeps it in a box. When a
+  [Nes](../encounters/grendels-mere.md). It floats. She keeps it in a box. To treat someone, she puts it in a cup of water, and the sick person drinks the water. When a
   sick person is going to die, she opens the box and the pebble is gone.
 - **The stone in the wound.** The healers know that a piece of the phoenix's stone in his spear wound brought
   Gendel back to life. One of them told
   [the founder's men](the-knight-who-was-forgiven.md#2-the-lance) what to do.
 - They have [a song about a bird that burns](../../../handouts/the-old-english-phoenix.md#the-burning-lines-216-to-242).
-  The singer hums in one place, where the bird's name used to be.
+  The singer hums one word of it, where the bird's name used to be.
 
 ## Sources
 

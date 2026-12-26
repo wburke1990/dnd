@@ -115,6 +115,7 @@ All eleven hold the full text now.
 | [on ragnarok 1](on-ragnarok-1.md) | `reference` | Alan Gould, "Krakatoa" — an ancient scroll, Musa's ship's log of the night the star fell |
 | [ovid myrrha and adonis](ovid-myrrha-and-adonis.md) | `reference` | Metamorphoses X — a woman turns to a tree, the bark splits, a child comes out |
 | [psalm 91](psalm-91.md) | `reference` | Psalm 91 in the King James — incantation for Forbiddance, a warded sanctuary |
+| [purusha](purusha.md) | `reference` | Rig Veda 10.90, trans. Griffith — the gods divide the first being and make the world |
 | [ramses victory dijay](ramses-victory-dijay.md) | `reference` | Ramses III's victory inscriptions, opening on the bleeding star — the Tomb 3 inner chamber |
 | [recessional](recessional.md) | `reference` | Kipling, "Recessional" — lament over the drowned caldera of Lonka, placement open |
 | [requiem](requiem.md) | `reference` | R. L. Stevenson, "Requiem" — the inscription on Idris the Tide-Strong's watch-stone |

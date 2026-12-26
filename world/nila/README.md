@@ -10,6 +10,7 @@ The world itself: cosmology, history, rules, and the powers that span regions.
 
 | File | Status | What it is |
 |---|---|---|
+| [the first soul and the giants](lore/the-first-soul-and-the-giants.md) | `draft` | The one soul the world began with, how giants are born, and why they hate the dragons |
 | [campaign overview](lore/campaign-overview.md) | `reference` | The campaign design doc — goals, themes, the arc, and the open questions |
 | [demons and the hotspot](lore/demons-and-the-hotspot.md) | `reference` | The magma demon, the demon-people, and the deep cities of the Abyss |
 | [divination and sacrifice](lore/divination-and-sacrifice.md) | `reference` | How each region of Nila kills a beast and reads the answer, and what the omens cost |

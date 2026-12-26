@@ -22,7 +22,7 @@ status: reference
 
 ## The Comet Cycle
 
-Everything below hangs on one clock. Roughly every **~1,000 years** a comet passes
+Roughly every **~1,000 years** a comet passes
 and sheds matter onto **Nila** — a world *less dense than Earth, mostly water, and
 honeycombed with tunnels* (the Abyss is those tunnels, not a separate plane). Each
 pass drives volcanism and violent climate swings; on Nila **mutation runs fast**,
@@ -42,11 +42,9 @@ why Kuru's much later colonists had no idea a whole people still lived *below* K
 🔒 **A pass is not purely natural in its outcome — the event can be *controlled.*** The
 [First Foundation](the-first-foundation.md) (men and dragonborn — **and demons**) learned to channel
 a pass's volcanism into *controlled, land-building eruptions* — that is how Musleheim
-was raised from the sea — rather than a civilization-ending explosion. Who controls
-the event, and to what end, is the hidden lever beneath all the history below.
+was raised from the sea — rather than a civilization-ending explosion. The orders below fight over who controls the pass.
 
-**The hot spot.** `[settled]` The land-making is not random: it wells up from a single
-**migrating hot spot** — a Hawaiian-style locus of maximum heat, magic, and
+**The hot spot.** `[settled]` New land rises over a single **migrating hot spot** — a Hawaiian-style locus of maximum heat, magic, and
 land-generation that **dragons and demons both follow.** It sat first under **Lonka**
 (why the dragons gathered there, and why the Bleeding Star's dragon-vs-demon clash
 shattered *that* island), then drifted **southeast** — raising **Musleheim**, and now
@@ -62,6 +60,7 @@ Kuru's undying phoenix** (see [Kuru & the phoenix](../../kuru/lore/kuru-and-the-
 
 | Pass / event | When | What it did |
 |---|---|---|
+| *(the old world)* | *before ~6,000 ya* | *`[Will, 12/26]` Ordinary volcanoes make most of the land, then slow down. The world's one soul breaks into the souls of the giants and their kin. Giants live in the north until the soil wears out, then go south (see [the first soul and the giants](the-first-soul-and-the-giants.md)).* |
 | 1st — Creation | ~6,000 ya | Taniyn falls; the **island of Lonka** is made — the holy dragonborn homeland (later Jotunheim); the common ancestor seeds **nearly all** races: the **dragonborn** arise some time after and **most races descend from them,** while a few older lineages predate the dragonborn and don't descend from them (demons alone are the power apart; see the Manichean note). The **phoenix** falls on **Kuru**, an older island, and the first elves there worship it `[Will, 12/25]` (see [Kuru & the phoenix §2](../../kuru/lore/kuru-and-the-phoenix.md)). |
 | 2nd — **The Bleeding Star / Ragnarok I** | ~5,000 ya | Krakatoa-analog eruption ends the Amseh empire; **obliterates Golden Lonka into a caldera** (→ Jotunheim) and drives **Kalikhat** underground. `[Will, 12/25]` Most of the people of **Kuru** die, their religion dies out, and the phoenix turns to stone and sleeps. |
 | *(Maalm founded)* | *~4,100 ya* | *In the trough between passes — the world at its emptiest, before new land returns (see §IV).* |
@@ -88,9 +87,7 @@ Kuru's undying phoenix** (see [Kuru & the phoenix](../../kuru/lore/kuru-and-the-
 - **The first drop.** The comet's first pass drops a **primordial dragon, Taniyn,**
   out of the sky. She rests her wings, the earth rises to meet her, and she
   **turns herself into the island of Lonka** — the holy dragonborn homeland (now
-  **Jotunheim**; see [Lonka / Jotunheim](../../lonka/lore/lonka-jotunheim.md)). The
-  very first event in history is thus a *transformation*, the comet cosmology made
-  literal at the creation.
+  **Jotunheim**; see [Lonka / Jotunheim](../../lonka/lore/lonka-jotunheim.md)).
 - **The common ancestor.** Taniyn's children fill the world — first on the backs of
   literal dragons, later in dragonborn-crewed boats. Because mutation runs fast on
   Nila, those descendants diversify into the full sprawl of D&D species:
@@ -109,7 +106,7 @@ Kuru's undying phoenix** (see [Kuru & the phoenix](../../kuru/lore/kuru-and-the-
 
 ## II. The Amseh Dynasty — the rise and fall of the elven empire (~5,550–4,960 ya, ~590 years)
 
-The cautionary heart of the setting: **the elves are not the good guys.** The Amseh
+The Amseh
 empire grew rich extracting from others and called it trade — the colonial structure
 Maalm is later built on top of. *(Absolute dates are anchored to the firm fact that
 the Bleeding Star — Amseh III's Year 100 — fell ~5,000 years ago, then reckoned out
@@ -161,12 +158,12 @@ part of a thousand years, until Bedraageon.
 
 ## IV. The Founding of Maalm — just over four thousand years ago (~4,100 ya)
 
-> **The hinge of the timeline.** Maalm is founded in the trough of the Dark Age,
+> Maalm is founded in the trough of the Dark Age,
 > *before* the comet's ~4,000-ya return begins raising Musleheim and the new
 > islands. That ordering matters: Bedraageon searches an empty, land-poor world
 > and finds no other dragonborn **because the lands that will one day shelter
-> scattered survivors do not yet exist.** He is, in the cruelest sense, about a
-> century too early — the world starts to heal almost as soon as he's buried.
+> scattered survivors do not yet exist.** New land starts to
+> rise about a century after his death.
 
 - **Bedraageon's arrival.** A dragonborn wanderer named **Bedraageon** — a **master mariner** whose
   **one-of-a-kind, thirteen-berth** lashed voyaging ship (double Sam's six; see [technology &
@@ -225,9 +222,7 @@ draw their eyes back to the drowned homeland of **Lonka**, what they do about it
 
 ## VI. The Time of Troubles — the Crusader Age (~1,900 → ~1,000 ya)
 
-Wall-to-wall holy war, and fast. One act — the dragonborn's armed return to Jotunheim —
-**fractures the alliance that built the Peace,** and in the better part of a thousand years the
-cracks run their whole course: the breach between **men and demons,** the elves' secret order,
+The dragonborn's armed return to Jotunheim **ends the alliance that built the Peace,** and holy wars follow for almost a thousand years: the breach between **men and demons,** the elves' secret order,
 Kuru's revolt and its first crusades, down to the pass that ends the world.
 
 ### The Zealot Reconquest — the parting of men and dragonborn (~1,900 ya)
@@ -250,7 +245,7 @@ of men, dragonborn, and demons that raised the world has lost its dragonborn.
 *Source: [Lonka / Jotunheim](../../lonka/lore/lonka-jotunheim.md).*
 
 ### The breach with the demons — and the Second Foundation (~1,850 ya)
-With the dragonborn gone home, the old **demon alliance curdled:** the empire leaned harder on
+With the dragonborn gone home, the old **demon alliance failed:** the empire leaned harder on
 its demon-power, and the demons — **a power apart,** never the coalition's servants — grew
 from allies into a threat. The elven elite of Maalm answered — **fast, within a generation of the
 massacre.** They formed a **secret order** (true in-world name `[OPEN]`) **~1,850 years ago,**
@@ -286,7 +281,7 @@ and it is now **going mad.** Its next rebirth may come in the coming pass (§VII
 *Source: [Kuru & the phoenix](../../kuru/lore/kuru-and-the-phoenix.md).*
 
 ### The bad pass ends the age (~1,000 ya)
-The Troubles close as they began — with the comet. The most recent pass, **~1,000 ya, went
+The most recent pass, **~1,000 ya, went
 badly:** 🔒 the Second Foundation had infiltrated the First and **sabotaged its comet-handling,**
 turning a land-building event into catastrophe — **destroying the Muspel empire** and blanketing
 the continent in an **alchemical, mutating sickness.** Seas swing, islands come and go, and the
@@ -298,8 +293,7 @@ the **Long Present (§VII).**
 
 ## VII. The Long Present — the Muspel Empire's Fall & the Orc Wars (~1,000 ya → now)
 
-The most recent chapter of history, and the one the party lives inside. The deep middle built a
-world; this age is the long, violent aftermath of its breaking — plus the maritime traditions
+The most recent chapter of history, and the one the party lives inside. This age covers the thousand years since the Muspel empire fell, plus the maritime traditions
 that thread quietly through all of it down to today.
 
 - **The mutation & the Mini Dark Age (~1,000 → ~700 ya).** The bad pass comes down on
@@ -319,8 +313,7 @@ that thread quietly through all of it down to today.
   Muspel colony*, whose phoenix-faith had reasserted once the bad pass freed it from Musleheim's domination of the archipelago. Risen
   again, Kuru turned its **Order of Sunne** on Musleheim: the **reconquest is its second
   great crusade,** after the dark times of the orc wars (its first was on Kalikhat, §VI).
-  The orcs are beaten back from most of their holdings — and the irony is total: **Kuru,
-  the empire's own ancient rebel colony, now leads the conquest of its old homeland.**
+  The orcs are beaten back from most of their holdings. **Kuru, once a Muspel colony, now leads the conquest of Musleheim.**
 - **The half-orc Annibel/Hannibal (recent).** A **half-orc warlord**, modeled on Hannibal, led her
   own people in arms against the colonizers. She won an early victory at **Lake Trasimene**, made a
   **sea-crossing** that put her army ashore on the Kuru mainland, and raided there for

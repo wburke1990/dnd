@@ -77,9 +77,10 @@ Brauron:
 
 ## A note on canon
 
-**The giants killed a god.** It is the only story in
-which the [True Giants](../../../nila/lore/lineages-and-afterlives.md) kill anything.
-`[OPEN]` why they killed this god, and whether it happened more than once.
+**The giants killed a god.** It is the only god the [True Giants](../../../nila/lore/lineages-and-afterlives.md) are known to have killed.
+`[Will, 12/26]` They hate the dragons because the souls of the dragon people go to the comet when they die,
+and fewer giants are born ([the first soul and the giants](../../../nila/lore/the-first-soul-and-the-giants.md)).
+`[draft]` A few giants lived where the god fell, and those few killed it.
 
 ---
 
@@ -237,7 +238,7 @@ his neighbors in their own domains.
 
 ## Who is at the tree
 
-The Writ have already left the tree. The party met them on the path.
+The Writ have already left the tree.
 
 **[Cassia Roan](../../../../characters/the-second-hand.md) and the Second Hand reach the
 tree on the morning of day two** `[Will, 12/12]`. All four signed as quarry and walked

@@ -12,7 +12,7 @@ sheet stays the player's. Moved out of the sheet 8/16.
 
 ## The camp
 
-The camp is what Sarric ran from. He set a fire that killed people he had not meant to
+Sarric ran from the camp. He set a fire that killed people he had not meant to
 kill, and he left. He has continued doing good work since, and the good work is real. He
 has also never spoken about the camp to anyone.
 
@@ -23,16 +23,16 @@ then have nobody answer him.
 The confession in its simplest form: *"I set a fire and I heard screaming and I didn't go
 back."*
 
-Whether he arrives at that simplicity on his own is up to Jeremy.
+Jeremy decides whether Sarric says it that plainly.
 
 [Jasper](jasper-dm-notes.md) may not know about the camp. If he doesn't, the Hall is where
-he finds out, in front of Osiris, with no chance to react privately.
+he finds out, in front of Osiris.
 
 ---
 
 ## The wanted posters `[Will 8/16]`
 
-Run the wanted status as a live thread rather than a piece of backstory. The poster shows
+Use the wanted posters during play. The poster shows
 a cloaked figure with bees around him, and Sarric carries the hive everywhere, so anyone
 who has looked at the poster will know him.
 
@@ -44,7 +44,7 @@ who has looked at the poster will know him.
   ([the Company](../world/nila/lore/the-company.md)), so the magistrates holding his poster
   are the ones who license the mine at
   [Haals](../world/suartleheim-eet/raand-copaa/encounters/the-haals-runoff.md).
-- `[OPEN]` Who is actually still looking, and how hard. A standing bounty, a single
+- `[OPEN]` Who is still looking for him. A standing bounty, a single
   surviving relative, or a filed paper nobody has read in years — pick before the party
   can investigate it.
 - `[OPEN]` Whether anyone from the camp survived, and whether Jeremy wants that.
@@ -62,15 +62,18 @@ ancient river bank in the tombs.
 It comes back at
 [Haals](../world/suartleheim-eet/raand-copaa/encounters/the-haals-runoff.md): the mountain
 the Company is cutting into is firbolg dead, and Sarric and [Pax](pax-dm-notes.md) dream
-it harder the closer they get. Sarric has his people's word for what is happening and Pax
+it more often the closer they get. Sarric has his people's word for what is happening and Pax
 does not, so Sarric can name it and be casual about it while Pax reads it as the Green
 Revelation.
+
+`[Will, 12/26]` On Moku Kurunatuka and in most of Musleheim he sleeps without a dream, because the dead
+there have gone to the comet
+([the first soul and the giants](../world/nila/lore/the-first-soul-and-the-giants.md) §7).
 
 ---
 
 ## Campaign connections
 
-- The organization connects to the campaign's land destruction and volcanism themes.
 - His hatred of the wealthy who destroy land for profit puts him in conflict with Preem
   once that operation is understood, and with the
   [Company](../world/nila/lore/the-company.md) before that.

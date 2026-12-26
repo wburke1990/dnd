@@ -107,9 +107,8 @@ Two flavors, many kin within each:
 
 **Earth — become the land.**
 - **True Giants** are too large to scatter; a dying giant lies down and becomes
-  a ridge, a peak, a massif. **The mountains are the giant dead.** This is the
-  Norse **Ymir** myth — the world built from the first giant's body — played
-  straight, the "new creation story" of the world. `[OPEN — reconcile with
+  a ridge, a peak, a massif. **Some of the mountains are the giant dead.** `[Will, 12/26]` Ordinary volcanoes
+  made most of the land before there were giants ([the first soul](the-first-soul-and-the-giants.md) §3). Giants becoming mountains is the Norse **Ymir** myth, in which the world is built from the first giant's body. `[OPEN — reconcile with
   `[Lonka / Jotunheim](../../lonka/lore/lonka-jotunheim.md)`.]`
 - **Giant-kin — the beautiful relatives (Firbolgs, Sarric)** are the smaller
   earth-branch: they disperse into the mountain's life — the meadow, the
@@ -142,9 +141,12 @@ Two flavors, many kin within each:
 
 ### The cycle — how the nameless are made
 
-**Returning to the world is not an ending; it is the supply.** The body goes
-into the land as material. The soul goes back into a **common stock**, and new
-nameless are drawn from it. Same cloth, distinct people — a new giant is made
+`[Will, 12/26]` This is about the earth people. Demons and the weather-people are beings of chaos and have no
+souls. The souls of the earth people are all pieces of one first soul, and the number left in the land is falling, because the souls of the dragon people go to the comet. How giants are born when the land has none
+to give is in [the first soul and the giants](the-first-soul-and-the-giants.md).
+
+**New earth people are made from the dead.** The body goes
+into the land as material. The soul goes back into a **common stock**, and new souls are drawn from it. Same cloth, distinct people — a new giant is made
 of what the old giants were, and is nobody who came before.
 
 **They reproduce ordinarily.** Bodies are conceived and born the usual way;
@@ -164,7 +166,7 @@ side by side and neither is the good one:
 bound because there is no persistent individual for a true name to fasten to.
 So the transformation that made dragon-people out of earth stock (§4) did not
 only install a destination — it produced **the thing that can be owned.**
-Being seizable is the scar left by being cut out of the world. Preem's entire
+Dragon people can be bound by name because their souls no longer return to the world. Preem's entire
 business rests on an operation performed on the ancestors of his stock five
 thousand years ago.
 
@@ -272,8 +274,7 @@ returning to the mountain — which means he stops being part of **the stock his
 people are drawn from** (§5). Sarric's dead and Sarric's unborn are the same
 stone, and pledging removes him from the supply. He would be saved out of his
 people rather than with them, and he would go from a man nothing can fasten to
-into a man who can be named and held. **The whole thesis inside one character's
-decision**, offered by the man on his way to destroy his people.
+into a man who can be named and held. Musa makes the offer on his way to destroy Sarric's people.
 
 **That is a third position on the consent axis**, which had two. Aniess had it
 **done to her**; Pax **chooses** freely; Sarric would be **offered** it, on the
@@ -282,7 +283,7 @@ free. `[OPEN]` whether Musa understands that what he is offering costs what it
 costs.
 
 `[OPEN]` Whether the covenant **happened**, or is a story the dragon people tell
-about a thing that was done to them. The second is crueller and fits better.
+about a thing that was done to them. The second is the current preference.
 
 **What survives is memory, not the person.** A soul cut from cloth that was
 other people carries their residue — scraps of lives reaching back thousands
@@ -299,10 +300,10 @@ recording the one thing their afterlife does not preserve.
 Sarric's fight follows from all this, and is worse than it first looks: the
 mountain is his dead and his **unborn** — the stock new Firbolgs
 are drawn from. The Company gutting a mountain at
-[Haals](../../suartleheim-eet/raand-copaa/encounters/the-haals-runoff.md) is butchering ancestors
+[Haals](../../suartleheim-eet/raand-copaa/encounters/the-haals-runoff.md) is cutting up his ancestors
 and destroying the material his people are made out of. His belief that
 "the world feels pain when it is hurt" ([sheet](../../../characters/sarric.md)) is
-fact, and the crime is closer to sterilization than to desecration.
+fact, and the mining also reduces the number of Firbolgs who can be born.
 
 `[Will 7/29]` **And there is an older crime under the Company's.** The earth-kin are the
 region's displaced first people: at [Suartleheim Eet](../../suartleheim-eet/raand-copaa/lore/the-fallen-gnome-kingdom.md) the
@@ -316,9 +317,7 @@ Invasions, and Neanderthal replacement (partial, with admixture — the replaced
 elsewhere).
 
 **Does Sarric know?** Yes. His people know what they are, have a word for it,
-and raise children expecting it. It is unremarkable to him — which is the good
-version, because he can be casual about something the rest of the party finds
-staggering.
+and raise children expecting it. He talks about it casually.
 
 ## 6. Cross-lineage children choose — and Pax
 
@@ -359,9 +358,7 @@ see [jasper-dm-notes](../../../characters/jasper-dm-notes.md)).
 The reveal: the eco-warrior who *looks* most like living stone, standing beside
 friends who will dissolve into the land (Sarric) or choose it (Pax), is the
 **one who gets hauled up to the sky to be judged** — cut off from them at the
-end. It rhymes with his whole wound, the survivor's guilt of *"I lived,
-everyone else didn't"* — always the one left apart. A long fuse: plant it
-early, pay it off once, late.
+end. His sheet has the survivor's guilt of *"I lived, everyone else didn't."* Mention his lineage early, and reveal the judgment late in the campaign.
 
 ## 8. Cave paintings / hand-stencils — placement
 
@@ -416,7 +413,7 @@ chosen vs. inflicted:**
   **authors his own** via the tall-tales-become-canon mechanic
   ([roster](../../../characters/party-roster.md)) — the "already has his."
 
-## 11. Dreaming — one road, two faces
+## 11. Dreaming
 
 **The rule is set in
 [Demons, the Hotspot & the Deep Cities](demons-and-the-hotspot.md): a dream is
@@ -429,8 +426,7 @@ What this section adds is the **shape**. There is one road with two faces —
 the dead travel it as the river of stars, the living walk it in the flesh as
 the Abyss tunnels — and the road itself runs **down through the deep and out
 to the sky** (§4). So which face a sleeper brushes follows which stretch of
-that road their dead are bound for. Same country either way. Different door
-into it.
+that road their dead are bound for.
 
 - **Dragon people brush the star face** — images, a road, a self travelling
   it, other people's faces. Their dead are carried up the road's far end to
@@ -475,7 +471,7 @@ one-sided sleeper anywhere on it. **A Firbolg who touches the tunnel face
 every night can be carried up the river of stars** — a stretch of road he has
 never brushed, on the same road he has been brushing all his life. It works.
 
-Never use this rule to lock a player out of a dream. It exists to make the
+Never use this rule to lock a player out of a dream quest. It exists to make the
 al Qahtani children's exclusion mean something — they are the exception, and
 they are the exception precisely because everyone else at the table gets in.
 
@@ -510,10 +506,8 @@ sleeping.** Not summonable, not searchable, not askable. A player cannot look
 something up, and a character cannot try. They take a long rest somewhere, and
 if a life was lived there, the land may hand over a piece of it.
 
-This is the governor. Two PCs who dream true things is an information faucet
-pointed straight at the plot, and tying it to **place** puts the tap entirely
-in the DM's hand: you decide which grounds have anything to say. It also turns
-a grave-robbing campaign into one where **the land occasionally testifies** —
+Two PCs have true dreams. Because the dreams depend on **place**, the DM decides where they happen. It also turns
+a grave-robbing campaign into one where **the land sometimes gives a sleeper a memory of someone who lived there** —
 which means Pax's theology is accidentally correct, and neither he nor anyone
 else can prove it.
 
@@ -521,6 +515,9 @@ Give the fragment as **someone's ordinary day**, never as a briefing. No
 context, no dates, no names the sleeper could use, and nothing that resolves
 into narrative. The dreamer gets a floodplain in the sun and a job of work,
 and has to decide for himself whether it means anything.
+
+`[Will, 12/26]` On Moku Kurunatuka and in most of Musleheim the dead have gone to the comet, and Sarric
+sleeps there without a dream ([the first soul](the-first-soul-and-the-giants.md) §7).
 
 Good ground for it: [Haals](../../suartleheim-eet/raand-copaa/encounters/the-haals-runoff.md) before the
 mountain was opened; any dig site the party works, reaching back to the

@@ -15,7 +15,7 @@ design doc, and [the atlas](world/nila/lore/nila-atlas.md) for where places are.
 | [kuru](world/kuru/README.md) | 14 | The NE landmass, the Order of Sunne and the phoenix. |
 | [lonka](world/lonka/README.md) | 6 | Jotunheim, the dragonborn origin and the Bleeding Star. |
 | [musleheim](world/musleheim/README.md) | 5 | The fire island: the Muspel empire and the orc wars. |
-| [nila](world/nila/README.md) | 26 | The world itself: cosmology, history, rules, and the powers that span regions. |
+| [nila](world/nila/README.md) | 27 | The world itself: cosmology, history, rules, and the powers that span regions. |
 | [suartleheim-eet](world/suartleheim-eet/README.md) | 1 | The SE landmass, and the campaign's home ground. |
 | [suartleheim-eet/brauron](world/suartleheim-eet/brauron/README.md) | 12 | The peach town, the game preserve and the hell-tree. Off the map, on the coast north of Raand. |
 | [suartleheim-eet/maalm](world/suartleheim-eet/maalm/README.md) | 34 | The conquest-city and the Valley of the Kings. Played out. |
@@ -128,6 +128,7 @@ The world itself: cosmology, history, rules, and the powers that span regions.
 
 | File | Status | What it is |
 |---|---|---|
+| [the first soul and the giants](world/nila/lore/the-first-soul-and-the-giants.md) | `draft` | The one soul the world began with, how giants are born, and why they hate the dragons |
 | [campaign overview](world/nila/lore/campaign-overview.md) | `reference` | The campaign design doc — goals, themes, the arc, and the open questions |
 | [demons and the hotspot](world/nila/lore/demons-and-the-hotspot.md) | `reference` | The magma demon, the demon-people, and the deep cities of the Abyss |
 | [divination and sacrifice](world/nila/lore/divination-and-sacrifice.md) | `reference` | How each region of Nila kills a beast and reads the answer, and what the omens cost |
@@ -408,6 +409,7 @@ Sailing, weather, fleets and what lives in the water.
 | [on ragnarok 1](handouts/on-ragnarok-1.md) | `reference` | Alan Gould, "Krakatoa" — an ancient scroll, Musa's ship's log of the night the star fell |
 | [ovid myrrha and adonis](handouts/ovid-myrrha-and-adonis.md) | `reference` | Metamorphoses X — a woman turns to a tree, the bark splits, a child comes out |
 | [psalm 91](handouts/psalm-91.md) | `reference` | Psalm 91 in the King James — incantation for Forbiddance, a warded sanctuary |
+| [purusha](handouts/purusha.md) | `reference` | Rig Veda 10.90, trans. Griffith — the gods divide the first being and make the world |
 | [ramses victory dijay](handouts/ramses-victory-dijay.md) | `reference` | Ramses III's victory inscriptions, opening on the bleeding star — the Tomb 3 inner chamber |
 | [recessional](handouts/recessional.md) | `reference` | Kipling, "Recessional" — lament over the drowned caldera of Lonka, placement open |
 | [requiem](handouts/requiem.md) | `reference` | R. L. Stevenson, "Requiem" — the inscription on Idris the Tide-Strong's watch-stone |

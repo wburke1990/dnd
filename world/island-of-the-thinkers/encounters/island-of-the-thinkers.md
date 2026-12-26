@@ -28,6 +28,9 @@ an island covered in stone statues. One tree stands at the middle of it.
 seated figures on the cliffs and the beaches, facing the sea, knees higher than a standing
 man.
 
+`[Will, 12/26]` They were ordinary people whose ancestors had grown huge on another island, and they are
+unrelated to the [True Giants](../../nila/lore/the-first-soul-and-the-giants.md).
+
 **Over centuries the people got smaller.** There was little to eat on the island and each
 generation was shorter than the one before. They kept carving at their own height, and
 they kept carving further inland.
@@ -52,8 +55,7 @@ pose every time: seated, head bowed, arms folded.
 ## The tree and the garden
 
 The island was forested once and one tree is left, at the top of the hill at the center. A
-tended garden grows around its roots, and a cistern holds water. Nothing else on the island
-is growing.
+tended garden grows around its roots, and a cistern holds water. The rest of the island is bare soil.
 
 ---
 
@@ -99,7 +101,7 @@ the garden. He does not give up the tree. His stat block, his lines and the figh
 
 ## The door in the hill  `[played — session 14]`
 
-The party went to the cistern for water and found the door from there. It took work to get open — they pulled moss and dirt off the hillside.
+The party went to the cistern for water and found the door from there. They pulled moss and dirt off the hillside to open it.
 
 > *From inside, looking back, the door you opened is cut into a much larger door. Nothing
 > on the outside of the hill shows the larger one.*
@@ -167,6 +169,6 @@ horizon, and then it is gone.
 >
 > *The sea where the island was is empty.*
 
-**Do not explain it.** The comet cycle is not named for the party until much later. **Pax
+**Do not explain it.** The party learn about the comet cycle much later. **Pax
 says the world is flat** ([his notes](../../../characters/pax-dm-notes.md)); he watched
 the island sink and the dragon rise out of the water.

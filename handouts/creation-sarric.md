@@ -8,7 +8,8 @@ status: reference
 *The story Sarric's people — the Firbolgs, the small kin of the giants — tell
 about how the world was made. Real-world root: the Norse **Ymir**, the world
 built from the body of the first giant. This is the version Sarric was raised
-on. Lineage: the nameless, earth (see
+on; for how the land was made, see
+[the first soul](../world/nila/lore/the-first-soul-and-the-giants.md). Lineage: the nameless, earth (see
 [lineages & afterlives](../world/nila/lore/lineages-and-afterlives.md) §5).*
 
 ---

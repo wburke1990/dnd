@@ -47,9 +47,9 @@ that the phoenix chose it, and that it has a right to rule the world.
 ## 2. The Fall — how the phoenix came to Kuru
 
 `[Will, 12/25]` **The island is older than the phoenix.** Kuru was already there when the
-sky gods came, and the **phoenix-stone fell on it.** `[OPEN]` What made the island. One
-choice is that it is the body of an ancient giant, because
-[giants become mountains when they die](../../nila/lore/lineages-and-afterlives.md).
+sky gods came, and the **phoenix-stone fell on it.** `[Will, 12/26]` Ordinary volcanoes made most of
+the old land on Nila ([the first soul](../../nila/lore/the-first-soul-and-the-giants.md) §3). `[draft]` Kuru is
+one of those old lands, and some of its mountains are dead giants.
 
 `[Will, 12/25]` **The first religion of the phoenix died out,** and the god slept until Gendel's time.
 `[draft]` for the details:
@@ -119,21 +119,16 @@ Kuru): they are **converts who have replaced nearly all of their bodies with the
   dying god's confusion, relayed as holy war by priests who can no longer tell.
 - **Mortality through transformation, at two scales.** The phoenix cheats death by
   burning and rising; the warforged cheat it by **becoming the imperishable stone.**
-  Both pay the same price in the same coin — **the self.** Kuru's whole theology is
-  *we will not die* — and underneath it, *but we will not be ourselves.*
+  Both pay the same price in the same coin — **the self.** The
+  Church teaches that its members will not die. The warforged lose their identities.
 - **The rot underneath.** `[settled]` The conversion is **never complete** — the
-  **biological pieces that remain still decay, only slowly.** So the **oldest
-  warforged are walking reliquaries of their own corpse:** imperishable god-stone
-  laced with **rotting scraps of the human flesh they used to be,** held together
-  past every natural end. The longer one has "lived," the more it is **dead matter
-  wearing a god's stone** — immortality you can *smell.*
+  **biological pieces that remain still decay, only slowly.** The **oldest
+  warforged** are mostly god-stone, with **some rotting flesh left inside,** and they smell of it.
 - **Puppet or person?** `[OPEN]` At the far end of conversion — most flesh gone,
   identity gone, the god's voice loudest — **it is unclear whether the oldest
   warforged are still independent beings (and so independent enemies), or merely
-  puppets of the phoenix godstone** speaking through them. The same uncertainty that
-  hangs over the god (§4) hangs over its eldest priests: is anyone *home,* or is it
-  all the stone now? A live question for any scene with one — can it be reasoned
-  with, turned, freed? Or is "it" just the mad god's mouth?
+  puppets of the phoenix godstone** speaking through them. Decide before a scene with one whether the party can reason with it,
+  turn it or free it.
 
 ### The path of wounds — how a warforged is made
 
@@ -194,9 +189,8 @@ the **magma-demons** are the **two opposed primordial powers** of Nila, and **ev
 comet pass is their contest** — slow magma **flows out and builds land,** a fast clash
 **explodes** (the Manichean Ragnarok frame; [overview §5](../../nila/lore/campaign-overview.md),
 [Lonka — Jotunheim](../../lonka/lore/lonka-jotunheim.md)). The phoenix is a **sky-beast of fallen
-star;** the demons are the **fire from below.** Its hatred is **structural — written
-into what the stone is:** **sun-fire against under-fire,** the sky's champion against
-the deep's, demons being **a power apart** from everything comet-descended. 🔒 There may
+star;** the demons are the **fire from below.** Its hatred is **part of
+the stone,** because demons are **a power apart** from everything comet-descended. 🔒 There may
 also be a **personal** edge: in some past pass a magma-demon nearly **won its Ragnarok**
 and **maimed the phoenix** — and, fittingly for a god losing its memory (§4), **the one
 thing it never forgets is the hatred,** long after it has forgotten the wound. `[OPEN]`
@@ -223,7 +217,7 @@ originals.** Even [Aniess](../../../characters/aniess.md) — an Order operative
 exactly what a lost brethren is worth — would be **stunned** to learn his number.
 
 `[settled]` The names follow a fixed **alphanumeric, license-plate format** — the
-name spelled with digits standing in for letters (A→4, E→3, I→1, O→0, S→5). Twenty
+name spelled with digits standing in for letters (A→4, E→3, I→1, O→0, S→5). Twenty-one
 of the old guard, verbatim:
 
 | Designation | Name |
@@ -335,8 +329,7 @@ bearers power and a god's guidance; the bearers gave the god worship, continuity
 and hands in the world. But **over the ages it has turned parasitic.** As the
 phoenix declines (§4), it **takes more than it gives** — drawing the memory, will,
 and self out of its faithful to shore up its own failing mind. The hive no longer
-serves its members; **the members feed the hive,** and the hungriest, maddest god
-on Nila is at the center of it, eating its own church by degrees.
+serves its members; **the phoenix takes memory and will from its members.**
 
 This is the **Names & Ownership thesis at its bleakest** ([overview §2](../../nila/lore/campaign-overview.md)):
 the worshippers of Kuru are being **owned and remade** — not by a conqueror with a
@@ -376,8 +369,7 @@ no other faith knows.
 brethren who falls abroad and is not recovered is a **permanent subtraction from the
 god,** stone that can never be reworked into a new convert. So the Church is under
 enormous pressure to **find its dead and bring them home — repatriating the bodies
-so the stone can be reclaimed and a new warforged made.** A fallen brother is less
-mourned than **inventoried.** *(This is exactly why [Aniess](../../../characters/aniess.md)
+so the stone can be reclaimed and a new warforged made.**  *(This is exactly why [Aniess](../../../characters/aniess.md)
 is so eager to "deliver the Warforged to Kuru for glory": returning a lost brethren
 is returning precious, finite godstone — [party roster](../../../characters/party-roster.md).)*
 
@@ -419,11 +411,11 @@ with no god's voice in their heads.**
   Cut off and dying, far from the godstone, he **fused with the mist** to outlast his
   flesh — which **drowned the god's voice** and severed him from the hive: **a crusader
   who can no longer hear the god he crusades for,** fighting
-  a holy war, alone, for a silence. `[settled]` And
+  the holy war alone. `[settled]` And
   he **never stopped fighting.** He turns the city's curse into
   a weapon — **using the mist to kill demons** (it devours even them) — **still waging
-  the crusade that died around him,** a holdout who never got word the war was lost,
-  like the Japanese soldiers who kept fighting WWII for decades after it ended. After
+  the crusade that died around him,** a holdout who never got word the war was lost.
+  The real-world model is the Japanese soldiers who fought on for decades after WWII. After
   so long alone in the fog he is **completely off his rocker,** so his drives tangle:
   a **mad holy warrior** still slaughtering Kalikhat's demons, and a trapped **Mordeth**
   who eyes any passing party as a possible way out.
@@ -461,7 +453,7 @@ of it** — not that Axiom exists, not that a whole island of her kind lives on
 Punt, not that she is the **first snake-person ever made outside it.** Out in the
 wider world her nature is a true secret: there is no one to recognize her, because
 there are no others. A meeting with Axiom is a planned, loaded reveal — the man
-whose notes stole her self, living quietly on the island her people never leave.
+whose notes the Order used to change her, living quietly on the island her people never leave.
 *(He is himself one of the dispersed "Warforged Crusaders" research sect — a lost
 brother the party is, separately, nudged to "deliver to Kuru for glory.")*
 
@@ -478,9 +470,7 @@ snake-island variant being the very path the Order weaponized into the
 
 **Why it matters thematically:** the independents are living proof that
 transformation can be **chosen without being owned** — they took the same bargain
-the hive took, but kept *themselves.* They are the campaign's clearest argument
-that the redemptive, **self-chosen** transformation ([overview §3B](../../nila/lore/campaign-overview.md))
-is *possible* — the road not taken by the Church of Sunne.
+the hive took, but kept *themselves.* 
 
 ---
 
@@ -558,8 +548,7 @@ A Kuru-eye view; the master timeline is [world-history-timeline.md](../../nila/l
   demons** (turning the godstone's standing **hatred of demons** into holy hatred, §3). A
   **second wave** went back for **all of it at once** — to **repatriate the warforged dead
   and reclaim their finite godstone** (§3), avenge the disaster, and 🔒 **steal Kalikhat's
-  own god-stone.** *The colonial thesis at its most literal: sailing abroad to carry home
-  your dead and a rival people's god.* One failed colony — **a Jamestown that never came
+  own god-stone.**  One failed colony — **a Jamestown that never came
   home** — left the mad mist-warforged **Vigil (V1G1L)** still haunting its ruins (§3,
   *Outside the hive*).
 - **The bad pass (~1,000 ya).** Second Foundation sabotage; orcs born on Musleheim;
@@ -636,8 +625,7 @@ A Kuru-eye view; the master timeline is [world-history-timeline.md](../../nila/l
     Kuru colonies,** but have **grown far more powerful — especially as the tide of the
     orc wars turned against Kuru** — and are now **client-states more than colonies:**
     they fight alongside Kuru but **on their own terms, not under its thumb,** and the
-    worse Kuru's setbacks, the **more leverage they gain** — **Zama (above) is the
-    clearest single turn of that screw for Noku.** *(Moku Kurunatuka is the
+    worse Kuru's setbacks, the **more leverage they gain** — **Noku gained the most, from winning at Zama (above).** *(Moku Kurunatuka is the
     [Second Foundation](../../nila/lore/the-second-foundation.md)'s secret finale ground — its growing
     autonomy is part of how that control stays hidden; [overview §6](../../nila/lore/campaign-overview.md).)*
 
@@ -668,7 +656,6 @@ more of its memory. `[OPEN]` Whether this pass brings a rebirth (§7).
 
 - `[Will, 12/25]` **The first religion of the phoenix died out** after the Bleeding Star, and the god
   slept until ~2,000 years ago (§2).
-- `[OPEN]` **What made the island of Kuru**, and whether giants had a part in it (§2).
 
 - `[OPEN]` **Do the Order's clergy know their god is a comet-beast?** (§3, §4) — and
   how much of the madness is hidden vs. denied.
