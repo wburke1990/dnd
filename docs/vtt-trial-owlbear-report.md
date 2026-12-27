@@ -1,0 +1,176 @@
+# VTT trial: Owlbear Rodeo — report (phase 1)
+
+Phase 1 covered what could be done without an account, money, installs or
+open ports: web research, the pilot data built from the repo, and a draft
+extension. Each finding below is marked **[verified]** (checked against a
+source on 27 Dec 2026), **[unverified]** (seen only in a search summary or
+third-party page), or **[phase 2]** (needs a live room to measure). The brief
+is [vtt-trial-owlbear.md](vtt-trial-owlbear.md).
+
+docs.owlbear.rodeo and owlbear.rodeo refused automated fetches, so SDK facts
+come from the SDK source on GitHub, and plan facts from third-party pages.
+
+## Cost and plan limits
+
+- Three tiers: Nestling (free), Fledgling ($3.99 a month, $3.33 billed
+  yearly), Bestling ($7.99 a month, $6.66 billed yearly). **[verified]**
+  [rollquest.io comparison, checked Oct 2026](https://www.rollquest.io/compare/owlbear-rodeo-alternative)
+- Storage and rooms: Nestling 200 MB and 2 rooms; Fledgling 5 GB and 10
+  rooms; Bestling 10 GB and 25 rooms. **[unverified]**
+  [needamap.app](https://needamap.app/owlbear-rodeo-battle-maps). An older
+  official post gave 100 MB free
+  ([blog](https://blog.owlbear.rodeo/state-of-the-rodeo-lets-talk-about-subscriptions)).
+- Largest upload: 25 MB and 67 megapixels per image on the two lower tiers,
+  50 MB and 144 megapixels on Bestling. **[unverified]** (same page;
+  [144 MP came in 2.3](https://blog.owlbear.rodeo/owlbear-rodeo-2-3-release-week-day-1/)).
+- Players per room and scenes per room: the sources checked give no cap. **[unverified]**
+- The repo's `maps/` folder holds 46 maps. Brauron.jpg is 2048 × 2048. All of
+  them would likely fit in 200 MB, but the free tier's 2 rooms means one room
+  per campaign. Fledgling ($3.99 a month) is the likely plan.
+
+## Speed
+
+- Owlbear 2.3 (Oct 2024) moved drawing to a WebAssembly renderer that only
+  draws what is on screen. The release post shows a 1,000-item scene and 100
+  animated tokens using about 130 MB of memory and 64 MB of graphics memory.
+  **[verified]** [blog, 2.3 day 2](https://blog.owlbear.rodeo/owlbear-rodeo-2-3-release-week-day-2/)
+- Load time and frame rate with 30 tokens and a second player: **[phase 2]**.
+- 20 dice rolls in a few seconds: **[phase 2]**. Owlbear's Dice extension runs
+  a 3D physics simulation on every player's computer, which is the same
+  approach that slowed Roll20. Turning the animation off: **[phase 2]**.
+
+## What the SDK can and cannot do
+
+Source: [owlbear-rodeo/sdk on GitHub](https://github.com/owlbear-rodeo/sdk),
+`src/api` and `src/types`. **[verified]**
+
+Can:
+
+- Read, add, change and delete items in the open scene
+  (`OBR.scene.items`), with a change listener. Item types include Image,
+  Shape, Text, Label, Line, Path, Curve, Light and Wall.
+- Store data on each item, the scene, the room and the player as metadata.
+  Room metadata is limited to 16 kB **[unverified]**; item and scene limits
+  were not found.
+- Set the grid (type, scale, colour) and the fog (filled, colour).
+- Tell the GM from a player (`OBR.player.getRole()`).
+- Upload images and scenes (`OBR.assets.uploadImages`, `uploadScenes`) and let
+  the GM pick from earlier uploads (`downloadImages`).
+- Send messages between players' copies of an extension (`OBR.broadcast`).
+
+Cannot:
+
+- Open, switch or list scenes. The GM changes scene by hand. The draft
+  extension works round this: it stores the party's tokens in room metadata,
+  the GM opens the next scene, and the extension places the party there.
+- Be driven from outside a browser. There is no server or REST API; every
+  call runs inside an extension page loaded in the GM's browser.
+
+An outside agent can still drive a room by having the extension open a
+WebSocket to a service the agent runs. The draft does this with
+`ws://127.0.0.1:8765`. Chrome 142 and later ask the user before a page may
+reach localhost ([Chrome blog](https://developer.chrome.com/blog/local-network-access)),
+and a cross-origin iframe also needs the embedding page to allow it
+([Microsoft Edge docs](https://learn.microsoft.com/deployedge/ms-edge-local-network-access)).
+Phase 2 tests whether Owlbear's extension iframe allows it. If it does not, the
+fallback is a relay hosted on the internet over `wss://`. Testing this is
+**[phase 2]**.
+
+The scripted round (move a token, set HP, advance initiative) is written;
+running it is **[phase 2]**.
+
+## Extensions the campaign would depend on
+
+Store pages are at `extensions.owlbear.rodeo/<name>`. **[verified]** unless noted.
+
+| Need | Extension | Maintainer | Last update |
+|---|---|---|---|
+| Initiative | Initiative Tracker | Owlbear Rodeo | Aug 2024 (GitHub) |
+| Initiative and HP | Pretty Sordid | Seamus Finlayson | Aug 2026 |
+| HP bars | Stat Bubbles for D&D | Seamus Finlayson | Dec 2026 |
+| HP and trackers | Owl Trackers | Seamus Finlayson | Oct 2026 |
+| Fog, walls, lights | Dynamic Fog | Owlbear Rodeo | Sep 2026 |
+| Fog, per-player vision | Smoke & Spectre! | Battle-System | not shown |
+| Dice | Dice | Owlbear Rodeo | Apr 2024; private rolls supported |
+
+Smoke & Spectre!'s own page says its fog effects strain low-end computers.
+Seamus Finlayson maintains three of these extensions. Clash!,
+Game Master's Grimoire, Dice+ and Rumble! also exist (not checked in detail).
+Our own extension would write initiative under Owlbear's Initiative Tracker
+key, so the two would share one order **[phase 2]**.
+
+## The pilot migration
+
+Built: `scripts/vtt/owlbear/bundle.py` reads the repo and writes
+`scripts/vtt/owlbear/out/pilot-bundle.json`. It holds two scenes with 24
+items: the Brauron map and the six PCs; and a stand-in battlemap
+(`maps/Hunt_Battlefield_I.webp`) with eight satyrs and eight hounds from
+`the-satyrs-run-sheet.md`. Satyr: HP 31, AC 14, initiative +3 (one roll for
+all eight; Satyr 1 carries the pipes). Hound: HP 37, AC 14, acts on its
+rider's turn. Items follow the SDK's Image and Shape fields. Nine tests pass;
+ruff and mypy --strict are clean.
+
+Missing from the repo:
+
+- Only Pax has a portrait (`characters/portraits/pax-verdant.png`); the
+  other five PCs load as labelled circles.
+- HP, AC and initiative modifiers are on the players' own sheets (for
+  example D&D Beyond); someone copies them in.
+- The bundle uses a guess of 25 pixels per 5-foot cell for every map; phase
+  2 sets the real grids.
+- Owlbear cannot load files from disk, so every image is uploaded by hand
+  once, and the extension matches uploads to the bundle by file name.
+
+Time: phase 1 took about an hour of agent time. Estimate for the whole
+campaign, assuming the phase 2 test passes: half a day to upload 46 maps and
+set their grids, plus one sitting with the players to collect each PC's HP, AC,
+initiative modifier and token image. The bundle script converts one encounter
+run sheet at a time; each new run sheet needs its creature names added to the script.
+
+## Problems found
+
+1. **No scene switching in the SDK.** Fix: the GM opens scenes by hand; the
+   extension places the party's tokens in the new scene (drafted).
+2. **No outside API.** Fix: a WebSocket from the extension to the agent's
+   service (drafted); fallback is a hosted relay if the browser blocks
+   localhost.
+3. **The Dice extension runs 3D physics on every player's computer.** Phase 2 measures it. If it
+   slows the room, a 2D dice extension or rolling in chat replaces it.
+4. **Grid sizes unknown.** Fix: set each map's grid once in Owlbear and copy
+   the value into the bundle script.
+5. **Five PCs without token images.** Fix: the players supply images, or
+   we generate tokens from the repo's image prompts.
+
+## Recommendation so far
+
+**Adopt with conditions**, pending phase 2. Owlbear is cheap ($3.99 a month
+covers the campaign), its renderer draws only what is on screen, and the SDK
+covers tokens, HP, initiative and fog. The conditions: the WebSocket link between
+the extension and an outside agent must work in the GM's browser, and 20 quick
+dice rolls with six players must not lower the frame rate.
+
+## Approvals phase 2 needs
+
+1. **Create an Owlbear Rodeo account** on the free Nestling tier. Cost: none.
+   Exposure: an email address on owlbear.rodeo.
+2. **Upload three images to Owlbear** (Brauron.jpg, Hunt_Battlefield_I.webp,
+   pax-verdant.png). Cost: none, about 10 MB of the 200 MB free storage.
+   Exposure: the images are stored on Owlbear's servers.
+3. **Run `npm install` in `scripts/vtt/owlbear/extension/`.** Cost: none.
+   Exposure: downloads `@owlbear-rodeo/sdk` and `vite` and their dependencies
+   from npm onto the Mac.
+4. **Run the Vite dev server** on localhost to serve the extension. Cost:
+   none. Exposure: a port open on the Mac only, not to the internet.
+5. **Run a local WebSocket service on 127.0.0.1:8765** for the WebSocket test, and
+   allow Chrome's local network access prompt. Cost: none. Exposure: local
+   only.
+6. **If Owlbear refuses an http extension URL, host the built extension on an
+   https static host** such as GitHub Pages. Cost: none. Exposure: the
+   extension code becomes public.
+7. **If the browser blocks localhost, host a WebSocket relay over wss://.**
+   Cost: a free or about $5-a-month host. Exposure: an internet-facing service
+   that can move tokens in the room; it needs a shared secret.
+8. **A second computer joined as a player** for the speed and dice tests.
+   Cost: someone's time. Exposure: none.
+9. **Upgrade to Fledgling** only if the campaign is adopted. Cost: $3.99 a
+   month or $40 a year.
