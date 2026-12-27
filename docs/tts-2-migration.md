@@ -4,6 +4,29 @@ Tabletop Simulator 2.0 (v20.0.x) came out in December 2026. Our save's scripts
 had to change to run on it. This file lists what changed, the save that carries
 the fixes, and the tests to run at the table.
 
+## Status, 12/27
+
+- Will ran the manual tests below on `TS_Save_25` in TTS 2.0 (v20.0.7) around
+  12/26. The test took over an hour. Menus froze and crashed TTS more than once,
+  and Will searched Chat and the other menus for Permissions and could not
+  find it.
+  At the end TTS would not save.
+- A mane injected on the Mini Injector got its movement ruler and no HP bar.
+  The ruler shows the injector installed the movement script. The HP bar failure needs the TTS
+  log to diagnose.
+  TTS keeps only the last two launch logs (`Player.log`, `Player-prev.log` in
+  `~/Library/Logs/Berserk Games/Tabletop Simulator/`), and by 12/27 a later
+  launch had overwritten the 12/26 log. Next time, copy
+  `Player.log` before relaunching TTS.
+- The save holds about 115,000 objects, most of them inside bags.
+- Berserk shipped 11 releases of 2.0 in the 10 days after launch.
+- Decision: the next session runs on the legacy branch (v14.2.2), every player
+  included. Load `TS_Save_25` first; if it misbehaves, load `TS_Save_24`
+  (12/8, made before 2.0). Copies of `TS_Save_25` from before each fix were
+  kept in the session scratchpad, which a reboot clears.
+- Two trials of other VTTs come next:
+  [Foundry](vtt-trial-foundry.md) and [Owlbear Rodeo](vtt-trial-owlbear.md).
+
 ## Sources
 
 - Patch notes: <https://tabletopsimulator.com/news/patch-notes>
@@ -38,14 +61,16 @@ The fixes are in `TS_Save_25` ("temp") and in `tts/lua/TS_Save_19/`.
 
 ## Manual tests
 
+Will ran these on 12/26 and reported results for tests 1 and 3.
+
 Run these in TTS 2.0 on `TS_Save_25` ("temp"). Quit TTS fully first, then load
 "temp" by name. An autosave can hold the old scripts.
 
 1. **Script approval.** On load, open Chat → Permissions and allow the table,
    with "Remember approval for this table" ticked. Note which scripts it lists.
 2. **Initiative.** Roll initiative with the party and at least one monster on
-   the map. Every mini with initiative turned on appears, sorted by initiative. Step forward and back with the
-   buttons and the hotkeys. Change HP from the tracker. Reset. Any orange
+   the map. Every mini with initiative turned on appears, sorted by
+   initiative. Step forward and back with the buttons and the hotkeys. Change HP from the tracker. Reset. Any orange
    "Initiative skipped" line in chat names a mini and an error; copy it.
 3. **New mini.** Drop a mini with no script onto the injector set to INJECT. It
    gets the HP bar. Pick it up: the movement ruler appears and measures.
