@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Nila pilot</title>
+    <style>
+      body { font-family: sans-serif; color: #eee; margin: 8px; }
+      button { display: block; width: 100%; margin: 4px 0; padding: 6px; }
+      #log { font-size: 12px; white-space: pre-wrap; max-height: 200px; overflow-y: auto; }
+    </style>
+  </head>
+  <body>
+    <label>Bundle JSON <input id="bundle" type="file" accept="application/json" /></label>
+    <select id="scene"></select>
+    <button id="load">Load scene from bundle</button>
+    <button id="roll">Roll initiative</button>
+    <button id="next">Next turn</button>
+    <button id="round">Run one scripted round</button>
+    <button id="saveParty">Take party to another scene</button>
+    <button id="placeParty">Place party in this scene</button>
+    <label><input id="bridge" type="checkbox" /> Accept commands from local service</label>
+    <div id="log"></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
