@@ -131,8 +131,18 @@ def test_cli_writes_json(tmp_path: Path) -> None:
     assert "missing: portrait for Blackacre (Sam)" in result.output
 
 
-def test_real_repo_bundle_builds() -> None:
-    bundle = ob.build_bundle()
+def test_real_repo_bundle_builds(tmp_path: Path) -> None:
+    """The real sheets parse. ``maps/`` is gitignored, so a fresh clone gets blank maps."""
+    root = Path(__file__).resolve().parents[2]
+    (tmp_path / "characters").symlink_to(root / "characters")
+    for rel in (ob.ENCOUNTER_FILE, ob.MAP_FILE, ob.MAP_PADDED_FILE, ob.BATTLEMAP_FILE):
+        target = tmp_path / rel
+        target.parent.mkdir(parents=True, exist_ok=True)
+        if (root / rel).exists() or rel == ob.ENCOUNTER_FILE:
+            target.symlink_to(root / rel)
+        else:
+            _img(target, 200, 200)
+    bundle = ob.build_bundle(tmp_path)
     items = _items(bundle, 1)
     assert items["Satyr 1"]["metadata"][ob.STATS_KEY]["hp"] == 31
     assert bundle["party"][4] == "Pax Verdant"
