@@ -132,29 +132,48 @@ meet it there again at dusk.
 
 ### The deer with the buckle
 
-🔒 `[Will, 12/28]` **One of the smaller deer is a person**, a man who was quarry in last year's hunt. He was hurt in the hunt and lived, but he
-could not get back to the gate. At the end of day eight
+🔒 `[Will, 12/28]` **One of the smaller deer is a person**, a man who was quarry in last
+year's hunt. He was hurt in the hunt and lived, but he could not get back to the gate. At the end of day eight
 [the rite made him a stag for good](dressing-the-stag.md#day-eight). The rest of this section is
 `[proposed]`.
 
 **His name is Corly Sedge**, a gnome from Raand. He was poor, and his family were
-about to lose their dye shop, so he signed up for the pay. A hound broke his leg on day six, and he was still crawling toward the wall when the horn blew on day
-seven. The temple sent his wife the pay, and she thinks he is dead.
+about to lose their dye shop, so he signed up for the pay. A hound broke his leg on day six,
+and he was still crawling toward the wall when the horn blew on day seven. The temple sent his wife the pay, and she thinks he is dead.
 
-**What the party can see.** A leather strap with a bronze buckle runs under its chin, and the skin
-has grown over the edges. The party wear the same strap. One of its hind legs has healed crooked, and it limps. Tell this to the first character who
-puts a hand or a rope on it.
+**What the party can see.** A leather strap with a bronze buckle runs under his chin, and the skin
+has grown over the edges. The party wear the same strap. One of his hind legs has healed crooked, and he limps.
+Tell this to the first character who puts a hand or a rope on him.
 
-**What it does.** It walks up to people. It stops at the edge of a campfire's light and lies down there.
+**What he does.** He walks up to people. He stops at the edge of a campfire's light and lies down there.
 
-**What it says.** With *Speak with Animals*, or to Sarric, the first thing it says is:
+**What he says.** With *Speak with Animals*, or to Sarric, the first thing he says is:
 
 > "Did my wife get the money? The dye shop, in Raand. Did she get it?"
 
-He knows his name, and he can answer questions about the hunt. His tablet is still on the board in the temple, with the
-address of the dye shop on it.
+Then he sees their straps, and asks:
 
-**If the party let it go, they are one deer short.** They can:
+> "What day is it? How long have you been in here?"
+
+`[Will, 12/28]` **The party learn about day eight from him.** Use these lines as they
+ask:
+
+> "I missed the horn. My leg was broken. I thought I'd wait by the wall until somebody came."
+
+> "The night after the horn, my hands turned into hooves. I couldn't get the strap off. I still can't."
+
+> "I turned into a deer at the end of the eighth day. If you're still in here then, it'll happen
+> to you."
+
+> "The priestess never told us we'd turn into deer. Did she tell you?"
+
+If the party have no way to talk to him, he scratches at the ground with a hoof: eight lines in
+a row. Then he pushes his strap against a character's strap. At [the gate](#6--the-gate) the priestess tells them that a quarry
+still out there when day eight ends becomes a stag.
+
+His tablet is still on the board in the temple, with the address of the dye shop on it.
+
+**If the party let him go, they are one deer short.** They can:
 
 - **Look for another.** One more hour and another DC 15 Survival check finds a grown deer.
 - **Use the rope** at [the wall](#the-rope) for the character with no deer. That character comes into
@@ -162,16 +181,16 @@ address of the dye shop on it.
 - **Leave one of the party outside** until sundown on day seven. If that character misses the horn,
   they have one more day before they become a stag.
 
-**If they bring it to the gate**, the priestess finds the buckle when she puts her hand on its neck.
+**If they bring him to the gate**, the priestess finds the buckle when she puts her hand on his neck.
 She looks at the strap, and takes the rope:
 
 > "It's a deer. It has antlers and it's alive. Which one of you is it for?"
 
-It goes to the altar in the morning with the others. The party have that night to get it out of the
+He goes to the altar in the morning with the others. The party have that night to get him out of the
 temple yard, where two girls in bear-skins are watching the deer.
 
 **The change is permanent** `[Will, 12/28]`. *Remove Curse* and *Greater Restoration* have no effect
-on it. The party can take him home to Raand, or carry a message to his wife.
+on him. The party can take him home to Raand, or carry a message to his wife.
 
 ### Where this comes from
 
@@ -314,7 +333,7 @@ For each deer she unbuckles one rack:
 
 > "That's one. Who is this deer for?"
 
-If someone will be left outside, she tells them:
+If someone will be left outside, or a character asks her about day eight, she tells them:
 
 > "The horn blows at sundown on day seven. Be here for it. If you're still out there when day eight
 > ends, you'll turn into a stag, and you won't turn back."
