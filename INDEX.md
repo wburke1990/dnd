@@ -17,7 +17,7 @@ design doc, and [the atlas](world/nila/lore/nila-atlas.md) for where places are.
 | [musleheim](world/musleheim/README.md) | 5 | The fire island: the Muspel empire and the orc wars. |
 | [nila](world/nila/README.md) | 27 | The world itself: cosmology, history, rules, and the powers that span regions. |
 | [suartleheim-eet](world/suartleheim-eet/README.md) | 1 | The SE landmass, and the campaign's home ground. |
-| [suartleheim-eet/brauron](world/suartleheim-eet/brauron/README.md) | 12 | The peach town, the game preserve and the hell-tree. Off the map, on the coast north of Raand. |
+| [suartleheim-eet/brauron](world/suartleheim-eet/brauron/README.md) | 13 | The peach town, the game preserve and the hell-tree. Off the map, on the coast north of Raand. |
 | [suartleheim-eet/maalm](world/suartleheim-eet/maalm/README.md) | 34 | The conquest-city and the Valley of the Kings. Played out. |
 | [suartleheim-eet/raand-copaa](world/suartleheim-eet/raand-copaa/README.md) | 10 | Raand, Copaa, Aar and the Haals mines. |
 | [the-sea](world/the-sea/README.md) | 10 | Sailing, weather, fleets and what lives in the water. |
@@ -191,12 +191,13 @@ The peach town, the game preserve and the hell-tree. Off the map, on the coast n
 | File | Status | What it is |
 |---|---|---|
 | [the brass jackals at the ford run sheet](world/suartleheim-eet/brauron/encounters/the-brass-jackals-at-the-ford-run-sheet.md) | `next` | Run sheet for David on the Brass Jackals fighting a shambling mound across a crocodile ford |
+| [the company of longinus](world/suartleheim-eet/brauron/encounters/the-company-of-longinus.md) | `next` | Kuru soldiers come to Brauron for the peseshkef, and Aniess chooses Setha or Kuru |
 | [the mounted hunters run sheet](world/suartleheim-eet/brauron/encounters/the-mounted-hunters-run-sheet.md) | `next` | Run sheet for David on how four mounted Maalm hunters fight the party, turn by turn |
+| [the road back to brauron](world/suartleheim-eet/brauron/encounters/the-road-back-to-brauron.md) | `next` | Run sheet for the ride from the hell-tree to the gate, with the deer, the satyrs and the wall |
 | [the satyrs run sheet](world/suartleheim-eet/brauron/encounters/the-satyrs-run-sheet.md) | `next` | Run sheet for David on how the mounted grove satyrs fight the party on day two of the hunt |
 | [dressing the stag](world/suartleheim-eet/brauron/encounters/dressing-the-stag.md) | `ready` | The priestesses of Artemis dress Cassia as the stag, using the steps of a Homeric sacrifice |
 | [the hell tree](world/suartleheim-eet/brauron/encounters/the-hell-tree.md) | `ready` | The giant tree north of Raand, and the demon inside its fruit |
 | [the sail to brauron](world/suartleheim-eet/brauron/encounters/the-sail-to-brauron.md) | `ready` | The northern leg — the sail up the coast, the storm, the Thinkers, and Brauron |
-| [the company of longinus](world/suartleheim-eet/brauron/encounters/the-company-of-longinus.md) | `draft` | Kuru soldiers come to Brauron for the peseshkef, and Aniess chooses Setha or Kuru |
 | [the game preserve](world/suartleheim-eet/brauron/encounters/the-game-preserve.md) | `draft` | The cult of Artemis hunt in the poison deadland outside Brauron |
 | [the lapis writ on the path run sheet](world/suartleheim-eet/brauron/encounters/the-lapis-writ-on-the-path-run-sheet.md) | `draft` | The party meet the Lapis Writ riding back from the hell-tree, about to hunt the boar |
 | [the peach town](world/suartleheim-eet/brauron/encounters/the-peach-town.md) | `draft` | The last town before the poison deadland, and its Artemis temple |

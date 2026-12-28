@@ -88,7 +88,9 @@ running it, take half an hour off.
 
 David runs the riders from [the mounted hunters run sheet](the-mounted-hunters-run-sheet.md).
 On day two, on the ride back from the tree, the party fight the grove satyrs instead
-`[Will, 12/8]`; David runs them from [the satyrs run sheet](the-satyrs-run-sheet.md).
+`[Will, 12/8]`; David runs them from [the satyrs run sheet](the-satyrs-run-sheet.md). The
+whole ride back, with the deer and the last fight at the wall, is in
+[the road back to Brauron](the-road-back-to-brauron.md).
 
 **A hunting party of Maalm aristocrats rides great hounds against the party, who are on foot.** They
 are the aristocrats who chartered the transport, and there are several such parties
@@ -143,7 +145,7 @@ Hunters at CR 2, adjusted by the group multiplier for a party of five or more:
 | **Five hunters** | 3,375 | Past deadly | Past deadly |
 
 **Four for the first fight**, and three for the ones after it. The party cannot outrun
-the hounds, so each fight is fought to the end: the hunters are killed.
+the hounds, so each fight lasts until the hunters are dead.
 
 **Level 4 also gives an ASI or a feat.** Sentinel sets a creature's speed to 0 when you
 hit it with an opportunity attack, so a rider hit by one stays in reach.
@@ -184,7 +186,7 @@ Strength save or is knocked prone.** It has advantage on the attack when another
 or hunter is within 5 feet of its target (Pack Tactics). Count each hound that fights on
 its own as CR 1 (200 XP) on top of the hunters.
 
-**The mounts give the hunters speed.** On the rider's turn the hound can Dash — Speed 60,
+On the rider's turn the hound can Dash — Speed 60,
 so up to 120 feet — while the rider attacks, and it can Disengage instead to ride out
 without an opportunity attack. The riders ride in, attack with the lance, and ride out of
 reach.
@@ -257,8 +259,6 @@ hounds' 60** — unless **Blackacre recasts it.** Longstrider is a druid 1st-lev
 he can put one character back to 40 for an hour per spell slot
 ([Blackacre](../../../../characters/blackacre.md)).
 
-Once the riders reach them, the party fight.
-
 `[OPEN]` **Who is riding at them** — whether the crew that drank with the party at the
 Tally House is the crew that runs them down. The Lapis Writ paid to be here and Calix
 rides with the hunters (below). **Setha is headed for the tree.**
@@ -312,13 +312,13 @@ The hunt is the **only way through the gate**, so every one of Preem's
 
 > *A stone wall runs out of sight in both directions, twenty feet of dressed stone. Set
 > in it is a gate with a windlass at either side: timber a foot thick, bound and barred,
-> tall enough to ride four abreast under. Past it the grass is grey-green and waist-high
+> wide enough for four riders abreast. Past it the grass is grey-green and waist-high
 > and the trees are knotted and low. Hunters are gathering: gnomes in hound-pelts, up on
 > the backs of great hounds, one hound to each rider. The ones off the Maalm boats stand
 > in their own groups, in the same pelts, waiting for their hounds. Far out past the grass,
 > one tree stands above the low trees.*
 
-`[OPEN]` **Who built the wall, and what a gate that size was cut for.** The cult keeps it
+`[OPEN]` **Who built the wall, and why the gate is so large.** The cult keeps it
 and runs the hunt through it, and the town is four thousand years old
 ([the founding](../lore/the-founding-of-brauron.md)).
 
@@ -332,8 +332,7 @@ them ([the dressing](dressing-the-stag.md), step 5).
 
 ## Getting in, and getting to the tree
 
-The hunt is the way past the wall. After that the party crosses to the tree on their
-own.
+Once past the wall, the party crosses to the tree on their own.
 
 - **Come as hunters** — join either hunt. **A hunting party's place costs 5,000 gp**,
   which Pim Riddle told the party at Aar. The party do not have it.

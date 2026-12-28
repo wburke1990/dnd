@@ -42,3 +42,9 @@ Run sheet: [the hell-tree](../world/suartleheim-eet/brauron/encounters/the-hell-
 `[quoted]` George R. R. Martin, *A Song of Ice and Fire*: Ygritte tells Jon Snow the story of
 Gendel and Gorne. Leave the line as written. Who Gendel was in
 Nila: [Gendel and Gorne](../world/kuru/lore/gendel-and-gorne.md).
+
+## After the session
+
+- `[Will, 12/28]` **The party level up to level 5.** They will almost certainly take a long rest at the start of
+  the next session.
+- Next: [the road back to Brauron](../world/suartleheim-eet/brauron/encounters/the-road-back-to-brauron.md).

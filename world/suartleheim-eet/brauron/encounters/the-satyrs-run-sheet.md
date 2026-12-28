@@ -11,14 +11,39 @@ are a hunting party like the Maalm aristocrats: mounted on great hounds, in the 
 for the hunt. They came for the party.
 
 **When.** Day two, on the ride back from [the hell-tree](the-hell-tree.md)
-`[Will, 12/8]`. They are on the Second Hand's trail. If the party meet Cassia's crew at
+`[Will, 12/8]`. They are following the Second Hand. If the party meet Cassia's crew at
 the tree, the satyrs attack both crews together. If the party miss them, the satyrs
 attack the Second Hand alone.
 
-**Eight satyrs on eight hounds, one satyr with pipes.** Eight at CR 1/2 is 2,000 XP
-adjusted for a party of five: between hard and deadly at level 4. The day's budget is 8,500 XP,
-and the rest goes to the beasts. A hound that fights on after its rider dies adds CR 1
-(200 XP), the same as the hunters' hounds.
+**There are eight satyrs, each riding a hound. One of the eight carries pipes.** A hound that fights on after its rider
+dies adds CR 1 (200 XP), the same as the hunters' hounds.
+
+## Changes for level 5 `[proposed]`
+
+The party will be level 5 for this fight `[Will, 12/28]`, and they have hounds and deer
+([the road back](the-road-back-to-brauron.md)). These rules replace the ones below where they
+differ.
+
+- **Each satyr shoots twice a turn.** Count each as CR 1. Eight are 1,600 XP, or 3,200 adjusted
+  for six characters: a little over medium. The pipes and the deer make it harder than that.
+- **The pipes are DC 14.**
+- **At most three satyrs shoot at one character.** Three shoot at one, two at a second, and two
+  at whoever is holding the deer.
+- **They want the deer loose.** Without deer the party stay in the preserve until day seven.
+  They shoot at the characters and leave the deer alive. The one who gives the orders shouts:
+
+> "Shoot the ones with the ropes!"
+
+- **The piper plays the fear tune first.** The deer save too, at +0. A deer that fails runs 100 feet
+  straight away from him. A character next to it can use a reaction to hold it: DC 14 Animal
+  Handling or Athletics. A deer charmed by the party has advantage on the save.
+- **A loose deer** keeps running, 50 feet a turn, for three turns. Then it stops in the grass
+  and can be caught again after the fight.
+- **The party can ride.** A character on a hound moves 60 feet, or 120 with a Dash, and catches a
+  satyr in the ring. When one rides out, two satyrs ride toward the deer the character was holding.
+- **If the Second Hand are here**, add four satyrs. They fight Cassia's crew a short distance
+  away from the party. Roll nothing for that fight. One of those satyrs falls at the end of each round, and on
+  round 4 the Second Hand join the party.
 
 | | |
 |---|---|
@@ -39,9 +64,9 @@ hunters' sheet has the opportunity-attack and prone details:
 
 The satyrs stay out of reach and shoot. A hound moves 60 feet, or
 120 if it Dashes, and the satyr shoots once from the saddle at any point in that move.
-So the turn is: **ride in to 80 feet, one arrow, ride back out.** End every turn 80 feet
+**Ride in to 80 feet, shoot, ride back out.** End every turn 80 feet
 or more from the nearest character: inside the shortbow's range, outside a 60-foot
-spell's. A longbow or a 120-foot cantrip still reaches.
+spell's. A longbow or a 120-foot cantrip can hit a satyr at that distance.
 
 They ride in a loose ring round the party and shoot inward. A character in the
 waist-high grass covers 15 feet a turn, and a hound at 60 feet stays out of reach. Seven bows at +5 land about four hits a turn, about 25 damage, on one
@@ -55,14 +80,14 @@ turn.
 **Before the first turn.** The party see the ring of riders form in the grass, out past
 bow range. Roll initiative when the first rider turns inward.
 
-**Turn 1: the lullaby.** The piper rides to 60 feet and plays the lullaby. Every
+**Turn 1: the sleep tune.** The piper rides to 60 feet and plays the sleep tune. Every
 character within 60 feet saves. Seven arrows go at whoever fails: attacks on a sleeping
 target have advantage. The piper's hound carries him back out.
 
 **Turn 2: the same target.** Seven riders shoot the sleeping character until they wake. The piper
 rides in and plays the fear tune on the characters who are awake: a frightened
 character cannot move closer to the piper. A character who saved on turn 1 is immune to
-the lullaby, so the piper changes the tune each turn.
+the sleep tune, so the piper changes the tune each turn.
 
 **Turn 3 and after: the ring.** Keep riding the ring. The riders shoot the character with
 the lowest AC, or a character who is prone. The piper plays whichever tune the fewest
@@ -86,15 +111,15 @@ side of the ring from the character who shot or cast it.
   prone within 5 feet of the hound.
 - **A character reaches a satyr on foot.** He rams, draws the shortsword, and fights.
   Two riders come in to 10 feet and shoot the character from the saddle.
-- **Readied attacks.** A character who readies a shot for when a rider comes within range
-  gets it. When a character readies, the riders come in on the far side of the ring from
+- **Readied attacks.** A character can ready a shot and take it when a rider comes within
+  range. When a character readies, the riders come in on the far side of the ring from
   that character.
 - **The party lie down in the grass.** A character lying prone in waist-high grass is
   heavily obscured from a rider at 80 feet. The riders come in to 30 feet to shoot, and a
   character who stands up reaches them in one move.
 
-**They try to break off when three are down.** When three of the eight satyrs are dead
-or on the ground, the rest turn their hounds and ride at 120 feet a turn. A satyr whose
+**When three of the eight satyrs are dead or on the ground, the rest turn their hounds and ride
+away at 120 feet a turn.** A satyr whose
 hound is restrained, entangled, or dead stays where it is, and the party can catch it. A
 satyr on a hound that can still move outruns anyone in the grass. Play the retreat out,
 turn by turn, the same as the fight.

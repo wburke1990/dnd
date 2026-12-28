@@ -75,9 +75,8 @@ and the priestesses dress Cassia, Halvard, Nuru and Corvin at the same time `[Wi
 | Days 1–7 | The hunters are in the preserve, and everyone inside the wall is breathing the poison. |
 | Day 7, sundown | The horn. The gate opens for whoever is standing at it. |
 
-A quarry who comes back early is turned around. **The tree is one day out**, so there is
-room in the seven days to reach it and get back, with the hunters after them the whole
-way ([the game preserve](the-game-preserve.md)). The poison damage at the tree is in
+A quarry who comes back early is turned around. **The tree is one day out**, so the quarry have time to
+reach it and get back within the seven days, with the hunters chasing them ([the game preserve](the-game-preserve.md)). The poison damage at the tree is in
 [the hell-tree](the-hell-tree.md#the-sickness).
 
 ## The live stag
@@ -94,6 +93,9 @@ The deer goes to the altar instead of them and their rack is hung in the temple.
 (Survival) check. On a failure by 5 or more, one of the poisoned animals attacks instead
 ([the hell-tree](the-hell-tree.md)). The deer has to be subdued or restrained without
 killing it, and walking it back takes two hours, with the deer making noise the whole way.
+
+`[proposed]` For the ride back from the tree, use the herd in
+[the road back to Brauron](the-road-back-to-brauron.md#2--the-deer) in place of this check.
 
 `[run]` The hounds track a quarry who is leading a deer
 ([the game preserve](the-game-preserve.md)).
@@ -122,10 +124,10 @@ party, lower the entry fee and the pay drops with it.
 The hunters are in the hall on hound-back, the Writ among them: five armed adventurers
 whose crew paid 5,000 gp to be there.
 
-- **Take the tablet off the board.** It is the contract. She scrapes the wax flat and
+- **Take the tablet off the board.** It is the contract. The priestess scrapes the wax flat and
   asks who is going instead.
 - **Bring a live stag.** One for each quarry, alive and antlered, at the gate.
-- **Go in her place.** She writes a second tablet.
+- **Go in Cassia's place.** The priestess writes a second tablet.
 
 ## Sources
 
