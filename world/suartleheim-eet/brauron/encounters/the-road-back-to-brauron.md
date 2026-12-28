@@ -132,29 +132,35 @@ meet it there again at dusk.
 
 ### The deer with the buckle
 
-🔒 `[Will, 12/28]` **One of the smaller deer is a person**, a quarry from an earlier hunt. The rest of this
-section is `[proposed]`. The quarry stayed in the preserve for a year, and the poison turned them
-into a deer.
+🔒 `[Will, 12/28]` **One of the smaller deer is a person**, a man who was quarry in last year's hunt. He was hurt in the hunt and lived, but he
+could not get back to the gate. At the end of day eight
+[the rite made him a stag for good](dressing-the-stag.md#day-eight). The rest of this section is
+`[proposed]`.
+
+**His name is Corly Sedge**, a gnome from Raand. He was poor, and his family were
+about to lose their dye shop, so he signed up for the pay. A hound broke his leg on day six, and he was still crawling toward the wall when the horn blew on day
+seven. The temple sent his wife the pay, and she thinks he is dead.
 
 **What the party can see.** A leather strap with a bronze buckle runs under its chin, and the skin
-has grown over the edges. The party wear the same strap. Tell this to the first character who
+has grown over the edges. The party wear the same strap. One of its hind legs has healed crooked, and it limps. Tell this to the first character who
 puts a hand or a rope on it.
 
 **What it does.** It walks up to people. It stops at the edge of a campfire's light and lies down there.
 
-**What it says.** With *Speak with Animals*, or to Sarric, it answers every question with:
+**What it says.** With *Speak with Animals*, or to Sarric, the first thing it says is:
 
-> "Send my pay to my sister. The dye shop, in Raand."
+> "Did my wife get the money? The dye shop, in Raand. Did she get it?"
 
-The priestess asked where to send the pay and wrote this address on a tablet. The tablet is
-still on the board in the temple.
+He knows his name, and he can answer questions about the hunt. His tablet is still on the board in the temple, with the
+address of the dye shop on it.
 
 **If the party let it go, they are one deer short.** They can:
 
 - **Look for another.** One more hour and another DC 15 Survival check finds a grown deer.
 - **Use the rope** at [the wall](#the-rope) for the character with no deer. That character comes into
   town as a quarry who broke the rules, and has to stay out of the priestesses' sight.
-- **Leave one of the party outside** until day seven.
+- **Leave one of the party outside** until sundown on day seven. If that character misses the horn,
+  they have one more day before they become a stag.
 
 **If they bring it to the gate**, the priestess finds the buckle when she puts her hand on its neck.
 She looks at the strap, and takes the rope:
@@ -164,9 +170,8 @@ She looks at the strap, and takes the rope:
 It goes to the altar in the morning with the others. The party have that night to get it out of the
 temple yard, where two girls in bear-skins are watching the deer.
 
-**Turning it back.** *Remove Curse* lets it speak for an hour. *Greater Restoration* turns it back
-into a person. The party can cast *Remove Curse* at level 5. *Greater Restoration* needs
-a higher-level caster.
+**The change is permanent** `[Will, 12/28]`. *Remove Curse* and *Greater Restoration* have no effect
+on it. The party can take him home to Raand, or carry a message to his wife.
 
 ### Where this comes from
 
@@ -181,7 +186,8 @@ a higher-level caster.
   stalk deer or for a rite.
 - **Campaign.** The temple takes a deer in place of a person, as at
   [Aulis](../../../../handouts/iphigenia-at-aulis.md). In Euripides's *Iphigenia in Tauris*,
-  Iphigenia is sent to be Artemis's priestess at Brauron. The rite can also kill a person who has become a deer.
+  Iphigenia is sent to be Artemis's priestess at Brauron. The deer with the buckle goes to the altar with the
+  others unless the party get him out.
 
 `[check]` The myths and the history in this file are from memory. Look them up before quoting
 them at the table.
@@ -308,6 +314,11 @@ For each deer she unbuckles one rack:
 
 > "That's one. Who is this deer for?"
 
+If someone will be left outside, she tells them:
+
+> "The horn blows at sundown on day seven. Be here for it. If you're still out there when day eight
+> ends, you'll turn into a stag, and you won't turn back."
+
 **The party decide who gets each deer.** A quarry with no deer stays outside until sundown on day
 seven, or until another deer comes.
 
@@ -329,7 +340,7 @@ If anyone says the tree, or a peach:
 He goes in free. By the next morning the players in the square have heard about him, and the
 old couple from the play are standing in the street in costume, waiting to see him.
 
-`[DM]` The town was founded by a child out of the same tree
+`[DM]` The child who founded the town came from a peach on the same tree
 ([the founding](../lore/the-founding-of-brauron.md)). The priestess says that to him only if
 he asks. David decides how Peach Boy answers.
 

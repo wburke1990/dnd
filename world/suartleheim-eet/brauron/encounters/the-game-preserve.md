@@ -240,7 +240,7 @@ follows them to it. **If the party are caught at the tree, the fight happens the
 the Manes and Dretch that are already in the branches and the roots
 ([the hell-tree](the-hell-tree.md)).
 
-The crossing runs:
+The hunt, day by day:
 
 | | |
 |---|---|
@@ -250,6 +250,7 @@ The crossing runs:
 | **Days 1–7** | Another fight whenever the riders catch up. |
 | **Day 2** | The tree, if they get that far, and the stair below it. |
 | **Day 7, sundown** | The horn. The gate opens for whoever is standing at it. |
+| **Day 8, end of the day** | A quarry still in the preserve becomes a stag for good ([day eight](dressing-the-stag.md#day-eight)). |
 
 ## How fast they move
 

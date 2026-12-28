@@ -74,10 +74,23 @@ and the priestesses dress Cassia, Halvard, Nuru and Corvin at the same time `[Wi
 | Day 1, about half past one | The riders reach them, at a fast pace from noon ([the game preserve](the-game-preserve.md)). |
 | Days 1–7 | The hunters are in the preserve, and everyone inside the wall is breathing the poison. |
 | Day 7, sundown | The horn. The gate opens for whoever is standing at it. |
+| Day 8, end of the day | A quarry still in the preserve becomes a stag for good. |
 
 A quarry who comes back early is turned around. **The tree is one day out**, so the quarry have time to
 reach it and get back within the seven days, with the hunters chasing them ([the game preserve](the-game-preserve.md)). The poison damage at the tree is in
 [the hell-tree](the-hell-tree.md#the-sickness).
+
+### Day eight
+
+`[Will, 12/28]` **A quarry still in the preserve at the end of day eight turns into a stag, for
+good.** `[proposed]` It happens only to people the priestesses
+dressed. The rack and the strap grow into their skin. The hunters and [Peach Boy](../../../../characters/peach-boy.md) were never dressed, so they
+are safe from it. A quarry who gets over the wall in time stays a person.
+
+One of last year's quarry is still in the preserve, as a stag
+([the deer with the buckle](the-road-back-to-brauron.md#the-deer-with-the-buckle)).
+
+`[DM]` In Ovid, Diana turns Actaeon into a stag and he keeps his own mind (*Metamorphoses* 3).
 
 ## The live stag
 
