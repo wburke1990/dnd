@@ -132,19 +132,41 @@ meet it there again at dusk.
 
 ### The deer with the buckle
 
-`[OPEN — Will]` **One of the four is a quarry from an earlier hunt.** A leather strap with a
-bronze buckle runs under its chin, and the skin has grown over the edges. The party wear the
-same strap.
+🔒 `[Will, 12/28]` **One of the smaller deer is a person**, a quarry from an earlier hunt. The rest of this
+section is `[proposed]`. The quarry stayed in the preserve for a year, and the poison turned them
+into a deer.
 
-With *Speak with Animals*, or to Sarric, it answers every question with:
+**What the party can see.** A leather strap with a bronze buckle runs under its chin, and the skin
+has grown over the edges. The party wear the same strap. Tell this to the first character who
+puts a hand or a rope on it.
+
+**What it does.** It walks up to people. It stops at the edge of a campfire's light and lies down there.
+
+**What it says.** With *Speak with Animals*, or to Sarric, it answers every question with:
 
 > "Send my pay to my sister. The dye shop, in Raand."
 
-The quarry gave the priestess this address when she asked where to send the pay. The tablet with that
-address is still on the board in the temple. If the party take this deer to the gate, the
-priestesses kill it on the altar. The big one can take its place.
+The priestess asked where to send the pay and wrote this address on a tablet. The tablet is
+still on the board in the temple.
 
-`[DM]` The quarry stayed in the preserve for a year, and the poison turned them into a deer.
+**If the party let it go, they are one deer short.** They can:
+
+- **Look for another.** One more hour and another DC 15 Survival check finds a grown deer.
+- **Use the rope** at [the wall](#the-rope) for the character with no deer. That character comes into
+  town as a quarry who broke the rules, and has to stay out of the priestesses' sight.
+- **Leave one of the party outside** until day seven.
+
+**If they bring it to the gate**, the priestess finds the buckle when she puts her hand on its neck.
+She looks at the strap, and takes the rope:
+
+> "It's a deer. It has antlers and it's alive. Which one of you is it for?"
+
+It goes to the altar in the morning with the others. The party have that night to get it out of the
+temple yard, where two girls in bear-skins are watching the deer.
+
+**Turning it back.** *Remove Curse* lets it speak for an hour. *Greater Restoration* turns it back
+into a person. The party can cast *Remove Curse* at level 5. *Greater Restoration* needs
+a higher-level caster.
 
 ### Where this comes from
 
@@ -159,7 +181,7 @@ priestesses kill it on the altar. The big one can take its place.
   stalk deer or for a rite.
 - **Campaign.** The temple takes a deer in place of a person, as at
   [Aulis](../../../../handouts/iphigenia-at-aulis.md). In Euripides's *Iphigenia in Tauris*,
-  she is sent to be Artemis's priestess at Brauron. The rite can also kill a person who has become a deer.
+  Iphigenia is sent to be Artemis's priestess at Brauron. The rite can also kill a person who has become a deer.
 
 `[check]` The myths and the history in this file are from memory. Look them up before quoting
 them at the table.
