@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+import math
 from pathlib import Path
 from typing import Any
 
@@ -356,16 +357,20 @@ def test_satyr_scene_tokens(built: dict[str, Any]) -> None:
     assert all(t["actorId"] in actor_ids for t in scene["tokens"])
     level = scene["initialLevel"]
     assert all(t["level"] == level for t in scene["tokens"])
-    # Every token sits on the map image itself, not on the padding round it.
+    # The party stand on the map image; the satyrs may stand in the padding past its
+    # edge, but every token stays inside the scene's padded canvas.
     g = scene["grid"]["size"]
     ox = round(scene["width"] * scene["padding"] / g) * g
     oy = round(scene["height"] * scene["padding"] / g) * g
     for t in scene["tokens"]:
-        assert ox <= t["x"] and t["x"] + t["width"] * g <= ox + scene["width"], t["name"]
-        assert oy <= t["y"] and t["y"] + t["height"] * g <= oy + scene["height"], t["name"]
+        assert t["x"] >= 0 and t["x"] + t["width"] * g <= 2 * ox + scene["width"], t["name"]
+        assert t["y"] >= 0 and t["y"] + t["height"] * g <= 2 * oy + scene["height"], t["name"]
+        if t["disposition"] == 1:
+            assert ox <= t["x"] and t["x"] + t["width"] * g <= ox + scene["width"], t["name"]
+            assert oy <= t["y"] and t["y"] + t["height"] * g <= oy + scene["height"], t["name"]
 
 
-def test_satyrs_start_as_far_out_as_the_map_allows(built: dict[str, Any]) -> None:
+def test_satyrs_start_150_ft_out(built: dict[str, Any]) -> None:
     scene = _scene(built, "Hunt_Battlefield_I.webp")
     g = scene["grid"]["size"]
 
@@ -375,8 +380,9 @@ def test_satyrs_start_as_far_out_as_the_map_allows(built: dict[str, Any]) -> Non
     party = [centre(t) for t in scene["tokens"] if t["disposition"] == 1]
     px = sum(p[0] for p in party) / len(party)
     satyrs = [centre(t) for t in scene["tokens"] if t["name"].startswith("Grove satyr")]
-    for x, _ in satyrs:
-        assert x - px > 100 / 5 * g
+    py = sum(p[1] for p in party) / len(party)
+    for x, y in satyrs:
+        assert abs(math.hypot(x - px, y - py) - 150 / 5 * g) < g
 
 
 def test_loot_on_the_actors(built: dict[str, Any]) -> None:
@@ -385,7 +391,7 @@ def test_loot_on_the_actors(built: dict[str, Any]) -> None:
         items = {i["name"]: i for i in actor["items"]}
         assert {"Composite bow", "Shortsword", "Arrows"} <= set(items), name
         assert items["Arrows"]["system"]["quantity"] == 20
-        assert actor["system"]["currency"] == {"gp": 15}
+        assert actor["system"]["currency"] == {"gp": 40}
     archer = {i["name"]: i for i in _actor(built, "Grove satyr archer")["items"]}
     assert archer["Bola"]["system"]["quantity"] == 2
     piper = {i["name"]: i for i in _actor(built, "Grove satyr piper")["items"]}
@@ -401,7 +407,7 @@ def test_loot_on_the_actors(built: dict[str, Any]) -> None:
 
 def test_run_sheets_give_the_loot() -> None:
     satyrs = " ".join((REPO / fp.SATYR_SHEET).read_text(encoding="utf-8").split())
-    for phrase in ("a quiver of 20 arrows, a shortsword and 15 gp", "two bolas each"):
+    for phrase in ("a quiver of 20 arrows, a shortsword and a purse of 40 gp", "two bolas each"):
         assert phrase in satyrs, phrase
     hunters = " ".join((REPO / fp.HUNTER_SHEET).read_text(encoding="utf-8").split())
     assert "a lance, a hunting sword (a longsword), scale mail, a shield and a purse of 40 gp" in (

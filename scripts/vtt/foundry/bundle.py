@@ -64,7 +64,7 @@ DISPOSITION = {"friendly": 1, "neutral": 0, "hostile": -1}
 DISPLAY_BARS_OWNER = 40
 GRID_SQUARE = 1
 GRID_GRIDLESS = 0
-FOG_OFF = 0  # Open grass, no walls: the party see the riders; token vision is off too.
+FOG_OFF = 0  # No walls drawn round the tree stands yet, so token vision is off too.
 
 PCS: tuple[tuple[str, str, str], ...] = (
     ("blackacre", "Sam", "Druid"),
@@ -625,7 +625,7 @@ def hunt_creatures(repo: Path, missing: list[dict[str, str]]) -> list[Creature]:
         ],
         features=[("Magic Resistance", "Advantage on saves against spells.")],
         gear=[Gear("Arrows", "consumable", quantity=20, subtype="ammo", note="A quiver of 20.")],
-        gp=15,
+        gp=40,
         notes=[
             "Speed 60 mounted. Stealth +5 (+15 under Pass without Trace), Perception +2. "
             "Counted as CR 1 at party level 5."
@@ -930,9 +930,10 @@ SATYR_RIDERS: tuple[str, ...] = (
     "Grove satyr archer",
 )
 # The satyrs fight from 150 ft, but a hunt map is 140 x 105 ft. The party start at the
-# west edge and the satyrs in an arc to the east, 115 ft away: the farthest that fits on
-# the image. The run sheet moves the fight to the next map at an edge.
-SATYR_START_FT = 115
+# west edge and the satyrs in an arc to the east, 150 ft away, standing in the scene's
+# padding past the east edge (0.25 padding leaves 35 ft of margin). The run sheet moves
+# the fight to the next map at an edge.
+SATYR_START_FT = 150
 SATYR_ARC_DEG = 40
 PARTY_INSET_SQUARES = 3
 
