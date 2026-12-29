@@ -43,15 +43,34 @@ With a player connected, in Chrome on the same Mac:
   and 21 ms, and the slowest command took 1.8 seconds. After the second round the player's
   window showed the party's new positions and HP.
 
+Player control and dice, tested as a guest player in Chrome:
+
+- **On the Character layer, a player can move only the tokens they own** once the room's
+  Character permission is set to Owner Only. The player dragged Jasper, which they owned,
+  and he moved. The player also tried to drag Sarric and Satyr 3, and neither moved. Without
+  Owner Only, the default permissions let players move and delete every character.
+- **The agent's `assign` command sets a token's owner.** Loading the scene again with
+  `replace` removes every owner. Owlbear's docs describe an Owner item in the token menu; the
+  menu on our circle tokens had no such item.
+- **A guest can lose their token.** After Chrome restarted, the guest joined with a new name
+  and user id, and no longer owned Jasper. Players should sign in to Owlbear to keep the same
+  user id. Signing in as a player is still to test.
+- **A player moved Hound 3.** Hounds are on the Mount layer, which has no Owner Only
+  permission.
+- **Players can read the satyrs' and hounds' HP** on the token labels.
+- **Owlbear's Dice extension works for a player without an account.** The player picks the dice,
+  sets a bonus and advantage or disadvantage, and rolls. The GM sees the player's name and
+  the total in the corner of the map. The player enters their own bonuses.
+
 Fixed during the run:
 
 - `move` and `setHp` failed on every token, because the server replaced the token's name
   with its own request number.
 - The scene file sent to Owlbear had eight satyrs in a ring. It now follows the run sheet: five satyrs,
-  each with its role, 150 feet from the party, and the six party tokens in the scene.
+  each with its role, 150 feet from the party. It also includes the six party tokens.
 - The battlemap was 32 squares wide. It is now 28, the size measured for Foundry.
 
-Still to test: a player on a second computer, load time, 30 tokens,
+Still to test: a player on a second computer, load time, frame rate with 30 tokens,
 20 rolls with Owlbear's 3D Dice extension, and moving the party's tokens from one scene to
 another.
 
