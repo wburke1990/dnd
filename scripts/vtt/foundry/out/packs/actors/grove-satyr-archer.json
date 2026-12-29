@@ -1,0 +1,276 @@
+{
+  "_id": "4cfdc46ad25918bc",
+  "_key": "!actors!4cfdc46ad25918bc",
+  "name": "Grove satyr archer",
+  "type": "npc",
+  "img": "icons/svg/mystery-man.svg",
+  "system": {
+    "attributes": {
+      "movement": {
+        "units": "ft",
+        "speeds": {
+          "walk": "40"
+        }
+      },
+      "hp": {
+        "value": 31,
+        "max": 31,
+        "temp": 0
+      },
+      "ac": {
+        "calc": "flat",
+        "flat": 14
+      },
+      "init": {
+        "roll": {
+          "bonus": "3"
+        }
+      }
+    },
+    "traits": {
+      "size": "med"
+    },
+    "abilities": {},
+    "details": {
+      "cr": 1
+    }
+  },
+  "items": [
+    {
+      "_id": "f220b156590724d8",
+      "name": "Composite bow",
+      "type": "weapon",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "type": {
+          "value": "simpleM"
+        },
+        "equipped": true,
+        "proficient": 1,
+        "description": {
+          "value": "<p>Two shots a turn, from the saddle at any point in the hound's move. Disadvantage past 150 ft.</p>"
+        },
+        "damage": {
+          "base": {
+            "number": 1,
+            "denomination": 6,
+            "bonus": "3",
+            "types": [
+              "piercing"
+            ]
+          }
+        },
+        "range": {
+          "reach": null,
+          "value": 150,
+          "long": 600,
+          "units": "ft"
+        },
+        "activities": {
+          "6bf812ae99e308b9": {
+            "_id": "6bf812ae99e308b9",
+            "type": "attack",
+            "attack": {
+              "bonus": "5",
+              "flat": true,
+              "type": {
+                "value": "ranged",
+                "classification": "weapon"
+              }
+            },
+            "damage": {
+              "includeBase": true,
+              "parts": []
+            }
+          }
+        }
+      }
+    },
+    {
+      "_id": "e50a766cada7e8ce",
+      "name": "Shortsword",
+      "type": "weapon",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "type": {
+          "value": "simpleM"
+        },
+        "equipped": true,
+        "proficient": 1,
+        "description": {
+          "value": ""
+        },
+        "damage": {
+          "base": {
+            "number": 1,
+            "denomination": 6,
+            "bonus": "3",
+            "types": [
+              "piercing"
+            ]
+          }
+        },
+        "range": {
+          "reach": 5,
+          "value": null,
+          "long": null,
+          "units": "ft"
+        },
+        "activities": {
+          "dc95ecd7801c246f": {
+            "_id": "dc95ecd7801c246f",
+            "type": "attack",
+            "attack": {
+              "bonus": "5",
+              "flat": true,
+              "type": {
+                "value": "melee",
+                "classification": "weapon"
+              }
+            },
+            "damage": {
+              "includeBase": true,
+              "parts": []
+            }
+          }
+        }
+      }
+    },
+    {
+      "_id": "843dbca279669220",
+      "name": "Ram",
+      "type": "weapon",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "type": {
+          "value": "simpleM"
+        },
+        "equipped": true,
+        "proficient": 1,
+        "description": {
+          "value": "<p>On foot.</p>"
+        },
+        "damage": {
+          "base": {
+            "number": 2,
+            "denomination": 4,
+            "bonus": "1",
+            "types": [
+              "bludgeoning"
+            ]
+          }
+        },
+        "range": {
+          "reach": 5,
+          "value": null,
+          "long": null,
+          "units": "ft"
+        },
+        "activities": {
+          "d7c32b10da0cb45a": {
+            "_id": "d7c32b10da0cb45a",
+            "type": "attack",
+            "attack": {
+              "bonus": "3",
+              "flat": true,
+              "type": {
+                "value": "melee",
+                "classification": "weapon"
+              }
+            },
+            "damage": {
+              "includeBase": true,
+              "parts": []
+            }
+          }
+        }
+      }
+    },
+    {
+      "_id": "c86aae141fe3be9d",
+      "name": "Bola",
+      "type": "weapon",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "type": {
+          "value": "simpleM"
+        },
+        "equipped": true,
+        "proficient": 1,
+        "description": {
+          "value": "<p>In place of both arrows. A creature hit has speed 0 until it, or someone next to it, uses an action to cut it free.</p>"
+        },
+        "damage": {
+          "base": {
+            "number": null,
+            "denomination": null,
+            "bonus": "",
+            "types": []
+          }
+        },
+        "range": {
+          "reach": null,
+          "value": 30,
+          "long": 60,
+          "units": "ft"
+        },
+        "activities": {
+          "0f8f79d84db7deaf": {
+            "_id": "0f8f79d84db7deaf",
+            "type": "attack",
+            "attack": {
+              "bonus": "5",
+              "flat": true,
+              "type": {
+                "value": "ranged",
+                "classification": "weapon"
+              }
+            },
+            "damage": {
+              "includeBase": false,
+              "parts": []
+            }
+          }
+        }
+      }
+    },
+    {
+      "_id": "480136de2855ddfe",
+      "name": "Magic Resistance",
+      "type": "feat",
+      "img": "icons/svg/book.svg",
+      "system": {
+        "description": {
+          "value": "<p>Advantage on saves against spells.</p>"
+        }
+      }
+    }
+  ],
+  "prototypeToken": {
+    "name": "Grove satyr archer",
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "icons/svg/mystery-man.svg"
+    },
+    "disposition": -1,
+    "actorLink": false,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "displayBars": 40,
+    "sight": {
+      "enabled": false
+    }
+  },
+  "flags": {
+    "nila-pilot": {
+      "source": "world/suartleheim-eet/brauron/encounters/the-satyrs-run-sheet.md",
+      "notes": [
+        "Speed 60 mounted. Stealth +5 (+15 under Pass without Trace), Perception +2. Counted as CR 1 at party level 5.",
+        "Satyrs 4 and 5."
+      ],
+      "group": "satyrs"
+    }
+  }
+}

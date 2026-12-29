@@ -4,8 +4,23 @@
   "dnd5e": "6.1.2",
   "actors": [
     {
-      "name": "Grove satyr",
-      "_id": "e5a9b00c6b01c05f",
+      "name": "Grove satyr leader",
+      "_id": "977e3cc0125520e4",
+      "type": "npc"
+    },
+    {
+      "name": "Grove satyr druid",
+      "_id": "28781231e6af6a5d",
+      "type": "npc"
+    },
+    {
+      "name": "Grove satyr piper",
+      "_id": "fe72a21cd2d29967",
+      "type": "npc"
+    },
+    {
+      "name": "Grove satyr archer",
+      "_id": "4cfdc46ad25918bc",
       "type": "npc"
     },
     {
@@ -118,7 +133,7 @@
       "gridDrawn": false,
       "gridIsEstimate": true,
       "fight": "satyrs",
-      "note": "The driest of the set and the most open grass. Padding 0.5 gives 35 ft of off-image ground on each side for the riders' ring."
+      "note": "The driest of the set and the most open grass. With padding 0.5 the scene is 280 x 210 ft, too small for the satyrs' 150 ft standoff; the tokens start at 90 ft."
     },
     {
       "name": "Hunt: grass and woods (flooded east)",

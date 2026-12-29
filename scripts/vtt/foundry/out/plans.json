@@ -1,29 +1,35 @@
 [
   {
     "id": "satyrs",
-    "fight": "The satyrs: eight grove satyrs on great hounds, day two of the hunt",
+    "fight": "The satyrs: five grove satyrs on great hounds, day two of the hunt",
     "source": "world/suartleheim-eet/brauron/encounters/the-satyrs-run-sheet.md",
     "initiative": {
       "mode": "group",
       "modifier": 3,
-      "note": "Roll once for all eight at +3. Ridden hounds act on their riders' turns and get no combatant of their own."
+      "note": "Roll once for all five at +3. Ridden hounds act on their riders' turns and get no combatant of their own."
     },
     "roles": {
-      "piper": "Satyr 1, who carries the pipes",
-      "rider": "Satyrs 2 to 8",
+      "leader": "Satyr 1: gives the orders and casts Hunter's Mark",
+      "druid": "Satyr 2: casts Pass without Trace before the ambush",
+      "piper": "Satyr 3, who carries the pipes",
+      "archer": "Satyrs 4 and 5, who carry bolas as well as bows",
       "hound": "A hound whose rider is dead"
     },
     "turn_order": [
+      "leader",
+      "druid",
+      "archer",
       "piper",
-      "rider",
       "hound"
     ],
     "steps": [
       {
         "id": "hound-stuck-melee",
         "roles": [
-          "rider",
-          "piper"
+          "leader",
+          "druid",
+          "piper",
+          "archer"
         ],
         "priority": 1,
         "move": {
@@ -40,9 +46,11 @@
         "action": {
           "kind": "attack",
           "item": "Shortsword",
+          "attacks": 1,
           "advantage_when": [],
           "disadvantage_when": [],
           "tune_rule": "",
+          "bonus_action": "",
           "extra": ""
         },
         "target": {
@@ -51,7 +59,12 @@
           ],
           "sticky": false,
           "group_same_target": false,
-          "max_riders": null
+          "max_riders": null,
+          "max_arrows": null,
+          "skip": [
+            "unconscious",
+            "deer"
+          ]
         },
         "when": [
           "hound_speed_zero",
@@ -71,8 +84,10 @@
       {
         "id": "hound-stuck",
         "roles": [
-          "rider",
-          "piper"
+          "leader",
+          "druid",
+          "piper",
+          "archer"
         ],
         "priority": 2,
         "move": {
@@ -88,20 +103,30 @@
         },
         "action": {
           "kind": "attack",
-          "item": "Shortbow",
+          "item": "Composite bow",
+          "attacks": 2,
           "advantage_when": [],
-          "disadvantage_when": [],
+          "disadvantage_when": [
+            "target more than 150 ft away"
+          ],
           "tune_rule": "",
-          "extra": ""
+          "bonus_action": "",
+          "extra": "A hit on the PC under Hunter's Mark deals an extra 1d6"
         },
         "target": {
           "order": [
-            "prone",
-            "lowest_ac"
+            "marked",
+            "lowest_ac",
+            "prone"
           ],
           "sticky": false,
           "group_same_target": false,
-          "max_riders": null
+          "max_riders": null,
+          "max_arrows": 4,
+          "skip": [
+            "unconscious",
+            "deer"
+          ]
         },
         "when": [
           "hound_speed_zero"
@@ -120,8 +145,10 @@
       {
         "id": "on-foot-melee",
         "roles": [
-          "rider",
-          "piper"
+          "leader",
+          "druid",
+          "piper",
+          "archer"
         ],
         "priority": 3,
         "move": {
@@ -138,9 +165,11 @@
         "action": {
           "kind": "attack",
           "item": "Shortsword",
+          "attacks": 1,
           "advantage_when": [],
           "disadvantage_when": [],
           "tune_rule": "",
+          "bonus_action": "",
           "extra": "First melee turn: Ram (+3, 2d4 + 1)"
         },
         "target": {
@@ -149,7 +178,12 @@
           ],
           "sticky": false,
           "group_same_target": false,
-          "max_riders": null
+          "max_riders": null,
+          "max_arrows": null,
+          "skip": [
+            "unconscious",
+            "deer"
+          ]
         },
         "when": [
           "on_foot",
@@ -167,8 +201,10 @@
       {
         "id": "on-foot",
         "roles": [
-          "rider",
-          "piper"
+          "leader",
+          "druid",
+          "piper",
+          "archer"
         ],
         "priority": 4,
         "move": {
@@ -184,20 +220,30 @@
         },
         "action": {
           "kind": "attack",
-          "item": "Shortbow",
+          "item": "Composite bow",
+          "attacks": 2,
           "advantage_when": [],
-          "disadvantage_when": [],
+          "disadvantage_when": [
+            "target more than 150 ft away"
+          ],
           "tune_rule": "",
-          "extra": ""
+          "bonus_action": "",
+          "extra": "A hit on the PC under Hunter's Mark deals an extra 1d6"
         },
         "target": {
           "order": [
-            "prone",
-            "lowest_ac"
+            "marked",
+            "lowest_ac",
+            "prone"
           ],
           "sticky": false,
           "group_same_target": false,
-          "max_riders": null
+          "max_riders": null,
+          "max_arrows": 4,
+          "skip": [
+            "unconscious",
+            "deer"
+          ]
         },
         "when": [
           "on_foot"
@@ -231,11 +277,13 @@
         "action": {
           "kind": "attack",
           "item": "Bite",
+          "attacks": 1,
           "advantage_when": [
             "another hound or rider within 5 ft of the target"
           ],
           "disadvantage_when": [],
           "tune_rule": "",
+          "bonus_action": "",
           "extra": "DC 13 Strength save or prone"
         },
         "target": {
@@ -244,7 +292,9 @@
           ],
           "sticky": false,
           "group_same_target": false,
-          "max_riders": null
+          "max_riders": null,
+          "max_arrows": null,
+          "skip": []
         },
         "when": [
           "rider_dead"
@@ -263,8 +313,10 @@
       {
         "id": "break-off",
         "roles": [
-          "rider",
-          "piper"
+          "leader",
+          "druid",
+          "piper",
+          "archer"
         ],
         "priority": 6,
         "move": {
@@ -281,19 +333,23 @@
         "action": {
           "kind": "none",
           "item": "",
+          "attacks": 1,
           "advantage_when": [],
           "disadvantage_when": [],
           "tune_rule": "",
+          "bonus_action": "",
           "extra": ""
         },
         "target": {
           "order": [],
           "sticky": false,
           "group_same_target": false,
-          "max_riders": null
+          "max_riders": null,
+          "max_arrows": null,
+          "skip": []
         },
         "when": [
-          "three_down"
+          "two_down"
         ],
         "unless": [],
         "rounds": [
@@ -302,32 +358,38 @@
         ],
         "dm": [],
         "needs_ruling": false,
-        "sheet": "When three of the eight satyrs are dead or on the ground, the rest turn their hounds and ride at 120 feet a turn."
+        "sheet": "When two of the five satyrs are dead or off their hounds, the rest turn their hounds and ride away at 120 feet a turn."
       },
       {
         "id": "cover-ally-on-foot",
         "roles": [
-          "rider"
+          "leader",
+          "druid",
+          "archer"
         ],
         "priority": 7,
         "move": {
           "kind": "standoff",
           "max_ft": 120,
           "approach_ft": 10,
-          "end_min_ft": 80,
+          "end_min_ft": 10,
           "dash": true,
           "disengage": false,
           "avoid": [],
           "ring_side": "",
-          "note": ""
+          "note": "Stay 10 ft from the PC while the satyr on foot is engaged"
         },
         "action": {
           "kind": "attack",
-          "item": "Shortbow",
+          "item": "Composite bow",
+          "attacks": 2,
           "advantage_when": [],
-          "disadvantage_when": [],
+          "disadvantage_when": [
+            "target more than 150 ft away"
+          ],
           "tune_rule": "",
-          "extra": ""
+          "bonus_action": "",
+          "extra": "A hit on the PC under Hunter's Mark deals an extra 1d6"
         },
         "target": {
           "order": [
@@ -335,7 +397,12 @@
           ],
           "sticky": false,
           "group_same_target": false,
-          "max_riders": 2
+          "max_riders": 2,
+          "max_arrows": 4,
+          "skip": [
+            "unconscious",
+            "deer"
+          ]
         },
         "when": [
           "ally_on_foot_engaged"
@@ -352,14 +419,16 @@
       {
         "id": "party-prone",
         "roles": [
-          "rider"
+          "leader",
+          "druid",
+          "archer"
         ],
         "priority": 8,
         "move": {
           "kind": "standoff",
           "max_ft": 120,
           "approach_ft": 30,
-          "end_min_ft": 80,
+          "end_min_ft": 150,
           "dash": true,
           "disengage": false,
           "avoid": [],
@@ -368,20 +437,30 @@
         },
         "action": {
           "kind": "attack",
-          "item": "Shortbow",
+          "item": "Composite bow",
+          "attacks": 2,
           "advantage_when": [],
-          "disadvantage_when": [],
+          "disadvantage_when": [
+            "target more than 150 ft away"
+          ],
           "tune_rule": "",
-          "extra": ""
+          "bonus_action": "",
+          "extra": "A hit on the PC under Hunter's Mark deals an extra 1d6"
         },
         "target": {
           "order": [
+            "marked",
             "prone",
             "lowest_ac"
           ],
           "sticky": false,
           "group_same_target": false,
-          "max_riders": null
+          "max_riders": null,
+          "max_arrows": 4,
+          "skip": [
+            "unconscious",
+            "deer"
+          ]
         },
         "when": [
           "party_prone_in_grass"
@@ -396,99 +475,215 @@
         "sheet": "The riders come in to 30 feet to shoot"
       },
       {
-        "id": "r1-lullaby",
+        "id": "bola",
         "roles": [
-          "piper"
+          "archer"
         ],
-        "priority": 50,
+        "priority": 9,
         "move": {
           "kind": "standoff",
           "max_ft": 120,
-          "approach_ft": 60,
-          "end_min_ft": 80,
+          "approach_ft": 30,
+          "end_min_ft": 150,
           "dash": true,
           "disengage": false,
           "avoid": [],
           "ring_side": "",
-          "note": "Stop where the most PCs are within 60 ft"
-        },
-        "action": {
-          "kind": "pipes",
-          "item": "",
-          "advantage_when": [],
-          "disadvantage_when": [],
-          "tune_rule": "sleep",
-          "extra": ""
-        },
-        "target": {
-          "order": [
-            "not_immune_to_tune"
-          ],
-          "sticky": false,
-          "group_same_target": false,
-          "max_riders": null
-        },
-        "when": [],
-        "unless": [],
-        "rounds": [
-          1,
-          1
-        ],
-        "dm": [
-          "PCs roll their own saving throws; the agent asks in chat and waits (DC 13 Wisdom)"
-        ],
-        "needs_ruling": false,
-        "sheet": "The piper rides to 60 feet and plays the lullaby."
-      },
-      {
-        "id": "r1-arrows",
-        "roles": [
-          "rider"
-        ],
-        "priority": 50,
-        "move": {
-          "kind": "standoff",
-          "max_ft": 120,
-          "approach_ft": 80,
-          "end_min_ft": 80,
-          "dash": true,
-          "disengage": false,
-          "avoid": [],
-          "ring_side": "",
-          "note": ""
+          "note": "Bola range 30/60"
         },
         "action": {
           "kind": "attack",
-          "item": "Shortbow",
-          "advantage_when": [
-            "target asleep"
-          ],
+          "item": "Bola",
+          "attacks": 1,
+          "advantage_when": [],
           "disadvantage_when": [],
           "tune_rule": "",
-          "extra": ""
+          "bonus_action": "",
+          "extra": "In place of both arrows. A creature hit has speed 0 until it, or someone next to it, uses an action to cut it free."
         },
         "target": {
           "order": [
-            "sleeping",
-            "prone",
-            "lowest_ac"
+            "riding_out",
+            "ridden_hound"
           ],
           "sticky": false,
           "group_same_target": false,
-          "max_riders": null
+          "max_riders": null,
+          "max_arrows": null,
+          "skip": [
+            "unconscious",
+            "deer"
+          ]
         },
-        "when": [],
+        "when": [
+          "pc_riding_out"
+        ],
         "unless": [],
         "rounds": [
           1,
-          1
+          null
         ],
         "dm": [],
         "needs_ruling": false,
-        "sheet": "Seven arrows go at whoever fails: attacks on a sleeping target have advantage."
+        "sheet": "The archers throw them at a character riding out after a satyr, or at a hound the party are riding."
       },
       {
-        "id": "r2-fear",
+        "id": "piper-rides-out",
+        "roles": [
+          "piper"
+        ],
+        "priority": 10,
+        "move": {
+          "kind": "retreat",
+          "max_ft": 120,
+          "approach_ft": null,
+          "end_min_ft": 150,
+          "dash": true,
+          "disengage": false,
+          "avoid": [],
+          "ring_side": "",
+          "note": "Dash out until 150 ft from the nearest PC, then ready the pipes again"
+        },
+        "action": {
+          "kind": "ready",
+          "item": "The pipes",
+          "attacks": 1,
+          "advantage_when": [],
+          "disadvantage_when": [],
+          "tune_rule": "the tune the fewest PCs have saved against so far",
+          "bonus_action": "",
+          "extra": "Readied action: play on the first PC who comes within 60 ft (trigger piper-plays). He does not shoot."
+        },
+        "target": {
+          "order": [
+            "not_immune_to_tune"
+          ],
+          "sticky": false,
+          "group_same_target": false,
+          "max_riders": null,
+          "max_arrows": null,
+          "skip": []
+        },
+        "when": [
+          "piper_played_last_turn"
+        ],
+        "unless": [],
+        "rounds": [
+          1,
+          null
+        ],
+        "dm": [
+          "PCs roll their own saving throws; the agent asks in chat and waits (DC 14 Wisdom); deer save at +0"
+        ],
+        "needs_ruling": false,
+        "sheet": "On his next turn his hound Dashes him back out to 150."
+      },
+      {
+        "id": "r0-pass-without-trace",
+        "roles": [
+          "druid"
+        ],
+        "priority": 50,
+        "move": {
+          "kind": "hold",
+          "max_ft": 0,
+          "approach_ft": null,
+          "end_min_ft": null,
+          "dash": false,
+          "disengage": false,
+          "avoid": [],
+          "ring_side": "",
+          "note": "Out of sight, 150 ft or more from the party"
+        },
+        "action": {
+          "kind": "spell",
+          "item": "Pass without Trace",
+          "attacks": 1,
+          "advantage_when": [],
+          "disadvantage_when": [],
+          "tune_rule": "",
+          "bonus_action": "",
+          "extra": "Concentration. The satyrs have Stealth +15 while it lasts."
+        },
+        "target": {
+          "order": [],
+          "sticky": false,
+          "group_same_target": false,
+          "max_riders": null,
+          "max_arrows": null,
+          "skip": []
+        },
+        "when": [],
+        "unless": [],
+        "rounds": [
+          0,
+          0
+        ],
+        "dm": [],
+        "needs_ruling": false,
+        "sheet": "The druid casts Pass without Trace before the party see them, so the satyrs have Stealth +15."
+      },
+      {
+        "id": "r1-ambush",
+        "roles": [
+          "leader",
+          "druid",
+          "archer"
+        ],
+        "priority": 50,
+        "move": {
+          "kind": "standoff",
+          "max_ft": 120,
+          "approach_ft": 150,
+          "end_min_ft": 150,
+          "dash": true,
+          "disengage": false,
+          "avoid": [],
+          "ring_side": "open from 150 ft, hidden in the grass",
+          "note": ""
+        },
+        "action": {
+          "kind": "attack",
+          "item": "Composite bow",
+          "attacks": 2,
+          "advantage_when": [
+            "the satyr is hidden"
+          ],
+          "disadvantage_when": [
+            "target more than 150 ft away"
+          ],
+          "tune_rule": "",
+          "bonus_action": "",
+          "extra": "A hit on the PC under Hunter's Mark deals an extra 1d6"
+        },
+        "target": {
+          "order": [
+            "lowest_ac",
+            "holding_deer"
+          ],
+          "sticky": false,
+          "group_same_target": false,
+          "max_riders": null,
+          "max_arrows": 4,
+          "skip": [
+            "unconscious",
+            "deer"
+          ]
+        },
+        "when": [],
+        "unless": [],
+        "rounds": [
+          1,
+          1
+        ],
+        "dm": [
+          "Run the ambush trigger first: PCs who fail the Perception check are surprised"
+        ],
+        "needs_ruling": false,
+        "sheet": "Four satyrs shoot from 150 feet, hidden, with advantage: four arrows at the character who is easiest to hit, and four at whoever holds the deer."
+      },
+      {
+        "id": "r1-piper-readies",
         "roles": [
           "piper"
         ],
@@ -496,79 +691,144 @@
         "move": {
           "kind": "standoff",
           "max_ft": 120,
-          "approach_ft": 60,
-          "end_min_ft": 80,
+          "approach_ft": 150,
+          "end_min_ft": 150,
           "dash": true,
           "disengage": false,
           "avoid": [],
-          "ring_side": "",
+          "ring_side": "keep the riders spaced evenly round the party",
           "note": ""
         },
         "action": {
-          "kind": "pipes",
-          "item": "",
+          "kind": "ready",
+          "item": "The pipes",
+          "attacks": 1,
           "advantage_when": [],
           "disadvantage_when": [],
-          "tune_rule": "fear, on the PCs who are awake",
-          "extra": ""
+          "tune_rule": "sleep or fear, the DM's choice; the fear tune moves deer",
+          "bonus_action": "",
+          "extra": "Readied action: play on the first PC who comes within 60 ft (trigger piper-plays). He does not shoot."
         },
         "target": {
           "order": [
-            "awake",
             "not_immune_to_tune"
           ],
           "sticky": false,
           "group_same_target": false,
-          "max_riders": null
+          "max_riders": null,
+          "max_arrows": null,
+          "skip": []
         },
         "when": [],
         "unless": [],
         "rounds": [
-          2,
-          2
+          1,
+          1
         ],
         "dm": [
-          "PCs roll their own saving throws; the agent asks in chat and waits (DC 13 Wisdom)"
+          "PCs roll their own saving throws; the agent asks in chat and waits (DC 14 Wisdom); deer save at +0"
         ],
         "needs_ruling": false,
-        "sheet": "The piper rides in and plays the fear tune on the characters who are awake"
+        "sheet": "The piper readies the pipes."
       },
       {
-        "id": "r2-same-target",
+        "id": "r2-hunters-mark",
         "roles": [
-          "rider"
+          "leader"
         ],
         "priority": 50,
         "move": {
           "kind": "standoff",
           "max_ft": 120,
-          "approach_ft": 80,
-          "end_min_ft": 80,
+          "approach_ft": 90,
+          "end_min_ft": 150,
           "dash": true,
           "disengage": false,
           "avoid": [],
           "ring_side": "",
-          "note": ""
+          "note": "The one time he rides closer: in to 90 ft, cast, shoot, Dash out to 150"
         },
         "action": {
           "kind": "attack",
-          "item": "Shortbow",
-          "advantage_when": [
-            "target asleep"
+          "item": "Composite bow",
+          "attacks": 2,
+          "advantage_when": [],
+          "disadvantage_when": [
+            "target more than 150 ft away"
           ],
-          "disadvantage_when": [],
           "tune_rule": "",
-          "extra": ""
+          "bonus_action": "Hunter's Mark",
+          "extra": "A hit on the PC under Hunter's Mark deals an extra 1d6"
         },
         "target": {
           "order": [
-            "sleeping",
-            "prone",
+            "most_damage_taken",
             "lowest_ac"
           ],
           "sticky": true,
           "group_same_target": false,
-          "max_riders": null
+          "max_riders": null,
+          "max_arrows": 4,
+          "skip": [
+            "unconscious",
+            "deer"
+          ]
+        },
+        "when": [],
+        "unless": [
+          "mark_lost"
+        ],
+        "rounds": [
+          2,
+          2
+        ],
+        "dm": [],
+        "needs_ruling": false,
+        "sheet": "he rides in to 90 feet, marks the character who has taken the most damage, shoots, and his hound Dashes back out to 150."
+      },
+      {
+        "id": "r2-shoot-marked",
+        "roles": [
+          "druid",
+          "archer"
+        ],
+        "priority": 50,
+        "move": {
+          "kind": "standoff",
+          "max_ft": 120,
+          "approach_ft": 150,
+          "end_min_ft": 150,
+          "dash": true,
+          "disengage": false,
+          "avoid": [],
+          "ring_side": "keep the riders spaced evenly round the party",
+          "note": ""
+        },
+        "action": {
+          "kind": "attack",
+          "item": "Composite bow",
+          "attacks": 2,
+          "advantage_when": [],
+          "disadvantage_when": [
+            "target more than 150 ft away"
+          ],
+          "tune_rule": "",
+          "bonus_action": "",
+          "extra": "A hit on the PC under Hunter's Mark deals an extra 1d6"
+        },
+        "target": {
+          "order": [
+            "marked",
+            "lowest_ac"
+          ],
+          "sticky": false,
+          "group_same_target": false,
+          "max_riders": null,
+          "max_arrows": 4,
+          "skip": [
+            "unconscious",
+            "deer"
+          ]
         },
         "when": [],
         "unless": [],
@@ -578,19 +838,129 @@
         ],
         "dm": [],
         "needs_ruling": false,
-        "sheet": "Seven riders shoot the sleeping character until they wake."
+        "sheet": "The others shoot the marked character, four arrows at most."
+      },
+      {
+        "id": "r2-piper-fear",
+        "roles": [
+          "piper"
+        ],
+        "priority": 50,
+        "move": {
+          "kind": "standoff",
+          "max_ft": 120,
+          "approach_ft": 150,
+          "end_min_ft": 150,
+          "dash": true,
+          "disengage": false,
+          "avoid": [],
+          "ring_side": "keep the riders spaced evenly round the party",
+          "note": ""
+        },
+        "action": {
+          "kind": "ready",
+          "item": "The pipes",
+          "attacks": 1,
+          "advantage_when": [],
+          "disadvantage_when": [],
+          "tune_rule": "fear",
+          "bonus_action": "",
+          "extra": "Readied action: play on the first PC who comes within 60 ft (trigger piper-plays). He does not shoot."
+        },
+        "target": {
+          "order": [
+            "not_immune_to_tune"
+          ],
+          "sticky": false,
+          "group_same_target": false,
+          "max_riders": null,
+          "max_arrows": null,
+          "skip": []
+        },
+        "when": [],
+        "unless": [],
+        "rounds": [
+          2,
+          2
+        ],
+        "dm": [
+          "PCs roll their own saving throws; the agent asks in chat and waits (DC 14 Wisdom); deer save at +0"
+        ],
+        "needs_ruling": false,
+        "sheet": "If a character rides at the piper, he plays the fear tune on them when they come within 60 feet"
+      },
+      {
+        "id": "r3-move-mark",
+        "roles": [
+          "leader"
+        ],
+        "priority": 48,
+        "move": {
+          "kind": "standoff",
+          "max_ft": 120,
+          "approach_ft": 90,
+          "end_min_ft": 150,
+          "dash": true,
+          "disengage": false,
+          "avoid": [],
+          "ring_side": "",
+          "note": "Hunter's Mark range is 90 ft"
+        },
+        "action": {
+          "kind": "attack",
+          "item": "Composite bow",
+          "attacks": 2,
+          "advantage_when": [],
+          "disadvantage_when": [
+            "target more than 150 ft away"
+          ],
+          "tune_rule": "",
+          "bonus_action": "Hunter's Mark (move the mark)",
+          "extra": "A hit on the PC under Hunter's Mark deals an extra 1d6"
+        },
+        "target": {
+          "order": [
+            "most_damage_taken",
+            "lowest_ac"
+          ],
+          "sticky": true,
+          "group_same_target": false,
+          "max_riders": null,
+          "max_arrows": 4,
+          "skip": [
+            "unconscious",
+            "deer"
+          ]
+        },
+        "when": [
+          "mark_target_down"
+        ],
+        "unless": [
+          "mark_lost"
+        ],
+        "rounds": [
+          3,
+          null
+        ],
+        "dm": [
+          "The run sheet says the leader rides to 90 ft only once, but moving the mark needs a target within 90 ft. Ask the DM whether he rides in again or waits for a PC to come within 90 ft."
+        ],
+        "needs_ruling": true,
+        "sheet": "When the marked character drops, he moves the mark to the next target as a bonus action."
       },
       {
         "id": "r3-ring-hit",
         "roles": [
-          "rider"
+          "leader",
+          "druid",
+          "archer"
         ],
         "priority": 49,
         "move": {
           "kind": "standoff",
           "max_ft": 120,
-          "approach_ft": 80,
-          "end_min_ft": 80,
+          "approach_ft": 150,
+          "end_min_ft": 150,
           "dash": true,
           "disengage": false,
           "avoid": [],
@@ -599,20 +969,30 @@
         },
         "action": {
           "kind": "attack",
-          "item": "Shortbow",
+          "item": "Composite bow",
+          "attacks": 2,
           "advantage_when": [],
-          "disadvantage_when": [],
+          "disadvantage_when": [
+            "target more than 150 ft away"
+          ],
           "tune_rule": "",
-          "extra": ""
+          "bonus_action": "",
+          "extra": "A hit on the PC under Hunter's Mark deals an extra 1d6"
         },
         "target": {
           "order": [
-            "prone",
-            "lowest_ac"
+            "marked",
+            "lowest_ac",
+            "prone"
           ],
           "sticky": false,
           "group_same_target": false,
-          "max_riders": null
+          "max_riders": null,
+          "max_arrows": 4,
+          "skip": [
+            "unconscious",
+            "deer"
+          ]
         },
         "when": [
           "hit_by_pc_last_round"
@@ -624,19 +1004,21 @@
         ],
         "dm": [],
         "needs_ruling": false,
-        "sheet": "A rider who takes an arrow or a spell moves to the far side of the ring"
+        "sheet": "A rider who takes an arrow or a spell moves to the far side of the ring from the character who shot or cast it."
       },
       {
         "id": "r3-ring",
         "roles": [
-          "rider"
+          "leader",
+          "druid",
+          "archer"
         ],
         "priority": 50,
         "move": {
           "kind": "standoff",
           "max_ft": 120,
-          "approach_ft": 80,
-          "end_min_ft": 80,
+          "approach_ft": 150,
+          "end_min_ft": 150,
           "dash": true,
           "disengage": false,
           "avoid": [],
@@ -645,20 +1027,30 @@
         },
         "action": {
           "kind": "attack",
-          "item": "Shortbow",
+          "item": "Composite bow",
+          "attacks": 2,
           "advantage_when": [],
-          "disadvantage_when": [],
+          "disadvantage_when": [
+            "target more than 150 ft away"
+          ],
           "tune_rule": "",
-          "extra": ""
+          "bonus_action": "",
+          "extra": "A hit on the PC under Hunter's Mark deals an extra 1d6"
         },
         "target": {
           "order": [
-            "prone",
-            "lowest_ac"
+            "marked",
+            "lowest_ac",
+            "prone"
           ],
           "sticky": false,
           "group_same_target": false,
-          "max_riders": null
+          "max_riders": null,
+          "max_arrows": 4,
+          "skip": [
+            "unconscious",
+            "deer"
+          ]
         },
         "when": [],
         "unless": [],
@@ -668,10 +1060,10 @@
         ],
         "dm": [],
         "needs_ruling": false,
-        "sheet": "The riders shoot the character with the lowest AC, or a character who is prone."
+        "sheet": "The riders shoot the marked character, then the character with the lowest AC, or a character who is prone."
       },
       {
-        "id": "r3-pipes",
+        "id": "r3-piper-readies",
         "roles": [
           "piper"
         ],
@@ -679,21 +1071,23 @@
         "move": {
           "kind": "standoff",
           "max_ft": 120,
-          "approach_ft": 60,
-          "end_min_ft": 80,
+          "approach_ft": 150,
+          "end_min_ft": 150,
           "dash": true,
           "disengage": false,
           "avoid": [],
-          "ring_side": "",
+          "ring_side": "keep the riders spaced evenly round the party",
           "note": ""
         },
         "action": {
-          "kind": "pipes",
-          "item": "",
+          "kind": "ready",
+          "item": "The pipes",
+          "attacks": 1,
           "advantage_when": [],
           "disadvantage_when": [],
           "tune_rule": "the tune the fewest PCs have saved against so far",
-          "extra": ""
+          "bonus_action": "",
+          "extra": "Readied action: play on the first PC who comes within 60 ft (trigger piper-plays). He does not shoot."
         },
         "target": {
           "order": [
@@ -701,7 +1095,9 @@
           ],
           "sticky": false,
           "group_same_target": false,
-          "max_riders": null
+          "max_riders": null,
+          "max_arrows": null,
+          "skip": []
         },
         "when": [],
         "unless": [],
@@ -710,10 +1106,10 @@
           null
         ],
         "dm": [
-          "PCs roll their own saving throws; the agent asks in chat and waits (DC 13 Wisdom)"
+          "PCs roll their own saving throws; the agent asks in chat and waits (DC 14 Wisdom); deer save at +0"
         ],
         "needs_ruling": false,
-        "sheet": "The piper plays whichever tune the fewest characters have saved against."
+        "sheet": "When a character comes within 60 feet of the piper, he plays whichever tune the fewest characters have saved against."
       }
     ],
     "triggers": [
@@ -727,7 +1123,8 @@
         "sets_flags": [
           "on_foot"
         ],
-        "automatic": true
+        "automatic": true,
+        "sheet": ""
       },
       {
         "id": "hound-killed",
@@ -737,7 +1134,8 @@
         "sets_flags": [
           "on_foot"
         ],
-        "automatic": true
+        "automatic": true,
+        "sheet": ""
       },
       {
         "id": "rider-killed",
@@ -747,7 +1145,8 @@
         "sets_flags": [
           "rider_dead"
         ],
-        "automatic": true
+        "automatic": true,
+        "sheet": ""
       },
       {
         "id": "hound-speed-zero",
@@ -757,7 +1156,8 @@
         "sets_flags": [
           "hound_speed_zero"
         ],
-        "automatic": true
+        "automatic": true,
+        "sheet": ""
       },
       {
         "id": "spike-growth",
@@ -767,7 +1167,96 @@
           "2d4 piercing per 5 ft moved in the area"
         ],
         "sets_flags": [],
-        "automatic": false
+        "automatic": false,
+        "sheet": ""
+      },
+      {
+        "id": "ambush",
+        "event": "Before turn 1, while Pass without Trace holds",
+        "effect": "A PC who beats the satyrs' Stealth +15 is not surprised",
+        "rolls": [
+          "Each PC: Wisdom (Perception) against one group Stealth roll at +15"
+        ],
+        "sets_flags": [],
+        "automatic": false,
+        "sheet": "The party get a Wisdom (Perception) check against the satyrs' Stealth +15; a character who beats it sees the riders in the grass and is not surprised."
+      },
+      {
+        "id": "piper-plays",
+        "event": "A PC comes within 60 ft of the piper while he has the pipes readied",
+        "effect": "He plays the readied tune with his reaction: every creature within 60 ft of him that can hear saves. A deer that fails the fear tune runs 100 ft straight away from him. Set piper_played_last_turn.",
+        "rolls": [
+          "Each creature within 60 ft: DC 14 Wisdom save; deer at +0"
+        ],
+        "sets_flags": [
+          "piper_played_last_turn"
+        ],
+        "automatic": true,
+        "sheet": "Each turn he readies the pipes, and he plays on the first character who comes within 60 feet of him."
+      },
+      {
+        "id": "arrow-cap",
+        "event": "Four arrows have gone at one PC this round",
+        "effect": "Every later satyr this round shoots the next PC in its step's target order",
+        "rolls": [],
+        "sets_flags": [],
+        "automatic": true,
+        "sheet": "No character takes more than four arrows in a turn."
+      },
+      {
+        "id": "target-drops",
+        "event": "A PC drops to 0 HP",
+        "effect": "No satyr shoots that PC again while it is on 0 HP; the rest of the round's arrows go at the next target. If it was the marked PC, set mark_target_down.",
+        "rolls": [],
+        "sets_flags": [
+          "mark_target_down"
+        ],
+        "automatic": true,
+        "sheet": "The satyrs stop shooting a character who drops to 0 HP and pick the next target."
+      },
+      {
+        "id": "concentration-leader",
+        "event": "The leader takes damage while holding Hunter's Mark",
+        "effect": "On a failed save the mark ends and the leader does not recast it",
+        "rolls": [
+          "Leader: Constitution save, DC 10 or half the damage, whichever is higher"
+        ],
+        "sets_flags": [
+          "mark_lost"
+        ],
+        "automatic": true,
+        "sheet": "They make a Constitution save to hold their spell, DC 10 or half the damage."
+      },
+      {
+        "id": "concentration-druid",
+        "event": "The druid takes damage while holding Pass without Trace",
+        "effect": "On a failed save Pass without Trace ends; before turn 1 the satyrs' Stealth drops to +5. After turn 1 nothing changes.",
+        "rolls": [
+          "Druid: Constitution save, DC 10 or half the damage, whichever is higher"
+        ],
+        "sets_flags": [],
+        "automatic": true,
+        "sheet": "If the druid is hit, Pass without Trace ends, which matters only before turn 1."
+      },
+      {
+        "id": "scent",
+        "event": "A hidden or invisible PC is within 60 ft of a hound",
+        "effect": "The hound's rider knows where the PC is and can target it",
+        "rolls": [],
+        "sets_flags": [],
+        "automatic": true,
+        "sheet": "A hidden or invisible character within 60 feet of a hound is found: the hound's rider knows where they are."
+      },
+      {
+        "id": "pc-rides-out",
+        "event": "A PC on a hound rides out after a satyr",
+        "effect": "Two satyrs ride toward the deer that PC was holding; the archers use the bola step",
+        "rolls": [],
+        "sets_flags": [
+          "pc_riding_out"
+        ],
+        "automatic": true,
+        "sheet": "When one rides out, two satyrs ride toward the deer the character was holding."
       },
       {
         "id": "pc-readies",
@@ -777,26 +1266,48 @@
         "sets_flags": [
           "pc_readied"
         ],
-        "automatic": false
+        "automatic": false,
+        "sheet": "When a character readies, the riders come in on the far side of the ring from that character."
+      },
+      {
+        "id": "second-hand-join",
+        "event": "Round 5, if the Second Hand met the party at the tree",
+        "effect": "Four more satyrs fight Cassia's crew off to one side; roll nothing for it. One of those satyrs falls at the end of each round. On round 5 the Second Hand join the party's fight.",
+        "rolls": [],
+        "sets_flags": [],
+        "automatic": false,
+        "sheet": "on round 5 the Second Hand join the party."
       }
     ],
-    "ends": "Break off when three satyrs are down; a satyr whose hound cannot move stays and can be caught.",
-    "open_questions": [],
+    "ends": "Break off when two of the five satyrs are dead or off their hounds; a satyr whose hound cannot move stays and can be caught. Play the retreat out turn by turn.",
+    "open_questions": [
+      "The run sheet gives no Constitution save bonus for the leader's and druid's concentration saves.",
+      "Moving Hunter's Mark needs a target within 90 ft, but the leader rides closer only once."
+    ],
     "notes": [
+      "All five keep 150 ft from the nearest PC. Only the leader rides closer, to 90 ft, once, for Hunter's Mark.",
+      "The piper never shoots; the other four shoot eight arrows a round.",
+      "No PC takes more than four arrows in a round, and no arrow goes at a PC on 0 HP.",
+      "The satyrs shoot the characters and leave the deer alive.",
       "A tune a PC has saved against cannot affect that PC again for 24 hours; keep a list.",
       "A sleeper wakes when hurt or shaken.",
-      "Ridden hounds can only Dash, Disengage or Dodge; they never attack while ridden."
+      "Ridden hounds can only Dash, Disengage or Dodge; they never attack while ridden.",
+      "Each spellcaster casts their spell once and holds it by concentration."
     ],
     "flags": {
       "ally_on_foot_engaged": "Group: a PC is in melee with a satyr on foot",
       "hit_by_pc_last_round": "This rider took an arrow or a spell from a PC since its last turn",
       "hound_speed_zero": "This enemy's hound has speed 0: restrained, grappled, or hit by Sentinel",
+      "mark_lost": "The leader has lost Hunter's Mark: a failed concentration save",
+      "mark_target_down": "The PC under the leader's Hunter's Mark has dropped to 0 HP",
       "on_foot": "The rider is on foot: its hound is dead, or it fell or was thrown off",
       "party_prone_in_grass": "Group: the PCs are lying prone in the waist-high grass",
       "pc_readied": "Group: a PC has readied an attack against riders coming into range",
+      "pc_riding_out": "Group: a PC on a hound is riding out after a satyr",
       "pc_within_5ft": "A PC is within 5 feet of this enemy",
+      "piper_played_last_turn": "The piper played the pipes since his last turn",
       "rider_dead": "This hound's rider is dead; the hound acts on its own initiative",
-      "three_down": "Group: three satyrs are dead or on the ground"
+      "two_down": "Group: two of the five satyrs are dead or off their hounds"
     }
   },
   {
@@ -837,9 +1348,11 @@
         "action": {
           "kind": "attack",
           "item": "Hunting sword",
+          "attacks": 1,
           "advantage_when": [],
           "disadvantage_when": [],
           "tune_rule": "",
+          "bonus_action": "",
           "extra": ""
         },
         "target": {
@@ -848,7 +1361,9 @@
           ],
           "sticky": false,
           "group_same_target": false,
-          "max_riders": null
+          "max_riders": null,
+          "max_arrows": null,
+          "skip": []
         },
         "when": [
           "hound_speed_zero",
@@ -885,9 +1400,11 @@
         "action": {
           "kind": "attack",
           "item": "Lance",
+          "attacks": 1,
           "advantage_when": [],
           "disadvantage_when": [],
           "tune_rule": "",
+          "bonus_action": "",
           "extra": "Only at a PC within 10 ft; otherwise none"
         },
         "target": {
@@ -896,7 +1413,9 @@
           ],
           "sticky": false,
           "group_same_target": false,
-          "max_riders": null
+          "max_riders": null,
+          "max_arrows": null,
+          "skip": []
         },
         "when": [
           "hound_speed_zero"
@@ -932,9 +1451,11 @@
         "action": {
           "kind": "attack",
           "item": "Hunting sword",
+          "attacks": 1,
           "advantage_when": [],
           "disadvantage_when": [],
           "tune_rule": "",
+          "bonus_action": "",
           "extra": ""
         },
         "target": {
@@ -943,7 +1464,9 @@
           ],
           "sticky": false,
           "group_same_target": false,
-          "max_riders": null
+          "max_riders": null,
+          "max_arrows": null,
+          "skip": []
         },
         "when": [
           "on_foot"
@@ -977,11 +1500,13 @@
         "action": {
           "kind": "attack",
           "item": "Bite",
+          "attacks": 1,
           "advantage_when": [
             "another hound or rider within 5 ft of the target"
           ],
           "disadvantage_when": [],
           "tune_rule": "",
+          "bonus_action": "",
           "extra": "DC 13 Strength save or prone"
         },
         "target": {
@@ -990,7 +1515,9 @@
           ],
           "sticky": false,
           "group_same_target": false,
-          "max_riders": null
+          "max_riders": null,
+          "max_arrows": null,
+          "skip": []
         },
         "when": [
           "rider_dead"
@@ -1026,9 +1553,11 @@
         "action": {
           "kind": "attack",
           "item": "Lance",
+          "attacks": 1,
           "advantage_when": [],
           "disadvantage_when": [],
           "tune_rule": "",
+          "bonus_action": "",
           "extra": "Automatic critical within 5 ft"
         },
         "target": {
@@ -1037,7 +1566,9 @@
           ],
           "sticky": false,
           "group_same_target": false,
-          "max_riders": null
+          "max_riders": null,
+          "max_arrows": null,
+          "skip": []
         },
         "when": [
           "pc_down_on_path"
@@ -1073,9 +1604,11 @@
         "action": {
           "kind": "attack",
           "item": "Lance (charge)",
+          "attacks": 1,
           "advantage_when": [],
           "disadvantage_when": [],
           "tune_rule": "",
+          "bonus_action": "",
           "extra": "DC 13 Strength or prone"
         },
         "target": {
@@ -1085,7 +1618,9 @@
           ],
           "sticky": false,
           "group_same_target": false,
-          "max_riders": null
+          "max_riders": null,
+          "max_arrows": null,
+          "skip": []
         },
         "when": [],
         "unless": [],
@@ -1120,9 +1655,11 @@
         "action": {
           "kind": "attack",
           "item": "Lance (charge)",
+          "attacks": 1,
           "advantage_when": [],
           "disadvantage_when": [],
           "tune_rule": "",
+          "bonus_action": "",
           "extra": "Straight roll"
         },
         "target": {
@@ -1134,7 +1671,9 @@
           ],
           "sticky": true,
           "group_same_target": true,
-          "max_riders": null
+          "max_riders": null,
+          "max_arrows": null,
+          "skip": []
         },
         "when": [
           "target_prone"
@@ -1172,9 +1711,11 @@
         "action": {
           "kind": "attack",
           "item": "Lance (charge)",
+          "attacks": 1,
           "advantage_when": [],
           "disadvantage_when": [],
           "tune_rule": "",
+          "bonus_action": "",
           "extra": "DC 13 Strength or prone"
         },
         "target": {
@@ -1186,7 +1727,9 @@
           ],
           "sticky": true,
           "group_same_target": true,
-          "max_riders": null
+          "max_riders": null,
+          "max_arrows": null,
+          "skip": []
         },
         "when": [],
         "unless": [],
@@ -1212,7 +1755,8 @@
         "sets_flags": [
           "on_foot"
         ],
-        "automatic": true
+        "automatic": true,
+        "sheet": ""
       },
       {
         "id": "hound-killed",
@@ -1222,7 +1766,8 @@
         "sets_flags": [
           "on_foot"
         ],
-        "automatic": true
+        "automatic": true,
+        "sheet": ""
       },
       {
         "id": "rider-killed",
@@ -1232,7 +1777,8 @@
         "sets_flags": [
           "rider_dead"
         ],
-        "automatic": true
+        "automatic": true,
+        "sheet": ""
       },
       {
         "id": "hound-speed-zero",
@@ -1242,7 +1788,8 @@
         "sets_flags": [
           "hound_speed_zero"
         ],
-        "automatic": true
+        "automatic": true,
+        "sheet": ""
       },
       {
         "id": "spike-growth",
@@ -1252,7 +1799,8 @@
           "2d4 piercing per 5 ft moved in the area"
         ],
         "sets_flags": [],
-        "automatic": false
+        "automatic": false,
+        "sheet": ""
       },
       {
         "id": "pc-readies",
@@ -1262,7 +1810,8 @@
         "sets_flags": [
           "pc_readied"
         ],
-        "automatic": false
+        "automatic": false,
+        "sheet": ""
       }
     ],
     "ends": "They fight until they are dead.",

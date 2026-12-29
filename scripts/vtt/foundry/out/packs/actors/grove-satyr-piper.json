@@ -1,0 +1,239 @@
+{
+  "_id": "fe72a21cd2d29967",
+  "_key": "!actors!fe72a21cd2d29967",
+  "name": "Grove satyr piper",
+  "type": "npc",
+  "img": "icons/svg/mystery-man.svg",
+  "system": {
+    "attributes": {
+      "movement": {
+        "units": "ft",
+        "speeds": {
+          "walk": "40"
+        }
+      },
+      "hp": {
+        "value": 31,
+        "max": 31,
+        "temp": 0
+      },
+      "ac": {
+        "calc": "flat",
+        "flat": 14
+      },
+      "init": {
+        "roll": {
+          "bonus": "3"
+        }
+      }
+    },
+    "traits": {
+      "size": "med"
+    },
+    "abilities": {},
+    "details": {
+      "cr": 1
+    }
+  },
+  "items": [
+    {
+      "_id": "de42c39314d534e0",
+      "name": "Composite bow",
+      "type": "weapon",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "type": {
+          "value": "simpleM"
+        },
+        "equipped": true,
+        "proficient": 1,
+        "description": {
+          "value": "<p>Two shots a turn, from the saddle at any point in the hound's move. Disadvantage past 150 ft.</p>"
+        },
+        "damage": {
+          "base": {
+            "number": 1,
+            "denomination": 6,
+            "bonus": "3",
+            "types": [
+              "piercing"
+            ]
+          }
+        },
+        "range": {
+          "reach": null,
+          "value": 150,
+          "long": 600,
+          "units": "ft"
+        },
+        "activities": {
+          "8ecd92e6fe9e563e": {
+            "_id": "8ecd92e6fe9e563e",
+            "type": "attack",
+            "attack": {
+              "bonus": "5",
+              "flat": true,
+              "type": {
+                "value": "ranged",
+                "classification": "weapon"
+              }
+            },
+            "damage": {
+              "includeBase": true,
+              "parts": []
+            }
+          }
+        }
+      }
+    },
+    {
+      "_id": "a7dcbd313cdc7e44",
+      "name": "Shortsword",
+      "type": "weapon",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "type": {
+          "value": "simpleM"
+        },
+        "equipped": true,
+        "proficient": 1,
+        "description": {
+          "value": ""
+        },
+        "damage": {
+          "base": {
+            "number": 1,
+            "denomination": 6,
+            "bonus": "3",
+            "types": [
+              "piercing"
+            ]
+          }
+        },
+        "range": {
+          "reach": 5,
+          "value": null,
+          "long": null,
+          "units": "ft"
+        },
+        "activities": {
+          "1af95262751c641a": {
+            "_id": "1af95262751c641a",
+            "type": "attack",
+            "attack": {
+              "bonus": "5",
+              "flat": true,
+              "type": {
+                "value": "melee",
+                "classification": "weapon"
+              }
+            },
+            "damage": {
+              "includeBase": true,
+              "parts": []
+            }
+          }
+        }
+      }
+    },
+    {
+      "_id": "a9c4d2880efe6ddc",
+      "name": "Ram",
+      "type": "weapon",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "type": {
+          "value": "simpleM"
+        },
+        "equipped": true,
+        "proficient": 1,
+        "description": {
+          "value": "<p>On foot.</p>"
+        },
+        "damage": {
+          "base": {
+            "number": 2,
+            "denomination": 4,
+            "bonus": "1",
+            "types": [
+              "bludgeoning"
+            ]
+          }
+        },
+        "range": {
+          "reach": 5,
+          "value": null,
+          "long": null,
+          "units": "ft"
+        },
+        "activities": {
+          "815d60da91efbbdf": {
+            "_id": "815d60da91efbbdf",
+            "type": "attack",
+            "attack": {
+              "bonus": "3",
+              "flat": true,
+              "type": {
+                "value": "melee",
+                "classification": "weapon"
+              }
+            },
+            "damage": {
+              "includeBase": true,
+              "parts": []
+            }
+          }
+        }
+      }
+    },
+    {
+      "_id": "22eedcd542a1063b",
+      "name": "Magic Resistance",
+      "type": "feat",
+      "img": "icons/svg/book.svg",
+      "system": {
+        "description": {
+          "value": "<p>Advantage on saves against spells.</p>"
+        }
+      }
+    },
+    {
+      "_id": "071ea7fbf7273026",
+      "name": "The pipes",
+      "type": "feat",
+      "img": "icons/svg/book.svg",
+      "system": {
+        "description": {
+          "value": "<p>Action, or readied to play on the first character who comes within 60 ft: every creature within 60 ft that can hear makes a DC 14 Wisdom save. Tune: charmed, frightened or asleep for 1 minute. A creature that saves is immune to that tune for 24 hours. The piper does not shoot.</p>"
+        }
+      }
+    }
+  ],
+  "prototypeToken": {
+    "name": "Grove satyr piper",
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "icons/svg/mystery-man.svg"
+    },
+    "disposition": -1,
+    "actorLink": false,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "displayBars": 40,
+    "sight": {
+      "enabled": false
+    }
+  },
+  "flags": {
+    "nila-pilot": {
+      "source": "world/suartleheim-eet/brauron/encounters/the-satyrs-run-sheet.md",
+      "notes": [
+        "Speed 60 mounted. Stealth +5 (+15 under Pass without Trace), Perception +2. Counted as CR 1 at party level 5.",
+        "Satyr 3."
+      ],
+      "group": "satyrs"
+    }
+  }
+}

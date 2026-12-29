@@ -337,9 +337,9 @@
       "hidden": false
     },
     {
-      "_id": "d711755eb0e27727",
-      "name": "Grove satyr 1",
-      "actorId": "e5a9b00c6b01c05f",
+      "_id": "b8f7be4f48a23e6d",
+      "name": "Grove satyr leader 1",
+      "actorId": "977e3cc0125520e4",
       "actorLink": false,
       "x": 3324,
       "y": 1534,
@@ -364,8 +364,8 @@
       "name": "Great hound 2",
       "actorId": "4ac8e4499c9d3cbe",
       "actorLink": false,
-      "x": 2902,
-      "y": 2427,
+      "x": 2379,
+      "y": 2748,
       "width": 2,
       "height": 2,
       "texture": {
@@ -383,12 +383,12 @@
       "hidden": false
     },
     {
-      "_id": "3293330b98aa8097",
-      "name": "Grove satyr 2",
-      "actorId": "e5a9b00c6b01c05f",
+      "_id": "a0009cef0a0cd34d",
+      "name": "Grove satyr druid 2",
+      "actorId": "28781231e6af6a5d",
       "actorLink": false,
-      "x": 2939,
-      "y": 2464,
+      "x": 2416,
+      "y": 2784,
       "width": 1,
       "height": 1,
       "texture": {
@@ -410,8 +410,8 @@
       "name": "Great hound 3",
       "actorId": "4ac8e4499c9d3cbe",
       "actorLink": false,
-      "x": 1973,
-      "y": 2812,
+      "x": 910,
+      "y": 2270,
       "width": 2,
       "height": 2,
       "texture": {
@@ -429,12 +429,12 @@
       "hidden": false
     },
     {
-      "_id": "ed8abdc03e6d06ab",
-      "name": "Grove satyr 3",
-      "actorId": "e5a9b00c6b01c05f",
+      "_id": "299076971725ac6e",
+      "name": "Grove satyr piper 3",
+      "actorId": "fe72a21cd2d29967",
       "actorLink": false,
-      "x": 2010,
-      "y": 2848,
+      "x": 946,
+      "y": 2307,
       "width": 1,
       "height": 1,
       "texture": {
@@ -456,8 +456,8 @@
       "name": "Great hound 4",
       "actorId": "4ac8e4499c9d3cbe",
       "actorLink": false,
-      "x": 1044,
-      "y": 2427,
+      "x": 910,
+      "y": 726,
       "width": 2,
       "height": 2,
       "texture": {
@@ -475,12 +475,12 @@
       "hidden": false
     },
     {
-      "_id": "7d74aef93cb66409",
-      "name": "Grove satyr 4",
-      "actorId": "e5a9b00c6b01c05f",
+      "_id": "cd040575f6a14408",
+      "name": "Grove satyr archer 4",
+      "actorId": "4cfdc46ad25918bc",
       "actorLink": false,
-      "x": 1080,
-      "y": 2464,
+      "x": 946,
+      "y": 762,
       "width": 1,
       "height": 1,
       "texture": {
@@ -502,8 +502,8 @@
       "name": "Great hound 5",
       "actorId": "4ac8e4499c9d3cbe",
       "actorLink": false,
-      "x": 659,
-      "y": 1498,
+      "x": 2379,
+      "y": 248,
       "width": 2,
       "height": 2,
       "texture": {
@@ -521,150 +521,12 @@
       "hidden": false
     },
     {
-      "_id": "f06d3abbb37c22bc",
-      "name": "Grove satyr 5",
-      "actorId": "e5a9b00c6b01c05f",
+      "_id": "1d0abe2ff16d76cf",
+      "name": "Grove satyr archer 5",
+      "actorId": "4cfdc46ad25918bc",
       "actorLink": false,
-      "x": 696,
-      "y": 1535,
-      "width": 1,
-      "height": 1,
-      "texture": {
-        "src": "icons/svg/mystery-man.svg"
-      },
-      "disposition": -1,
-      "bar1": {
-        "attribute": "attributes.hp"
-      },
-      "displayBars": 40,
-      "sight": {
-        "enabled": false
-      },
-      "level": "7f1caba36b797450",
-      "hidden": false
-    },
-    {
-      "_id": "0d61a96bac9272c7",
-      "name": "Great hound 6",
-      "actorId": "4ac8e4499c9d3cbe",
-      "actorLink": false,
-      "x": 1044,
-      "y": 569,
-      "width": 2,
-      "height": 2,
-      "texture": {
-        "src": "icons/svg/mystery-man.svg"
-      },
-      "disposition": -1,
-      "bar1": {
-        "attribute": "attributes.hp"
-      },
-      "displayBars": 40,
-      "sight": {
-        "enabled": false
-      },
-      "level": "7f1caba36b797450",
-      "hidden": false
-    },
-    {
-      "_id": "cd43a8252d78bb6b",
-      "name": "Grove satyr 6",
-      "actorId": "e5a9b00c6b01c05f",
-      "actorLink": false,
-      "x": 1080,
-      "y": 605,
-      "width": 1,
-      "height": 1,
-      "texture": {
-        "src": "icons/svg/mystery-man.svg"
-      },
-      "disposition": -1,
-      "bar1": {
-        "attribute": "attributes.hp"
-      },
-      "displayBars": 40,
-      "sight": {
-        "enabled": false
-      },
-      "level": "7f1caba36b797450",
-      "hidden": false
-    },
-    {
-      "_id": "34039c8110f39b4f",
-      "name": "Great hound 7",
-      "actorId": "4ac8e4499c9d3cbe",
-      "actorLink": false,
-      "x": 1973,
-      "y": 184,
-      "width": 2,
-      "height": 2,
-      "texture": {
-        "src": "icons/svg/mystery-man.svg"
-      },
-      "disposition": -1,
-      "bar1": {
-        "attribute": "attributes.hp"
-      },
-      "displayBars": 40,
-      "sight": {
-        "enabled": false
-      },
-      "level": "7f1caba36b797450",
-      "hidden": false
-    },
-    {
-      "_id": "6bf3b3cf2da397b3",
-      "name": "Grove satyr 7",
-      "actorId": "e5a9b00c6b01c05f",
-      "actorLink": false,
-      "x": 2009,
-      "y": 220,
-      "width": 1,
-      "height": 1,
-      "texture": {
-        "src": "icons/svg/mystery-man.svg"
-      },
-      "disposition": -1,
-      "bar1": {
-        "attribute": "attributes.hp"
-      },
-      "displayBars": 40,
-      "sight": {
-        "enabled": false
-      },
-      "level": "7f1caba36b797450",
-      "hidden": false
-    },
-    {
-      "_id": "7e4bd4cb94f9f30a",
-      "name": "Great hound 8",
-      "actorId": "4ac8e4499c9d3cbe",
-      "actorLink": false,
-      "x": 2902,
-      "y": 569,
-      "width": 2,
-      "height": 2,
-      "texture": {
-        "src": "icons/svg/mystery-man.svg"
-      },
-      "disposition": -1,
-      "bar1": {
-        "attribute": "attributes.hp"
-      },
-      "displayBars": 40,
-      "sight": {
-        "enabled": false
-      },
-      "level": "7f1caba36b797450",
-      "hidden": false
-    },
-    {
-      "_id": "2a188582fbfdb5ca",
-      "name": "Grove satyr 8",
-      "actorId": "e5a9b00c6b01c05f",
-      "actorLink": false,
-      "x": 2939,
-      "y": 605,
+      "x": 2416,
+      "y": 285,
       "width": 1,
       "height": 1,
       "texture": {
@@ -688,7 +550,7 @@
       "gridDrawn": false,
       "gridIsEstimate": true,
       "fight": "satyrs",
-      "note": "The driest of the set and the most open grass. Padding 0.5 gives 35 ft of off-image ground on each side for the riders' ring."
+      "note": "The driest of the set and the most open grass. With padding 0.5 the scene is 280 x 210 ft, too small for the satyrs' 150 ft standoff; the tokens start at 90 ft."
     }
   }
 }

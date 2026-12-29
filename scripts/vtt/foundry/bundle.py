@@ -33,7 +33,7 @@ import hashlib
 import json
 import math
 import re
-from dataclasses import dataclass, field
+from dataclasses import dataclass, field, replace
 from pathlib import Path
 from typing import Any
 
@@ -107,8 +107,8 @@ MAPS: tuple[MapSpec, ...] = (
         False,
         "satyrs",
         padding=0.5,
-        note="The driest of the set and the most open grass. Padding 0.5 gives 35 ft of "
-        "off-image ground on each side for the riders' ring.",
+        note="The driest of the set and the most open grass. With padding 0.5 the scene is "
+        "280 x 210 ft, too small for the satyrs' 150 ft standoff; the tokens start at 90 ft.",
     ),
     MapSpec(
         "Hunt_Battlefield_II.webp",
@@ -268,6 +268,19 @@ class Attack:
     note: str = ""
 
 
+@dataclass(frozen=True)
+class Spell:
+    name: str
+    level: int
+    school: str
+    activation: str
+    range_ft: int | None
+    components: tuple[str, ...]
+    text: str
+    concentration: bool = True
+    duration_hours: int = 1
+
+
 @dataclass
 class Creature:
     name: str
@@ -280,6 +293,7 @@ class Creature:
     disposition: str = "hostile"
     attacks: list[Attack] = field(default_factory=list)
     features: list[tuple[str, str]] = field(default_factory=list)
+    spells: list[Spell] = field(default_factory=list)
     abilities: dict[str, int] = field(default_factory=dict)
     cr: float | None = None
     img: str = DEFAULT_TOKEN
@@ -297,6 +311,14 @@ def weapon_item(owner: str, atk: Attack) -> dict[str, Any]:
     item_id = doc_id("item", f"{owner}/{atk.name}")
     act_id = doc_id("activity", f"{owner}/{atk.name}")
     ranged = atk.range_ft is not None
+    # An attack with no damage dice (the bola) carries an empty base damage.
+    deals_damage = atk.number > 0
+    base_damage: dict[str, Any] = {
+        "number": atk.number if deals_damage else None,
+        "denomination": atk.die if deals_damage else None,
+        "bonus": str(atk.mod) if atk.mod else "",
+        "types": [atk.dtype] if atk.dtype else [],
+    }
     return {
         "_id": item_id,
         "name": atk.name,
@@ -307,14 +329,7 @@ def weapon_item(owner: str, atk: Attack) -> dict[str, Any]:
             "equipped": True,
             "proficient": 1,
             "description": {"value": f"<p>{atk.note}</p>" if atk.note else ""},
-            "damage": {
-                "base": {
-                    "number": atk.number,
-                    "denomination": atk.die,
-                    "bonus": str(atk.mod) if atk.mod else "",
-                    "types": [atk.dtype],
-                }
-            },
+            "damage": {"base": base_damage},
             "range": {
                 "reach": None if ranged else atk.reach,
                 "value": atk.range_ft,
@@ -334,7 +349,7 @@ def weapon_item(owner: str, atk: Attack) -> dict[str, Any]:
                         },
                     },
                     "damage": {
-                        "includeBase": True,
+                        "includeBase": deals_damage,
                         "parts": [
                             {"number": n, "denomination": d, "bonus": "", "types": [t]}
                             for n, d, t in atk.extra
@@ -353,6 +368,30 @@ def feature_item(owner: str, name: str, text: str) -> dict[str, Any]:
         "type": "feat",
         "img": "icons/svg/book.svg",
         "system": {"description": {"value": f"<p>{text}</p>"}},
+    }
+
+
+def spell_item(owner: str, sp: Spell) -> dict[str, Any]:
+    """A dnd5e spell item with its level, school, casting time, range and duration."""
+    properties = list(sp.components) + (["concentration"] if sp.concentration else [])
+    return {
+        "_id": doc_id("item", f"{owner}/{sp.name}"),
+        "name": sp.name,
+        "type": "spell",
+        "img": "icons/svg/daze.svg",
+        "system": {
+            "description": {"value": f"<p>{sp.text}</p>"},
+            "level": sp.level,
+            "school": sp.school,
+            "properties": properties,
+            "activation": {"type": sp.activation, "value": 1},
+            "duration": {"value": str(sp.duration_hours), "units": "hour"},
+            "range": (
+                {"value": str(sp.range_ft), "units": "ft"}
+                if sp.range_ft is not None
+                else {"units": "self"}
+            ),
+        },
     }
 
 
@@ -378,6 +417,7 @@ def actor_doc(c: Creature) -> dict[str, Any]:
     side = TOKEN_SIZE[c.size]
     items = [weapon_item(c.name, a) for a in c.attacks]
     items += [feature_item(c.name, n, t) for n, t in c.features]
+    items += [spell_item(c.name, sp) for sp in c.spells]
     return {
         "_id": _id,
         "_key": f"!actors!{_id}",
@@ -406,6 +446,82 @@ def actor_doc(c: Creature) -> dict[str, Any]:
 # --- The creatures --------------------------------------------------------------
 
 
+HUNTERS_MARK = Spell(
+    name="Hunter's Mark",
+    level=1,
+    school="div",
+    activation="bonus",
+    range_ft=90,
+    components=("vocal",),
+    text="Bonus action, range 90 ft, concentration. Cast on turn 2 on the character who has "
+    "taken the most damage. Every satyr's hit on the marked character deals an extra 1d6. "
+    "When the marked character drops, he moves the mark as a bonus action. Cast once.",
+)
+PASS_WITHOUT_TRACE = Spell(
+    name="Pass without Trace",
+    level=2,
+    school="abj",
+    activation="action",
+    range_ft=None,
+    components=("vocal", "somatic", "material"),
+    text="Concentration. Cast before the ambush: the satyrs have Stealth +15. Ends on a "
+    "failed concentration save, which matters only before turn 1. Cast once.",
+)
+CONCENTRATION_NOTE = (
+    "Concentration: a Constitution save when hit, DC 10 or half the damage. The run sheet "
+    "gives no Constitution save bonus."
+)
+
+
+def satyr_variants(base: Creature) -> list[Creature]:
+    """The five satyrs' four kinds: leader, druid, piper and archer (two of these)."""
+    pipes = (
+        "The pipes",
+        "Action, or readied to play on the first character who comes within 60 ft: every "
+        "creature within 60 ft that can hear makes a DC 14 Wisdom save. Tune: charmed, "
+        "frightened or asleep for 1 minute. A creature that saves is immune to that tune for "
+        "24 hours. The piper does not shoot.",
+    )
+    bola = Attack(
+        "Bola",
+        5,
+        0,
+        0,
+        0,
+        "",
+        range_ft=30,
+        long_ft=60,
+        note="In place of both arrows. A creature hit has speed 0 until it, or someone next "
+        "to it, uses an action to cut it free.",
+    )
+    return [
+        replace(
+            base,
+            name="Grove satyr leader",
+            spells=[HUNTERS_MARK],
+            notes=[*base.notes, "Satyr 1. Gives the orders.", CONCENTRATION_NOTE],
+        ),
+        replace(
+            base,
+            name="Grove satyr druid",
+            spells=[PASS_WITHOUT_TRACE],
+            notes=[*base.notes, "Satyr 2.", CONCENTRATION_NOTE],
+        ),
+        replace(
+            base,
+            name="Grove satyr piper",
+            features=[*base.features, pipes],
+            notes=[*base.notes, "Satyr 3."],
+        ),
+        replace(
+            base,
+            name="Grove satyr archer",
+            attacks=[*base.attacks, bola],
+            notes=[*base.notes, "Satyrs 4 and 5."],
+        ),
+    ]
+
+
 def hunt_creatures(repo: Path, missing: list[dict[str, str]]) -> list[Creature]:
     """Satyr, great hound and Maalm hunter, with AC/HP/speed read from the run sheets."""
     satyr_rows = table_rows((repo / SATYR_SHEET).read_text(encoding="utf-8"))
@@ -419,7 +535,6 @@ def hunt_creatures(repo: Path, missing: list[dict[str, str]]) -> list[Creature]:
     satyr = row(satyr_rows, "satyr", SATYR_SHEET)
     hound = row(satyr_rows, "hound", SATYR_SHEET)
     hunter = row(hunter_rows, "hunter", HUNTER_SHEET)
-    satyr_speed = first_int(_SPEED, satyr)
     bite = Attack(
         "Bite",
         5,
@@ -430,43 +545,40 @@ def hunt_creatures(repo: Path, missing: list[dict[str, str]]) -> list[Creature]:
         note="DC 13 Strength save or prone. Advantage when another hound or rider is within "
         "5 ft of the target. Only once its rider is dead.",
     )
+    satyr_base = Creature(
+        name="Grove satyr",
+        kind="npc",
+        ac=first_int(_AC, satyr),
+        hp=first_int(_HP, satyr),
+        init=first_int(_AT_MOD, row(satyr_rows, "initiative", SATYR_SHEET)),
+        speed=first_int(_SPEED, satyr),
+        cr=1,
+        source=SATYR_SHEET.as_posix(),
+        group="satyrs",
+        attacks=[
+            Attack(
+                "Composite bow",
+                5,
+                1,
+                6,
+                3,
+                "piercing",
+                range_ft=150,
+                long_ft=600,
+                note="Two shots a turn, from the saddle at any point in the hound's move. "
+                "Disadvantage past 150 ft.",
+            ),
+            Attack("Shortsword", 5, 1, 6, 3, "piercing"),
+            Attack("Ram", 3, 2, 4, 1, "bludgeoning", note="On foot."),
+        ],
+        features=[("Magic Resistance", "Advantage on saves against spells.")],
+        notes=[
+            "Speed 60 mounted. Stealth +5 (+15 under Pass without Trace), Perception +2. "
+            "Counted as CR 1 at party level 5."
+        ],
+    )
     return [
-        Creature(
-            name="Grove satyr",
-            kind="npc",
-            ac=first_int(_AC, satyr),
-            hp=first_int(_HP, satyr),
-            init=first_int(_AT_MOD, row(satyr_rows, "initiative", SATYR_SHEET)),
-            speed=satyr_speed,
-            cr=0.5,
-            source=SATYR_SHEET.as_posix(),
-            group="satyrs",
-            attacks=[
-                Attack(
-                    "Shortbow",
-                    5,
-                    1,
-                    6,
-                    3,
-                    "piercing",
-                    range_ft=80,
-                    long_ft=320,
-                    note="Shot from the saddle at any point in the hound's move.",
-                ),
-                Attack("Shortsword", 5, 1, 6, 3, "piercing"),
-                Attack("Ram", 3, 2, 4, 1, "bludgeoning", note="On foot."),
-            ],
-            features=[
-                ("Magic Resistance", "Advantage on saves against spells."),
-                (
-                    "The pipes",
-                    "One satyr carries them. Action: every creature within 60 ft that can "
-                    "hear makes a DC 13 Wisdom save. Tune: charmed, frightened or asleep for "
-                    "1 minute. A creature that saves is immune to that tune for 24 hours.",
-                ),
-            ],
-            notes=["Speed 60 mounted. Stealth +5, Perception +2."],
-        ),
+        *satyr_variants(satyr_base),
         Creature(
             name="Great hound",
             kind="npc",
@@ -748,6 +860,20 @@ def scene_doc(repo: Path, spec: MapSpec, tokens: list[dict[str, Any]]) -> dict[s
     }
 
 
+# Satyrs 1 to 5 in the order of the plan's roles: leader, druid, piper, two archers.
+SATYR_RIDERS: tuple[str, ...] = (
+    "Grove satyr leader",
+    "Grove satyr druid",
+    "Grove satyr piper",
+    "Grove satyr archer",
+    "Grove satyr archer",
+)
+# The satyrs fight from 150 ft, but the padded Hunt_Battlefield_I scene is 280 x 210 ft
+# with the party in the middle, so 150 ft runs off it. The tokens start at 90 ft, the
+# widest ring that fits; the agent moves them out on turn 1.
+SATYR_RING_FT = 90
+
+
 def placed_tokens(
     spec: MapSpec,
     repo: Path,
@@ -771,10 +897,11 @@ def placed_tokens(
             token_doc(actors[name], cx + (col - 1.5) * g, cy + (row - 1) * g, g, level_id)
         )
     if spec.fight == "satyrs":
-        count, rider_actor, radius_ft = 8, "Grove satyr", 90
+        riders, radius_ft = SATYR_RIDERS, SATYR_RING_FT
     else:
-        count, rider_actor, radius_ft = 4, "Maalm hunter", 70
-    for i, (x, y) in enumerate(ring_points(cx, cy, radius_ft / 5 * g, count), start=1):
+        riders, radius_ft = ("Maalm hunter",) * 4, 70
+    points = ring_points(cx, cy, radius_ft / 5 * g, len(riders))
+    for i, ((x, y), rider_actor) in enumerate(zip(points, riders, strict=True), start=1):
         tokens.append(token_doc(actors["Great hound"], x, y, g, level_id, suffix=f" {i}"))
         tokens.append(token_doc(actors[rider_actor], x, y, g, level_id, suffix=f" {i}"))
     return tokens
@@ -786,7 +913,7 @@ def placed_tokens(
 def build(repo: Path = REPO_ROOT) -> dict[str, Any]:
     missing: list[dict[str, str]] = []
     enemies = hunt_creatures(repo, missing)
-    hound = enemies[1]
+    hound = next(c for c in enemies if c.name == "Great hound")
     pcs = party(repo, missing)
     allies = companions(hound, missing) + second_hand(repo, missing)
     creatures = enemies + pcs + allies

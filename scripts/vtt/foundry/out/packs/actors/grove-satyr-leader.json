@@ -1,0 +1,258 @@
+{
+  "_id": "977e3cc0125520e4",
+  "_key": "!actors!977e3cc0125520e4",
+  "name": "Grove satyr leader",
+  "type": "npc",
+  "img": "icons/svg/mystery-man.svg",
+  "system": {
+    "attributes": {
+      "movement": {
+        "units": "ft",
+        "speeds": {
+          "walk": "40"
+        }
+      },
+      "hp": {
+        "value": 31,
+        "max": 31,
+        "temp": 0
+      },
+      "ac": {
+        "calc": "flat",
+        "flat": 14
+      },
+      "init": {
+        "roll": {
+          "bonus": "3"
+        }
+      }
+    },
+    "traits": {
+      "size": "med"
+    },
+    "abilities": {},
+    "details": {
+      "cr": 1
+    }
+  },
+  "items": [
+    {
+      "_id": "56ca9211b032900d",
+      "name": "Composite bow",
+      "type": "weapon",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "type": {
+          "value": "simpleM"
+        },
+        "equipped": true,
+        "proficient": 1,
+        "description": {
+          "value": "<p>Two shots a turn, from the saddle at any point in the hound's move. Disadvantage past 150 ft.</p>"
+        },
+        "damage": {
+          "base": {
+            "number": 1,
+            "denomination": 6,
+            "bonus": "3",
+            "types": [
+              "piercing"
+            ]
+          }
+        },
+        "range": {
+          "reach": null,
+          "value": 150,
+          "long": 600,
+          "units": "ft"
+        },
+        "activities": {
+          "e4ea03b8d7b21e12": {
+            "_id": "e4ea03b8d7b21e12",
+            "type": "attack",
+            "attack": {
+              "bonus": "5",
+              "flat": true,
+              "type": {
+                "value": "ranged",
+                "classification": "weapon"
+              }
+            },
+            "damage": {
+              "includeBase": true,
+              "parts": []
+            }
+          }
+        }
+      }
+    },
+    {
+      "_id": "22f50767e5c42a32",
+      "name": "Shortsword",
+      "type": "weapon",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "type": {
+          "value": "simpleM"
+        },
+        "equipped": true,
+        "proficient": 1,
+        "description": {
+          "value": ""
+        },
+        "damage": {
+          "base": {
+            "number": 1,
+            "denomination": 6,
+            "bonus": "3",
+            "types": [
+              "piercing"
+            ]
+          }
+        },
+        "range": {
+          "reach": 5,
+          "value": null,
+          "long": null,
+          "units": "ft"
+        },
+        "activities": {
+          "8ac773aa5c3c29d0": {
+            "_id": "8ac773aa5c3c29d0",
+            "type": "attack",
+            "attack": {
+              "bonus": "5",
+              "flat": true,
+              "type": {
+                "value": "melee",
+                "classification": "weapon"
+              }
+            },
+            "damage": {
+              "includeBase": true,
+              "parts": []
+            }
+          }
+        }
+      }
+    },
+    {
+      "_id": "11f140b8fd7591dc",
+      "name": "Ram",
+      "type": "weapon",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "type": {
+          "value": "simpleM"
+        },
+        "equipped": true,
+        "proficient": 1,
+        "description": {
+          "value": "<p>On foot.</p>"
+        },
+        "damage": {
+          "base": {
+            "number": 2,
+            "denomination": 4,
+            "bonus": "1",
+            "types": [
+              "bludgeoning"
+            ]
+          }
+        },
+        "range": {
+          "reach": 5,
+          "value": null,
+          "long": null,
+          "units": "ft"
+        },
+        "activities": {
+          "bcfa576c5dc16008": {
+            "_id": "bcfa576c5dc16008",
+            "type": "attack",
+            "attack": {
+              "bonus": "3",
+              "flat": true,
+              "type": {
+                "value": "melee",
+                "classification": "weapon"
+              }
+            },
+            "damage": {
+              "includeBase": true,
+              "parts": []
+            }
+          }
+        }
+      }
+    },
+    {
+      "_id": "b51ed116ea9b8473",
+      "name": "Magic Resistance",
+      "type": "feat",
+      "img": "icons/svg/book.svg",
+      "system": {
+        "description": {
+          "value": "<p>Advantage on saves against spells.</p>"
+        }
+      }
+    },
+    {
+      "_id": "7b0fae266e8a201c",
+      "name": "Hunter's Mark",
+      "type": "spell",
+      "img": "icons/svg/daze.svg",
+      "system": {
+        "description": {
+          "value": "<p>Bonus action, range 90 ft, concentration. Cast on turn 2 on the character who has taken the most damage. Every satyr's hit on the marked character deals an extra 1d6. When the marked character drops, he moves the mark as a bonus action. Cast once.</p>"
+        },
+        "level": 1,
+        "school": "div",
+        "properties": [
+          "vocal",
+          "concentration"
+        ],
+        "activation": {
+          "type": "bonus",
+          "value": 1
+        },
+        "duration": {
+          "value": "1",
+          "units": "hour"
+        },
+        "range": {
+          "value": "90",
+          "units": "ft"
+        }
+      }
+    }
+  ],
+  "prototypeToken": {
+    "name": "Grove satyr leader",
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "icons/svg/mystery-man.svg"
+    },
+    "disposition": -1,
+    "actorLink": false,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "displayBars": 40,
+    "sight": {
+      "enabled": false
+    }
+  },
+  "flags": {
+    "nila-pilot": {
+      "source": "world/suartleheim-eet/brauron/encounters/the-satyrs-run-sheet.md",
+      "notes": [
+        "Speed 60 mounted. Stealth +5 (+15 under Pass without Trace), Perception +2. Counted as CR 1 at party level 5.",
+        "Satyr 1. Gives the orders.",
+        "Concentration: a Constitution save when hit, DC 10 or half the damage. The run sheet gives no Constitution save bonus."
+      ],
+      "group": "satyrs"
+    }
+  }
+}

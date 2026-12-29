@@ -36,20 +36,29 @@ def _scene(built: dict[str, Any], map_file: str) -> dict[str, Any]:
 @pytest.mark.parametrize(
     ("plan", "role", "round_no", "flags", "expected"),
     [
-        (fp.SATYRS, "piper", 1, set(), "r1-lullaby"),
-        (fp.SATYRS, "rider", 1, set(), "r1-arrows"),
-        (fp.SATYRS, "rider", 2, set(), "r2-same-target"),
-        (fp.SATYRS, "piper", 2, set(), "r2-fear"),
-        (fp.SATYRS, "rider", 4, set(), "r3-ring"),
-        (fp.SATYRS, "rider", 4, {"hit_by_pc_last_round"}, "r3-ring-hit"),
-        (fp.SATYRS, "rider", 3, {"hound_speed_zero"}, "hound-stuck"),
-        (fp.SATYRS, "rider", 3, {"hound_speed_zero", "pc_within_5ft"}, "hound-stuck-melee"),
-        (fp.SATYRS, "rider", 3, {"on_foot", "hound_speed_zero"}, "on-foot"),
-        (fp.SATYRS, "rider", 3, {"on_foot", "three_down"}, "on-foot"),
-        (fp.SATYRS, "rider", 3, {"hound_speed_zero", "three_down"}, "hound-stuck"),
-        (fp.SATYRS, "piper", 5, {"three_down"}, "break-off"),
-        (fp.SATYRS, "rider", 3, {"ally_on_foot_engaged"}, "cover-ally-on-foot"),
-        (fp.SATYRS, "rider", 2, {"party_prone_in_grass"}, "party-prone"),
+        (fp.SATYRS, "druid", 0, set(), "r0-pass-without-trace"),
+        (fp.SATYRS, "leader", 1, set(), "r1-ambush"),
+        (fp.SATYRS, "archer", 1, set(), "r1-ambush"),
+        (fp.SATYRS, "piper", 1, set(), "r1-piper-readies"),
+        (fp.SATYRS, "leader", 2, set(), "r2-hunters-mark"),
+        (fp.SATYRS, "druid", 2, set(), "r2-shoot-marked"),
+        (fp.SATYRS, "piper", 2, set(), "r2-piper-fear"),
+        (fp.SATYRS, "piper", 3, {"piper_played_last_turn"}, "piper-rides-out"),
+        (fp.SATYRS, "piper", 4, set(), "r3-piper-readies"),
+        (fp.SATYRS, "leader", 3, {"mark_target_down"}, "r3-move-mark"),
+        (fp.SATYRS, "leader", 3, {"mark_target_down", "mark_lost"}, "r3-ring"),
+        (fp.SATYRS, "archer", 4, set(), "r3-ring"),
+        (fp.SATYRS, "archer", 4, {"hit_by_pc_last_round"}, "r3-ring-hit"),
+        (fp.SATYRS, "archer", 3, {"pc_riding_out"}, "bola"),
+        (fp.SATYRS, "druid", 3, {"pc_riding_out"}, "r3-ring"),
+        (fp.SATYRS, "archer", 3, {"hound_speed_zero"}, "hound-stuck"),
+        (fp.SATYRS, "druid", 3, {"hound_speed_zero", "pc_within_5ft"}, "hound-stuck-melee"),
+        (fp.SATYRS, "archer", 3, {"on_foot", "hound_speed_zero"}, "on-foot"),
+        (fp.SATYRS, "leader", 3, {"on_foot", "two_down"}, "on-foot"),
+        (fp.SATYRS, "archer", 3, {"hound_speed_zero", "two_down"}, "hound-stuck"),
+        (fp.SATYRS, "piper", 5, {"two_down"}, "break-off"),
+        (fp.SATYRS, "archer", 3, {"ally_on_foot_engaged"}, "cover-ally-on-foot"),
+        (fp.SATYRS, "druid", 2, {"party_prone_in_grass"}, "party-prone"),
         (fp.SATYRS, "hound", 3, {"rider_dead"}, "hound-independent"),
         (fp.HUNTERS, "hunter", 1, set(), "r1-through"),
         (fp.HUNTERS, "hunter", 2, set(), "r2-weakest"),
@@ -92,6 +101,58 @@ def test_downed_pc_step_waits_for_a_ruling() -> None:
     assert step.needs_ruling
 
 
+def test_satyr_shots_are_capped_and_skip_downed_pcs() -> None:
+    """Every bow step caps arrows at four a target and never shoots a PC on 0 HP or a deer."""
+    bow_steps = [s for s in fp.SATYRS.steps if s.action.item == fp.BOW]
+    assert len(bow_steps) >= 8
+    for step in bow_steps:
+        assert step.action.attacks == 2, step.id
+        assert step.target.max_arrows == 4, step.id
+        assert {"unconscious", "deer"} <= set(step.target.skip), step.id
+    triggers = {t.id: t for t in fp.SATYRS.triggers}
+    assert "mark_target_down" in triggers["target-drops"].sets_flags
+    assert "arrow-cap" in triggers
+
+
+def test_satyrs_keep_150_feet_and_only_the_leader_rides_in() -> None:
+    for step in fp.SATYRS.steps:
+        if step.rounds[0] < 1 or step.when:
+            continue
+        move = step.move
+        if move.kind == "standoff" and move.approach_ft is not None:
+            if step.id == "r2-hunters-mark":
+                assert (move.approach_ft, move.end_min_ft) == (90, 150)
+            else:
+                assert move.approach_ft == 150, step.id
+                assert move.end_min_ft == 150, step.id
+
+
+def test_piper_never_shoots() -> None:
+    for step in fp.SATYRS.steps:
+        if "piper" in step.roles and step.id not in {
+            "hound-stuck-melee",
+            "hound-stuck",
+            "on-foot-melee",
+            "on-foot",
+        }:
+            assert step.action.kind in {"ready", "none"}, step.id
+
+
+def test_hunters_mark_trip_and_concentration() -> None:
+    mark = fp.select_step(fp.SATYRS, "leader", 2, set())
+    assert mark.action.bonus_action == "Hunter's Mark"
+    path = fp.standoff_path((0, -150), (0, 0), [(0, 0)], 90, 150, fp.DASH_FT)
+    assert path["feasible"]
+    assert path["total_ft"] == 120
+    triggers = {t.id: t for t in fp.SATYRS.triggers}
+    assert triggers["concentration-leader"].sets_flags == ("mark_lost",)
+    assert "DC 10 or half the damage" in triggers["concentration-leader"].rolls[0]
+    assert "DC 10 or half the damage" in triggers["concentration-druid"].rolls[0]
+    assert fp.select_step(fp.SATYRS, "leader", 4, {"mark_target_down", "mark_lost"}).id == (
+        "r3-ring"
+    )
+
+
 def test_plans_quote_their_run_sheets() -> None:
     """Every step's ``sheet`` text is a sentence from its run sheet, word for word."""
     for plan in fp.PLANS:
@@ -101,17 +162,28 @@ def test_plans_quote_their_run_sheets() -> None:
             if step.id == "hound-independent":
                 continue
             assert " ".join(step.sheet.split()) in text, (plan.id, step.id)
+        for trig in plan.triggers:
+            if trig.sheet:
+                assert " ".join(trig.sheet.split()) in text, (plan.id, trig.id)
 
 
 def test_run_sheets_still_give_the_plan_numbers() -> None:
-    satyrs = " ".join((REPO / fp.SATYR_SHEET).read_text(encoding="utf-8").split())
+    satyrs = " ".join((REPO / fp.SATYR_SHEET).read_text(encoding="utf-8").replace("*", "").split())
     for phrase in (
         "AC 14, 31 HP",
-        "+5 to hit, range 80/320",
-        "DC 13 Wisdom save",
+        "+5 to hit, range 150/600",
+        "range 30/60, +5 to hit",
+        "with a range of 90 feet",
+        "DC 14 Wisdom save",
         "or 120 if it Dashes",
-        "End every turn 80 feet",
-        "Roll once for all eight, at +3",
+        "End every turn 150 feet or more from the nearest character",
+        "No character takes more than four arrows in a turn",
+        "the other four shoot eight arrows a turn",
+        "he plays on the first character who comes within 60 feet of him",
+        "DC 10 or half the damage",
+        "When two of the five satyrs are dead or off their hounds",
+        "on round 5 the Second Hand join the party",
+        "Roll once for all five, at +3",
     ):
         assert phrase in satyrs, phrase
     hunters = " ".join((REPO / fp.HUNTER_SHEET).read_text(encoding="utf-8").split())
@@ -149,7 +221,7 @@ def test_standoff_path_short_of_target() -> None:
 
 
 def test_hunt_creatures_read_from_run_sheets(built: dict[str, Any]) -> None:
-    satyr = _actor(built, "Grove satyr")["system"]["attributes"]
+    satyr = _actor(built, "Grove satyr leader")["system"]["attributes"]
     assert (satyr["ac"]["flat"], satyr["hp"]["max"], satyr["init"]["roll"]["bonus"]) == (
         14,
         31,
@@ -166,8 +238,8 @@ def test_hunt_creatures_read_from_run_sheets(built: dict[str, Any]) -> None:
 
 
 def test_attack_items_use_activities(built: dict[str, Any]) -> None:
-    satyr = _actor(built, "Grove satyr")
-    bow = next(i for i in satyr["items"] if i["name"] == "Shortbow")
+    satyr = _actor(built, "Grove satyr archer")
+    bow = next(i for i in satyr["items"] if i["name"] == "Composite bow")
     (activity,) = bow["system"]["activities"].values()
     assert activity["type"] == "attack"
     assert activity["attack"] == {
@@ -176,12 +248,31 @@ def test_attack_items_use_activities(built: dict[str, Any]) -> None:
         "type": {"value": "ranged", "classification": "weapon"},
     }
     assert bow["system"]["damage"]["base"]["denomination"] == 6
-    assert bow["system"]["range"]["value"] == 80
+    assert (bow["system"]["range"]["value"], bow["system"]["range"]["long"]) == (150, 600)
+    bola = next(i for i in satyr["items"] if i["name"] == "Bola")
+    assert bola["system"]["range"]["value"] == 30
+    assert bola["system"]["damage"]["base"]["number"] is None
+    (bola_act,) = bola["system"]["activities"].values()
+    assert not bola_act["damage"]["includeBase"]
     charge = next(
         i for i in _actor(built, "Maalm hunter")["items"] if i["name"] == "Lance (charge)"
     )
     (act,) = charge["system"]["activities"].values()
     assert act["damage"]["parts"][0]["number"] == 2
+
+
+def test_satyr_variants_carry_their_spells(built: dict[str, Any]) -> None:
+    leader = _actor(built, "Grove satyr leader")
+    (mark,) = [i for i in leader["items"] if i["type"] == "spell"]
+    assert mark["name"] == "Hunter's Mark"
+    assert mark["system"]["activation"]["type"] == "bonus"
+    assert mark["system"]["range"]["value"] == "90"
+    assert "concentration" in mark["system"]["properties"]
+    druid = _actor(built, "Grove satyr druid")
+    assert [i["name"] for i in druid["items"] if i["type"] == "spell"] == ["Pass without Trace"]
+    piper = _actor(built, "Grove satyr piper")
+    assert any(i["name"] == "The pipes" for i in piper["items"])
+    assert not any(i["name"] == "Bola" for i in piper["items"])
 
 
 def test_second_hand_parsed(built: dict[str, Any]) -> None:
@@ -242,22 +333,26 @@ def test_scenes_use_v14_levels(built: dict[str, Any]) -> None:
 def test_satyr_scene_tokens(built: dict[str, Any]) -> None:
     scene = _scene(built, "Hunt_Battlefield_I.webp")
     names = [t["name"] for t in scene["tokens"]]
-    assert sum(n.startswith("Grove satyr") for n in names) == 8
-    assert sum(n.startswith("Great hound") for n in names) == 8
+    assert sum(n.startswith("Grove satyr") for n in names) == 5
+    assert sum(n.startswith("Great hound") for n in names) == 5
+    assert {"Grove satyr leader 1", "Grove satyr druid 2", "Grove satyr piper 3"} <= set(names)
+    assert {"Grove satyr archer 4", "Grove satyr archer 5"} <= set(names)
     assert "Halvard Stone" in names
     actor_ids = {a["_id"] for a in built["actors"]}
     assert all(t["actorId"] in actor_ids for t in scene["tokens"])
     level = scene["initialLevel"]
     assert all(t["level"] == level for t in scene["tokens"])
     width = scene["width"] * (1 + 2 * scene["padding"])
+    height = scene["height"] * (1 + 2 * scene["padding"])
     assert all(0 <= t["x"] <= width for t in scene["tokens"])
+    assert all(0 <= t["y"] <= height for t in scene["tokens"])
 
 
 def test_write_and_cli(tmp_path: Path) -> None:
     result = CliRunner().invoke(fb.main, ["--out", str(tmp_path)])
     assert result.exit_code == 0, result.output
     actor_files = list((tmp_path / "packs" / "actors").glob("*.json"))
-    assert len(actor_files) == 20
+    assert len(actor_files) == 23
     doc = json.loads(actor_files[0].read_text(encoding="utf-8"))
     assert doc["_key"] == f"!actors!{doc['_id']}"
     plans = json.loads((tmp_path / "plans.json").read_text(encoding="utf-8"))

@@ -45,7 +45,11 @@ FLAGS: dict[str, str] = {
     "hit_by_pc_last_round": "This rider took an arrow or a spell from a PC since its last turn",
     "target_prone": "The chosen target is prone",
     "pc_down_on_path": "A PC at 0 HP lies on this rider's path",
-    "three_down": "Group: three satyrs are dead or on the ground",
+    "two_down": "Group: two of the five satyrs are dead or off their hounds",
+    "mark_target_down": "The PC under the leader's Hunter's Mark has dropped to 0 HP",
+    "mark_lost": "The leader has lost Hunter's Mark: a failed concentration save",
+    "piper_played_last_turn": "The piper played the pipes since his last turn",
+    "pc_riding_out": "Group: a PC on a hound is riding out after a satyr",
 }
 
 
@@ -76,15 +80,20 @@ class Move:
 class Action:
     """What the enemy does with its action.
 
-    ``kind`` is ``attack``, ``pipes`` or ``none``. ``item`` names the attack
-    item on the actor. ``tune_rule`` says which tune the piper plays.
+    ``kind`` is ``attack``, ``pipes``, ``ready`` (a readied action),
+    ``spell`` or ``none``. ``item`` names
+    the attack item (or spell) on the actor; ``attacks`` is how many times it
+    is used. ``tune_rule`` says which tune the piper plays. ``bonus_action``
+    names a spell or item used as a bonus action in the same turn.
     """
 
     kind: str
     item: str = ""
+    attacks: int = 1
     advantage_when: tuple[str, ...] = ()
     disadvantage_when: tuple[str, ...] = ()
     tune_rule: str = ""
+    bonus_action: str = ""
     extra: str = ""
 
 
@@ -97,15 +106,23 @@ class Target:
     (farthest from any ally), ``nearest``, ``failed_save_this_fight``,
     ``not_targeted_by_group`` (a different PC from each rider),
     ``engaging_ally_on_foot``, ``awake``, ``not_immune_to_tune``,
-    ``readied_pc`` (avoid: approach from the far side).
+    ``readied_pc`` (avoid: approach from the far side), ``marked`` (under
+    Hunter's Mark), ``most_damage_taken``, ``holding_deer``, ``riding_out``
+    (a PC on a hound riding at a satyr) and ``ridden_hound`` (a hound a PC
+    is riding).
     ``sticky`` keeps the same target on later turns until it is down or the
-    step's condition ends.
+    step's condition ends. ``max_arrows`` caps the attacks the whole group
+    makes at one target in a round; once it is reached, later attackers take
+    the next target in ``order``. ``skip`` lists keys no attack goes at
+    (``unconscious``: a PC on 0 HP; ``deer``: the party's deer).
     """
 
     order: tuple[str, ...]
     sticky: bool = False
     group_same_target: bool = False
     max_riders: int | None = None
+    max_arrows: int | None = None
+    skip: tuple[str, ...] = ()
 
 
 @dataclass(frozen=True)
@@ -138,7 +155,10 @@ class Step:
 
 @dataclass(frozen=True)
 class Trigger:
-    """Something that happens outside the enemy's turn, and what follows."""
+    """Something that happens outside the enemy's turn, and what follows.
+
+    ``sheet``, when set, is the run sheet's sentence for it, word for word.
+    """
 
     id: str
     event: str
@@ -146,6 +166,7 @@ class Trigger:
     rolls: tuple[str, ...] = ()
     sets_flags: tuple[str, ...] = ()
     automatic: bool = True
+    sheet: str = ""
 
 
 @dataclass(frozen=True)
@@ -324,24 +345,80 @@ MOUNT_TRIGGERS = (
 
 # --- The satyrs ---------------------------------------------------------------
 
-_SATYR_RIDER_ROLES = ("rider", "piper")
+_SATYR_RIDER_ROLES = ("leader", "druid", "piper", "archer")
+_SHOOTERS = ("leader", "druid", "archer")
+
+STANDOFF_FT = 150  # Composite bow normal range; outside a 120-foot cantrip.
+PIPES_FT = 60
+BOW = "Composite bow"
+MARK_EXTRA = "A hit on the PC under Hunter's Mark deals an extra 1d6"
+PAST_RANGE = ("target more than 150 ft away",)
+SATYR_SKIP = ("unconscious", "deer")
+ARROW_CAP = 4
+PIPES_SAVE = SAVES_BY_PLAYERS + " (DC 14 Wisdom); deer save at +0"
+
+
+def _ring(ring_side: str = "keep the riders spaced evenly round the party") -> Move:
+    """Circle at the bow's normal range: the default satyr move."""
+    return Move(
+        kind="standoff",
+        max_ft=DASH_FT,
+        approach_ft=STANDOFF_FT,
+        end_min_ft=STANDOFF_FT,
+        dash=True,
+        ring_side=ring_side,
+    )
+
+
+def _volley(*advantage: str) -> Action:
+    return Action(
+        kind="attack",
+        item=BOW,
+        attacks=2,
+        advantage_when=advantage,
+        disadvantage_when=PAST_RANGE,
+        extra=MARK_EXTRA,
+    )
+
+
+def _shoot_target(*order: str, sticky: bool = False, max_riders: int | None = None) -> Target:
+    return Target(
+        order=order,
+        sticky=sticky,
+        max_riders=max_riders,
+        max_arrows=ARROW_CAP,
+        skip=SATYR_SKIP,
+    )
+
+
+def _ready_pipes(tune_rule: str) -> Action:
+    return Action(
+        kind="ready",
+        item="The pipes",
+        tune_rule=tune_rule,
+        extra="Readied action: play on the first PC who comes within 60 ft (trigger "
+        "piper-plays). He does not shoot.",
+    )
+
 
 SATYRS = Plan(
     id="satyrs",
-    fight="The satyrs: eight grove satyrs on great hounds, day two of the hunt",
+    fight="The satyrs: five grove satyrs on great hounds, day two of the hunt",
     source=SATYR_SHEET.as_posix(),
     initiative={
         "mode": "group",
         "modifier": 3,
-        "note": "Roll once for all eight at +3. Ridden hounds act on their riders' turns and "
+        "note": "Roll once for all five at +3. Ridden hounds act on their riders' turns and "
         "get no combatant of their own.",
     },
     roles={
-        "piper": "Satyr 1, who carries the pipes",
-        "rider": "Satyrs 2 to 8",
+        "leader": "Satyr 1: gives the orders and casts Hunter's Mark",
+        "druid": "Satyr 2: casts Pass without Trace before the ambush",
+        "piper": "Satyr 3, who carries the pipes",
+        "archer": "Satyrs 4 and 5, who carry bolas as well as bows",
         "hound": "A hound whose rider is dead",
     },
-    turn_order=("piper", "rider", "hound"),
+    turn_order=("leader", "druid", "archer", "piper", "hound"),
     steps=(
         Step(
             id="hound-stuck-melee",
@@ -351,7 +428,7 @@ SATYRS = Plan(
             unless=("on_foot",),
             move=Move(kind="hold", max_ft=0),
             action=Action(kind="attack", item="Shortsword"),
-            target=Target(order=("nearest",)),
+            target=Target(order=("nearest",), skip=SATYR_SKIP),
             sheet="When a character closes to 5 feet, he drops the bow and draws the shortsword.",
         ),
         Step(
@@ -361,8 +438,8 @@ SATYRS = Plan(
             when=("hound_speed_zero",),
             unless=("on_foot",),
             move=Move(kind="hold", max_ft=0),
-            action=Action(kind="attack", item="Shortbow"),
-            target=Target(order=("prone", "lowest_ac")),
+            action=_volley(),
+            target=_shoot_target("marked", "lowest_ac", "prone"),
             sheet="The satyr stays in the saddle and keeps shooting from where it is.",
         ),
         Step(
@@ -374,8 +451,7 @@ SATYRS = Plan(
             action=Action(
                 kind="attack", item="Shortsword", extra="First melee turn: Ram (+3, 2d4 + 1)"
             ),
-            target=Target(order=("nearest",)),
-            unless=(),
+            target=Target(order=("nearest",), skip=SATYR_SKIP),
             sheet="A character reaches a satyr on foot. He rams, draws the shortsword, and fights.",
         ),
         Step(
@@ -384,8 +460,8 @@ SATYRS = Plan(
             priority=4,
             when=("on_foot",),
             move=Move(kind="away_on_foot", max_ft=20, note="Speed 40 halved by the grass"),
-            action=Action(kind="attack", item="Shortbow"),
-            target=Target(order=("prone", "lowest_ac")),
+            action=_volley(),
+            target=_shoot_target("marked", "lowest_ac", "prone"),
             sheet="On foot in the grass he moves 20 feet a turn. He walks away from the party "
             "and keeps shooting.",
         ),
@@ -394,133 +470,309 @@ SATYRS = Plan(
             id="break-off",
             roles=_SATYR_RIDER_ROLES,
             priority=6,
-            when=("three_down",),
+            when=("two_down",),
             move=Move(kind="retreat", max_ft=DASH_FT, dash=True),
             action=Action(kind="none"),
             target=Target(order=()),
-            sheet="When three of the eight satyrs are dead or on the ground, the rest turn "
-            "their hounds and ride at 120 feet a turn.",
+            sheet="When two of the five satyrs are dead or off their hounds, the rest turn "
+            "their hounds and ride away at 120 feet a turn.",
         ),
         Step(
             id="cover-ally-on-foot",
-            roles=("rider",),
+            roles=_SHOOTERS,
             priority=7,
             when=("ally_on_foot_engaged",),
-            move=Move(kind="standoff", max_ft=DASH_FT, approach_ft=10, end_min_ft=80, dash=True),
-            action=Action(kind="attack", item="Shortbow"),
-            target=Target(order=("engaging_ally_on_foot",), max_riders=2),
+            move=Move(
+                kind="standoff",
+                max_ft=DASH_FT,
+                approach_ft=10,
+                end_min_ft=10,
+                dash=True,
+                note="Stay 10 ft from the PC while the satyr on foot is engaged",
+            ),
+            action=_volley(),
+            target=_shoot_target("engaging_ally_on_foot", max_riders=2),
             sheet="Two riders come in to 10 feet and shoot the character from the saddle.",
         ),
         Step(
             id="party-prone",
-            roles=("rider",),
+            roles=_SHOOTERS,
             priority=8,
             when=("party_prone_in_grass",),
-            move=Move(kind="standoff", max_ft=DASH_FT, approach_ft=30, end_min_ft=80, dash=True),
-            action=Action(kind="attack", item="Shortbow"),
-            target=Target(order=("prone", "lowest_ac")),
+            move=Move(
+                kind="standoff",
+                max_ft=DASH_FT,
+                approach_ft=30,
+                end_min_ft=STANDOFF_FT,
+                dash=True,
+            ),
+            action=_volley(),
+            target=_shoot_target("marked", "prone", "lowest_ac"),
             sheet="The riders come in to 30 feet to shoot",
         ),
         Step(
-            id="r1-lullaby",
-            roles=("piper",),
-            priority=50,
-            rounds=(1, 1),
+            id="bola",
+            roles=("archer",),
+            priority=9,
+            when=("pc_riding_out",),
             move=Move(
                 kind="standoff",
                 max_ft=DASH_FT,
-                approach_ft=60,
-                end_min_ft=80,
+                approach_ft=30,
+                end_min_ft=STANDOFF_FT,
                 dash=True,
-                note="Stop where the most PCs are within 60 ft",
+                note="Bola range 30/60",
             ),
-            action=Action(kind="pipes", tune_rule="sleep"),
-            target=Target(order=("not_immune_to_tune",)),
-            dm=(SAVES_BY_PLAYERS + " (DC 13 Wisdom)",),
-            sheet="The piper rides to 60 feet and plays the lullaby.",
+            action=Action(
+                kind="attack",
+                item="Bola",
+                extra="In place of both arrows. A creature hit has speed 0 until it, or "
+                "someone next to it, uses an action to cut it free.",
+            ),
+            target=Target(order=("riding_out", "ridden_hound"), skip=SATYR_SKIP),
+            sheet="The archers throw them at a character riding out after a satyr, or at a "
+            "hound the party are riding.",
         ),
         Step(
-            id="r1-arrows",
-            roles=("rider",),
+            id="piper-rides-out",
+            roles=("piper",),
+            priority=10,
+            when=("piper_played_last_turn",),
+            move=Move(
+                kind="retreat",
+                max_ft=DASH_FT,
+                end_min_ft=STANDOFF_FT,
+                dash=True,
+                note="Dash out until 150 ft from the nearest PC, then ready the pipes again",
+            ),
+            action=_ready_pipes("the tune the fewest PCs have saved against so far"),
+            target=Target(order=("not_immune_to_tune",)),
+            dm=(PIPES_SAVE,),
+            sheet="On his next turn his hound Dashes him back out to 150.",
+        ),
+        Step(
+            id="r0-pass-without-trace",
+            roles=("druid",),
+            priority=50,
+            rounds=(0, 0),
+            move=Move(kind="hold", max_ft=0, note="Out of sight, 150 ft or more from the party"),
+            action=Action(
+                kind="spell",
+                item="Pass without Trace",
+                extra="Concentration. The satyrs have Stealth +15 while it lasts.",
+            ),
+            target=Target(order=()),
+            sheet="The druid casts Pass without Trace before the party see them, so the "
+            "satyrs have Stealth +15.",
+        ),
+        Step(
+            id="r1-ambush",
+            roles=_SHOOTERS,
             priority=50,
             rounds=(1, 1),
-            move=Move(kind="standoff", max_ft=DASH_FT, approach_ft=80, end_min_ft=80, dash=True),
-            action=Action(kind="attack", item="Shortbow", advantage_when=("target asleep",)),
-            target=Target(order=("sleeping", "prone", "lowest_ac")),
-            sheet="Seven arrows go at whoever fails: attacks on a sleeping target have advantage.",
+            move=_ring("open from 150 ft, hidden in the grass"),
+            action=_volley("the satyr is hidden"),
+            target=_shoot_target("lowest_ac", "holding_deer"),
+            dm=("Run the ambush trigger first: PCs who fail the Perception check are surprised",),
+            sheet="Four satyrs shoot from 150 feet, hidden, with advantage: four arrows at the "
+            "character who is easiest to hit, and four at whoever holds the deer.",
         ),
         Step(
-            id="r2-fear",
+            id="r1-piper-readies",
+            roles=("piper",),
+            priority=50,
+            rounds=(1, 1),
+            move=_ring(),
+            action=_ready_pipes("sleep or fear, the DM's choice; the fear tune moves deer"),
+            target=Target(order=("not_immune_to_tune",)),
+            dm=(PIPES_SAVE,),
+            sheet="The piper readies the pipes.",
+        ),
+        Step(
+            id="r2-hunters-mark",
+            roles=("leader",),
+            priority=50,
+            rounds=(2, 2),
+            unless=("mark_lost",),
+            move=Move(
+                kind="standoff",
+                max_ft=DASH_FT,
+                approach_ft=90,
+                end_min_ft=STANDOFF_FT,
+                dash=True,
+                note="The one time he rides closer: in to 90 ft, cast, shoot, Dash out to 150",
+            ),
+            action=Action(
+                kind="attack",
+                item=BOW,
+                attacks=2,
+                bonus_action="Hunter's Mark",
+                disadvantage_when=PAST_RANGE,
+                extra=MARK_EXTRA,
+            ),
+            target=_shoot_target("most_damage_taken", "lowest_ac", sticky=True),
+            sheet="he rides in to 90 feet, marks the character who has taken the most damage, "
+            "shoots, and his hound Dashes back out to 150.",
+        ),
+        Step(
+            id="r2-shoot-marked",
+            roles=("druid", "archer"),
+            priority=50,
+            rounds=(2, 2),
+            move=_ring(),
+            action=_volley(),
+            target=_shoot_target("marked", "lowest_ac"),
+            sheet="The others shoot the marked character, four arrows at most.",
+        ),
+        Step(
+            id="r2-piper-fear",
             roles=("piper",),
             priority=50,
             rounds=(2, 2),
-            move=Move(kind="standoff", max_ft=DASH_FT, approach_ft=60, end_min_ft=80, dash=True),
-            action=Action(kind="pipes", tune_rule="fear, on the PCs who are awake"),
-            target=Target(order=("awake", "not_immune_to_tune")),
-            dm=(SAVES_BY_PLAYERS + " (DC 13 Wisdom)",),
-            sheet="The piper rides in and plays the fear tune on the characters who are awake",
+            move=_ring(),
+            action=_ready_pipes("fear"),
+            target=Target(order=("not_immune_to_tune",)),
+            dm=(PIPES_SAVE,),
+            sheet="If a character rides at the piper, he plays the fear tune on them when they "
+            "come within 60 feet",
         ),
         Step(
-            id="r2-same-target",
-            roles=("rider",),
-            priority=50,
-            rounds=(2, 2),
-            move=Move(kind="standoff", max_ft=DASH_FT, approach_ft=80, end_min_ft=80, dash=True),
-            action=Action(kind="attack", item="Shortbow", advantage_when=("target asleep",)),
-            target=Target(order=("sleeping", "prone", "lowest_ac"), sticky=True),
-            sheet="Seven riders shoot the sleeping character until they wake.",
+            id="r3-move-mark",
+            roles=("leader",),
+            priority=48,
+            rounds=(3, None),
+            when=("mark_target_down",),
+            unless=("mark_lost",),
+            move=Move(
+                kind="standoff",
+                max_ft=DASH_FT,
+                approach_ft=90,
+                end_min_ft=STANDOFF_FT,
+                dash=True,
+                note="Hunter's Mark range is 90 ft",
+            ),
+            action=Action(
+                kind="attack",
+                item=BOW,
+                attacks=2,
+                bonus_action="Hunter's Mark (move the mark)",
+                disadvantage_when=PAST_RANGE,
+                extra=MARK_EXTRA,
+            ),
+            target=_shoot_target("most_damage_taken", "lowest_ac", sticky=True),
+            needs_ruling=True,
+            dm=(
+                "The run sheet says the leader rides to 90 ft only once, but moving the mark "
+                "needs a target within 90 ft. Ask the DM whether he rides in again or waits "
+                "for a PC to come within 90 ft.",
+            ),
+            sheet="When the marked character drops, he moves the mark to the next target as "
+            "a bonus action.",
         ),
         Step(
             id="r3-ring-hit",
-            roles=("rider",),
+            roles=_SHOOTERS,
             priority=49,
             rounds=(3, None),
             when=("hit_by_pc_last_round",),
-            move=Move(
-                kind="standoff",
-                max_ft=DASH_FT,
-                approach_ft=80,
-                end_min_ft=80,
-                dash=True,
-                ring_side="far side of the ring from the PC who hit it",
-            ),
-            action=Action(kind="attack", item="Shortbow"),
-            target=Target(order=("prone", "lowest_ac")),
-            sheet="A rider who takes an arrow or a spell moves to the far side of the ring",
+            move=_ring("far side of the ring from the PC who hit it"),
+            action=_volley(),
+            target=_shoot_target("marked", "lowest_ac", "prone"),
+            sheet="A rider who takes an arrow or a spell moves to the far side of the ring "
+            "from the character who shot or cast it.",
         ),
         Step(
             id="r3-ring",
-            roles=("rider",),
+            roles=_SHOOTERS,
             priority=50,
             rounds=(3, None),
-            move=Move(
-                kind="standoff",
-                max_ft=DASH_FT,
-                approach_ft=80,
-                end_min_ft=80,
-                dash=True,
-                ring_side="keep the riders spaced evenly round the party",
-            ),
-            action=Action(kind="attack", item="Shortbow"),
-            target=Target(order=("prone", "lowest_ac")),
-            sheet="The riders shoot the character with the lowest AC, or a character who is prone.",
+            move=_ring(),
+            action=_volley(),
+            target=_shoot_target("marked", "lowest_ac", "prone"),
+            sheet="The riders shoot the marked character, then the character with the lowest "
+            "AC, or a character who is prone.",
         ),
         Step(
-            id="r3-pipes",
+            id="r3-piper-readies",
             roles=("piper",),
             priority=50,
             rounds=(3, None),
-            move=Move(kind="standoff", max_ft=DASH_FT, approach_ft=60, end_min_ft=80, dash=True),
-            action=Action(
-                kind="pipes", tune_rule="the tune the fewest PCs have saved against so far"
-            ),
+            move=_ring(),
+            action=_ready_pipes("the tune the fewest PCs have saved against so far"),
             target=Target(order=("not_immune_to_tune",)),
-            dm=(SAVES_BY_PLAYERS + " (DC 13 Wisdom)",),
-            sheet="The piper plays whichever tune the fewest characters have saved against.",
+            dm=(PIPES_SAVE,),
+            sheet="When a character comes within 60 feet of the piper, he plays whichever tune "
+            "the fewest characters have saved against.",
         ),
     ),
     triggers=(
         *MOUNT_TRIGGERS,
+        Trigger(
+            id="ambush",
+            event="Before turn 1, while Pass without Trace holds",
+            effect="A PC who beats the satyrs' Stealth +15 is not surprised",
+            rolls=("Each PC: Wisdom (Perception) against one group Stealth roll at +15",),
+            automatic=False,
+            sheet="The party get a Wisdom (Perception) check against the satyrs' Stealth +15; "
+            "a character who beats it sees the riders in the grass and is not surprised.",
+        ),
+        Trigger(
+            id="piper-plays",
+            event="A PC comes within 60 ft of the piper while he has the pipes readied",
+            effect="He plays the readied tune with his reaction: every creature within 60 ft "
+            "of him that can hear saves. A deer that fails the fear tune runs 100 ft straight "
+            "away from him. Set piper_played_last_turn.",
+            rolls=("Each creature within 60 ft: DC 14 Wisdom save; deer at +0",),
+            sets_flags=("piper_played_last_turn",),
+            sheet="Each turn he readies the pipes, and he plays on the first character who "
+            "comes within 60 feet of him.",
+        ),
+        Trigger(
+            id="arrow-cap",
+            event="Four arrows have gone at one PC this round",
+            effect="Every later satyr this round shoots the next PC in its step's target order",
+            sheet="No character takes more than four arrows in a turn.",
+        ),
+        Trigger(
+            id="target-drops",
+            event="A PC drops to 0 HP",
+            effect="No satyr shoots that PC again while it is on 0 HP; the rest of the round's "
+            "arrows go at the next target. If it was the marked PC, set mark_target_down.",
+            sets_flags=("mark_target_down",),
+            sheet="The satyrs stop shooting a character who drops to 0 HP and pick the next "
+            "target.",
+        ),
+        Trigger(
+            id="concentration-leader",
+            event="The leader takes damage while holding Hunter's Mark",
+            effect="On a failed save the mark ends and the leader does not recast it",
+            rolls=("Leader: Constitution save, DC 10 or half the damage, whichever is higher",),
+            sets_flags=("mark_lost",),
+            sheet="They make a Constitution save to hold their spell, DC 10 or half the damage.",
+        ),
+        Trigger(
+            id="concentration-druid",
+            event="The druid takes damage while holding Pass without Trace",
+            effect="On a failed save Pass without Trace ends; before turn 1 the satyrs' Stealth "
+            "drops to +5. After turn 1 nothing changes.",
+            rolls=("Druid: Constitution save, DC 10 or half the damage, whichever is higher",),
+            sheet="If the druid is hit, Pass without Trace ends, which matters only before turn 1.",
+        ),
+        Trigger(
+            id="scent",
+            event="A hidden or invisible PC is within 60 ft of a hound",
+            effect="The hound's rider knows where the PC is and can target it",
+            sheet="A hidden or invisible character within 60 feet of a hound is found: the "
+            "hound's rider knows where they are.",
+        ),
+        Trigger(
+            id="pc-rides-out",
+            event="A PC on a hound rides out after a satyr",
+            effect="Two satyrs ride toward the deer that PC was holding; the archers use the "
+            "bola step",
+            sets_flags=("pc_riding_out",),
+            sheet="When one rides out, two satyrs ride toward the deer the character was holding.",
+        ),
         Trigger(
             id="pc-readies",
             event="A PC readies an attack for a rider coming into range",
@@ -528,14 +780,36 @@ SATYRS = Plan(
             "that PC while the readied action stands.",
             sets_flags=("pc_readied",),
             automatic=False,
+            sheet="When a character readies, the riders come in on the far side of the ring "
+            "from that character.",
+        ),
+        Trigger(
+            id="second-hand-join",
+            event="Round 5, if the Second Hand met the party at the tree",
+            effect="Four more satyrs fight Cassia's crew off to one side; roll nothing for it. "
+            "One of those satyrs falls at the end of each round. On round 5 the Second Hand "
+            "join the party's fight.",
+            automatic=False,
+            sheet="on round 5 the Second Hand join the party.",
         ),
     ),
-    ends="Break off when three satyrs are down; a satyr whose hound cannot move stays and "
-    "can be caught.",
+    ends="Break off when two of the five satyrs are dead or off their hounds; a satyr whose "
+    "hound cannot move stays and can be caught. Play the retreat out turn by turn.",
+    open_questions=(
+        "The run sheet gives no Constitution save bonus for the leader's and druid's "
+        "concentration saves.",
+        "Moving Hunter's Mark needs a target within 90 ft, but the leader rides closer only once.",
+    ),
     notes=(
+        "All five keep 150 ft from the nearest PC. Only the leader rides closer, to 90 ft, "
+        "once, for Hunter's Mark.",
+        "The piper never shoots; the other four shoot eight arrows a round.",
+        "No PC takes more than four arrows in a round, and no arrow goes at a PC on 0 HP.",
+        "The satyrs shoot the characters and leave the deer alive.",
         "A tune a PC has saved against cannot affect that PC again for 24 hours; keep a list.",
         "A sleeper wakes when hurt or shaken.",
         "Ridden hounds can only Dash, Disengage or Dodge; they never attack while ridden.",
+        "Each spellcaster casts their spell once and holds it by concentration.",
     ),
 )
 

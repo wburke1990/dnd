@@ -1,7 +1,7 @@
 {
-  "_id": "e5a9b00c6b01c05f",
-  "_key": "!actors!e5a9b00c6b01c05f",
-  "name": "Grove satyr",
+  "_id": "28781231e6af6a5d",
+  "_key": "!actors!28781231e6af6a5d",
+  "name": "Grove satyr druid",
   "type": "npc",
   "img": "icons/svg/mystery-man.svg",
   "system": {
@@ -32,13 +32,13 @@
     },
     "abilities": {},
     "details": {
-      "cr": 0.5
+      "cr": 1
     }
   },
   "items": [
     {
-      "_id": "0451821df286df0d",
-      "name": "Shortbow",
+      "_id": "97f9b569735a824f",
+      "name": "Composite bow",
       "type": "weapon",
       "img": "icons/svg/sword.svg",
       "system": {
@@ -48,7 +48,7 @@
         "equipped": true,
         "proficient": 1,
         "description": {
-          "value": "<p>Shot from the saddle at any point in the hound's move.</p>"
+          "value": "<p>Two shots a turn, from the saddle at any point in the hound's move. Disadvantage past 150 ft.</p>"
         },
         "damage": {
           "base": {
@@ -62,13 +62,13 @@
         },
         "range": {
           "reach": null,
-          "value": 80,
-          "long": 320,
+          "value": 150,
+          "long": 600,
           "units": "ft"
         },
         "activities": {
-          "342dedad5d6c3545": {
-            "_id": "342dedad5d6c3545",
+          "153f86b527ff438d": {
+            "_id": "153f86b527ff438d",
             "type": "attack",
             "attack": {
               "bonus": "5",
@@ -87,7 +87,7 @@
       }
     },
     {
-      "_id": "77d395e4ae37a0b5",
+      "_id": "37143b8c63d294dd",
       "name": "Shortsword",
       "type": "weapon",
       "img": "icons/svg/sword.svg",
@@ -117,8 +117,8 @@
           "units": "ft"
         },
         "activities": {
-          "80debe837a310bb3": {
-            "_id": "80debe837a310bb3",
+          "5086dc6bfa4c94a3": {
+            "_id": "5086dc6bfa4c94a3",
             "type": "attack",
             "attack": {
               "bonus": "5",
@@ -137,7 +137,7 @@
       }
     },
     {
-      "_id": "a3f07d4f9f672f6e",
+      "_id": "9c41e3634448e29d",
       "name": "Ram",
       "type": "weapon",
       "img": "icons/svg/sword.svg",
@@ -167,8 +167,8 @@
           "units": "ft"
         },
         "activities": {
-          "593ac773454ff7c5": {
-            "_id": "593ac773454ff7c5",
+          "0985e518a2f27b65": {
+            "_id": "0985e518a2f27b65",
             "type": "attack",
             "attack": {
               "bonus": "3",
@@ -187,7 +187,7 @@
       }
     },
     {
-      "_id": "281fcf700b877b5d",
+      "_id": "91a2dc8b3befdfb8",
       "name": "Magic Resistance",
       "type": "feat",
       "img": "icons/svg/book.svg",
@@ -198,19 +198,38 @@
       }
     },
     {
-      "_id": "6e0ba694976b2bb6",
-      "name": "The pipes",
-      "type": "feat",
-      "img": "icons/svg/book.svg",
+      "_id": "ec0b7a32c87f4162",
+      "name": "Pass without Trace",
+      "type": "spell",
+      "img": "icons/svg/daze.svg",
       "system": {
         "description": {
-          "value": "<p>One satyr carries them. Action: every creature within 60 ft that can hear makes a DC 13 Wisdom save. Tune: charmed, frightened or asleep for 1 minute. A creature that saves is immune to that tune for 24 hours.</p>"
+          "value": "<p>Concentration. Cast before the ambush: the satyrs have Stealth +15. Ends on a failed concentration save, which matters only before turn 1. Cast once.</p>"
+        },
+        "level": 2,
+        "school": "abj",
+        "properties": [
+          "vocal",
+          "somatic",
+          "material",
+          "concentration"
+        ],
+        "activation": {
+          "type": "action",
+          "value": 1
+        },
+        "duration": {
+          "value": "1",
+          "units": "hour"
+        },
+        "range": {
+          "units": "self"
         }
       }
     }
   ],
   "prototypeToken": {
-    "name": "Grove satyr",
+    "name": "Grove satyr druid",
     "width": 1,
     "height": 1,
     "texture": {
@@ -230,7 +249,9 @@
     "nila-pilot": {
       "source": "world/suartleheim-eet/brauron/encounters/the-satyrs-run-sheet.md",
       "notes": [
-        "Speed 60 mounted. Stealth +5, Perception +2."
+        "Speed 60 mounted. Stealth +5 (+15 under Pass without Trace), Perception +2. Counted as CR 1 at party level 5.",
+        "Satyr 2.",
+        "Concentration: a Constitution save when hit, DC 10 or half the damage. The run sheet gives no Constitution save bonus."
       ],
       "group": "satyrs"
     }
