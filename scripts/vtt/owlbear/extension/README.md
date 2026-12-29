@@ -63,7 +63,12 @@ A second extension in the same folder, for players as well as the GM. Its manife
 - Rolls go to everyone on the `nila.dnd.pilot/sheet-roll` channel. `state` lists the last 30
   under `sheetRolls`. After the players have rolled initiative, send
   `initiative '{"monstersOnly": true}'` to leave their rolls as they are.
-- Players cannot load it from this Mac. It has to be hosted before they can use it.
+- The public copy is at `https://wburke1990.github.io/dnd/sheet-manifest.json`, and that is
+  the address in Will's Owlbear account. `.github/workflows/character-sheet.yml` builds it
+  with `npm run build:sheet` and publishes it on each push to `main` that changes this
+  folder. The pilot loader and the agent bridge are left out of that build.
+- The `localhost` address is for trying a change before pushing it. Only the GM's browser
+  on this Mac can load it.
 
 ## Steps for the GM
 

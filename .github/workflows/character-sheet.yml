@@ -1,0 +1,45 @@
+# Publishes the Owlbear character sheet to https://wburke1990.github.io/dnd/.
+# Only the built sheet goes up; see scripts/vtt/owlbear/extension/README.md.
+name: Publish character sheet
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - scripts/vtt/owlbear/extension/**
+      - .github/workflows/character-sheet.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    defaults:
+      run:
+        working-directory: scripts/vtt/owlbear/extension
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          sparse-checkout: scripts/vtt/owlbear/extension
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - run: npm ci
+      - run: npm test
+      - run: npm run build:sheet
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: scripts/vtt/owlbear/extension/dist-sheet
+      - id: deploy
+        uses: actions/deploy-pages@v5
