@@ -38,19 +38,19 @@ range over several turns, and none of the party should die.
 - **No character takes more than four arrows in a turn.** Four arrows against AC 16 deal about
   14 damage, or about 21 with advantage or *Hunter's Mark*. That downs a caster in two or
   three turns and is too little to kill one outright.
-- **The satyrs stop shooting a character who drops to 0 HP** and pick the next target. They
-  leave downed characters alone.
+- **The satyrs stop shooting a character who drops to 0 HP** and pick the next target.
 - **Composite bows, range 150/600.** At 150 feet a satyr is outside the range of a 120-foot
   cantrip. Past 150 feet it shoots with disadvantage. The satyrs end each turn 150 feet from
   the nearest character, and they shoot from there.
 - **The ambush.** The druid casts *Pass without Trace* before the party see them, so the
   satyrs have Stealth +15. They open from 150 feet, hidden, so the first arrows have
   advantage.
-- **The leader casts *Hunter's Mark* on turn 2**, and holds it while he lives. It is a bonus
-  action with a range of 90 feet: he rides in to 90 feet, marks the character who has taken
-  the most damage, shoots, and his hound Dashes back out to 150. Every satyr's hit on the
-  marked character deals an extra 1d6. When the marked character drops, he moves the mark
-  to the next target as a bonus action.
+- **The leader casts *Hunter's Mark* only on a character who comes within 90 feet of him**
+  `[Will, 12/29]`. He stays at 150 feet with the others and keeps his hound's movement for
+  getting away. On his turn, if a character is within 90 feet, he marks them as a bonus
+  action, shoots, and his hound Dashes him back out. Every satyr's hit on the marked
+  character deals an extra 1d6. When the marked character drops, he moves the mark to another
+  character within 90 feet.
 - **Bolas.** An archer can throw a bola in place of both arrows, range 30/60, +5 to hit. A
   creature hit has speed 0 until it, or someone next to it, uses an action to cut it free.
   The archers throw them at a character riding out after a satyr, or at a hound the party
@@ -67,15 +67,15 @@ range over several turns, and none of the party should die.
   Handling or Athletics. A deer charmed by the party has advantage on the save.
 - **A loose deer** keeps running, 50 feet a turn, for three turns. Then it stops in the grass
   and can be caught again after the fight.
-- **The party can ride.** A character on a hound moves 60 feet, or 120 with a Dash, and catches a
-  satyr circling the party. When one rides out, two satyrs ride toward the deer the character was holding.
+- **The party can ride.** A character on a hound moves 60 feet, or 120 with a Dash, A satyr's hound moves the same, so the
+  character closes only on a satyr whose hound has stopped or been slowed. When one rides out, two satyrs ride toward the deer the character was holding.
 - **If the Second Hand are here**, add four satyrs. They fight Cassia's crew a short distance
   away from the party. Roll nothing for that fight. One of those satyrs falls at the end of each round, and on
   round 5 the Second Hand join the party.
 
 | | |
 |---|---|
-| **Satyr** | AC 14, 31 HP, Speed 40 on foot, **60 mounted**. Stealth +5, Perception +2. **Magic Resistance**: advantage on saves against spells. Only the satyr has it. |
+| **Satyr** | AC 14, 31 HP, Speed 40 on foot, **60 mounted**. Stealth +5, Perception +2. **Magic Resistance**: advantage on saves against spells. The hounds do not have it. |
 | **Composite bow** | +5 to hit, range 150/600, 6 (1d6 + 3). Two shots a turn, from the saddle at any point in the hound's move. |
 | **Spells** | The leader: *Hunter's Mark*. The druid: *Pass without Trace*. Each casts their spell once and holds it by concentration. |
 | **Bola** | The two archers. +5 to hit, range 30/60, in place of both arrows. A creature hit has speed 0 until it or someone next to it uses an action to cut it free. |
@@ -98,14 +98,12 @@ the composite bow's range, outside a 120-foot cantrip's. A longbow can hit a sat
 that distance.
 
 They ride in a loose ring round the party and shoot inward. A character in the
-waist-high grass covers 15 feet a turn, so a satyr 60 feet away is out of reach in one
-turn. The piper keeps his action for the pipes, and the other four shoot eight arrows a turn.
+waist-high grass covers 15 feet a turn, so a satyr 150 feet away is far out of reach. The piper keeps his action for the pipes, and the other four shoot eight arrows a turn.
 No more than four go at one character.
 
-`[Will, 12/29]` The satyrs fight conservatively and keep 150 feet away. The piper does not
-ride in. Each turn he readies the pipes, and he plays on the first character who comes
+`[Will, 12/29]` The satyrs keep 150 feet away. Each turn the piper readies the pipes, and he plays on the first character who comes
 within 60 feet of him. On his next turn his hound Dashes him back out to 150. The leader
-is the only one who rides closer, to 90 feet, once, to cast *Hunter's Mark*.
+does the same with *Hunter's Mark* at 90 feet.
 
 ## Turn by turn
 
@@ -117,9 +115,8 @@ riders in the grass and is not surprised.
 arrows at the character who is easiest to hit, and four at whoever holds the deer. Against
 AC 16 that is about 21 damage on each. The piper readies the pipes.
 
-**Turn 2.** The leader rides in to 90 feet, marks the character
-who has taken the most damage, shoots, and rides back out. The others shoot the marked
-character, four arrows at most. If a character rides at the piper, he plays the fear tune
+**Turn 2.** The leader, the druid and the two archers shoot again from 150 feet, at the same two characters, four
+arrows at most on each. If a character rides at the piper, he plays the fear tune
 on them when they come within 60 feet: a frightened character cannot move closer to the
 piper, and a deer within 60 feet that fails runs.
 
@@ -127,6 +124,14 @@ piper, and a deer within 60 feet that fails runs.
 then the character with the lowest AC, or a character who is prone. When a character comes within 60 feet of the
 piper, he plays whichever tune the fewest characters have saved against. A rider who takes an arrow or a spell moves to the far
 side of the ring from the character who shot or cast it.
+
+## The maps
+
+`[Will, 12/29]` Run the fight across David's hunt maps. The satyrs keep their distance and
+the party follow, so when the satyrs or the party reach the edge of a map, move everyone
+onto the next map and keep the distances between them.
+
+Peach Boy has no hound of his own. Whatever he rides is slower than a hound.
 
 ## Exceptions
 
@@ -152,7 +157,7 @@ side of the ring from the character who shot or cast it.
   heavily obscured from a rider at 150 feet. The riders come in to 30 feet to shoot.
 - **The leader or the druid takes damage.** They make a Constitution save to hold their
   spell, DC 10 or half the damage. The leader's mark ends when he loses it or dies. If the
-  druid is hit, *Pass without Trace* ends, which matters only before turn 1.
+  druid fails, *Pass without Trace* ends. After turn 1 the satyrs no longer need it.
 
 **When two of the five satyrs are dead or off their hounds, the rest turn their hounds and ride
 away at 120 feet a turn.** A satyr whose
@@ -160,3 +165,11 @@ hound is restrained, entangled, or dead moves 20 feet a turn on foot, and the pa
 catch it. A
 satyr on a hound that can still move outruns anyone in the grass. Play the retreat out,
 turn by turn, the same as the fight.
+
+## Loot
+
+`[Will, 12/29]` Gear and a little gold, the same kind of haul as the Maalm hunters. Each
+satyr carries a composite bow (150/600, 1d6), a quiver of 20 arrows, a shortsword and
+15 gp. The archers carry two bolas each. The hounds wear riding harness. The piper's
+pipes are an ordinary set of pipes: the tunes are the satyr's magic, so in anyone else's
+hands they play only music.

@@ -4,7 +4,7 @@
   "name": "Hunt: grass and woods (dry)",
   "width": 2048,
   "height": 1536,
-  "padding": 0.5,
+  "padding": 0.25,
   "backgroundColor": "#55602f",
   "grid": {
     "type": 1,
@@ -42,8 +42,8 @@
       "name": "Blackacre",
       "actorId": "78ae28dbc2ec64f4",
       "actorLink": true,
-      "x": 1900,
-      "y": 1462,
+      "x": 584,
+      "y": 1024,
       "width": 1,
       "height": 1,
       "texture": {
@@ -65,8 +65,8 @@
       "name": "Aniess",
       "actorId": "0fc1964d35dd8e5d",
       "actorLink": true,
-      "x": 1973,
-      "y": 1462,
+      "x": 657,
+      "y": 1024,
       "width": 1,
       "height": 1,
       "texture": {
@@ -88,8 +88,8 @@
       "name": "Sarric",
       "actorId": "0dcb71ada143e67a",
       "actorLink": true,
-      "x": 2046,
-      "y": 1462,
+      "x": 730,
+      "y": 1024,
       "width": 1,
       "height": 1,
       "texture": {
@@ -111,8 +111,8 @@
       "name": "Jasper",
       "actorId": "32fe8329bdea1d6e",
       "actorLink": true,
-      "x": 2119,
-      "y": 1462,
+      "x": 803,
+      "y": 1024,
       "width": 1,
       "height": 1,
       "texture": {
@@ -134,8 +134,8 @@
       "name": "Pax Verdant",
       "actorId": "3ca7613d5a7552e8",
       "actorLink": true,
-      "x": 1900,
-      "y": 1534,
+      "x": 584,
+      "y": 1096,
       "width": 1,
       "height": 1,
       "texture": {
@@ -157,8 +157,8 @@
       "name": "Peach Boy",
       "actorId": "53dd6a0b4ac78649",
       "actorLink": true,
-      "x": 1973,
-      "y": 1534,
+      "x": 657,
+      "y": 1096,
       "width": 1,
       "height": 1,
       "texture": {
@@ -180,8 +180,8 @@
       "name": "Batrick",
       "actorId": "93cbb71d178b3f2b",
       "actorLink": false,
-      "x": 2064,
-      "y": 1553,
+      "x": 748,
+      "y": 1115,
       "width": 0.5,
       "height": 0.5,
       "texture": {
@@ -203,8 +203,8 @@
       "name": "Jasper's owl",
       "actorId": "928ebef1e3e2cea7",
       "actorLink": false,
-      "x": 2137,
-      "y": 1553,
+      "x": 821,
+      "y": 1115,
       "width": 0.5,
       "height": 0.5,
       "texture": {
@@ -226,8 +226,8 @@
       "name": "Captain Cassia Roan",
       "actorId": "423fe70088d2a0de",
       "actorLink": false,
-      "x": 1900,
-      "y": 1608,
+      "x": 584,
+      "y": 1170,
       "width": 1,
       "height": 1,
       "texture": {
@@ -249,8 +249,8 @@
       "name": "Halvard Stone",
       "actorId": "fd186937de02ee7b",
       "actorLink": false,
-      "x": 1973,
-      "y": 1608,
+      "x": 657,
+      "y": 1170,
       "width": 1,
       "height": 1,
       "texture": {
@@ -272,8 +272,8 @@
       "name": "Nuru",
       "actorId": "8ac52fe48b36bdb1",
       "actorLink": false,
-      "x": 2046,
-      "y": 1608,
+      "x": 730,
+      "y": 1170,
       "width": 1,
       "height": 1,
       "texture": {
@@ -295,8 +295,8 @@
       "name": "Corvin Lark",
       "actorId": "9bdce9c330c612b3",
       "actorLink": false,
-      "x": 2119,
-      "y": 1608,
+      "x": 803,
+      "y": 1170,
       "width": 1,
       "height": 1,
       "texture": {
@@ -318,8 +318,8 @@
       "name": "Great hound 1",
       "actorId": "4ac8e4499c9d3cbe",
       "actorLink": false,
-      "x": 3287,
-      "y": 1498,
+      "x": 2235,
+      "y": 486,
       "width": 2,
       "height": 2,
       "texture": {
@@ -341,8 +341,8 @@
       "name": "Grove satyr leader 1",
       "actorId": "977e3cc0125520e4",
       "actorLink": false,
-      "x": 3324,
-      "y": 1534,
+      "x": 2271,
+      "y": 522,
       "width": 1,
       "height": 1,
       "texture": {
@@ -364,8 +364,8 @@
       "name": "Great hound 2",
       "actorId": "4ac8e4499c9d3cbe",
       "actorLink": false,
-      "x": 2379,
-      "y": 2748,
+      "x": 2310,
+      "y": 768,
       "width": 2,
       "height": 2,
       "texture": {
@@ -387,8 +387,8 @@
       "name": "Grove satyr druid 2",
       "actorId": "28781231e6af6a5d",
       "actorLink": false,
-      "x": 2416,
-      "y": 2784,
+      "x": 2347,
+      "y": 805,
       "width": 1,
       "height": 1,
       "texture": {
@@ -410,8 +410,8 @@
       "name": "Great hound 3",
       "actorId": "4ac8e4499c9d3cbe",
       "actorLink": false,
-      "x": 910,
-      "y": 2270,
+      "x": 2336,
+      "y": 1060,
       "width": 2,
       "height": 2,
       "texture": {
@@ -433,8 +433,8 @@
       "name": "Grove satyr piper 3",
       "actorId": "fe72a21cd2d29967",
       "actorLink": false,
-      "x": 946,
-      "y": 2307,
+      "x": 2372,
+      "y": 1096,
       "width": 1,
       "height": 1,
       "texture": {
@@ -456,8 +456,8 @@
       "name": "Great hound 4",
       "actorId": "4ac8e4499c9d3cbe",
       "actorLink": false,
-      "x": 910,
-      "y": 726,
+      "x": 2310,
+      "y": 1352,
       "width": 2,
       "height": 2,
       "texture": {
@@ -479,8 +479,8 @@
       "name": "Grove satyr archer 4",
       "actorId": "4cfdc46ad25918bc",
       "actorLink": false,
-      "x": 946,
-      "y": 762,
+      "x": 2347,
+      "y": 1388,
       "width": 1,
       "height": 1,
       "texture": {
@@ -502,8 +502,8 @@
       "name": "Great hound 5",
       "actorId": "4ac8e4499c9d3cbe",
       "actorLink": false,
-      "x": 2379,
-      "y": 248,
+      "x": 2235,
+      "y": 1634,
       "width": 2,
       "height": 2,
       "texture": {
@@ -525,8 +525,8 @@
       "name": "Grove satyr archer 5",
       "actorId": "4cfdc46ad25918bc",
       "actorLink": false,
-      "x": 2416,
-      "y": 285,
+      "x": 2271,
+      "y": 1671,
       "width": 1,
       "height": 1,
       "texture": {
@@ -550,7 +550,7 @@
       "gridDrawn": false,
       "gridIsEstimate": true,
       "fight": "satyrs",
-      "note": "The driest of the set and the most open grass. With padding 0.5 the scene is 280 x 210 ft, too small for the satyrs' 150 ft standoff; the tokens start at 90 ft."
+      "note": "The driest of the set and the most open grass. The map is 140 x 105 ft, so the satyrs' 150 ft standoff runs past its edge: the fight moves on to the next hunt map (the plan's map-edge trigger)."
     }
   }
 }

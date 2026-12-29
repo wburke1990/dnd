@@ -133,7 +133,7 @@
       "gridDrawn": false,
       "gridIsEstimate": true,
       "fight": "satyrs",
-      "note": "The driest of the set and the most open grass. With padding 0.5 the scene is 280 x 210 ft, too small for the satyrs' 150 ft standoff; the tokens start at 90 ft."
+      "note": "The driest of the set and the most open grass. The map is 140 x 105 ft, so the satyrs' 150 ft standoff runs past its edge: the fight moves on to the next hunt map (the plan's map-edge trigger)."
     },
     {
       "name": "Hunt: grass and woods (flooded east)",

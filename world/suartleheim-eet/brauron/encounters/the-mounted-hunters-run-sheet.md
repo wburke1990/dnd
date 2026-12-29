@@ -89,3 +89,8 @@ while anyone is still standing.
 
 **They fight until they are dead.** The party cannot outrun the hounds, so the fight runs
 to the end. A hunter at 5 hit points still rides in.
+
+## Loot
+
+`[Will, 12/29]` Gear and some gold. Each hunter carries a lance, a hunting sword (a
+longsword), scale mail, a shield and a purse of 40 gp. The hounds wear riding harness.

@@ -732,63 +732,9 @@
         "sheet": "The piper readies the pipes."
       },
       {
-        "id": "r2-hunters-mark",
+        "id": "r2-same-two",
         "roles": [
-          "leader"
-        ],
-        "priority": 50,
-        "move": {
-          "kind": "standoff",
-          "max_ft": 120,
-          "approach_ft": 90,
-          "end_min_ft": 150,
-          "dash": true,
-          "disengage": false,
-          "avoid": [],
-          "ring_side": "",
-          "note": "The one time he rides closer: in to 90 ft, cast, shoot, Dash out to 150"
-        },
-        "action": {
-          "kind": "attack",
-          "item": "Composite bow",
-          "attacks": 2,
-          "advantage_when": [],
-          "disadvantage_when": [
-            "target more than 150 ft away"
-          ],
-          "tune_rule": "",
-          "bonus_action": "Hunter's Mark",
-          "extra": "A hit on the PC under Hunter's Mark deals an extra 1d6"
-        },
-        "target": {
-          "order": [
-            "most_damage_taken",
-            "lowest_ac"
-          ],
-          "sticky": true,
-          "group_same_target": false,
-          "max_riders": null,
-          "max_arrows": 4,
-          "skip": [
-            "unconscious",
-            "deer"
-          ]
-        },
-        "when": [],
-        "unless": [
-          "mark_lost"
-        ],
-        "rounds": [
-          2,
-          2
-        ],
-        "dm": [],
-        "needs_ruling": false,
-        "sheet": "he rides in to 90 feet, marks the character who has taken the most damage, shoots, and his hound Dashes back out to 150."
-      },
-      {
-        "id": "r2-shoot-marked",
-        "roles": [
+          "leader",
           "druid",
           "archer"
         ],
@@ -818,10 +764,10 @@
         },
         "target": {
           "order": [
-            "marked",
-            "lowest_ac"
+            "lowest_ac",
+            "holding_deer"
           ],
-          "sticky": false,
+          "sticky": true,
           "group_same_target": false,
           "max_riders": null,
           "max_arrows": 4,
@@ -838,7 +784,7 @@
         ],
         "dm": [],
         "needs_ruling": false,
-        "sheet": "The others shoot the marked character, four arrows at most."
+        "sheet": "The leader, the druid and the two archers shoot again from 150 feet, at the same two characters, four arrows at most on each."
       },
       {
         "id": "r2-piper-fear",
@@ -890,21 +836,21 @@
         "sheet": "If a character rides at the piper, he plays the fear tune on them when they come within 60 feet"
       },
       {
-        "id": "r3-move-mark",
+        "id": "leader-moves-mark",
         "roles": [
           "leader"
         ],
-        "priority": 48,
+        "priority": 47,
         "move": {
-          "kind": "standoff",
+          "kind": "retreat",
           "max_ft": 120,
-          "approach_ft": 90,
+          "approach_ft": null,
           "end_min_ft": 150,
           "dash": true,
           "disengage": false,
           "avoid": [],
           "ring_side": "",
-          "note": "Hunter's Mark range is 90 ft"
+          "note": "Cast and shoot from where he is, then Dash out to 150 ft from the nearest PC"
         },
         "action": {
           "kind": "attack",
@@ -920,6 +866,7 @@
         },
         "target": {
           "order": [
+            "within_90ft",
             "most_damage_taken",
             "lowest_ac"
           ],
@@ -933,20 +880,78 @@
           ]
         },
         "when": [
+          "pc_within_90ft",
           "mark_target_down"
         ],
         "unless": [
           "mark_lost"
         ],
         "rounds": [
-          3,
+          1,
           null
         ],
-        "dm": [
-          "The run sheet says the leader rides to 90 ft only once, but moving the mark needs a target within 90 ft. Ask the DM whether he rides in again or waits for a PC to come within 90 ft."
+        "dm": [],
+        "needs_ruling": false,
+        "sheet": "When the marked character drops, he moves the mark to another character within 90 feet."
+      },
+      {
+        "id": "leader-marks",
+        "roles": [
+          "leader"
         ],
-        "needs_ruling": true,
-        "sheet": "When the marked character drops, he moves the mark to the next target as a bonus action."
+        "priority": 48,
+        "move": {
+          "kind": "retreat",
+          "max_ft": 120,
+          "approach_ft": null,
+          "end_min_ft": 150,
+          "dash": true,
+          "disengage": false,
+          "avoid": [],
+          "ring_side": "",
+          "note": "Cast and shoot from where he is, then Dash out to 150 ft from the nearest PC"
+        },
+        "action": {
+          "kind": "attack",
+          "item": "Composite bow",
+          "attacks": 2,
+          "advantage_when": [],
+          "disadvantage_when": [
+            "target more than 150 ft away"
+          ],
+          "tune_rule": "",
+          "bonus_action": "Hunter's Mark",
+          "extra": "A hit on the PC under Hunter's Mark deals an extra 1d6"
+        },
+        "target": {
+          "order": [
+            "within_90ft",
+            "most_damage_taken",
+            "lowest_ac"
+          ],
+          "sticky": true,
+          "group_same_target": false,
+          "max_riders": null,
+          "max_arrows": 4,
+          "skip": [
+            "unconscious",
+            "deer"
+          ]
+        },
+        "when": [
+          "pc_within_90ft"
+        ],
+        "unless": [
+          "mark_up",
+          "mark_lost"
+        ],
+        "rounds": [
+          1,
+          null
+        ],
+        "dm": [],
+        "needs_ruling": false,
+        "sheet": "On his turn, if a character is within 90 feet, he marks them as a bonus action, shoots, and his hound Dashes him back out."
       },
       {
         "id": "r3-ring-hit",
@@ -1192,7 +1197,7 @@
           "piper_played_last_turn"
         ],
         "automatic": true,
-        "sheet": "Each turn he readies the pipes, and he plays on the first character who comes within 60 feet of him."
+        "sheet": "Each turn the piper readies the pipes, and he plays on the first character who comes within 60 feet of him."
       },
       {
         "id": "arrow-cap",
@@ -1206,7 +1211,7 @@
       {
         "id": "target-drops",
         "event": "A PC drops to 0 HP",
-        "effect": "No satyr shoots that PC again while it is on 0 HP; the rest of the round's arrows go at the next target. If it was the marked PC, set mark_target_down.",
+        "effect": "No satyr shoots that PC again while it is on 0 HP; the rest of the round's arrows go at the next target. If it was the marked PC, set mark_target_down; clear it, and keep mark_up, once the leader moves the mark.",
         "rolls": [],
         "sets_flags": [
           "mark_target_down"
@@ -1217,7 +1222,7 @@
       {
         "id": "concentration-leader",
         "event": "The leader takes damage while holding Hunter's Mark",
-        "effect": "On a failed save the mark ends and the leader does not recast it",
+        "effect": "On a failed save the mark ends (clear mark_up) and the leader does not recast it",
         "rolls": [
           "Leader: Constitution save, DC 10 or half the damage, whichever is higher"
         ],
@@ -1236,7 +1241,7 @@
         ],
         "sets_flags": [],
         "automatic": true,
-        "sheet": "If the druid is hit, Pass without Trace ends, which matters only before turn 1."
+        "sheet": "If the druid fails, Pass without Trace ends. After turn 1 the satyrs no longer need it."
       },
       {
         "id": "scent",
@@ -1277,15 +1282,24 @@
         "sets_flags": [],
         "automatic": false,
         "sheet": "on round 5 the Second Hand join the party."
+      },
+      {
+        "id": "map-edge",
+        "event": "A satyr or a PC reaches the edge of the current hunt map",
+        "effect": "Activate the next hunt map's scene and place every token on it at the same distances and bearings from each other as before. The round goes on.",
+        "rolls": [],
+        "sets_flags": [],
+        "automatic": false,
+        "sheet": "when the satyrs or the party reach the edge of a map, move everyone onto the next map and keep the distances between them."
       }
     ],
     "ends": "Break off when two of the five satyrs are dead or off their hounds; a satyr whose hound cannot move stays and can be caught. Play the retreat out turn by turn.",
     "open_questions": [
-      "The run sheet gives no Constitution save bonus for the leader's and druid's concentration saves.",
-      "Moving Hunter's Mark needs a target within 90 ft, but the leader rides closer only once."
+      "The run sheet gives no Constitution save bonus for the leader's and druid's concentration saves."
     ],
     "notes": [
-      "All five keep 150 ft from the nearest PC. Only the leader rides closer, to 90 ft, once, for Hunter's Mark.",
+      "All five keep 150 ft from the nearest PC. The leader marks only a PC who comes within 90 ft of him, and keeps his hound's movement for getting away.",
+      "Peach Boy has no hound of his own: whatever he rides is slower than a hound.",
       "The piper never shoots; the other four shoot eight arrows a round.",
       "No PC takes more than four arrows in a round, and no arrow goes at a PC on 0 HP.",
       "The satyrs shoot the characters and leave the deer alive.",
@@ -1300,11 +1314,13 @@
       "hound_speed_zero": "This enemy's hound has speed 0: restrained, grappled, or hit by Sentinel",
       "mark_lost": "The leader has lost Hunter's Mark: a failed concentration save",
       "mark_target_down": "The PC under the leader's Hunter's Mark has dropped to 0 HP",
+      "mark_up": "The leader holds Hunter's Mark on a PC",
       "on_foot": "The rider is on foot: its hound is dead, or it fell or was thrown off",
       "party_prone_in_grass": "Group: the PCs are lying prone in the waist-high grass",
       "pc_readied": "Group: a PC has readied an attack against riders coming into range",
       "pc_riding_out": "Group: a PC on a hound is riding out after a satyr",
       "pc_within_5ft": "A PC is within 5 feet of this enemy",
+      "pc_within_90ft": "A PC is within 90 feet of this enemy (the leader's Hunter's Mark range)",
       "piper_played_last_turn": "The piper played the pipes since his last turn",
       "rider_dead": "This hound's rider is dead; the hound acts on its own initiative",
       "two_down": "Group: two of the five satyrs are dead or off their hounds"

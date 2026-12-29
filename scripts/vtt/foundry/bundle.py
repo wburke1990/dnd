@@ -106,9 +106,9 @@ MAPS: tuple[MapSpec, ...] = (
         DRAWN_GRID_PX,
         False,
         "satyrs",
-        padding=0.5,
-        note="The driest of the set and the most open grass. With padding 0.5 the scene is "
-        "280 x 210 ft, too small for the satyrs' 150 ft standoff; the tokens start at 90 ft.",
+        note="The driest of the set and the most open grass. The map is 140 x 105 ft, so the "
+        "satyrs' 150 ft standoff runs past its edge: the fight moves on to the next hunt map "
+        "(the plan's map-edge trigger).",
     ),
     MapSpec(
         "Hunt_Battlefield_II.webp",
@@ -266,6 +266,23 @@ class Attack:
     long_ft: int | None = None
     extra: tuple[tuple[int, int, str], ...] = ()
     note: str = ""
+    quantity: int = 1
+
+
+@dataclass(frozen=True)
+class Gear:
+    """Carried loot: ammunition, armour, a shield, or plain goods.
+
+    ``kind`` is the dnd5e item type (``consumable``, ``equipment`` or ``loot``);
+    ``subtype`` is its ``system.type.value`` (``ammo``, ``medium``, ``shield``).
+    """
+
+    name: str
+    kind: str
+    quantity: int = 1
+    subtype: str = ""
+    armor: int | None = None
+    note: str = ""
 
 
 @dataclass(frozen=True)
@@ -294,6 +311,8 @@ class Creature:
     attacks: list[Attack] = field(default_factory=list)
     features: list[tuple[str, str]] = field(default_factory=list)
     spells: list[Spell] = field(default_factory=list)
+    gear: list[Gear] = field(default_factory=list)
+    gp: int = 0
     abilities: dict[str, int] = field(default_factory=dict)
     cr: float | None = None
     img: str = DEFAULT_TOKEN
@@ -328,6 +347,7 @@ def weapon_item(owner: str, atk: Attack) -> dict[str, Any]:
             "type": {"value": "natural" if atk.name == "Bite" else "simpleM"},
             "equipped": True,
             "proficient": 1,
+            "quantity": atk.quantity,
             "description": {"value": f"<p>{atk.note}</p>" if atk.note else ""},
             "damage": {"base": base_damage},
             "range": {
@@ -395,6 +415,25 @@ def spell_item(owner: str, sp: Spell) -> dict[str, Any]:
     }
 
 
+def gear_item(owner: str, g: Gear) -> dict[str, Any]:
+    system: dict[str, Any] = {
+        "description": {"value": f"<p>{g.note}</p>" if g.note else ""},
+        "quantity": g.quantity,
+    }
+    if g.subtype:
+        system["type"] = {"value": g.subtype}
+    if g.armor is not None:
+        system["armor"] = {"value": g.armor}
+        system["equipped"] = True
+    return {
+        "_id": doc_id("item", f"{owner}/{g.name}"),
+        "name": g.name,
+        "type": g.kind,
+        "img": "icons/svg/item-bag.svg",
+        "system": system,
+    }
+
+
 def actor_doc(c: Creature) -> dict[str, Any]:
     _id = doc_id("actor", c.name)
     attributes: dict[str, Any] = {"movement": {"units": "ft", "speeds": {}}}
@@ -412,12 +451,15 @@ def actor_doc(c: Creature) -> dict[str, Any]:
         "traits": {"size": c.size},
         "abilities": {k: {"value": v} for k, v in c.abilities.items()},
     }
+    if c.gp:
+        system["currency"] = {"gp": c.gp}
     if c.kind == "npc":
         system["details"] = {"cr": c.cr if c.cr is not None else 0}
     side = TOKEN_SIZE[c.size]
     items = [weapon_item(c.name, a) for a in c.attacks]
     items += [feature_item(c.name, n, t) for n, t in c.features]
     items += [spell_item(c.name, sp) for sp in c.spells]
+    items += [gear_item(c.name, g) for g in c.gear]
     return {
         "_id": _id,
         "_key": f"!actors!{_id}",
@@ -491,6 +533,7 @@ def satyr_variants(base: Creature) -> list[Creature]:
         "",
         range_ft=30,
         long_ft=60,
+        quantity=2,
         note="In place of both arrows. A creature hit has speed 0 until it, or someone next "
         "to it, uses an action to cut it free.",
     )
@@ -511,6 +554,15 @@ def satyr_variants(base: Creature) -> list[Creature]:
             base,
             name="Grove satyr piper",
             features=[*base.features, pipes],
+            gear=[
+                *base.gear,
+                Gear(
+                    "Pipes",
+                    "loot",
+                    note="An ordinary set of pipes. The tunes are the satyr's magic; in anyone "
+                    "else's hands they play only music.",
+                ),
+            ],
             notes=[*base.notes, "Satyr 3."],
         ),
         replace(
@@ -572,6 +624,8 @@ def hunt_creatures(repo: Path, missing: list[dict[str, str]]) -> list[Creature]:
             Attack("Ram", 3, 2, 4, 1, "bludgeoning", note="On foot."),
         ],
         features=[("Magic Resistance", "Advantage on saves against spells.")],
+        gear=[Gear("Arrows", "consumable", quantity=20, subtype="ammo", note="A quiver of 20.")],
+        gp=15,
         notes=[
             "Speed 60 mounted. Stealth +5 (+15 under Pass without Trace), Perception +2. "
             "Counted as CR 1 at party level 5."
@@ -591,6 +645,7 @@ def hunt_creatures(repo: Path, missing: list[dict[str, str]]) -> list[Creature]:
             source=f"{SATYR_SHEET.as_posix()}; {PRESERVE_FILE.as_posix()}",
             group="hounds",
             attacks=[bite],
+            gear=[Gear("Riding harness", "loot")],
             notes=[
                 "While ridden it can only Dash, Disengage or Dodge, on its rider's turn.",
                 "No initiative modifier in the repo for a riderless hound.",
@@ -629,10 +684,16 @@ def hunt_creatures(repo: Path, missing: list[dict[str, str]]) -> list[Creature]:
                     extra=((2, 6, "piercing"),),
                     note="After 20 ft straight at the target. DC 13 Strength save or prone. "
                     "The run sheet's quick table says +7; the stat block says +4 to hit "
-                    "and +2d6 damage. This item uses the stat block.",
+                    "and +2d6 damage. This item uses the stat block. The same lance as the "
+                    "Lance item, not a second one.",
                 ),
-                Attack("Hunting sword", 4, 1, 8, 2, "slashing"),
+                Attack("Hunting sword", 4, 1, 8, 2, "slashing", note="A longsword."),
             ],
+            gear=[
+                Gear("Scale mail", "equipment", subtype="medium", armor=14),
+                Gear("Shield", "equipment", subtype="shield", armor=2),
+            ],
+            gp=40,
             notes=["Speed 60 mounted on a great hound."],
         ),
     ]
@@ -868,10 +929,12 @@ SATYR_RIDERS: tuple[str, ...] = (
     "Grove satyr archer",
     "Grove satyr archer",
 )
-# The satyrs fight from 150 ft, but the padded Hunt_Battlefield_I scene is 280 x 210 ft
-# with the party in the middle, so 150 ft runs off it. The tokens start at 90 ft, the
-# widest ring that fits; the agent moves them out on turn 1.
-SATYR_RING_FT = 90
+# The satyrs fight from 150 ft, but a hunt map is 140 x 105 ft. The party start at the
+# west edge and the satyrs in an arc to the east, 115 ft away: the farthest that fits on
+# the image. The run sheet moves the fight to the next map at an edge.
+SATYR_START_FT = 115
+SATYR_ARC_DEG = 40
+PARTY_INSET_SQUARES = 3
 
 
 def placed_tokens(
@@ -880,7 +943,7 @@ def placed_tokens(
     actors: dict[str, dict[str, Any]],
     friends: list[str],
 ) -> list[dict[str, Any]]:
-    """Party in the middle of the image; the enemy group in a ring outside it."""
+    """Hunters: party in the middle, riders in a ring. Satyrs: party west, riders east."""
     if spec.fight not in ("satyrs", "mounted-hunters") or not spec.grid_px:
         return []
     with Image.open(repo / "maps" / spec.file) as img:
@@ -890,17 +953,24 @@ def placed_tokens(
     offset_x = round(width * spec.padding / g) * g
     offset_y = round(height * spec.padding / g) * g
     cx, cy = offset_x + width / 2, offset_y + height / 2
+    if spec.fight == "satyrs":
+        cx = offset_x + PARTY_INSET_SQUARES * g
     tokens: list[dict[str, Any]] = []
     for i, name in enumerate(friends):
         col, row = i % 4, i // 4
         tokens.append(
             token_doc(actors[name], cx + (col - 1.5) * g, cy + (row - 1) * g, g, level_id)
         )
+    points: list[tuple[float, float]]
     if spec.fight == "satyrs":
-        riders, radius_ft = SATYR_RIDERS, SATYR_RING_FT
+        riders = SATYR_RIDERS
+        radius = SATYR_START_FT / 5 * g
+        step = SATYR_ARC_DEG / (len(riders) - 1)
+        angles = [math.radians(-SATYR_ARC_DEG / 2 + i * step) for i in range(len(riders))]
+        points = [(cx + radius * math.cos(a), cy + radius * math.sin(a)) for a in angles]
     else:
-        riders, radius_ft = ("Maalm hunter",) * 4, 70
-    points = ring_points(cx, cy, radius_ft / 5 * g, len(riders))
+        riders = ("Maalm hunter",) * 4
+        points = ring_points(cx, cy, 70 / 5 * g, len(riders))
     for i, ((x, y), rider_actor) in enumerate(zip(points, riders, strict=True), start=1):
         tokens.append(token_doc(actors["Great hound"], x, y, g, level_id, suffix=f" {i}"))
         tokens.append(token_doc(actors[rider_actor], x, y, g, level_id, suffix=f" {i}"))

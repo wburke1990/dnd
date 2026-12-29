@@ -31,6 +31,9 @@
       "size": "med"
     },
     "abilities": {},
+    "currency": {
+      "gp": 15
+    },
     "details": {
       "cr": 1
     }
@@ -47,6 +50,7 @@
         },
         "equipped": true,
         "proficient": 1,
+        "quantity": 1,
         "description": {
           "value": "<p>Two shots a turn, from the saddle at any point in the hound's move. Disadvantage past 150 ft.</p>"
         },
@@ -97,6 +101,7 @@
         },
         "equipped": true,
         "proficient": 1,
+        "quantity": 1,
         "description": {
           "value": ""
         },
@@ -147,6 +152,7 @@
         },
         "equipped": true,
         "proficient": 1,
+        "quantity": 1,
         "description": {
           "value": "<p>On foot.</p>"
         },
@@ -206,6 +212,33 @@
         "description": {
           "value": "<p>Action, or readied to play on the first character who comes within 60 ft: every creature within 60 ft that can hear makes a DC 14 Wisdom save. Tune: charmed, frightened or asleep for 1 minute. A creature that saves is immune to that tune for 24 hours. The piper does not shoot.</p>"
         }
+      }
+    },
+    {
+      "_id": "662dc18175ac8810",
+      "name": "Arrows",
+      "type": "consumable",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": {
+          "value": "<p>A quiver of 20.</p>"
+        },
+        "quantity": 20,
+        "type": {
+          "value": "ammo"
+        }
+      }
+    },
+    {
+      "_id": "6d96ca0027e7b9f2",
+      "name": "Pipes",
+      "type": "loot",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": {
+          "value": "<p>An ordinary set of pipes. The tunes are the satyr's magic; in anyone else's hands they play only music.</p>"
+        },
+        "quantity": 1
       }
     }
   ],

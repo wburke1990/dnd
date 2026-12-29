@@ -47,6 +47,8 @@ FLAGS: dict[str, str] = {
     "pc_down_on_path": "A PC at 0 HP lies on this rider's path",
     "two_down": "Group: two of the five satyrs are dead or off their hounds",
     "mark_target_down": "The PC under the leader's Hunter's Mark has dropped to 0 HP",
+    "mark_up": "The leader holds Hunter's Mark on a PC",
+    "pc_within_90ft": "A PC is within 90 feet of this enemy (the leader's Hunter's Mark range)",
     "mark_lost": "The leader has lost Hunter's Mark: a failed concentration save",
     "piper_played_last_turn": "The piper played the pipes since his last turn",
     "pc_riding_out": "Group: a PC on a hound is riding out after a satyr",
@@ -106,7 +108,8 @@ class Target:
     (farthest from any ally), ``nearest``, ``failed_save_this_fight``,
     ``not_targeted_by_group`` (a different PC from each rider),
     ``engaging_ally_on_foot``, ``awake``, ``not_immune_to_tune``,
-    ``readied_pc`` (avoid: approach from the far side), ``marked`` (under
+    ``readied_pc`` (avoid: approach from the far side), ``within_90ft`` (of
+    this enemy), ``marked`` (under
     Hunter's Mark), ``most_damage_taken``, ``holding_deer``, ``riding_out``
     (a PC on a hound riding at a satyr) and ``ridden_hound`` (a hound a PC
     is riding).
@@ -349,7 +352,6 @@ _SATYR_RIDER_ROLES = ("leader", "druid", "piper", "archer")
 _SHOOTERS = ("leader", "druid", "archer")
 
 STANDOFF_FT = 150  # Composite bow normal range; outside a 120-foot cantrip.
-PIPES_FT = 60
 BOW = "Composite bow"
 MARK_EXTRA = "A hit on the PC under Hunter's Mark deals an extra 1d6"
 PAST_RANGE = ("target more than 150 ft away",)
@@ -398,6 +400,28 @@ def _ready_pipes(tune_rule: str) -> Action:
         tune_rule=tune_rule,
         extra="Readied action: play on the first PC who comes within 60 ft (trigger "
         "piper-plays). He does not shoot.",
+    )
+
+
+def _mark_and_go() -> Move:
+    """The leader stays where he is, casts and shoots, then his hound Dashes him out."""
+    return Move(
+        kind="retreat",
+        max_ft=DASH_FT,
+        end_min_ft=STANDOFF_FT,
+        dash=True,
+        note="Cast and shoot from where he is, then Dash out to 150 ft from the nearest PC",
+    )
+
+
+def _mark_volley(bonus_action: str) -> Action:
+    return Action(
+        kind="attack",
+        item=BOW,
+        attacks=2,
+        bonus_action=bonus_action,
+        disadvantage_when=PAST_RANGE,
+        extra=MARK_EXTRA,
     )
 
 
@@ -589,40 +613,15 @@ SATYRS = Plan(
             sheet="The piper readies the pipes.",
         ),
         Step(
-            id="r2-hunters-mark",
-            roles=("leader",),
-            priority=50,
-            rounds=(2, 2),
-            unless=("mark_lost",),
-            move=Move(
-                kind="standoff",
-                max_ft=DASH_FT,
-                approach_ft=90,
-                end_min_ft=STANDOFF_FT,
-                dash=True,
-                note="The one time he rides closer: in to 90 ft, cast, shoot, Dash out to 150",
-            ),
-            action=Action(
-                kind="attack",
-                item=BOW,
-                attacks=2,
-                bonus_action="Hunter's Mark",
-                disadvantage_when=PAST_RANGE,
-                extra=MARK_EXTRA,
-            ),
-            target=_shoot_target("most_damage_taken", "lowest_ac", sticky=True),
-            sheet="he rides in to 90 feet, marks the character who has taken the most damage, "
-            "shoots, and his hound Dashes back out to 150.",
-        ),
-        Step(
-            id="r2-shoot-marked",
-            roles=("druid", "archer"),
+            id="r2-same-two",
+            roles=_SHOOTERS,
             priority=50,
             rounds=(2, 2),
             move=_ring(),
             action=_volley(),
-            target=_shoot_target("marked", "lowest_ac"),
-            sheet="The others shoot the marked character, four arrows at most.",
+            target=_shoot_target("lowest_ac", "holding_deer", sticky=True),
+            sheet="The leader, the druid and the two archers shoot again from 150 feet, at the "
+            "same two characters, four arrows at most on each.",
         ),
         Step(
             id="r2-piper-fear",
@@ -637,37 +636,28 @@ SATYRS = Plan(
             "come within 60 feet",
         ),
         Step(
-            id="r3-move-mark",
+            id="leader-moves-mark",
+            roles=("leader",),
+            priority=47,
+            when=("pc_within_90ft", "mark_target_down"),
+            unless=("mark_lost",),
+            move=_mark_and_go(),
+            action=_mark_volley("Hunter's Mark (move the mark)"),
+            target=_shoot_target("within_90ft", "most_damage_taken", "lowest_ac", sticky=True),
+            sheet="When the marked character drops, he moves the mark to another character "
+            "within 90 feet.",
+        ),
+        Step(
+            id="leader-marks",
             roles=("leader",),
             priority=48,
-            rounds=(3, None),
-            when=("mark_target_down",),
-            unless=("mark_lost",),
-            move=Move(
-                kind="standoff",
-                max_ft=DASH_FT,
-                approach_ft=90,
-                end_min_ft=STANDOFF_FT,
-                dash=True,
-                note="Hunter's Mark range is 90 ft",
-            ),
-            action=Action(
-                kind="attack",
-                item=BOW,
-                attacks=2,
-                bonus_action="Hunter's Mark (move the mark)",
-                disadvantage_when=PAST_RANGE,
-                extra=MARK_EXTRA,
-            ),
-            target=_shoot_target("most_damage_taken", "lowest_ac", sticky=True),
-            needs_ruling=True,
-            dm=(
-                "The run sheet says the leader rides to 90 ft only once, but moving the mark "
-                "needs a target within 90 ft. Ask the DM whether he rides in again or waits "
-                "for a PC to come within 90 ft.",
-            ),
-            sheet="When the marked character drops, he moves the mark to the next target as "
-            "a bonus action.",
+            when=("pc_within_90ft",),
+            unless=("mark_up", "mark_lost"),
+            move=_mark_and_go(),
+            action=_mark_volley("Hunter's Mark"),
+            target=_shoot_target("within_90ft", "most_damage_taken", "lowest_ac", sticky=True),
+            sheet="On his turn, if a character is within 90 feet, he marks them as a bonus "
+            "action, shoots, and his hound Dashes him back out.",
         ),
         Step(
             id="r3-ring-hit",
@@ -724,8 +714,8 @@ SATYRS = Plan(
             "away from him. Set piper_played_last_turn.",
             rolls=("Each creature within 60 ft: DC 14 Wisdom save; deer at +0",),
             sets_flags=("piper_played_last_turn",),
-            sheet="Each turn he readies the pipes, and he plays on the first character who "
-            "comes within 60 feet of him.",
+            sheet="Each turn the piper readies the pipes, and he plays on the first character "
+            "who comes within 60 feet of him.",
         ),
         Trigger(
             id="arrow-cap",
@@ -737,7 +727,8 @@ SATYRS = Plan(
             id="target-drops",
             event="A PC drops to 0 HP",
             effect="No satyr shoots that PC again while it is on 0 HP; the rest of the round's "
-            "arrows go at the next target. If it was the marked PC, set mark_target_down.",
+            "arrows go at the next target. If it was the marked PC, set mark_target_down; "
+            "clear it, and keep mark_up, once the leader moves the mark.",
             sets_flags=("mark_target_down",),
             sheet="The satyrs stop shooting a character who drops to 0 HP and pick the next "
             "target.",
@@ -745,7 +736,8 @@ SATYRS = Plan(
         Trigger(
             id="concentration-leader",
             event="The leader takes damage while holding Hunter's Mark",
-            effect="On a failed save the mark ends and the leader does not recast it",
+            effect="On a failed save the mark ends (clear mark_up) and the leader does not "
+            "recast it",
             rolls=("Leader: Constitution save, DC 10 or half the damage, whichever is higher",),
             sets_flags=("mark_lost",),
             sheet="They make a Constitution save to hold their spell, DC 10 or half the damage.",
@@ -756,7 +748,8 @@ SATYRS = Plan(
             effect="On a failed save Pass without Trace ends; before turn 1 the satyrs' Stealth "
             "drops to +5. After turn 1 nothing changes.",
             rolls=("Druid: Constitution save, DC 10 or half the damage, whichever is higher",),
-            sheet="If the druid is hit, Pass without Trace ends, which matters only before turn 1.",
+            sheet="If the druid fails, Pass without Trace ends. After turn 1 the satyrs no longer "
+            "need it.",
         ),
         Trigger(
             id="scent",
@@ -792,17 +785,26 @@ SATYRS = Plan(
             automatic=False,
             sheet="on round 5 the Second Hand join the party.",
         ),
+        Trigger(
+            id="map-edge",
+            event="A satyr or a PC reaches the edge of the current hunt map",
+            effect="Activate the next hunt map's scene and place every token on it at the same "
+            "distances and bearings from each other as before. The round goes on.",
+            automatic=False,
+            sheet="when the satyrs or the party reach the edge of a map, move everyone onto the "
+            "next map and keep the distances between them.",
+        ),
     ),
     ends="Break off when two of the five satyrs are dead or off their hounds; a satyr whose "
     "hound cannot move stays and can be caught. Play the retreat out turn by turn.",
     open_questions=(
         "The run sheet gives no Constitution save bonus for the leader's and druid's "
         "concentration saves.",
-        "Moving Hunter's Mark needs a target within 90 ft, but the leader rides closer only once.",
     ),
     notes=(
-        "All five keep 150 ft from the nearest PC. Only the leader rides closer, to 90 ft, "
-        "once, for Hunter's Mark.",
+        "All five keep 150 ft from the nearest PC. The leader marks only a PC who comes within "
+        "90 ft of him, and keeps his hound's movement for getting away.",
+        "Peach Boy has no hound of his own: whatever he rides is slower than a hound.",
         "The piper never shoots; the other four shoot eight arrows a round.",
         "No PC takes more than four arrows in a round, and no arrow goes at a PC on 0 HP.",
         "The satyrs shoot the characters and leave the deer alive.",

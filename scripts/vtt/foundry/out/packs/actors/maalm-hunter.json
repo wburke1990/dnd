@@ -50,6 +50,9 @@
         "value": 15
       }
     },
+    "currency": {
+      "gp": 40
+    },
     "details": {
       "cr": 2
     }
@@ -66,6 +69,7 @@
         },
         "equipped": true,
         "proficient": 1,
+        "quantity": 1,
         "description": {
           "value": "<p>Disadvantage against anything within 5 ft.</p>"
         },
@@ -116,8 +120,9 @@
         },
         "equipped": true,
         "proficient": 1,
+        "quantity": 1,
         "description": {
-          "value": "<p>After 20 ft straight at the target. DC 13 Strength save or prone. The run sheet's quick table says +7; the stat block says +4 to hit and +2d6 damage. This item uses the stat block.</p>"
+          "value": "<p>After 20 ft straight at the target. DC 13 Strength save or prone. The run sheet's quick table says +7; the stat block says +4 to hit and +2d6 damage. This item uses the stat block. The same lance as the Lance item, not a second one.</p>"
         },
         "damage": {
           "base": {
@@ -175,8 +180,9 @@
         },
         "equipped": true,
         "proficient": 1,
+        "quantity": 1,
         "description": {
-          "value": ""
+          "value": "<p>A longsword.</p>"
         },
         "damage": {
           "base": {
@@ -212,6 +218,44 @@
             }
           }
         }
+      }
+    },
+    {
+      "_id": "ce98ba7f08ef8754",
+      "name": "Scale mail",
+      "type": "equipment",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": {
+          "value": ""
+        },
+        "quantity": 1,
+        "type": {
+          "value": "medium"
+        },
+        "armor": {
+          "value": 14
+        },
+        "equipped": true
+      }
+    },
+    {
+      "_id": "53a845b3e292820d",
+      "name": "Shield",
+      "type": "equipment",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": {
+          "value": ""
+        },
+        "quantity": 1,
+        "type": {
+          "value": "shield"
+        },
+        "armor": {
+          "value": 2
+        },
+        "equipped": true
       }
     }
   ],

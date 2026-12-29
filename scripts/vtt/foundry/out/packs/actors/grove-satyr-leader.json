@@ -31,6 +31,9 @@
       "size": "med"
     },
     "abilities": {},
+    "currency": {
+      "gp": 15
+    },
     "details": {
       "cr": 1
     }
@@ -47,6 +50,7 @@
         },
         "equipped": true,
         "proficient": 1,
+        "quantity": 1,
         "description": {
           "value": "<p>Two shots a turn, from the saddle at any point in the hound's move. Disadvantage past 150 ft.</p>"
         },
@@ -97,6 +101,7 @@
         },
         "equipped": true,
         "proficient": 1,
+        "quantity": 1,
         "description": {
           "value": ""
         },
@@ -147,6 +152,7 @@
         },
         "equipped": true,
         "proficient": 1,
+        "quantity": 1,
         "description": {
           "value": "<p>On foot.</p>"
         },
@@ -223,6 +229,21 @@
         "range": {
           "value": "90",
           "units": "ft"
+        }
+      }
+    },
+    {
+      "_id": "79e30aa252ed2470",
+      "name": "Arrows",
+      "type": "consumable",
+      "img": "icons/svg/item-bag.svg",
+      "system": {
+        "description": {
+          "value": "<p>A quiver of 20.</p>"
+        },
+        "quantity": 20,
+        "type": {
+          "value": "ammo"
         }
       }
     }
