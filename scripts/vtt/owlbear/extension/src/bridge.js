@@ -1,44 +1,119 @@
 // Lets an agent outside the browser drive the room through this extension.
 //
 // Owlbear has no server API: every SDK call runs inside the extension's
-// iframe. So the iframe opens a WebSocket to a small service the agent
-// controls and runs the commands it receives. Each command is one JSON
-// message, for example:
-//   {"op": "move", "id": "<item id>", "dx": 150, "dy": 0}
-//   {"op": "setHp", "id": "<item id>", "hp": 25}
-//   {"op": "next"}
-// and each gets a reply {"ok": true, ...} or {"ok": false, "error": "..."}.
+// iframe. Under `npm run dev` the iframe is served by Vite, and Vite already
+// keeps a WebSocket open to the page for hot reload. The plugin in
+// ../agent-plugin.js uses that socket as the command channel:
 //
-// BRIDGE_URL starts at localhost. Chrome 142+ asks the user for "local
-// network access" before a page can reach localhost, and a cross-origin
-// iframe may also need the embedding page to allow it; whether Owlbear's
-// iframe does is not known. If localhost is blocked, phase 2 points this at
-// a hosted relay over wss:// instead (needs approval: it is internet-facing).
+//   agent --HTTP POST /agent/cmd--> Vite --"nila:cmd"--> this page
+//   agent <--HTTP reply------------ Vite <--"nila:reply"-- this page
+//
+// Commands (JSON):
+//   {"op": "list"}
+//   {"op": "move", "id": "<id or name>", "dx": 150, "dy": 0}   or "x"/"y"
+//   {"op": "setHp", "id": "<id or name>", "hp": 25}
+//   {"op": "next"}
+//   {"op": "initiative"}
+//   {"op": "loadBundle", "scene": 1, "pick": false, "replace": false}
+//   {"op": "roll", "expr": "2d6+3", "label": "Satyr 1 shortbow", "near": "Satyr 1"}
+// The plugin fills in loadBundle's bundle and roll's dice before forwarding.
+//
+// Only one page runs commands: the plugin sends each command to the newest
+// background page, or to the newest popover if no background page is
+// connected. A production build has no import.meta.hot, so the bridge is off.
 
-const BRIDGE_URL = "ws://127.0.0.1:8765";
-let socket = null;
+import OBR from "@owlbear-rodeo/sdk";
+import * as ops from "./ops.js";
 
-export function startBridge({ setHp, moveBy, nextTurn, log }) {
-  socket = new WebSocket(BRIDGE_URL);
-  socket.addEventListener("open", () => log(`bridge connected to ${BRIDGE_URL}`));
-  socket.addEventListener("error", () => log("bridge could not connect"));
-  socket.addEventListener("message", async (event) => {
+let running = false;
+let stopListeners = [];
+
+async function run(cmd) {
+  switch (cmd.op) {
+    case "list":
+      return ops.sceneState();
+    case "move": {
+      const item = await ops.resolveItem(cmd.id ?? cmd.name);
+      if (cmd.x != null && cmd.y != null) await ops.moveTo(item.id, cmd.x, cmd.y);
+      else await ops.moveBy(item.id, cmd.dx ?? 0, cmd.dy ?? 0);
+      const [moved] = await OBR.scene.items.getItems([item.id]);
+      return { name: moved.name, position: moved.position };
+    }
+    case "setHp": {
+      const item = await ops.resolveItem(cmd.id ?? cmd.name);
+      if (typeof cmd.hp !== "number") throw new Error("hp must be a number");
+      await ops.setHp(item.id, cmd.hp);
+      return { name: item.name, hp: cmd.hp };
+    }
+    case "next":
+      return { turn: (await ops.nextTurn())?.name ?? null };
+    case "initiative":
+      return { rolls: await ops.rollInitiative() };
+    case "loadBundle":
+      return ops.loadScene(cmd.sceneSpec, cmd);
+    case "roll": {
+      const text = `${cmd.label ? `${cmd.label}: ` : ""}${cmd.expr} = ${cmd.total} [${cmd.detail}]`;
+      await ops.postRoll(text, cmd.near);
+      return { text };
+    }
+    default:
+      throw new Error(`unknown op ${cmd.op}`);
+  }
+}
+
+/** Start answering commands. `kind` is "background" or "popover". */
+export function startBridge({ kind, log }) {
+  const hot = import.meta.hot;
+  if (!hot) {
+    log("agent bridge needs `npm run dev`; it is off in a built copy");
+    return false;
+  }
+  if (running) return true;
+  running = true;
+
+  const hello = () => hot.send("nila:hello", { kind });
+  const report = async () => {
+    try {
+      hot.send("nila:state", await ops.sceneState());
+    } catch (err) {
+      log(`state report failed: ${err}`);
+    }
+  };
+  let timer = null;
+  const reportSoon = () => {
+    clearTimeout(timer);
+    timer = setTimeout(report, 250);
+  };
+
+  const onCmd = async (cmd) => {
     let reply;
     try {
-      const cmd = JSON.parse(event.data);
-      if (cmd.op === "move") await moveBy(cmd.id, cmd.dx, cmd.dy);
-      else if (cmd.op === "setHp") await setHp(cmd.id, cmd.hp);
-      else if (cmd.op === "next") reply = { turn: (await nextTurn())?.name ?? null };
-      else throw new Error(`unknown op ${cmd.op}`);
-      reply = { ok: true, op: cmd.op, ...reply };
+      reply = { ok: true, op: cmd.op, result: await run(cmd) };
+      log(`agent: ${cmd.op} done`);
     } catch (err) {
-      reply = { ok: false, error: String(err) };
+      reply = { ok: false, op: cmd.op, error: String(err?.message ?? err) };
+      log(`agent: ${cmd.op} failed: ${reply.error}`);
     }
-    socket.send(JSON.stringify(reply));
-  });
+    hot.send("nila:reply", { id: cmd.id, ...reply });
+    reportSoon();
+  };
+  hot.on("nila:cmd", onCmd);
+  hot.on("vite:ws:connect", hello);
+  stopListeners = [
+    () => hot.off?.("nila:cmd", onCmd),
+    () => hot.off?.("vite:ws:connect", hello),
+    OBR.scene.items.onChange(reportSoon),
+    OBR.scene.onReadyChange(reportSoon),
+  ];
+  hello();
+  report();
+  log(`agent bridge on (${kind})`);
+  return true;
 }
 
 export function stopBridge() {
-  socket?.close();
-  socket = null;
+  for (const stop of stopListeners) stop();
+  stopListeners = [];
+  if (running) import.meta.hot?.send("nila:bye", {});
+  running = false;
 }

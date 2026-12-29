@@ -1,61 +1,80 @@
-# Nila pilot loader (draft Owlbear Rodeo extension)
+# Nila pilot loader (Owlbear Rodeo trial extension)
 
-Draft only: nothing here has been installed, built or run. It is the phase 2
-starting point for the Owlbear trial; see `docs/vtt-trial-owlbear-report.md`.
+The phase 2 extension for the Owlbear trial; see `docs/vtt-trial-owlbear-report.md`.
+It builds (`npm run build`) and its command service answers locally. It has not
+yet been loaded in a real Owlbear room.
 
 ## What it does
 
-- **Load scene from bundle.** Reads `../out/pilot-bundle.json` (written by
-  `uv --directory scripts run python -m vtt.owlbear.bundle`), sets the grid
-  type and scale and fog, and adds the scene's map and tokens to the open
-  scene. Images come from the GM's Owlbear uploads, matched by file name. Tokens
-  with no image become circles.
-- **Roll initiative / Next turn.** Rolls d20 plus each token's
-  `initiativeMod`; the satyrs share one roll, as the run sheet says. The result
-  goes in item metadata under `nila.dnd.pilot/initiative`, and a copy under
-  Owlbear's own Initiative Tracker key.
-- **Run one scripted round.** Steps through every turn: each satyr moves two
-  cells toward the first PC, takes 6 HP off that PC, and moves back.
-- **Take party to another scene / Place party.** The SDK cannot switch scenes,
-  so the party's tokens are kept in room metadata while the GM opens the other
-  scene by hand.
-- **Accept commands from local service** (`src/bridge.js`). Opens a WebSocket to
-  `ws://127.0.0.1:8765` and runs `move`, `setHp` and `next` commands sent by an
-  agent.
+- **Popover** (`index.html`, `src/main.js`): buttons for the GM. Load a scene
+  from `../out/pilot-bundle.json`, roll initiative, next turn, run one scripted
+  round, carry the party to another scene. A log panel shows what the agent did.
+- **Background page** (`background.html`, `src/background.js`): Owlbear keeps it
+  loaded while the room is open, so the agent can drive the room with the
+  popover closed.
+- **Agent bridge** (`src/bridge.js`, `agent-plugin.js`): the Vite dev server is
+  the command service. An agent on this Mac sends `POST /agent/cmd`; the dev
+  server passes it to the extension over Vite's own WebSocket and returns the
+  extension's reply. `GET /agent/state` returns the tokens (name, id, position,
+  HP) and the initiative order the extension last reported. Nothing listens
+  beyond 127.0.0.1, and requests carrying a browser `Origin` header are refused.
 
-## Phase 2: install and test
+Commands: `list`, `move` (`dx`/`dy` or `x`/`y`), `setHp`, `next`, `initiative`,
+`loadBundle` (places the satyr scene from the bundle; `"pick": true` opens
+Owlbear's image picker, `"replace": true` replaces tokens already placed) and
+`roll` (the dev server rolls, for example `"2d6+3"` or `"2d20kh1+5"`; the
+extension shows the result as a label in the scene and a notification). Items
+can be named instead of given by id: `{"id": "Satyr 1"}`.
 
-Each step marked *approval* is in the report's approval list.
+From the repo:
 
-1. *Approval:* create an Owlbear Rodeo account (free Nestling tier is enough
-   for the pilot: 200 MB storage, 2 rooms).
-2. Upload `maps/Brauron.jpg`, `maps/Hunt_Battlefield_I.webp` and
-   `characters/portraits/pax-verdant.png` to Owlbear by hand, keeping the file
-   names. Create two scenes from the two maps.
-3. *Approval:* `npm install` in this folder (adds `@owlbear-rodeo/sdk` and
-   `vite` from npm), then `npm run dev`. Vite serves on localhost only.
-4. In Owlbear: Profile → Add Extension → `http://localhost:5173/manifest.json`.
-   If Owlbear refuses a plain-http URL, *approval:* host the built folder on an
-   https static host (GitHub Pages or similar), which makes it public.
-5. In the room, open the extension, pick the bundle file, choose a scene, press
-   **Load scene from bundle**. Check that the map and 6 or 16 tokens appear,
-   and that each satyr's metadata shows HP 31, AC 14, initiative +3.
-6. Press **Roll initiative**, then **Run one scripted round**. Install
-   Owlbear's Initiative Tracker and check that it shows the same order.
-7. Bridge test. *Approval:* run a local WebSocket service on
-   `127.0.0.1:8765` (no port open to the internet). Tick the bridge box; allow
-   Chrome's local network access prompt if it appears; send one `move`, one
-   `setHp` and one `next`. If the browser blocks it, record that, and decide
-   whether to try a hosted `wss://` relay (*approval*, internet-facing).
-8. Measure with a second computer joined as a player: load time of the scene
-   with 24 tokens and with 30, frame rate while panning (browser dev tools
-   FPS meter), and 20 rolls of Owlbear's Dice extension in a few seconds.
+```
+uv --directory /Users/wcb/personal/dnd/scripts run python -m vtt.owlbear.agent_cli state
+uv --directory /Users/wcb/personal/dnd/scripts run python -m vtt.owlbear.agent_cli loadBundle
+uv --directory /Users/wcb/personal/dnd/scripts run python -m vtt.owlbear.agent_cli roll '{"expr": "1d20+5", "label": "Satyr 1 shortbow", "near": "Satyr 1"}'
+```
 
-## Known unknowns
+`loadBundle` reads the bundle file as it is on disk. After the run sheet
+changes, rebuild it with `uv --directory /Users/wcb/personal/dnd/scripts run
+python -m vtt.owlbear.bundle`.
 
-- The exported builder names (`buildImage`, `buildShape`) and the
-  `downloadImages` return shape are taken from the SDK source; confirm them
-  against the installed SDK version.
+How images are matched: the SDK cannot list the GM's uploads without opening
+the picker. So `loadBundle` keeps the map already in the scene (a scene created
+from `Hunt_Battlefield_I` has it) and places the tokens relative to it, reuses
+any image already in the scene with the same file name, and draws everything
+else as a labelled circle (hounds twice as wide as their riders). The satyrs and
+hounds have no images in the bundle, so they are circles.
+
+## Steps for the GM
+
+1. On this Mac, start the dev server (the agent session does this):
+   `npm run dev --prefix /Users/wcb/personal/dnd/scripts/vtt/owlbear/extension`
+2. In Chrome, open owlbear.rodeo, signed in. Go to your **Profile** page and
+   choose **Add Custom Extension**. Paste
+   `http://127.0.0.1:5173/manifest.json` and confirm. (Menu names are from
+   Owlbear's developer tutorial and may have moved; the add button is on the
+   profile page, next to the extensions list.)
+3. Open the room **the tense swamp**. Open the room's **Extensions** menu (the
+   puzzle-piece button) and switch **Nila pilot loader** on.
+4. If Chrome asks whether owlbear.rodeo may **access other apps and services
+   on this device** (local network access), choose **Allow**. If no prompt
+   appears and the extension stays blank, open Chrome's site settings for
+   owlbear.rodeo and set **Local network access** to Allow, then reload.
+5. Open the scene made from `Hunt_Battlefield_I`. Click the Nila pilot icon in
+   the toolbar; the log should say `agent bridge on`. The agent session can now
+   check `state` and send commands.
+
+If the log never says the bridge is on, Owlbear or Chrome is blocking the
+iframe's connection to 127.0.0.1. That is the result the trial is testing:
+record it. The fallback is a hosted relay over `wss://`, which is
+internet-facing and needs separate approval.
+
+## Notes
+
+- Owlbear's own Initiative Tracker only lists image tokens, so the circle
+  stand-ins get the tracker's metadata but do not show in its list.
 - The map grid sizes in the bundle are guesses (25 px per cell on Brauron, 64
   on the battlemap). Set them with Owlbear's grid tool and copy the values back
   into `bundle.py`.
+- `npm test` runs the dev server plugin's tests (dice, scene choice, request
+  checks) with Node's built-in test runner.

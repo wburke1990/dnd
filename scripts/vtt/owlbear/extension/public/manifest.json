@@ -1,14 +1,15 @@
 {
   "name": "Nila pilot loader",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "manifest_version": 1,
-  "description": "Trial extension: loads the pilot bundle into a room and runs one initiative round.",
+  "description": "Trial extension: loads the pilot bundle into a room and lets a local agent drive it.",
   "author": "nila dnd trial",
+  "background_url": "/background.html",
   "action": {
     "title": "Nila pilot",
     "icon": "/icon.svg",
     "popover": "/index.html",
     "width": 320,
-    "height": 480
+    "height": 520
   }
 }
