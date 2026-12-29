@@ -8,6 +8,7 @@
 import OBR from "@owlbear-rodeo/sdk";
 import * as ops from "./ops.js";
 import { startBridge, stopBridge } from "./bridge.js";
+import { withSheetNumbers } from "./sheet-store.js";
 
 let bundle = null;
 const $ = (id) => document.getElementById(id);
@@ -39,7 +40,7 @@ $("load").addEventListener(
   guard(async () => {
     if (!bundle) return log("pick the bundle file first");
     const scene = bundle.scenes[Number($("scene").value)];
-    const report = await ops.loadScene(scene, { pick: true });
+    const report = await ops.loadScene(await withSheetNumbers(scene), { pick: true });
     await OBR.scene.fog.setFilled(scene.fog.filled);
     log(`added ${report.itemCount} items in ${report.ms} ms; skipped ${report.skipped.length}`);
   }),

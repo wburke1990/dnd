@@ -47,6 +47,24 @@ any image already in the scene with the same file name, and draws everything
 else as a labelled circle (hounds twice as wide as their riders). The satyrs and
 hounds have no images in the bundle, so they are circles.
 
+## The character sheet
+
+A second extension in the same folder, for players as well as the GM. Its manifest is
+`http://localhost:5173/sheet-manifest.json`, added the same way as the loader.
+
+- `sheet.html`, `src/sheet.js`: the panel. `src/rules.js` holds the modifiers and dice,
+  with tests in `rules.test.mjs`. `src/sheet-store.js` makes the Owlbear calls.
+- `src/sheets.json`: the starting numbers. `bundle.py` also reads HP, AC and initiative from
+  it. An edited sheet is stored in the room's metadata and wins over this file; "Undo all
+  edits to this sheet" in the edit form deletes it.
+- A player picks a character once and their browser remembers it. The extension's
+  background page in the GM's browser then makes them the owner of that token, so the GM
+  has to be in the room. If two players pick the same character, its current owner keeps it.
+- Rolls go to everyone on the `nila.dnd.pilot/sheet-roll` channel. `state` lists the last 30
+  under `sheetRolls`. After the players have rolled initiative, send
+  `initiative '{"monstersOnly": true}'` to leave their rolls as they are.
+- Players cannot load it from this Mac. It has to be hosted before they can use it.
+
 ## Steps for the GM
 
 1. On this Mac, start the dev server (the agent session does this):
@@ -80,5 +98,5 @@ internet-facing and needs separate approval.
 - The map grid sizes in the bundle are estimates (25 px per cell on Brauron, 73
   on the battlemap). Set them with Owlbear's grid tool and copy the values back
   into `bundle.py`.
-- `npm test` runs the dev server plugin's tests (dice, scene choice, request
-  checks) with Node's built-in test runner.
+- `npm test` runs the tests for the dev server plugin (dice, scene choice, request
+  checks), the retry code and the character sheet's rules with Node's built-in test runner.

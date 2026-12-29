@@ -15,7 +15,7 @@
 //   {"op": "players"}                                      everyone else in the room
 //   {"op": "assign", "id": "Jasper", "player": "<id or name>"}   set the token's owner
 //   {"op": "next"}
-//   {"op": "initiative"}
+//   {"op": "initiative", "monstersOnly": true}          leaves the players' own rolls
 //   {"op": "loadBundle", "scene": 1, "pick": false, "replace": false, "fitGrid": false}
 //   {"op": "roll", "expr": "2d6+3", "label": "Satyr 1 shortbow", "near": "Satyr 1"}
 // The plugin fills in loadBundle's bundle and roll's dice before forwarding.
@@ -27,9 +27,13 @@
 import OBR from "@owlbear-rodeo/sdk";
 import * as ops from "./ops.js";
 import { errorText } from "./patient.js";
+import { ROLL_CHANNEL } from "./channels.js";
+import { withSheetNumbers } from "./sheet-store.js";
 
 let running = false;
 let stopListeners = [];
+// What players rolled on the character sheet, newest first, for /agent/state.
+let sheetRolls = [];
 
 async function run(cmd) {
   switch (cmd.op) {
@@ -55,9 +59,9 @@ async function run(cmd) {
     case "next":
       return { turn: (await ops.nextTurn())?.name ?? null };
     case "initiative":
-      return { rolls: await ops.rollInitiative() };
+      return { rolls: await ops.rollInitiative({ monstersOnly: cmd.monstersOnly }) };
     case "loadBundle":
-      return ops.loadScene(cmd.sceneSpec, cmd);
+      return ops.loadScene(await withSheetNumbers(cmd.sceneSpec), cmd);
     case "roll": {
       const text = `${cmd.label ? `${cmd.label}: ` : ""}${cmd.expr} = ${cmd.total} [${cmd.detail}]`;
       await ops.postRoll(text, cmd.near);
@@ -81,7 +85,7 @@ export function startBridge({ kind, log }) {
   const hello = () => hot.send("nila:hello", { kind });
   const report = async () => {
     try {
-      hot.send("nila:state", await ops.sceneState());
+      hot.send("nila:state", { ...(await ops.sceneState()), sheetRolls });
     } catch (err) {
       log(`state report failed: ${err}`);
     }
@@ -109,6 +113,10 @@ export function startBridge({ kind, log }) {
   stopListeners = [
     () => hot.off?.("nila:cmd", onCmd),
     () => hot.off?.("vite:ws:connect", hello),
+    OBR.broadcast.onMessage(ROLL_CHANNEL, ({ data }) => {
+      sheetRolls = [{ at: new Date().toISOString(), ...data }, ...sheetRolls].slice(0, 30);
+      reportSoon();
+    }),
     OBR.scene.items.onChange(reportSoon),
     OBR.scene.onReadyChange(reportSoon),
   ];

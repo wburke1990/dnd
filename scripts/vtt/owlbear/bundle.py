@@ -31,6 +31,10 @@ from PIL import Image
 
 REPO_ROOT = Path(__file__).resolve().parents[3]
 
+# Starting numbers for the character sheet extension. They are guesses until the
+# players edit them, and fill in whatever a character's markdown does not say.
+SHEETS_FILE = Path(__file__).resolve().parent / "extension" / "src" / "sheets.json"
+
 # Metadata keys in Owlbear must be namespaced by a reverse-domain prefix.
 NAMESPACE = "nila.dnd.pilot"
 STATS_KEY = f"{NAMESPACE}/stats"
@@ -157,6 +161,28 @@ def pc_stats(text: str, rel: Path) -> Stats:
     )
 
 
+def guessed_stats(name: str) -> dict[str, int]:
+    """HP, AC and initiative modifier from the extension's starting sheets."""
+    for sheet in json.loads(SHEETS_FILE.read_text(encoding="utf-8")):
+        if sheet["name"] == name:
+            dex = (sheet["abilities"]["dex"] - 10) // 2
+            return {
+                "hp": sheet["maxHp"],
+                "ac": sheet["ac"],
+                "initiative_mod": dex + sheet.get("initiativeBonus", 0),
+            }
+    return {}
+
+
+def fill_guesses(stats: Stats, guesses: dict[str, int]) -> None:
+    """Put a guess in each gap, and note which numbers are guesses."""
+    filled = [key for key in guesses if getattr(stats, key) is None]
+    for key in filled:
+        setattr(stats, key, guesses[key])
+    if filled:
+        stats.notes.append(f"Guessed: {', '.join(filled)}.")
+
+
 def parse_run_sheet(text: str) -> dict[str, dict[str, str]]:
     """The bold-named rows of a run sheet's stat table, keyed by lower-cased name."""
     rows: dict[str, dict[str, str]] = {}
@@ -268,6 +294,7 @@ def build_bundle(repo: Path = REPO_ROOT) -> dict[str, Any]:
         ):
             if value is None:
                 missing.append({"what": label, "who": name, "player": player})
+        fill_guesses(stats, guessed_stats(name))
         cell = (party_start[0] + (index % 3), party_start[1] + index // 3)
         pcs.append(
             token_item(name, "CHARACTER", cell, stats, image, {"player": player, "kind": "pc"})

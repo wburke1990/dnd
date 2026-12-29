@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Character sheet</title>
+    <style>
+      :root { color-scheme: dark; --line: #ffffff24; --soft: #ffffff14; --dim: #b8bccb; --accent: #bb99ff; }
+      * { box-sizing: border-box; }
+      body { font: 14px/1.4 system-ui, sans-serif; color: #f4f4f8; background: #222639; margin: 0; padding: 0 12px 12px; }
+      button, input, select { font: inherit; color: inherit; background: var(--soft); border: 1px solid var(--line); border-radius: 8px; }
+      button { cursor: pointer; padding: 6px 10px; }
+      button:hover { background: #ffffff2b; }
+      button:focus-visible, input:focus-visible, select:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+      input, select { padding: 5px 7px; min-width: 0; }
+      option { background: #222639; }
+      h2 { font-size: 13px; font-weight: 600; color: var(--dim); margin: 16px 0 6px; }
+      p { margin: 6px 0; }
+      .dim { color: var(--dim); font-size: 12.5px; }
+      .row { display: flex; gap: 8px; align-items: center; }
+      .grow { flex: 1; }
+      .num { font-variant-numeric: tabular-nums; font-weight: 650; }
+      header { padding: 10px 0 8px; }
+      header select { font-size: 17px; font-weight: 650; background: transparent; border-color: transparent; padding-left: 0; }
+      .result { position: sticky; top: 0; z-index: 1; background: #2b3050; border: 1px solid #6f61b8; border-radius: 10px; padding: 8px 12px; min-height: 100px; }
+      .result .big { font-size: 20px; font-weight: 700; line-height: 1.25; }
+      .result.error { background: #54252f; border-color: #c45a6d; }
+      .modes { display: grid; grid-template-columns: repeat(3, 1fr); margin-top: 10px; }
+      .modes button { border-radius: 0; border-right-width: 0; }
+      .modes button:first-child { border-radius: 8px 0 0 8px; }
+      .modes button:last-child { border-radius: 0 8px 8px 0; border-right-width: 1px; }
+      .on, .on:hover { background: var(--accent); color: #17132b; font-weight: 650; }
+      .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; }
+      .stats button, .stats div { display: flex; justify-content: space-between; align-items: baseline; padding: 7px 10px; }
+      .stats div { border: 1px solid transparent; }
+      .actions button { display: block; width: 100%; text-align: left; margin-bottom: 6px; padding: 8px 10px; }
+      .actions .row { justify-content: space-between; }
+      .two { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 6px; }
+      .two button { display: flex; justify-content: space-between; padding: 5px 8px; font-size: 13px; }
+      .bar { height: 8px; border-radius: 4px; background: var(--soft); overflow: hidden; margin: 6px 0 8px; }
+      .bar div { height: 100%; background: #63c58a; }
+      .bar.low div { background: #e0685f; }
+      .hp { margin-top: 10px; }
+      #amount { width: 64px; text-align: center; }
+      .log { list-style: none; padding: 0; margin: 0; }
+      .log li { border-top: 1px solid var(--line); padding: 5px 0; }
+      label.field { display: flex; flex-direction: column; gap: 3px; font-size: 12.5px; color: var(--dim); }
+      label.field input, label.field select { color: #f4f4f8; font-size: 14px; width: 100%; }
+      .grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+      fieldset { border: 1px solid var(--line); border-radius: 10px; margin: 0 0 10px; padding: 10px; }
+      .grid3 + label.field, .grid3 + .row, label.field + .row, .row + .grid3 { margin-top: 8px; }
+      .check { display: flex; gap: 6px; align-items: center; }
+      .check input { width: auto; }
+      .foot { position: sticky; bottom: 0; background: #222639; padding: 10px 0; }
+      .primary { background: var(--accent); color: #17132b; font-weight: 650; }
+      .primary:hover { background: #cdb4ff; }
+    </style>
+  </head>
+  <body>
+    <main id="app"></main>
+    <script type="module" src="/src/sheet.js"></script>
+  </body>
+</html>

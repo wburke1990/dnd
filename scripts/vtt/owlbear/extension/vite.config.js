@@ -20,6 +20,8 @@ export default defineConfig({
       input: {
         popover: resolve(here, "index.html"),
         background: resolve(here, "background.html"),
+        sheet: resolve(here, "sheet.html"),
+        sheetBackground: resolve(here, "sheet-background.html"),
       },
     },
   },

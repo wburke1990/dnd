@@ -1,0 +1,15 @@
+{
+  "name": "Nila character sheet",
+  "version": "0.1.0",
+  "manifest_version": 1,
+  "description": "Character sheets for the Nila campaign: roll attacks, saves, checks and initiative with your own modifiers.",
+  "author": "nila dnd trial",
+  "background_url": "/sheet-background.html",
+  "action": {
+    "title": "Character sheet",
+    "icon": "/sheet-icon.svg",
+    "popover": "/sheet.html",
+    "width": 380,
+    "height": 680
+  }
+}

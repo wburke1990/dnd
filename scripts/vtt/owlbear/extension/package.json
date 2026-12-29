@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "test": "node --test agent-plugin.test.mjs patient.test.mjs"
+    "test": "node --test agent-plugin.test.mjs patient.test.mjs rules.test.mjs"
   },
   "dependencies": {
     "@owlbear-rodeo/sdk": "^3.1.0"

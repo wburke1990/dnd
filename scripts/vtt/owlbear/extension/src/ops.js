@@ -277,13 +277,21 @@ async function writeInitiative(updates) {
   });
 }
 
-/** Roll d20 + initiativeMod for every combatant; a group shares one roll. */
-export async function rollInitiative() {
+/** Put a count somebody rolled themselves on one token. */
+export const setInitiative = (id, count, active = false) =>
+  writeInitiative(new Map([[id, { count, active }]]));
+
+/**
+ * Roll d20 + initiativeMod for every combatant; a group shares one roll.
+ * `monstersOnly` leaves the party's own rolls alone.
+ */
+export async function rollInitiative({ monstersOnly = false } = {}) {
   const groupRolls = {};
   const updates = new Map();
   const lines = [];
   for (const item of await combatants()) {
     const stats = item.metadata[STATS];
+    if (monstersOnly && stats.kind === "pc") continue;
     const mod = stats.initiativeMod ?? 0;
     const roll = stats.group ? (groupRolls[stats.group] ??= d20()) : d20();
     updates.set(item.id, { count: roll + mod, active: false });

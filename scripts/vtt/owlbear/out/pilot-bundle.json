@@ -68,12 +68,14 @@
           "locked": false,
           "metadata": {
             "nila.dnd.pilot/stats": {
-              "hp": null,
-              "maxHp": null,
-              "ac": null,
-              "initiativeMod": null,
+              "hp": 33,
+              "maxHp": 33,
+              "ac": 15,
+              "initiativeMod": 2,
               "source": "characters/blackacre.md",
-              "notes": [],
+              "notes": [
+                "Guessed: hp, ac, initiative_mod."
+              ],
               "player": "Sam",
               "kind": "pc"
             }
@@ -111,12 +113,14 @@
           "locked": false,
           "metadata": {
             "nila.dnd.pilot/stats": {
-              "hp": null,
-              "maxHp": null,
-              "ac": null,
-              "initiativeMod": null,
+              "hp": 33,
+              "maxHp": 33,
+              "ac": 15,
+              "initiativeMod": 3,
               "source": "characters/aniess.md",
-              "notes": [],
+              "notes": [
+                "Guessed: hp, ac, initiative_mod."
+              ],
               "player": "Greg",
               "kind": "pc"
             }
@@ -154,12 +158,14 @@
           "locked": false,
           "metadata": {
             "nila.dnd.pilot/stats": {
-              "hp": null,
-              "maxHp": null,
-              "ac": null,
-              "initiativeMod": null,
+              "hp": 40,
+              "maxHp": 40,
+              "ac": 15,
+              "initiativeMod": 3,
               "source": "characters/sarric.md",
-              "notes": [],
+              "notes": [
+                "Guessed: hp, ac, initiative_mod."
+              ],
               "player": "Jeremy",
               "kind": "pc"
             }
@@ -197,12 +203,14 @@
           "locked": false,
           "metadata": {
             "nila.dnd.pilot/stats": {
-              "hp": null,
-              "maxHp": null,
-              "ac": null,
-              "initiativeMod": null,
+              "hp": 44,
+              "maxHp": 44,
+              "ac": 16,
+              "initiativeMod": 1,
               "source": "characters/jasper.md",
-              "notes": [],
+              "notes": [
+                "Guessed: hp, ac, initiative_mod."
+              ],
               "player": "Doug",
               "kind": "pc"
             }
@@ -240,12 +248,14 @@
           "locked": false,
           "metadata": {
             "nila.dnd.pilot/stats": {
-              "hp": null,
-              "maxHp": null,
-              "ac": null,
-              "initiativeMod": null,
+              "hp": 38,
+              "maxHp": 38,
+              "ac": 15,
+              "initiativeMod": 5,
               "source": "characters/pax.md",
-              "notes": [],
+              "notes": [
+                "Guessed: hp, ac, initiative_mod."
+              ],
               "player": "Andrew",
               "kind": "pc"
             }
@@ -283,12 +293,14 @@
           "locked": false,
           "metadata": {
             "nila.dnd.pilot/stats": {
-              "hp": null,
-              "maxHp": null,
-              "ac": null,
-              "initiativeMod": null,
+              "hp": 32,
+              "maxHp": 32,
+              "ac": 12,
+              "initiativeMod": 2,
               "source": "characters/peach-boy.md",
-              "notes": [],
+              "notes": [
+                "Guessed: hp, ac, initiative_mod."
+              ],
               "player": "David",
               "kind": "pc"
             }
@@ -866,12 +878,14 @@
           "locked": false,
           "metadata": {
             "nila.dnd.pilot/stats": {
-              "hp": null,
-              "maxHp": null,
-              "ac": null,
-              "initiativeMod": null,
+              "hp": 33,
+              "maxHp": 33,
+              "ac": 15,
+              "initiativeMod": 2,
               "source": "characters/blackacre.md",
-              "notes": [],
+              "notes": [
+                "Guessed: hp, ac, initiative_mod."
+              ],
               "player": "Sam",
               "kind": "pc"
             }
@@ -909,12 +923,14 @@
           "locked": false,
           "metadata": {
             "nila.dnd.pilot/stats": {
-              "hp": null,
-              "maxHp": null,
-              "ac": null,
-              "initiativeMod": null,
+              "hp": 33,
+              "maxHp": 33,
+              "ac": 15,
+              "initiativeMod": 3,
               "source": "characters/aniess.md",
-              "notes": [],
+              "notes": [
+                "Guessed: hp, ac, initiative_mod."
+              ],
               "player": "Greg",
               "kind": "pc"
             }
@@ -952,12 +968,14 @@
           "locked": false,
           "metadata": {
             "nila.dnd.pilot/stats": {
-              "hp": null,
-              "maxHp": null,
-              "ac": null,
-              "initiativeMod": null,
+              "hp": 40,
+              "maxHp": 40,
+              "ac": 15,
+              "initiativeMod": 3,
               "source": "characters/sarric.md",
-              "notes": [],
+              "notes": [
+                "Guessed: hp, ac, initiative_mod."
+              ],
               "player": "Jeremy",
               "kind": "pc"
             }
@@ -995,12 +1013,14 @@
           "locked": false,
           "metadata": {
             "nila.dnd.pilot/stats": {
-              "hp": null,
-              "maxHp": null,
-              "ac": null,
-              "initiativeMod": null,
+              "hp": 44,
+              "maxHp": 44,
+              "ac": 16,
+              "initiativeMod": 1,
               "source": "characters/jasper.md",
-              "notes": [],
+              "notes": [
+                "Guessed: hp, ac, initiative_mod."
+              ],
               "player": "Doug",
               "kind": "pc"
             }
@@ -1038,12 +1058,14 @@
           "locked": false,
           "metadata": {
             "nila.dnd.pilot/stats": {
-              "hp": null,
-              "maxHp": null,
-              "ac": null,
-              "initiativeMod": null,
+              "hp": 38,
+              "maxHp": 38,
+              "ac": 15,
+              "initiativeMod": 5,
               "source": "characters/pax.md",
-              "notes": [],
+              "notes": [
+                "Guessed: hp, ac, initiative_mod."
+              ],
               "player": "Andrew",
               "kind": "pc"
             }
@@ -1081,12 +1103,14 @@
           "locked": false,
           "metadata": {
             "nila.dnd.pilot/stats": {
-              "hp": null,
-              "maxHp": null,
-              "ac": null,
-              "initiativeMod": null,
+              "hp": 32,
+              "maxHp": 32,
+              "ac": 12,
+              "initiativeMod": 2,
               "source": "characters/peach-boy.md",
-              "notes": [],
+              "notes": [
+                "Guessed: hp, ac, initiative_mod."
+              ],
               "player": "David",
               "kind": "pc"
             }
