@@ -38,7 +38,7 @@ The sections below were written before the extension loaded.
   `Access-Control-Allow-Origin: https://www.owlbear.rodeo`. The preflight returns
   `Access-Control-Allow-Private-Network: true`.
 - Adding the extension from `http://127.0.0.1:5173/manifest.json` fails in Owlbear with
-  "failed to fetch". A HAR recording shows no request to 127.0.0.1 at all: the browser
+  "failed to fetch". A HAR recording shows no request to 127.0.0.1: the browser
   blocks it before it is sent.
 - **The browser is Brave**, not Chrome. Will has already:
   - set Local network access, and the second local-device entry, to Allow for
@@ -58,7 +58,7 @@ The sections below were written before the extension loaded.
    both host names.
 5. If Brave still blocks it, try the same steps in Chrome or Safari, if Will has them.
 
-## When it works
+## When the extension loads
 
 - In the room, enable "Nila pilot loader" and open the Hunt_Battlefield_I scene. The
   extension's log shows "agent bridge on".
@@ -82,4 +82,6 @@ When the test is done, remind Will and put these back:
 - `brave://flags/#local-network-access-check`: back to Default, then relaunch.
 - The local network entries in Site settings for owlbear.rodeo: back to Ask, unless
   Will decides to keep using Owlbear.
+- The Nila character sheet and Nila pilot loader extensions: remove them from Will's Owlbear
+  account, unless Will decides to keep using Owlbear.
 - Shields for owlbear.rodeo: back on, if step 1 turned them off.

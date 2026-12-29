@@ -54,13 +54,33 @@ Player control and dice, tested as a guest player in Chrome:
   menu on our circle tokens had no such item.
 - **A guest can lose their token.** After Chrome restarted, the guest joined with a new name
   and user id, and no longer owned Jasper. Players should sign in to Owlbear to keep the same
-  user id. Signing in as a player is still to test.
+  user id. We still need to test a player signing in.
 - **A player moved Hound 3.** Hounds are on the Mount layer, which has no Owner Only
   permission.
 - **Players can read the satyrs' and hounds' HP** on the token labels.
 - **Owlbear's Dice extension works for a player without an account.** The player picks the dice,
   sets a bonus and advantage or disadvantage, and rolls. The GM sees the player's name and
   the total in the corner of the map. The player enters their own bonuses.
+
+Character sheets, tested as the GM in Brave:
+
+- **A second extension, Nila character sheet, rolls with each character's own modifiers.**
+  One press rolls an attack and its damage. Saves, ability checks, skills and initiative
+  each have a button. Spells that ask the target to save show their DC. A switch
+  gives the next roll advantage or disadvantage, and a natural 20 doubles the damage dice.
+- **Every number can be edited in the extension's panel.** Raising Blackacre's Wisdom from 18 to 20
+  changed his spell attacks from +7 to +8 and his save DC from 15 to 16. The edits are
+  stored in the room.
+- **The panel changes hit points** on the token and its label, and puts a rolled initiative
+  in the turn order. The agent then rolls only for the monsters and can read the
+  players' rolls.
+- **The starting numbers come from the character sheets in the Tabletop Simulator save.** Those
+  sheets mix levels 1 to 4, so the numbers were recalculated for level 5. The sheets leave out the level 4 feats, so each player needs to add theirs. Peach Boy has no sheet, so all of his numbers
+  are guesses. Each player should check theirs.
+- **Players cannot open the sheet yet.** It is served from Will's Mac, and Chrome blocks
+  owlbear.rodeo from reaching the local network. The extension has to be hosted online first. Three
+  features are written but have not been tested with a player: rolling and editing, seeing
+  another player's roll, and taking control of a token by picking its character in the panel.
 
 Fixed during the run:
 
