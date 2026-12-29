@@ -132,6 +132,14 @@ function readBody(req) {
   });
 }
 
+/**
+ * The message sent to the extension. The request id travels beside the
+ * command, never inside it: a command's own `id` names the token to act on.
+ */
+export function envelope(cmd, requestId) {
+  return { requestId, cmd };
+}
+
 // ---- Plugin ----------------------------------------------------------------------
 
 export default function agentPlugin({ bundlePath = DEFAULT_BUNDLE } = {}) {
@@ -169,7 +177,7 @@ export default function agentPlugin({ bundlePath = DEFAULT_BUNDLE } = {}) {
         lastStateAt = new Date().toISOString();
       });
       server.ws.on("nila:reply", (data) => {
-        const wait = pending.get(data?.id);
+        const wait = pending.get(data?.requestId);
         if (wait) wait(data);
       });
 
@@ -230,24 +238,24 @@ export default function agentPlugin({ bundlePath = DEFAULT_BUNDLE } = {}) {
           });
         }
 
-        cmd.id = randomUUID();
+        const requestId = randomUUID();
         const timeout = cmd.op === "loadBundle" && cmd.pick ? PICK_TIMEOUT_MS : TIMEOUT_MS;
         const reply = await new Promise((resolve) => {
           const timer = setTimeout(() => {
-            pending.delete(cmd.id);
+            pending.delete(requestId);
             resolve(null);
           }, timeout);
-          pending.set(cmd.id, (data) => {
+          pending.set(requestId, (data) => {
             clearTimeout(timer);
-            pending.delete(cmd.id);
+            pending.delete(requestId);
             resolve(data);
           });
-          client.send("nila:cmd", cmd);
+          client.send("nila:cmd", envelope(cmd, requestId));
         });
         if (!reply) {
           return send(res, 504, { ok: false, error: `extension did not answer within ${timeout / 1000} s` });
         }
-        const { id: _id, ...body } = reply;
+        const { requestId: _requestId, ...body } = reply;
         if (cmd.op === "roll") body.roll = { expr: cmd.expr, total: cmd.total, detail: cmd.detail, dice: cmd.dice };
         return send(res, reply.ok ? 200 : 500, body);
       });

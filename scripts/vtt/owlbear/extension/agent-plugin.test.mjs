@@ -2,7 +2,7 @@
 
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { pickScene, refuseReason, rollDice } from "./agent-plugin.js";
+import { envelope, pickScene, refuseReason, rollDice } from "./agent-plugin.js";
 
 const fixed = (...values) => {
   let i = 0;
@@ -42,6 +42,12 @@ test("pickScene defaults to the encounter scene", () => {
   assert.equal(pickScene(bundle, 0).name, "Brauron");
   assert.equal(pickScene(bundle, "brau").name, "Brauron");
   assert.throws(() => pickScene(bundle, 5));
+});
+
+test("envelope keeps the token named in the command", () => {
+  const sent = envelope({ op: "setHp", id: "Satyr 1", hp: 20 }, "request-1");
+  assert.equal(sent.requestId, "request-1");
+  assert.equal(sent.cmd.id, "Satyr 1");
 });
 
 const req = (remoteAddress, headers) => ({ socket: { remoteAddress }, headers });

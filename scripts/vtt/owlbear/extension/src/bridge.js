@@ -11,10 +11,10 @@
 // Commands (JSON):
 //   {"op": "list"}
 //   {"op": "move", "id": "<id or name>", "dx": 150, "dy": 0}   or "x"/"y"
-//   {"op": "setHp", "id": "<id or name>", "hp": 25}
+//   {"op": "setHp", "id": "<id or name>", "hp": 25}          optional "maxHp"
 //   {"op": "next"}
 //   {"op": "initiative"}
-//   {"op": "loadBundle", "scene": 1, "pick": false, "replace": false}
+//   {"op": "loadBundle", "scene": 1, "pick": false, "replace": false, "fitGrid": false}
 //   {"op": "roll", "expr": "2d6+3", "label": "Satyr 1 shortbow", "near": "Satyr 1"}
 // The plugin fills in loadBundle's bundle and roll's dice before forwarding.
 //
@@ -24,6 +24,7 @@
 
 import OBR from "@owlbear-rodeo/sdk";
 import * as ops from "./ops.js";
+import { errorText } from "./patient.js";
 
 let running = false;
 let stopListeners = [];
@@ -36,13 +37,13 @@ async function run(cmd) {
       const item = await ops.resolveItem(cmd.id ?? cmd.name);
       if (cmd.x != null && cmd.y != null) await ops.moveTo(item.id, cmd.x, cmd.y);
       else await ops.moveBy(item.id, cmd.dx ?? 0, cmd.dy ?? 0);
-      const [moved] = await OBR.scene.items.getItems([item.id]);
+      const [moved] = await ops.sceneItems.getItems([item.id]);
       return { name: moved.name, position: moved.position };
     }
     case "setHp": {
       const item = await ops.resolveItem(cmd.id ?? cmd.name);
       if (typeof cmd.hp !== "number") throw new Error("hp must be a number");
-      await ops.setHp(item.id, cmd.hp);
+      await ops.setHp(item.id, cmd.hp, cmd.maxHp);
       return { name: item.name, hp: cmd.hp };
     }
     case "next":
@@ -85,16 +86,16 @@ export function startBridge({ kind, log }) {
     timer = setTimeout(report, 250);
   };
 
-  const onCmd = async (cmd) => {
+  const onCmd = async ({ requestId, cmd }) => {
     let reply;
     try {
       reply = { ok: true, op: cmd.op, result: await run(cmd) };
       log(`agent: ${cmd.op} done`);
     } catch (err) {
-      reply = { ok: false, op: cmd.op, error: String(err?.message ?? err) };
+      reply = { ok: false, op: cmd.op, error: errorText(err) };
       log(`agent: ${cmd.op} failed: ${reply.error}`);
     }
-    hot.send("nila:reply", { id: cmd.id, ...reply });
+    hot.send("nila:reply", { requestId, ...reply });
     reportSoon();
   };
   hot.on("nila:cmd", onCmd);

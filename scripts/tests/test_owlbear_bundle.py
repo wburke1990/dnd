@@ -22,7 +22,7 @@ status: next
 |---|---|
 | **Satyr** | AC 14, 31 HP, Speed 40 on foot. |
 | **Hound** | AC 13, 37 HP, **Speed 60**. |
-| **Initiative** | Roll once for all eight, at +3. |
+| **Initiative** | Roll once for all five, at +3. |
 """
 
 
@@ -70,11 +70,6 @@ def test_stable_id_is_deterministic() -> None:
     assert ob.stable_id("Satyr 1") != ob.stable_id("Satyr 2")
 
 
-def test_ring_spaces_cells() -> None:
-    cells = ob.ring((10.0, 10.0), 5, 4)
-    assert cells == [(15, 10), (10, 15), (5, 10), (10, 5)]
-
-
 def test_bundle_monsters_carry_run_sheet_stats(tmp_path: Path) -> None:
     bundle = ob.build_bundle(_fake_repo(tmp_path))
     items = _items(bundle, 1)
@@ -82,11 +77,25 @@ def test_bundle_monsters_carry_run_sheet_stats(tmp_path: Path) -> None:
     hound = items["Hound 3"]["metadata"][ob.STATS_KEY]
     assert (satyr["hp"], satyr["ac"], satyr["initiativeMod"]) == (31, 14, 3)
     assert (hound["hp"], hound["ac"], hound["initiativeMod"]) == (37, 13, None)
-    assert items["Satyr 1"]["metadata"][ob.STATS_KEY]["role"] == "piper"
+    assert items["Satyr 1"]["metadata"][ob.STATS_KEY]["role"] == "leader"
+    assert items["Satyr 3"]["metadata"][ob.STATS_KEY]["role"] == "piper"
     assert items["Hound 3"]["layer"] == "MOUNT"
     assert items["Hound 3"]["position"] == items["Satyr 3"]["position"]
-    assert sum(1 for n in items if n.startswith("Satyr")) == ob.SATYR_COUNT
-    assert sum(1 for n in items if n.startswith("Hound")) == ob.HOUND_COUNT
+    assert sum(1 for n in items if n.startswith("Satyr")) == 5
+    assert sum(1 for n in items if n.startswith("Hound")) == 5
+
+
+def test_battle_opens_150_feet_apart(tmp_path: Path) -> None:
+    bundle = ob.build_bundle(_fake_repo(tmp_path))
+    items = _items(bundle, 1)
+
+    def feet(a: str, b: str) -> float:
+        p, q = items[a]["position"], items[b]["position"]
+        cells = max(abs(p["x"] - q["x"]), abs(p["y"] - q["y"])) / ob.SCENE_GRID_DPI
+        return float(cells * 5)
+
+    for n in range(1, 6):
+        assert min(feet(f"Satyr {n}", pc) for pc in bundle["party"]) == 150
 
 
 def test_bundle_pc_tokens_and_missing_list(tmp_path: Path) -> None:

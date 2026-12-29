@@ -18,9 +18,10 @@ It loaded in Will's Owlbear room in Brave on 12/29, and the agent bridge connect
   HP) and the initiative order the extension last reported. Nothing listens
   beyond 127.0.0.1, and requests carrying a browser `Origin` header are refused.
 
-Commands: `list`, `move` (`dx`/`dy` or `x`/`y`), `setHp`, `next`, `initiative`,
+Commands: `list`, `move` (`dx`/`dy` or `x`/`y`), `setHp` (`hp`, and `maxHp` if it changes), `next`, `initiative`,
 `loadBundle` (places the satyr scene from the bundle; `"pick": true` opens
-Owlbear's image picker, `"replace": true` replaces tokens already placed) and
+Owlbear's image picker, `"replace": true` first clears every token the extension placed;
+`"fitGrid": true` resizes the map to the bundle's grid) and
 `roll` (the dev server rolls, for example `"2d6+3"` or `"2d20kh1+5"`; the
 extension shows the result as a label in the scene and a notification). Items
 can be named instead of given by id: `{"id": "Satyr 1"}`.
@@ -72,7 +73,9 @@ internet-facing and needs separate approval.
 
 - Owlbear's own Initiative Tracker only lists image tokens, so the circle
   stand-ins get the tracker's metadata but do not show in its list.
-- The map grid sizes in the bundle are guesses (25 px per cell on Brauron, 64
+- Owlbear refuses commands sent faster than about ten in a quarter of a second.
+  `src/patient.js` waits and sends the refused call again.
+- The map grid sizes in the bundle are estimates (25 px per cell on Brauron, 73
   on the battlemap). Set them with Owlbear's grid tool and copy the values back
   into `bundle.py`.
 - `npm test` runs the dev server plugin's tests (dice, scene choice, request

@@ -323,28 +323,28 @@
       },
       "partyArrival": [
         {
-          "x": 2250.0,
-          "y": 1800.0
+          "x": 225.0,
+          "y": 1125.0
         },
         {
-          "x": 2400.0,
-          "y": 1800.0
+          "x": 825.0,
+          "y": 1125.0
         },
         {
-          "x": 2550.0,
-          "y": 1800.0
+          "x": 225.0,
+          "y": 1575.0
         },
         {
-          "x": 2250.0,
-          "y": 1950.0
+          "x": 825.0,
+          "y": 1575.0
         },
         {
-          "x": 2400.0,
-          "y": 1950.0
+          "x": 225.0,
+          "y": 2025.0
         },
         {
-          "x": 2550.0,
-          "y": 1950.0
+          "x": 825.0,
+          "y": 2025.0
         }
       ],
       "items": [
@@ -372,7 +372,7 @@
             "mime": "image/webp"
           },
           "grid": {
-            "dpi": 64,
+            "dpi": 73,
             "offset": {
               "x": 0,
               "y": 0
@@ -389,8 +389,8 @@
           "name": "Satyr 1",
           "layer": "CHARACTER",
           "position": {
-            "x": 3900,
-            "y": 1800
+            "x": 5325.0,
+            "y": 375.0
           },
           "rotation": 0,
           "scale": {
@@ -407,11 +407,11 @@
               "initiativeMod": 3,
               "source": "world/suartleheim-eet/brauron/encounters/the-satyrs-run-sheet.md",
               "notes": [
-                "One initiative roll for all eight satyrs."
+                "One initiative roll for all five satyrs."
               ],
               "kind": "monster",
               "group": "satyrs",
-              "role": "piper",
+              "role": "leader",
               "mount": "Hound 1"
             }
           },
@@ -436,8 +436,8 @@
           "name": "Hound 1",
           "layer": "MOUNT",
           "position": {
-            "x": 3900,
-            "y": 1800
+            "x": 5325.0,
+            "y": 375.0
           },
           "rotation": 0,
           "scale": {
@@ -482,8 +482,8 @@
           "name": "Satyr 2",
           "layer": "CHARACTER",
           "position": {
-            "x": 3450,
-            "y": 2850
+            "x": 5325.0,
+            "y": 975.0
           },
           "rotation": 0,
           "scale": {
@@ -500,11 +500,11 @@
               "initiativeMod": 3,
               "source": "world/suartleheim-eet/brauron/encounters/the-satyrs-run-sheet.md",
               "notes": [
-                "One initiative roll for all eight satyrs."
+                "One initiative roll for all five satyrs."
               ],
               "kind": "monster",
               "group": "satyrs",
-              "role": "rider",
+              "role": "druid",
               "mount": "Hound 2"
             }
           },
@@ -529,8 +529,8 @@
           "name": "Hound 2",
           "layer": "MOUNT",
           "position": {
-            "x": 3450,
-            "y": 2850
+            "x": 5325.0,
+            "y": 975.0
           },
           "rotation": 0,
           "scale": {
@@ -575,8 +575,8 @@
           "name": "Satyr 3",
           "layer": "CHARACTER",
           "position": {
-            "x": 2400,
-            "y": 3300
+            "x": 5325.0,
+            "y": 1575.0
           },
           "rotation": 0,
           "scale": {
@@ -593,11 +593,11 @@
               "initiativeMod": 3,
               "source": "world/suartleheim-eet/brauron/encounters/the-satyrs-run-sheet.md",
               "notes": [
-                "One initiative roll for all eight satyrs."
+                "One initiative roll for all five satyrs."
               ],
               "kind": "monster",
               "group": "satyrs",
-              "role": "rider",
+              "role": "piper",
               "mount": "Hound 3"
             }
           },
@@ -622,8 +622,8 @@
           "name": "Hound 3",
           "layer": "MOUNT",
           "position": {
-            "x": 2400,
-            "y": 3300
+            "x": 5325.0,
+            "y": 1575.0
           },
           "rotation": 0,
           "scale": {
@@ -668,8 +668,8 @@
           "name": "Satyr 4",
           "layer": "CHARACTER",
           "position": {
-            "x": 1350,
-            "y": 2850
+            "x": 5325.0,
+            "y": 2175.0
           },
           "rotation": 0,
           "scale": {
@@ -686,11 +686,11 @@
               "initiativeMod": 3,
               "source": "world/suartleheim-eet/brauron/encounters/the-satyrs-run-sheet.md",
               "notes": [
-                "One initiative roll for all eight satyrs."
+                "One initiative roll for all five satyrs."
               ],
               "kind": "monster",
               "group": "satyrs",
-              "role": "rider",
+              "role": "archer",
               "mount": "Hound 4"
             }
           },
@@ -715,8 +715,8 @@
           "name": "Hound 4",
           "layer": "MOUNT",
           "position": {
-            "x": 1350,
-            "y": 2850
+            "x": 5325.0,
+            "y": 2175.0
           },
           "rotation": 0,
           "scale": {
@@ -761,8 +761,8 @@
           "name": "Satyr 5",
           "layer": "CHARACTER",
           "position": {
-            "x": 900,
-            "y": 1800
+            "x": 5325.0,
+            "y": 2775.0
           },
           "rotation": 0,
           "scale": {
@@ -779,11 +779,11 @@
               "initiativeMod": 3,
               "source": "world/suartleheim-eet/brauron/encounters/the-satyrs-run-sheet.md",
               "notes": [
-                "One initiative roll for all eight satyrs."
+                "One initiative roll for all five satyrs."
               ],
               "kind": "monster",
               "group": "satyrs",
-              "role": "rider",
+              "role": "archer",
               "mount": "Hound 5"
             }
           },
@@ -808,8 +808,8 @@
           "name": "Hound 5",
           "layer": "MOUNT",
           "position": {
-            "x": 900,
-            "y": 1800
+            "x": 5325.0,
+            "y": 2775.0
           },
           "rotation": 0,
           "scale": {
@@ -850,12 +850,12 @@
           }
         },
         {
-          "id": "8d6ca80d-c12d-59a2-9106-661d866f432b",
-          "name": "Satyr 6",
+          "id": "5b38031b-842b-5e92-bd8e-a36b73ce3a62",
+          "name": "Blackacre",
           "layer": "CHARACTER",
           "position": {
-            "x": 1350,
-            "y": 750
+            "x": 225.0,
+            "y": 1125.0
           },
           "rotation": 0,
           "scale": {
@@ -866,18 +866,100 @@
           "locked": false,
           "metadata": {
             "nila.dnd.pilot/stats": {
-              "hp": 31,
-              "maxHp": 31,
-              "ac": 14,
-              "initiativeMod": 3,
-              "source": "world/suartleheim-eet/brauron/encounters/the-satyrs-run-sheet.md",
-              "notes": [
-                "One initiative roll for all eight satyrs."
-              ],
-              "kind": "monster",
-              "group": "satyrs",
-              "role": "rider",
-              "mount": "Hound 6"
+              "hp": null,
+              "maxHp": null,
+              "ac": null,
+              "initiativeMod": null,
+              "source": "characters/blackacre.md",
+              "notes": [],
+              "player": "Sam",
+              "kind": "pc"
+            }
+          },
+          "type": "SHAPE",
+          "shapeType": "CIRCLE",
+          "width": 150,
+          "height": 150,
+          "style": {
+            "fillColor": "#7a3b2e",
+            "fillOpacity": 1,
+            "strokeColor": "#ffffff",
+            "strokeOpacity": 1,
+            "strokeWidth": 5,
+            "strokeDash": []
+          },
+          "text": {
+            "plainText": "BL"
+          }
+        },
+        {
+          "id": "ddb40b7a-5315-56eb-b727-b9b1db97c22a",
+          "name": "Aniess",
+          "layer": "CHARACTER",
+          "position": {
+            "x": 825.0,
+            "y": 1125.0
+          },
+          "rotation": 0,
+          "scale": {
+            "x": 1,
+            "y": 1
+          },
+          "visible": true,
+          "locked": false,
+          "metadata": {
+            "nila.dnd.pilot/stats": {
+              "hp": null,
+              "maxHp": null,
+              "ac": null,
+              "initiativeMod": null,
+              "source": "characters/aniess.md",
+              "notes": [],
+              "player": "Greg",
+              "kind": "pc"
+            }
+          },
+          "type": "SHAPE",
+          "shapeType": "CIRCLE",
+          "width": 150,
+          "height": 150,
+          "style": {
+            "fillColor": "#7a3b2e",
+            "fillOpacity": 1,
+            "strokeColor": "#ffffff",
+            "strokeOpacity": 1,
+            "strokeWidth": 5,
+            "strokeDash": []
+          },
+          "text": {
+            "plainText": "AN"
+          }
+        },
+        {
+          "id": "25080b4d-5c4b-5865-b949-f1d3429bcf49",
+          "name": "Sarric",
+          "layer": "CHARACTER",
+          "position": {
+            "x": 225.0,
+            "y": 1575.0
+          },
+          "rotation": 0,
+          "scale": {
+            "x": 1,
+            "y": 1
+          },
+          "visible": true,
+          "locked": false,
+          "metadata": {
+            "nila.dnd.pilot/stats": {
+              "hp": null,
+              "maxHp": null,
+              "ac": null,
+              "initiativeMod": null,
+              "source": "characters/sarric.md",
+              "notes": [],
+              "player": "Jeremy",
+              "kind": "pc"
             }
           },
           "type": "SHAPE",
@@ -897,58 +979,12 @@
           }
         },
         {
-          "id": "f9f1492d-a70d-53ce-9e14-27b0adbddcc0",
-          "name": "Hound 6",
-          "layer": "MOUNT",
-          "position": {
-            "x": 1350,
-            "y": 750
-          },
-          "rotation": 0,
-          "scale": {
-            "x": 1,
-            "y": 1
-          },
-          "visible": true,
-          "locked": false,
-          "metadata": {
-            "nila.dnd.pilot/stats": {
-              "hp": 37,
-              "maxHp": 37,
-              "ac": 14,
-              "initiativeMod": null,
-              "source": "world/suartleheim-eet/brauron/encounters/the-satyrs-run-sheet.md",
-              "notes": [
-                "While ridden it acts on its rider's turn. Once the rider is dead it acts on its own; the run sheet gives no initiative modifier for that."
-              ],
-              "kind": "monster",
-              "group": "hounds",
-              "rider": "Satyr 6"
-            }
-          },
-          "type": "SHAPE",
-          "shapeType": "CIRCLE",
-          "width": 150,
-          "height": 150,
-          "style": {
-            "fillColor": "#555555",
-            "fillOpacity": 1,
-            "strokeColor": "#ffffff",
-            "strokeOpacity": 1,
-            "strokeWidth": 5,
-            "strokeDash": []
-          },
-          "text": {
-            "plainText": "HO"
-          }
-        },
-        {
-          "id": "41266254-a054-5dde-9e7a-b1158295e54d",
-          "name": "Satyr 7",
+          "id": "b186b1f3-443f-5a00-9c4e-e4ab98eb7627",
+          "name": "Jasper",
           "layer": "CHARACTER",
           "position": {
-            "x": 2400,
-            "y": 300
+            "x": 825.0,
+            "y": 1575.0
           },
           "rotation": 0,
           "scale": {
@@ -959,18 +995,14 @@
           "locked": false,
           "metadata": {
             "nila.dnd.pilot/stats": {
-              "hp": 31,
-              "maxHp": 31,
-              "ac": 14,
-              "initiativeMod": 3,
-              "source": "world/suartleheim-eet/brauron/encounters/the-satyrs-run-sheet.md",
-              "notes": [
-                "One initiative roll for all eight satyrs."
-              ],
-              "kind": "monster",
-              "group": "satyrs",
-              "role": "rider",
-              "mount": "Hound 7"
+              "hp": null,
+              "maxHp": null,
+              "ac": null,
+              "initiativeMod": null,
+              "source": "characters/jasper.md",
+              "notes": [],
+              "player": "Doug",
+              "kind": "pc"
             }
           },
           "type": "SHAPE",
@@ -986,62 +1018,16 @@
             "strokeDash": []
           },
           "text": {
-            "plainText": "SA"
+            "plainText": "JA"
           }
         },
         {
-          "id": "d7d0e834-c8d4-597d-930a-929299ba6b0e",
-          "name": "Hound 7",
-          "layer": "MOUNT",
-          "position": {
-            "x": 2400,
-            "y": 300
-          },
-          "rotation": 0,
-          "scale": {
-            "x": 1,
-            "y": 1
-          },
-          "visible": true,
-          "locked": false,
-          "metadata": {
-            "nila.dnd.pilot/stats": {
-              "hp": 37,
-              "maxHp": 37,
-              "ac": 14,
-              "initiativeMod": null,
-              "source": "world/suartleheim-eet/brauron/encounters/the-satyrs-run-sheet.md",
-              "notes": [
-                "While ridden it acts on its rider's turn. Once the rider is dead it acts on its own; the run sheet gives no initiative modifier for that."
-              ],
-              "kind": "monster",
-              "group": "hounds",
-              "rider": "Satyr 7"
-            }
-          },
-          "type": "SHAPE",
-          "shapeType": "CIRCLE",
-          "width": 150,
-          "height": 150,
-          "style": {
-            "fillColor": "#555555",
-            "fillOpacity": 1,
-            "strokeColor": "#ffffff",
-            "strokeOpacity": 1,
-            "strokeWidth": 5,
-            "strokeDash": []
-          },
-          "text": {
-            "plainText": "HO"
-          }
-        },
-        {
-          "id": "1ff11ed1-33f1-5ac2-a341-1f6383369486",
-          "name": "Satyr 8",
+          "id": "c4838a92-cd00-5600-81de-2b4bedb5e89d",
+          "name": "Pax Verdant",
           "layer": "CHARACTER",
           "position": {
-            "x": 3450,
-            "y": 750
+            "x": 225.0,
+            "y": 2025.0
           },
           "rotation": 0,
           "scale": {
@@ -1052,18 +1038,57 @@
           "locked": false,
           "metadata": {
             "nila.dnd.pilot/stats": {
-              "hp": 31,
-              "maxHp": 31,
-              "ac": 14,
-              "initiativeMod": 3,
-              "source": "world/suartleheim-eet/brauron/encounters/the-satyrs-run-sheet.md",
-              "notes": [
-                "One initiative roll for all eight satyrs."
-              ],
-              "kind": "monster",
-              "group": "satyrs",
-              "role": "rider",
-              "mount": "Hound 8"
+              "hp": null,
+              "maxHp": null,
+              "ac": null,
+              "initiativeMod": null,
+              "source": "characters/pax.md",
+              "notes": [],
+              "player": "Andrew",
+              "kind": "pc"
+            }
+          },
+          "type": "IMAGE",
+          "image": {
+            "url": null,
+            "local_path": "characters/portraits/pax-verdant.png",
+            "width": 1122,
+            "height": 1402,
+            "mime": "image/png"
+          },
+          "grid": {
+            "dpi": 1122,
+            "offset": {
+              "x": 561.0,
+              "y": 701.0
+            }
+          }
+        },
+        {
+          "id": "e1709799-6716-5eb7-8a02-069171f25bca",
+          "name": "Peach Boy",
+          "layer": "CHARACTER",
+          "position": {
+            "x": 825.0,
+            "y": 2025.0
+          },
+          "rotation": 0,
+          "scale": {
+            "x": 1,
+            "y": 1
+          },
+          "visible": true,
+          "locked": false,
+          "metadata": {
+            "nila.dnd.pilot/stats": {
+              "hp": null,
+              "maxHp": null,
+              "ac": null,
+              "initiativeMod": null,
+              "source": "characters/peach-boy.md",
+              "notes": [],
+              "player": "David",
+              "kind": "pc"
             }
           },
           "type": "SHAPE",
@@ -1079,53 +1104,7 @@
             "strokeDash": []
           },
           "text": {
-            "plainText": "SA"
-          }
-        },
-        {
-          "id": "a4391b27-1571-5410-b004-b575b19fb43a",
-          "name": "Hound 8",
-          "layer": "MOUNT",
-          "position": {
-            "x": 3450,
-            "y": 750
-          },
-          "rotation": 0,
-          "scale": {
-            "x": 1,
-            "y": 1
-          },
-          "visible": true,
-          "locked": false,
-          "metadata": {
-            "nila.dnd.pilot/stats": {
-              "hp": 37,
-              "maxHp": 37,
-              "ac": 14,
-              "initiativeMod": null,
-              "source": "world/suartleheim-eet/brauron/encounters/the-satyrs-run-sheet.md",
-              "notes": [
-                "While ridden it acts on its rider's turn. Once the rider is dead it acts on its own; the run sheet gives no initiative modifier for that."
-              ],
-              "kind": "monster",
-              "group": "hounds",
-              "rider": "Satyr 8"
-            }
-          },
-          "type": "SHAPE",
-          "shapeType": "CIRCLE",
-          "width": 150,
-          "height": 150,
-          "style": {
-            "fillColor": "#555555",
-            "fillOpacity": 1,
-            "strokeColor": "#ffffff",
-            "strokeOpacity": 1,
-            "strokeWidth": 5,
-            "strokeDash": []
-          },
-          "text": {
-            "plainText": "HO"
+            "plainText": "PE"
           }
         }
       ]
@@ -1146,7 +1125,7 @@
       {
         "group": "satyrs",
         "modifier": 3,
-        "members": 8
+        "members": 5
       },
       {
         "group": "pcs",

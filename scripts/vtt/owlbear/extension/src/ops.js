@@ -5,6 +5,12 @@
 // (lib/api and lib/builders), Dec 2026.
 
 import OBR, { buildImage, buildLabel, buildShape } from "@owlbear-rodeo/sdk";
+import { patient } from "./patient.js";
+
+export const sceneItems = patient(OBR.scene.items);
+const sceneGrid = patient(OBR.scene.grid);
+const notification = patient(OBR.notification);
+const viewport = patient(OBR.viewport);
 
 export const NS = "nila.dnd.pilot";
 export const STATS = `${NS}/stats`;
@@ -29,7 +35,7 @@ const labelId = (id) => `${id}-label`;
 /** One item by id or by exact name (case ignored). Throws if none. */
 export async function resolveItem(ref) {
   if (!ref) throw new Error("give an id or a name");
-  const items = await OBR.scene.items.getItems(
+  const items = await sceneItems.getItems(
     (i) => i.id === ref || i.name.toLowerCase() === String(ref).toLowerCase(),
   );
   const real = items.filter((i) => !i.metadata[OWN]);
@@ -39,12 +45,15 @@ export async function resolveItem(ref) {
 
 // ---- Building items from bundle specs --------------------------------------
 
-function labelFor(spec, text, offsetY) {
+/** A name label above the token, or below it for a mount so its rider's shows too. */
+function labelFor(spec, text, size) {
+  const below = spec.layer === "MOUNT";
   return buildLabel()
     .id(labelId(spec.id))
     .name(`${spec.name} label`)
     .plainText(text)
-    .position({ x: spec.position.x, y: spec.position.y + offsetY })
+    .position({ x: spec.position.x, y: spec.position.y + (below ? size / 2 : -size / 2) })
+    .pointerDirection(below ? "UP" : "DOWN")
     .attachedTo(spec.id)
     .locked(true)
     .disableHit(true)
@@ -104,12 +113,12 @@ export function specToItems(spec, uploaded, origin = { x: 0, y: 0 }) {
     .position(placed.position)
     .metadata(spec.metadata)
     .build();
-  return [shape, labelFor(placed, hpText(spec.name, stats), size / 2 + 20)];
+  return [shape, labelFor(placed, hpText(spec.name, stats), size)];
 }
 
 /** Image uploads already in the open scene, by lower-cased name. */
 async function imagesInScene() {
-  const images = await OBR.scene.items.getItems((i) => i.type === "IMAGE");
+  const images = await sceneItems.getItems((i) => i.type === "IMAGE");
   return new Map(images.map((i) => [i.name.toLowerCase(), i]));
 }
 
@@ -121,11 +130,13 @@ async function imagesInScene() {
  * name or item name); with `pick: true` the picker opens for the rest. The
  * map is skipped if the scene already has one, and its position is used as
  * the origin for the tokens. Items whose id is already in the scene are
- * skipped, or replaced with `replace: true`.
+ * skipped. `replace: true` first clears every token this extension placed.
+ * `fitGrid: true` resizes the scene's map to the bundle's grid; leave it off
+ * once the grid has been set by hand.
  */
-export async function loadScene(scene, { pick = false, replace = false, origin } = {}) {
+export async function loadScene(scene, { pick = false, replace = false, fitGrid = false, origin } = {}) {
   const inScene = await imagesInScene();
-  const existingMap = (await OBR.scene.items.getItems((i) => i.layer === "MAP"))[0];
+  const existingMap = (await sceneItems.getItems((i) => i.layer === "MAP"))[0];
   const report = { added: [], skipped: [], images: {}, map: null };
 
   let picked = new Map();
@@ -148,18 +159,31 @@ export async function loadScene(scene, { pick = false, replace = false, origin }
 
   const at = origin ?? (existingMap ? existingMap.position : { x: 0, y: 0 });
   if (existingMap) report.map = `kept the scene's map "${existingMap.name}"`;
+  const mapSpec = scene.items.find((i) => i.layer === "MAP");
+  if (fitGrid && existingMap && mapSpec) {
+    const dpi = mapSpec.grid.dpi * (existingMap.image.width / mapSpec.image.width);
+    await sceneItems.updateItems([existingMap.id], (drafts) => {
+      for (const d of drafts) {
+        d.grid.dpi = dpi;
+        d.locked = true;
+      }
+    });
+    report.map += `, resized to ${dpi} px per cell`;
+  }
 
-  const present = new Set((await OBR.scene.items.getItems()).map((i) => i.id));
-  const toDelete = [];
+  if (replace) {
+    const placed = await sceneItems.getItems(
+      (i) => i.layer !== "MAP" && Boolean(i.metadata[STATS] || i.metadata[OWN]),
+    );
+    if (placed.length > 0) await sceneItems.deleteItems(placed.map((i) => i.id));
+  }
+  const present = new Set((await sceneItems.getItems()).map((i) => i.id));
   const items = [];
   for (const spec of scene.items) {
     if (spec.layer === "MAP" && existingMap) continue;
     if (present.has(spec.id)) {
-      if (!replace) {
-        report.skipped.push(spec.name);
-        continue;
-      }
-      toDelete.push(spec.id, labelId(spec.id));
+      report.skipped.push(spec.name);
+      continue;
     }
     const upload = spec.type === "IMAGE" ? findUpload(spec) : null;
     if (spec.type === "IMAGE") report.images[spec.name] = upload ? "matched upload" : "no upload: circle";
@@ -168,11 +192,10 @@ export async function loadScene(scene, { pick = false, replace = false, origin }
     items.push(...built);
     if (built.length > 0) report.added.push(spec.name);
   }
-  if (toDelete.length > 0) await OBR.scene.items.deleteItems(toDelete.filter((id) => present.has(id)));
-  await OBR.scene.grid.setType(scene.grid.type);
-  await OBR.scene.grid.setScale(scene.grid.scale);
+  await sceneGrid.setType(scene.grid.type);
+  await sceneGrid.setScale(scene.grid.scale);
   const started = performance.now();
-  if (items.length > 0) await OBR.scene.items.addItems(items);
+  if (items.length > 0) await sceneItems.addItems(items);
   report.ms = Math.round(performance.now() - started);
   report.itemCount = items.length;
   return report;
@@ -181,31 +204,32 @@ export async function loadScene(scene, { pick = false, replace = false, origin }
 // ---- Moving and HP ------------------------------------------------------------
 
 export async function moveBy(id, dx, dy) {
-  await OBR.scene.items.updateItems([id], (drafts) => {
+  await sceneItems.updateItems([id], (drafts) => {
     for (const d of drafts) d.position = { x: d.position.x + dx, y: d.position.y + dy };
   });
 }
 
 export async function moveTo(id, x, y) {
-  await OBR.scene.items.updateItems([id], (drafts) => {
+  await sceneItems.updateItems([id], (drafts) => {
     for (const d of drafts) d.position = { x, y };
   });
 }
 
-export async function setHp(id, hp) {
+export async function setHp(id, hp, maxHp) {
   let name = id;
   let stats = null;
-  await OBR.scene.items.updateItems([id], (drafts) => {
+  await sceneItems.updateItems([id], (drafts) => {
     for (const d of drafts) {
       d.metadata[STATS] = { ...d.metadata[STATS], hp };
+      if (typeof maxHp === "number") d.metadata[STATS].maxHp = maxHp;
       name = d.name;
       stats = d.metadata[STATS];
     }
   });
   // Keep the "Name hp/max" label in step, if this token has one.
-  const [label] = await OBR.scene.items.getItems([labelId(id)]);
+  const [label] = await sceneItems.getItems([labelId(id)]);
   if (label) {
-    await OBR.scene.items.updateItems([label.id], (drafts) => {
+    await sceneItems.updateItems([label.id], (drafts) => {
       for (const d of drafts) d.text.plainText = hpText(name, stats);
     });
   }
@@ -214,11 +238,11 @@ export async function setHp(id, hp) {
 // ---- Initiative ---------------------------------------------------------------
 
 const combatants = () =>
-  OBR.scene.items.getItems((i) => Boolean(i.metadata[STATS]) && i.layer === "CHARACTER");
+  sceneItems.getItems((i) => Boolean(i.metadata[STATS]) && i.layer === "CHARACTER");
 
 async function writeInitiative(updates) {
   // updates: Map<itemId, {count, active}>
-  await OBR.scene.items.updateItems([...updates.keys()], (drafts) => {
+  await sceneItems.updateItems([...updates.keys()], (drafts) => {
     for (const d of drafts) {
       const u = updates.get(d.id);
       d.metadata[INIT] = u;
@@ -285,13 +309,13 @@ function summarise(item) {
 /** The scene's tokens and the initiative order, for GET /agent/state. */
 export async function sceneState() {
   if (!(await OBR.scene.isReady())) return { sceneReady: false, items: [], initiative: [] };
-  const items = await OBR.scene.items.getItems(
+  const items = await sceneItems.getItems(
     (i) => !i.metadata[OWN] && ["MAP", "PROP", "MOUNT", "CHARACTER"].includes(i.layer),
   );
   const turns = await order();
   return {
     sceneReady: true,
-    gridDpi: await OBR.scene.grid.getDpi(),
+    gridDpi: await sceneGrid.getDpi(),
     items: items.map(summarise),
     initiative: turns.map((i) => ({
       name: i.name,
@@ -315,12 +339,12 @@ export async function postRoll(text, near) {
     const item = await resolveItem(near);
     position = { x: item.position.x, y: item.position.y - 150 };
   } else {
-    const [w, h] = [await OBR.viewport.getWidth(), await OBR.viewport.getHeight()];
-    position = await OBR.viewport.inverseTransformPoint({ x: w / 2, y: h / 3 });
+    const [w, h] = [await viewport.getWidth(), await viewport.getHeight()];
+    position = await viewport.inverseTransformPoint({ x: w / 2, y: h / 3 });
   }
-  const [existing] = await OBR.scene.items.getItems([ROLL_LABEL_ID]);
+  const [existing] = await sceneItems.getItems([ROLL_LABEL_ID]);
   if (existing) {
-    await OBR.scene.items.updateItems([ROLL_LABEL_ID], (drafts) => {
+    await sceneItems.updateItems([ROLL_LABEL_ID], (drafts) => {
       for (const d of drafts) {
         d.text.plainText = text;
         d.position = position;
@@ -335,9 +359,9 @@ export async function postRoll(text, near) {
       .locked(true)
       .metadata({ [OWN]: true })
       .build();
-    await OBR.scene.items.addItems([label]);
+    await sceneItems.addItems([label]);
   }
-  await OBR.notification.show(text, "INFO");
+  await notification.show(text, "INFO");
 }
 
 // ---- Moving the party between scenes --------------------------------------------
@@ -346,16 +370,16 @@ export async function postRoll(text, near) {
 // other scene in Owlbear, and "Place party" adds them at the arrival cells.
 
 export async function saveParty() {
-  const party = await OBR.scene.items.getItems((i) => i.metadata[STATS]?.kind === "pc");
+  const party = await sceneItems.getItems((i) => i.metadata[STATS]?.kind === "pc");
   await OBR.room.setMetadata({ [PARTY]: party });
-  await OBR.scene.items.deleteItems(party.map((i) => i.id));
+  await sceneItems.deleteItems(party.map((i) => i.id));
   return party.length;
 }
 
 export async function placeParty(arrival = []) {
   const party = (await OBR.room.getMetadata())[PARTY] ?? [];
   const placed = party.map((item, i) => ({ ...item, position: arrival[i] ?? item.position }));
-  await OBR.scene.items.addItems(placed);
+  await sceneItems.addItems(placed);
   await OBR.room.setMetadata({ [PARTY]: undefined });
   return placed.length;
 }

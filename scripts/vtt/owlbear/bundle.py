@@ -20,7 +20,6 @@ Run: ``uv --directory scripts run python -m vtt.owlbear.bundle --out PATH``
 from __future__ import annotations
 
 import json
-import math
 import re
 import uuid
 from dataclasses import dataclass, field
@@ -52,9 +51,9 @@ PCS: tuple[tuple[str, str], ...] = (
 )
 
 ENCOUNTER_FILE = Path("world/suartleheim-eet/brauron/encounters/the-satyrs-run-sheet.md")
-# The run sheet says "Eight satyrs on eight hounds, one satyr with pipes."
-SATYR_COUNT = 8
-HOUND_COUNT = 8
+# The run sheet's five satyrs, each riding a hound, in the order of their jobs.
+SATYR_ROLES = ("leader", "druid", "piper", "archer", "archer")
+SATYR_START_FT = 150
 
 MAP_FILE = Path("maps/Brauron.jpg")
 MAP_PADDED_FILE = Path("maps/padded/Brauron.jpg")
@@ -63,9 +62,11 @@ MAP_PADDED_FILE = Path("maps/padded/Brauron.jpg")
 # Phase 2 sets the real value with Owlbear's grid tool.
 MAP_GRID_DPI_GUESS = 25
 BATTLEMAP_FILE = Path("maps/Hunt_Battlefield_I.webp")
-BATTLEMAP_GRID_DPI_GUESS = 64
-BATTLE_CENTER = (16.0, 12.0)
-BATTLE_RING_RADIUS = 10
+# The hunt maps are 140 x 105 ft (28 x 21 cells), as measured for the Foundry bundle.
+BATTLEMAP_CELLS_WIDE = 28
+# Cells in the battle scene, far enough apart that the name labels do not overlap.
+PARTY_CELLS = tuple((x, y) for y in (7.5, 10.5, 13.5) for x in (1.5, 5.5))
+RIDER_ROWS = (2.5, 6.5, 10.5, 14.5, 18.5)
 
 MIME = {".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".png": "image/png", ".webp": "image/webp"}
 
@@ -243,20 +244,6 @@ def map_item(name: str, image: dict[str, Any], dpi_guess: int) -> dict[str, Any]
     }
 
 
-def ring(center: tuple[float, float], radius: float, count: int) -> list[tuple[float, float]]:
-    """``count`` cells spaced evenly on a circle, rounded to whole cells."""
-    cells: list[tuple[float, float]] = []
-    for i in range(count):
-        angle = 2 * math.pi * i / count
-        cells.append(
-            (
-                round(center[0] + radius * math.cos(angle)),
-                round(center[1] + radius * math.sin(angle)),
-            )
-        )
-    return cells
-
-
 def build_bundle(repo: Path = REPO_ROOT) -> dict[str, Any]:
     """Read the repo and return the pilot bundle as a JSON-ready dict."""
     missing: list[dict[str, str]] = []
@@ -293,7 +280,7 @@ def build_bundle(repo: Path = REPO_ROOT) -> dict[str, Any]:
     satyr_init = first_int(_AT_MOD, init_row)
     satyr = creature_stats(rows, "satyr", ENCOUNTER_FILE)
     satyr.initiative_mod = satyr_init
-    satyr.notes.append("One initiative roll for all eight satyrs.")
+    satyr.notes.append("One initiative roll for all five satyrs.")
     hound = creature_stats(rows, "hound", ENCOUNTER_FILE)
     hound.notes.append(
         "While ridden it acts on its rider's turn. Once the rider is dead it acts "
@@ -306,22 +293,18 @@ def build_bundle(repo: Path = REPO_ROOT) -> dict[str, Any]:
     if satyr_init is None:
         missing.append({"what": "initiative modifier", "who": "Satyr", "player": ""})
 
-    # Riders stand on their hounds in a ring round the party's arrival point.
-    # The stand-in battlemap is 32 x 24 cells at the guessed grid, so the ring
-    # is 10 cells (50 ft) across rather than the run sheet's 80 ft.
-    cells = ring(BATTLE_CENTER, BATTLE_RING_RADIUS, SATYR_COUNT)
+    # The party stand in from the west edge and the riders in a line past the east
+    # edge, 150 ft from the nearest character by Owlbear's chessboard measure.
     arrival = [
-        {
-            "x": (BATTLE_CENTER[0] - 1 + i % 3) * SCENE_GRID_DPI,
-            "y": (BATTLE_CENTER[1] + i // 3) * SCENE_GRID_DPI,
-        }
-        for i in range(len(pcs))
+        {"x": x * SCENE_GRID_DPI, "y": y * SCENE_GRID_DPI} for x, y in PARTY_CELLS[: len(pcs)]
     ]
+    fighters = [{**pc, "position": place} for pc, place in zip(pcs, arrival, strict=True)]
     creatures: list[dict[str, Any]] = []
-    for i, cell in enumerate(cells, start=1):
+    front = max(x for x, _y in PARTY_CELLS)
+    for i, (role, row) in enumerate(zip(SATYR_ROLES, RIDER_ROWS, strict=True), start=1):
+        cell = (front + SATYR_START_FT / 5, row)
         satyr_name = f"Satyr {i}"
         hound_name = f"Hound {i}"
-        role = "piper" if i == 1 else "rider"
         creatures.append(
             token_item(
                 satyr_name,
@@ -332,17 +315,16 @@ def build_bundle(repo: Path = REPO_ROOT) -> dict[str, Any]:
                 {"kind": "monster", "group": "satyrs", "role": role, "mount": hound_name},
             )
         )
-        if i <= HOUND_COUNT:
-            creatures.append(
-                token_item(
-                    hound_name,
-                    "MOUNT",
-                    cell,
-                    hound,
-                    None,
-                    {"kind": "monster", "group": "hounds", "rider": satyr_name},
-                )
+        creatures.append(
+            token_item(
+                hound_name,
+                "MOUNT",
+                cell,
+                hound,
+                None,
+                {"kind": "monster", "group": "hounds", "rider": satyr_name},
             )
+        )
 
     # --- Scenes ------------------------------------------------------------
     brauron = image_info(repo, MAP_FILE)
@@ -360,7 +342,13 @@ def build_bundle(repo: Path = REPO_ROOT) -> dict[str, Any]:
             "grid": {"type": "SQUARE", "dpi": SCENE_GRID_DPI, "scale": SCENE_GRID_SCALE},
             "fog": {"filled": False},
             "partyArrival": arrival,
-            "items": [map_item("Game preserve", battlemap, BATTLEMAP_GRID_DPI_GUESS), *creatures],
+            "items": [
+                map_item(
+                    "Game preserve", battlemap, round(battlemap["width"] / BATTLEMAP_CELLS_WIDE)
+                ),
+                *creatures,
+                *fighters,
+            ],
         },
     ]
 
@@ -374,7 +362,7 @@ def build_bundle(repo: Path = REPO_ROOT) -> dict[str, Any]:
             "source": ENCOUNTER_FILE.as_posix(),
             "scene": scenes[1]["name"],
             "initiative": [
-                {"group": "satyrs", "modifier": satyr_init, "members": SATYR_COUNT},
+                {"group": "satyrs", "modifier": satyr_init, "members": len(SATYR_ROLES)},
                 {"group": "pcs", "modifier": None, "members": len(pcs)},
             ],
             "notes": [
