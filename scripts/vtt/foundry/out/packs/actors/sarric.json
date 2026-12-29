@@ -1,0 +1,46 @@
+{
+  "_id": "0dcb71ada143e67a",
+  "_key": "!actors!0dcb71ada143e67a",
+  "name": "Sarric",
+  "type": "character",
+  "img": "icons/svg/mystery-man.svg",
+  "system": {
+    "attributes": {
+      "movement": {
+        "units": "ft",
+        "speeds": {}
+      }
+    },
+    "traits": {
+      "size": "med"
+    },
+    "abilities": {}
+  },
+  "items": [],
+  "prototypeToken": {
+    "name": "Sarric",
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "icons/svg/mystery-man.svg"
+    },
+    "disposition": 1,
+    "actorLink": true,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "displayBars": 40,
+    "sight": {
+      "enabled": true
+    }
+  },
+  "flags": {
+    "nila-pilot": {
+      "source": "characters/sarric.md",
+      "notes": [
+        "Player: Jeremy. Class: Ranger. Level 4."
+      ],
+      "group": "party"
+    }
+  }
+}

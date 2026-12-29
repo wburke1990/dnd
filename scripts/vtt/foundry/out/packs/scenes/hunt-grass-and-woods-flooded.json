@@ -1,0 +1,49 @@
+{
+  "_id": "10dda69901f732e5",
+  "_key": "!scenes!10dda69901f732e5",
+  "name": "Hunt: grass and woods (flooded)",
+  "width": 2048,
+  "height": 1536,
+  "padding": 0.25,
+  "backgroundColor": "#55602f",
+  "grid": {
+    "type": 1,
+    "size": 73,
+    "distance": 5,
+    "units": "ft"
+  },
+  "tokenVision": false,
+  "fog": {
+    "mode": 0
+  },
+  "environment": {
+    "globalLight": {
+      "enabled": true
+    },
+    "darknessLevel": 0
+  },
+  "levels": [
+    {
+      "_id": "1b0d3a9b31208d6b",
+      "name": "Ground",
+      "elevation": {
+        "bottom": 0,
+        "top": 20
+      },
+      "background": {
+        "src": "nila/maps/Hunt_Battlefield_IV.webp"
+      }
+    }
+  ],
+  "initialLevel": "1b0d3a9b31208d6b",
+  "tokens": [],
+  "flags": {
+    "nila-pilot": {
+      "source": "maps/Hunt_Battlefield_IV.webp",
+      "gridDrawn": false,
+      "gridIsEstimate": true,
+      "fight": "",
+      "note": ""
+    }
+  }
+}

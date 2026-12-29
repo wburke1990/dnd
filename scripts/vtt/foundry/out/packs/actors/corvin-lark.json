@@ -1,0 +1,166 @@
+{
+  "_id": "9bdce9c330c612b3",
+  "_key": "!actors!9bdce9c330c612b3",
+  "name": "Corvin Lark",
+  "type": "npc",
+  "img": "icons/svg/mystery-man.svg",
+  "system": {
+    "attributes": {
+      "movement": {
+        "units": "ft",
+        "speeds": {
+          "walk": "30"
+        }
+      },
+      "hp": {
+        "value": 37,
+        "max": 37,
+        "temp": 0
+      },
+      "ac": {
+        "calc": "flat",
+        "flat": 15
+      },
+      "init": {
+        "roll": {
+          "bonus": "4"
+        }
+      }
+    },
+    "traits": {
+      "size": "med"
+    },
+    "abilities": {},
+    "details": {
+      "cr": 0
+    }
+  },
+  "items": [
+    {
+      "_id": "ccc80f47c9061eea",
+      "name": "Longbow",
+      "type": "weapon",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "type": {
+          "value": "simpleM"
+        },
+        "equipped": true,
+        "proficient": 1,
+        "description": {
+          "value": ""
+        },
+        "damage": {
+          "base": {
+            "number": 1,
+            "denomination": 8,
+            "bonus": "3",
+            "types": [
+              "piercing"
+            ]
+          }
+        },
+        "range": {
+          "reach": null,
+          "value": 150,
+          "long": 600,
+          "units": "ft"
+        },
+        "activities": {
+          "f6fa514e0034c327": {
+            "_id": "f6fa514e0034c327",
+            "type": "attack",
+            "attack": {
+              "bonus": "7",
+              "flat": true,
+              "type": {
+                "value": "ranged",
+                "classification": "weapon"
+              }
+            },
+            "damage": {
+              "includeBase": true,
+              "parts": []
+            }
+          }
+        }
+      }
+    },
+    {
+      "_id": "59067092027930c5",
+      "name": "Shortsword",
+      "type": "weapon",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "type": {
+          "value": "simpleM"
+        },
+        "equipped": true,
+        "proficient": 1,
+        "description": {
+          "value": ""
+        },
+        "damage": {
+          "base": {
+            "number": 1,
+            "denomination": 6,
+            "bonus": "3",
+            "types": [
+              "piercing"
+            ]
+          }
+        },
+        "range": {
+          "reach": 5,
+          "value": null,
+          "long": null,
+          "units": "ft"
+        },
+        "activities": {
+          "ca10a5fcac952588": {
+            "_id": "ca10a5fcac952588",
+            "type": "attack",
+            "attack": {
+              "bonus": "7",
+              "flat": true,
+              "type": {
+                "value": "melee",
+                "classification": "weapon"
+              }
+            },
+            "damage": {
+              "includeBase": true,
+              "parts": []
+            }
+          }
+        }
+      }
+    }
+  ],
+  "prototypeToken": {
+    "name": "Corvin Lark",
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "icons/svg/mystery-man.svg"
+    },
+    "disposition": 1,
+    "actorLink": false,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "displayBars": 40,
+    "sight": {
+      "enabled": true
+    }
+  },
+  "flags": {
+    "nila-pilot": {
+      "source": "characters/the-second-hand.md",
+      "notes": [
+        "Level 5. Allied NPC: the DM or the agent runs it."
+      ],
+      "group": "the Second Hand"
+    }
+  }
+}

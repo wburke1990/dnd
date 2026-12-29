@@ -1,0 +1,73 @@
+{
+  "_id": "93cbb71d178b3f2b",
+  "_key": "!actors!93cbb71d178b3f2b",
+  "name": "Batrick",
+  "type": "npc",
+  "img": "icons/svg/mystery-man.svg",
+  "system": {
+    "attributes": {
+      "movement": {
+        "units": "ft",
+        "speeds": {}
+      }
+    },
+    "traits": {
+      "size": "tiny"
+    },
+    "abilities": {},
+    "details": {
+      "cr": 1
+    }
+  },
+  "items": [
+    {
+      "_id": "cdef65d39d7ee460",
+      "name": "Shape-Shift",
+      "type": "feat",
+      "img": "icons/svg/book.svg",
+      "system": {
+        "description": {
+          "value": "<p>Bat, centipede or toad.</p>"
+        }
+      }
+    },
+    {
+      "_id": "2ca1d53f4ac2898c",
+      "name": "Magic Resistance",
+      "type": "feat",
+      "img": "icons/svg/book.svg",
+      "system": {
+        "description": {
+          "value": "<p></p>"
+        }
+      }
+    }
+  ],
+  "prototypeToken": {
+    "name": "Batrick",
+    "width": 0.5,
+    "height": 0.5,
+    "texture": {
+      "src": "icons/svg/mystery-man.svg"
+    },
+    "disposition": 1,
+    "actorLink": false,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "displayBars": 40,
+    "sight": {
+      "enabled": true
+    }
+  },
+  "flags": {
+    "nila-pilot": {
+      "source": "characters/the-psychic-bat.md",
+      "notes": [
+        "Jasper's familiar (amulet of find familiar). A quasit (2024 Monster Manual, CR 1, Tiny) shown as a bat. The repo says to run it from the books, so its AC, HP and attacks are not in the repo.",
+        "Darkvision 120 ft. Invisibility at will."
+      ],
+      "group": "familiars"
+    }
+  }
+}

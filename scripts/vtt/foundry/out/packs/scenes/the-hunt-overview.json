@@ -1,0 +1,49 @@
+{
+  "_id": "b8dd3f0b614de46c",
+  "_key": "!scenes!b8dd3f0b614de46c",
+  "name": "The hunt: overview",
+  "width": 437,
+  "height": 448,
+  "padding": 0.25,
+  "backgroundColor": "#55602f",
+  "grid": {
+    "type": 0,
+    "size": 100,
+    "distance": 5,
+    "units": "ft"
+  },
+  "tokenVision": false,
+  "fog": {
+    "mode": 0
+  },
+  "environment": {
+    "globalLight": {
+      "enabled": true
+    },
+    "darknessLevel": 0
+  },
+  "levels": [
+    {
+      "_id": "d9d920680e5a4d98",
+      "name": "Ground",
+      "elevation": {
+        "bottom": 0,
+        "top": 20
+      },
+      "background": {
+        "src": "nila/maps/the_hunt_map.png"
+      }
+    }
+  ],
+  "initialLevel": "d9d920680e5a4d98",
+  "tokens": [],
+  "flags": {
+    "nila-pilot": {
+      "source": "maps/the_hunt_map.png",
+      "gridDrawn": false,
+      "gridIsEstimate": false,
+      "fight": "",
+      "note": "A 437 x 448 overview of the preserve with a faint grid; gridless, not a battle map."
+    }
+  }
+}

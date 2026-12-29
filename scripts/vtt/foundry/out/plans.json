@@ -1,0 +1,1286 @@
+[
+  {
+    "id": "satyrs",
+    "fight": "The satyrs: eight grove satyrs on great hounds, day two of the hunt",
+    "source": "world/suartleheim-eet/brauron/encounters/the-satyrs-run-sheet.md",
+    "initiative": {
+      "mode": "group",
+      "modifier": 3,
+      "note": "Roll once for all eight at +3. Ridden hounds act on their riders' turns and get no combatant of their own."
+    },
+    "roles": {
+      "piper": "Satyr 1, who carries the pipes",
+      "rider": "Satyrs 2 to 8",
+      "hound": "A hound whose rider is dead"
+    },
+    "turn_order": [
+      "piper",
+      "rider",
+      "hound"
+    ],
+    "steps": [
+      {
+        "id": "hound-stuck-melee",
+        "roles": [
+          "rider",
+          "piper"
+        ],
+        "priority": 1,
+        "move": {
+          "kind": "hold",
+          "max_ft": 0,
+          "approach_ft": null,
+          "end_min_ft": null,
+          "dash": false,
+          "disengage": false,
+          "avoid": [],
+          "ring_side": "",
+          "note": ""
+        },
+        "action": {
+          "kind": "attack",
+          "item": "Shortsword",
+          "advantage_when": [],
+          "disadvantage_when": [],
+          "tune_rule": "",
+          "extra": ""
+        },
+        "target": {
+          "order": [
+            "nearest"
+          ],
+          "sticky": false,
+          "group_same_target": false,
+          "max_riders": null
+        },
+        "when": [
+          "hound_speed_zero",
+          "pc_within_5ft"
+        ],
+        "unless": [
+          "on_foot"
+        ],
+        "rounds": [
+          1,
+          null
+        ],
+        "dm": [],
+        "needs_ruling": false,
+        "sheet": "When a character closes to 5 feet, he drops the bow and draws the shortsword."
+      },
+      {
+        "id": "hound-stuck",
+        "roles": [
+          "rider",
+          "piper"
+        ],
+        "priority": 2,
+        "move": {
+          "kind": "hold",
+          "max_ft": 0,
+          "approach_ft": null,
+          "end_min_ft": null,
+          "dash": false,
+          "disengage": false,
+          "avoid": [],
+          "ring_side": "",
+          "note": ""
+        },
+        "action": {
+          "kind": "attack",
+          "item": "Shortbow",
+          "advantage_when": [],
+          "disadvantage_when": [],
+          "tune_rule": "",
+          "extra": ""
+        },
+        "target": {
+          "order": [
+            "prone",
+            "lowest_ac"
+          ],
+          "sticky": false,
+          "group_same_target": false,
+          "max_riders": null
+        },
+        "when": [
+          "hound_speed_zero"
+        ],
+        "unless": [
+          "on_foot"
+        ],
+        "rounds": [
+          1,
+          null
+        ],
+        "dm": [],
+        "needs_ruling": false,
+        "sheet": "The satyr stays in the saddle and keeps shooting from where it is."
+      },
+      {
+        "id": "on-foot-melee",
+        "roles": [
+          "rider",
+          "piper"
+        ],
+        "priority": 3,
+        "move": {
+          "kind": "hold",
+          "max_ft": 0,
+          "approach_ft": null,
+          "end_min_ft": null,
+          "dash": false,
+          "disengage": false,
+          "avoid": [],
+          "ring_side": "",
+          "note": ""
+        },
+        "action": {
+          "kind": "attack",
+          "item": "Shortsword",
+          "advantage_when": [],
+          "disadvantage_when": [],
+          "tune_rule": "",
+          "extra": "First melee turn: Ram (+3, 2d4 + 1)"
+        },
+        "target": {
+          "order": [
+            "nearest"
+          ],
+          "sticky": false,
+          "group_same_target": false,
+          "max_riders": null
+        },
+        "when": [
+          "on_foot",
+          "pc_within_5ft"
+        ],
+        "unless": [],
+        "rounds": [
+          1,
+          null
+        ],
+        "dm": [],
+        "needs_ruling": false,
+        "sheet": "A character reaches a satyr on foot. He rams, draws the shortsword, and fights."
+      },
+      {
+        "id": "on-foot",
+        "roles": [
+          "rider",
+          "piper"
+        ],
+        "priority": 4,
+        "move": {
+          "kind": "away_on_foot",
+          "max_ft": 20,
+          "approach_ft": null,
+          "end_min_ft": null,
+          "dash": false,
+          "disengage": false,
+          "avoid": [],
+          "ring_side": "",
+          "note": "Speed 40 halved by the grass"
+        },
+        "action": {
+          "kind": "attack",
+          "item": "Shortbow",
+          "advantage_when": [],
+          "disadvantage_when": [],
+          "tune_rule": "",
+          "extra": ""
+        },
+        "target": {
+          "order": [
+            "prone",
+            "lowest_ac"
+          ],
+          "sticky": false,
+          "group_same_target": false,
+          "max_riders": null
+        },
+        "when": [
+          "on_foot"
+        ],
+        "unless": [],
+        "rounds": [
+          1,
+          null
+        ],
+        "dm": [],
+        "needs_ruling": false,
+        "sheet": "On foot in the grass he moves 20 feet a turn. He walks away from the party and keeps shooting."
+      },
+      {
+        "id": "hound-independent",
+        "roles": [
+          "hound"
+        ],
+        "priority": 5,
+        "move": {
+          "kind": "close",
+          "max_ft": 60,
+          "approach_ft": null,
+          "end_min_ft": null,
+          "dash": false,
+          "disengage": false,
+          "avoid": [],
+          "ring_side": "",
+          "note": "Moves to the nearest PC"
+        },
+        "action": {
+          "kind": "attack",
+          "item": "Bite",
+          "advantage_when": [
+            "another hound or rider within 5 ft of the target"
+          ],
+          "disadvantage_when": [],
+          "tune_rule": "",
+          "extra": "DC 13 Strength save or prone"
+        },
+        "target": {
+          "order": [
+            "nearest"
+          ],
+          "sticky": false,
+          "group_same_target": false,
+          "max_riders": null
+        },
+        "when": [
+          "rider_dead"
+        ],
+        "unless": [],
+        "rounds": [
+          1,
+          null
+        ],
+        "dm": [
+          "PCs roll their own saving throws; the agent asks in chat and waits"
+        ],
+        "needs_ruling": false,
+        "sheet": "The rider is killed. The hound acts on its own from the next round and bites the nearest character."
+      },
+      {
+        "id": "break-off",
+        "roles": [
+          "rider",
+          "piper"
+        ],
+        "priority": 6,
+        "move": {
+          "kind": "retreat",
+          "max_ft": 120,
+          "approach_ft": null,
+          "end_min_ft": null,
+          "dash": true,
+          "disengage": false,
+          "avoid": [],
+          "ring_side": "",
+          "note": ""
+        },
+        "action": {
+          "kind": "none",
+          "item": "",
+          "advantage_when": [],
+          "disadvantage_when": [],
+          "tune_rule": "",
+          "extra": ""
+        },
+        "target": {
+          "order": [],
+          "sticky": false,
+          "group_same_target": false,
+          "max_riders": null
+        },
+        "when": [
+          "three_down"
+        ],
+        "unless": [],
+        "rounds": [
+          1,
+          null
+        ],
+        "dm": [],
+        "needs_ruling": false,
+        "sheet": "When three of the eight satyrs are dead or on the ground, the rest turn their hounds and ride at 120 feet a turn."
+      },
+      {
+        "id": "cover-ally-on-foot",
+        "roles": [
+          "rider"
+        ],
+        "priority": 7,
+        "move": {
+          "kind": "standoff",
+          "max_ft": 120,
+          "approach_ft": 10,
+          "end_min_ft": 80,
+          "dash": true,
+          "disengage": false,
+          "avoid": [],
+          "ring_side": "",
+          "note": ""
+        },
+        "action": {
+          "kind": "attack",
+          "item": "Shortbow",
+          "advantage_when": [],
+          "disadvantage_when": [],
+          "tune_rule": "",
+          "extra": ""
+        },
+        "target": {
+          "order": [
+            "engaging_ally_on_foot"
+          ],
+          "sticky": false,
+          "group_same_target": false,
+          "max_riders": 2
+        },
+        "when": [
+          "ally_on_foot_engaged"
+        ],
+        "unless": [],
+        "rounds": [
+          1,
+          null
+        ],
+        "dm": [],
+        "needs_ruling": false,
+        "sheet": "Two riders come in to 10 feet and shoot the character from the saddle."
+      },
+      {
+        "id": "party-prone",
+        "roles": [
+          "rider"
+        ],
+        "priority": 8,
+        "move": {
+          "kind": "standoff",
+          "max_ft": 120,
+          "approach_ft": 30,
+          "end_min_ft": 80,
+          "dash": true,
+          "disengage": false,
+          "avoid": [],
+          "ring_side": "",
+          "note": ""
+        },
+        "action": {
+          "kind": "attack",
+          "item": "Shortbow",
+          "advantage_when": [],
+          "disadvantage_when": [],
+          "tune_rule": "",
+          "extra": ""
+        },
+        "target": {
+          "order": [
+            "prone",
+            "lowest_ac"
+          ],
+          "sticky": false,
+          "group_same_target": false,
+          "max_riders": null
+        },
+        "when": [
+          "party_prone_in_grass"
+        ],
+        "unless": [],
+        "rounds": [
+          1,
+          null
+        ],
+        "dm": [],
+        "needs_ruling": false,
+        "sheet": "The riders come in to 30 feet to shoot"
+      },
+      {
+        "id": "r1-lullaby",
+        "roles": [
+          "piper"
+        ],
+        "priority": 50,
+        "move": {
+          "kind": "standoff",
+          "max_ft": 120,
+          "approach_ft": 60,
+          "end_min_ft": 80,
+          "dash": true,
+          "disengage": false,
+          "avoid": [],
+          "ring_side": "",
+          "note": "Stop where the most PCs are within 60 ft"
+        },
+        "action": {
+          "kind": "pipes",
+          "item": "",
+          "advantage_when": [],
+          "disadvantage_when": [],
+          "tune_rule": "sleep",
+          "extra": ""
+        },
+        "target": {
+          "order": [
+            "not_immune_to_tune"
+          ],
+          "sticky": false,
+          "group_same_target": false,
+          "max_riders": null
+        },
+        "when": [],
+        "unless": [],
+        "rounds": [
+          1,
+          1
+        ],
+        "dm": [
+          "PCs roll their own saving throws; the agent asks in chat and waits (DC 13 Wisdom)"
+        ],
+        "needs_ruling": false,
+        "sheet": "The piper rides to 60 feet and plays the lullaby."
+      },
+      {
+        "id": "r1-arrows",
+        "roles": [
+          "rider"
+        ],
+        "priority": 50,
+        "move": {
+          "kind": "standoff",
+          "max_ft": 120,
+          "approach_ft": 80,
+          "end_min_ft": 80,
+          "dash": true,
+          "disengage": false,
+          "avoid": [],
+          "ring_side": "",
+          "note": ""
+        },
+        "action": {
+          "kind": "attack",
+          "item": "Shortbow",
+          "advantage_when": [
+            "target asleep"
+          ],
+          "disadvantage_when": [],
+          "tune_rule": "",
+          "extra": ""
+        },
+        "target": {
+          "order": [
+            "sleeping",
+            "prone",
+            "lowest_ac"
+          ],
+          "sticky": false,
+          "group_same_target": false,
+          "max_riders": null
+        },
+        "when": [],
+        "unless": [],
+        "rounds": [
+          1,
+          1
+        ],
+        "dm": [],
+        "needs_ruling": false,
+        "sheet": "Seven arrows go at whoever fails: attacks on a sleeping target have advantage."
+      },
+      {
+        "id": "r2-fear",
+        "roles": [
+          "piper"
+        ],
+        "priority": 50,
+        "move": {
+          "kind": "standoff",
+          "max_ft": 120,
+          "approach_ft": 60,
+          "end_min_ft": 80,
+          "dash": true,
+          "disengage": false,
+          "avoid": [],
+          "ring_side": "",
+          "note": ""
+        },
+        "action": {
+          "kind": "pipes",
+          "item": "",
+          "advantage_when": [],
+          "disadvantage_when": [],
+          "tune_rule": "fear, on the PCs who are awake",
+          "extra": ""
+        },
+        "target": {
+          "order": [
+            "awake",
+            "not_immune_to_tune"
+          ],
+          "sticky": false,
+          "group_same_target": false,
+          "max_riders": null
+        },
+        "when": [],
+        "unless": [],
+        "rounds": [
+          2,
+          2
+        ],
+        "dm": [
+          "PCs roll their own saving throws; the agent asks in chat and waits (DC 13 Wisdom)"
+        ],
+        "needs_ruling": false,
+        "sheet": "The piper rides in and plays the fear tune on the characters who are awake"
+      },
+      {
+        "id": "r2-same-target",
+        "roles": [
+          "rider"
+        ],
+        "priority": 50,
+        "move": {
+          "kind": "standoff",
+          "max_ft": 120,
+          "approach_ft": 80,
+          "end_min_ft": 80,
+          "dash": true,
+          "disengage": false,
+          "avoid": [],
+          "ring_side": "",
+          "note": ""
+        },
+        "action": {
+          "kind": "attack",
+          "item": "Shortbow",
+          "advantage_when": [
+            "target asleep"
+          ],
+          "disadvantage_when": [],
+          "tune_rule": "",
+          "extra": ""
+        },
+        "target": {
+          "order": [
+            "sleeping",
+            "prone",
+            "lowest_ac"
+          ],
+          "sticky": true,
+          "group_same_target": false,
+          "max_riders": null
+        },
+        "when": [],
+        "unless": [],
+        "rounds": [
+          2,
+          2
+        ],
+        "dm": [],
+        "needs_ruling": false,
+        "sheet": "Seven riders shoot the sleeping character until they wake."
+      },
+      {
+        "id": "r3-ring-hit",
+        "roles": [
+          "rider"
+        ],
+        "priority": 49,
+        "move": {
+          "kind": "standoff",
+          "max_ft": 120,
+          "approach_ft": 80,
+          "end_min_ft": 80,
+          "dash": true,
+          "disengage": false,
+          "avoid": [],
+          "ring_side": "far side of the ring from the PC who hit it",
+          "note": ""
+        },
+        "action": {
+          "kind": "attack",
+          "item": "Shortbow",
+          "advantage_when": [],
+          "disadvantage_when": [],
+          "tune_rule": "",
+          "extra": ""
+        },
+        "target": {
+          "order": [
+            "prone",
+            "lowest_ac"
+          ],
+          "sticky": false,
+          "group_same_target": false,
+          "max_riders": null
+        },
+        "when": [
+          "hit_by_pc_last_round"
+        ],
+        "unless": [],
+        "rounds": [
+          3,
+          null
+        ],
+        "dm": [],
+        "needs_ruling": false,
+        "sheet": "A rider who takes an arrow or a spell moves to the far side of the ring"
+      },
+      {
+        "id": "r3-ring",
+        "roles": [
+          "rider"
+        ],
+        "priority": 50,
+        "move": {
+          "kind": "standoff",
+          "max_ft": 120,
+          "approach_ft": 80,
+          "end_min_ft": 80,
+          "dash": true,
+          "disengage": false,
+          "avoid": [],
+          "ring_side": "keep the riders spaced evenly round the party",
+          "note": ""
+        },
+        "action": {
+          "kind": "attack",
+          "item": "Shortbow",
+          "advantage_when": [],
+          "disadvantage_when": [],
+          "tune_rule": "",
+          "extra": ""
+        },
+        "target": {
+          "order": [
+            "prone",
+            "lowest_ac"
+          ],
+          "sticky": false,
+          "group_same_target": false,
+          "max_riders": null
+        },
+        "when": [],
+        "unless": [],
+        "rounds": [
+          3,
+          null
+        ],
+        "dm": [],
+        "needs_ruling": false,
+        "sheet": "The riders shoot the character with the lowest AC, or a character who is prone."
+      },
+      {
+        "id": "r3-pipes",
+        "roles": [
+          "piper"
+        ],
+        "priority": 50,
+        "move": {
+          "kind": "standoff",
+          "max_ft": 120,
+          "approach_ft": 60,
+          "end_min_ft": 80,
+          "dash": true,
+          "disengage": false,
+          "avoid": [],
+          "ring_side": "",
+          "note": ""
+        },
+        "action": {
+          "kind": "pipes",
+          "item": "",
+          "advantage_when": [],
+          "disadvantage_when": [],
+          "tune_rule": "the tune the fewest PCs have saved against so far",
+          "extra": ""
+        },
+        "target": {
+          "order": [
+            "not_immune_to_tune"
+          ],
+          "sticky": false,
+          "group_same_target": false,
+          "max_riders": null
+        },
+        "when": [],
+        "unless": [],
+        "rounds": [
+          3,
+          null
+        ],
+        "dm": [
+          "PCs roll their own saving throws; the agent asks in chat and waits (DC 13 Wisdom)"
+        ],
+        "needs_ruling": false,
+        "sheet": "The piper plays whichever tune the fewest characters have saved against."
+      }
+    ],
+    "triggers": [
+      {
+        "id": "hound-shoved",
+        "event": "The hound is shoved, dragged or moved against its will",
+        "effect": "Rider falls off, prone within 5 ft of the hound, on a failed save",
+        "rolls": [
+          "Rider: DC 10 Dexterity save"
+        ],
+        "sets_flags": [
+          "on_foot"
+        ],
+        "automatic": true
+      },
+      {
+        "id": "hound-killed",
+        "event": "The hound drops to 0 HP",
+        "effect": "Rider uses its reaction to land on its feet if it has one; otherwise it falls prone within 5 ft of the hound. The rider is on foot from now on.",
+        "rolls": [],
+        "sets_flags": [
+          "on_foot"
+        ],
+        "automatic": true
+      },
+      {
+        "id": "rider-killed",
+        "event": "The rider drops to 0 HP",
+        "effect": "From the next round the hound is its own combatant: add it to the combat with its own initiative roll and run step hound-independent.",
+        "rolls": [],
+        "sets_flags": [
+          "rider_dead"
+        ],
+        "automatic": true
+      },
+      {
+        "id": "hound-speed-zero",
+        "event": "Entangle, a grapple, or a Sentinel hit sets the hound's speed to 0",
+        "effect": "The rider stays in the saddle where it is",
+        "rolls": [],
+        "sets_flags": [
+          "hound_speed_zero"
+        ],
+        "automatic": true
+      },
+      {
+        "id": "spike-growth",
+        "event": "Spike Growth is on the ground",
+        "effect": "The first hound through takes 2d4 for every 5 ft it crosses; every later hound paths round the area",
+        "rolls": [
+          "2d4 piercing per 5 ft moved in the area"
+        ],
+        "sets_flags": [],
+        "automatic": false
+      },
+      {
+        "id": "pc-readies",
+        "event": "A PC readies an attack for a rider coming into range",
+        "effect": "The PC gets the shot. Riders approach from the far side of the ring from that PC while the readied action stands.",
+        "rolls": [],
+        "sets_flags": [
+          "pc_readied"
+        ],
+        "automatic": false
+      }
+    ],
+    "ends": "Break off when three satyrs are down; a satyr whose hound cannot move stays and can be caught.",
+    "open_questions": [],
+    "notes": [
+      "A tune a PC has saved against cannot affect that PC again for 24 hours; keep a list.",
+      "A sleeper wakes when hurt or shaken.",
+      "Ridden hounds can only Dash, Disengage or Dodge; they never attack while ridden."
+    ],
+    "flags": {
+      "ally_on_foot_engaged": "Group: a PC is in melee with a satyr on foot",
+      "hit_by_pc_last_round": "This rider took an arrow or a spell from a PC since its last turn",
+      "hound_speed_zero": "This enemy's hound has speed 0: restrained, grappled, or hit by Sentinel",
+      "on_foot": "The rider is on foot: its hound is dead, or it fell or was thrown off",
+      "party_prone_in_grass": "Group: the PCs are lying prone in the waist-high grass",
+      "pc_readied": "Group: a PC has readied an attack against riders coming into range",
+      "pc_within_5ft": "A PC is within 5 feet of this enemy",
+      "rider_dead": "This hound's rider is dead; the hound acts on its own initiative",
+      "three_down": "Group: three satyrs are dead or on the ground"
+    }
+  },
+  {
+    "id": "mounted-hunters",
+    "fight": "The mounted hunters: four Maalm hunters with lances on great hounds",
+    "source": "world/suartleheim-eet/brauron/encounters/the-mounted-hunters-run-sheet.md",
+    "initiative": {
+      "mode": "group",
+      "modifier": 1,
+      "note": "Roll once for all four at +1. They act together."
+    },
+    "roles": {
+      "hunter": "Hunters 1 to 4",
+      "hound": "A hound whose rider is dead"
+    },
+    "turn_order": [
+      "hunter",
+      "hound"
+    ],
+    "steps": [
+      {
+        "id": "hound-stuck-melee",
+        "roles": [
+          "hunter"
+        ],
+        "priority": 1,
+        "move": {
+          "kind": "hold",
+          "max_ft": 0,
+          "approach_ft": null,
+          "end_min_ft": null,
+          "dash": false,
+          "disengage": false,
+          "avoid": [],
+          "ring_side": "",
+          "note": ""
+        },
+        "action": {
+          "kind": "attack",
+          "item": "Hunting sword",
+          "advantage_when": [],
+          "disadvantage_when": [],
+          "tune_rule": "",
+          "extra": ""
+        },
+        "target": {
+          "order": [
+            "nearest"
+          ],
+          "sticky": false,
+          "group_same_target": false,
+          "max_riders": null
+        },
+        "when": [
+          "hound_speed_zero",
+          "pc_within_5ft"
+        ],
+        "unless": [
+          "on_foot"
+        ],
+        "rounds": [
+          1,
+          null
+        ],
+        "dm": [],
+        "needs_ruling": false,
+        "sheet": "he drops the lance, draws the sword, and fights from the saddle"
+      },
+      {
+        "id": "hound-stuck",
+        "roles": [
+          "hunter"
+        ],
+        "priority": 2,
+        "move": {
+          "kind": "hold",
+          "max_ft": 0,
+          "approach_ft": null,
+          "end_min_ft": null,
+          "dash": false,
+          "disengage": false,
+          "avoid": [],
+          "ring_side": "",
+          "note": ""
+        },
+        "action": {
+          "kind": "attack",
+          "item": "Lance",
+          "advantage_when": [],
+          "disadvantage_when": [],
+          "tune_rule": "",
+          "extra": "Only at a PC within 10 ft; otherwise none"
+        },
+        "target": {
+          "order": [
+            "nearest"
+          ],
+          "sticky": false,
+          "group_same_target": false,
+          "max_riders": null
+        },
+        "when": [
+          "hound_speed_zero"
+        ],
+        "unless": [
+          "on_foot"
+        ],
+        "rounds": [
+          1,
+          null
+        ],
+        "dm": [],
+        "needs_ruling": false,
+        "sheet": "The rider stays in the saddle and lances anyone who comes within 10 feet."
+      },
+      {
+        "id": "on-foot",
+        "roles": [
+          "hunter"
+        ],
+        "priority": 3,
+        "move": {
+          "kind": "hold",
+          "max_ft": 15,
+          "approach_ft": null,
+          "end_min_ft": null,
+          "dash": false,
+          "disengage": false,
+          "avoid": [],
+          "ring_side": "",
+          "note": "Half speed in the grass; fights where he is"
+        },
+        "action": {
+          "kind": "attack",
+          "item": "Hunting sword",
+          "advantage_when": [],
+          "disadvantage_when": [],
+          "tune_rule": "",
+          "extra": ""
+        },
+        "target": {
+          "order": [
+            "nearest"
+          ],
+          "sticky": false,
+          "group_same_target": false,
+          "max_riders": null
+        },
+        "when": [
+          "on_foot"
+        ],
+        "unless": [],
+        "rounds": [
+          1,
+          null
+        ],
+        "dm": [],
+        "needs_ruling": false,
+        "sheet": "He drops the lance and fights with the sword where he stands."
+      },
+      {
+        "id": "hound-independent",
+        "roles": [
+          "hound"
+        ],
+        "priority": 5,
+        "move": {
+          "kind": "close",
+          "max_ft": 60,
+          "approach_ft": null,
+          "end_min_ft": null,
+          "dash": false,
+          "disengage": false,
+          "avoid": [],
+          "ring_side": "",
+          "note": "Moves to the nearest PC"
+        },
+        "action": {
+          "kind": "attack",
+          "item": "Bite",
+          "advantage_when": [
+            "another hound or rider within 5 ft of the target"
+          ],
+          "disadvantage_when": [],
+          "tune_rule": "",
+          "extra": "DC 13 Strength save or prone"
+        },
+        "target": {
+          "order": [
+            "nearest"
+          ],
+          "sticky": false,
+          "group_same_target": false,
+          "max_riders": null
+        },
+        "when": [
+          "rider_dead"
+        ],
+        "unless": [],
+        "rounds": [
+          1,
+          null
+        ],
+        "dm": [
+          "PCs roll their own saving throws; the agent asks in chat and waits"
+        ],
+        "needs_ruling": false,
+        "sheet": "The rider is killed. The hound acts on its own from the next round and bites the nearest character."
+      },
+      {
+        "id": "downed-pc",
+        "roles": [
+          "hunter"
+        ],
+        "priority": 10,
+        "move": {
+          "kind": "standoff",
+          "max_ft": 120,
+          "approach_ft": 5,
+          "end_min_ft": 70,
+          "dash": true,
+          "disengage": false,
+          "avoid": [],
+          "ring_side": "",
+          "note": ""
+        },
+        "action": {
+          "kind": "attack",
+          "item": "Lance",
+          "advantage_when": [],
+          "disadvantage_when": [],
+          "tune_rule": "",
+          "extra": "Automatic critical within 5 ft"
+        },
+        "target": {
+          "order": [
+            "unconscious"
+          ],
+          "sticky": false,
+          "group_same_target": false,
+          "max_riders": null
+        },
+        "when": [
+          "pc_down_on_path"
+        ],
+        "unless": [],
+        "rounds": [
+          1,
+          null
+        ],
+        "dm": [
+          "Will has not decided whether hunters strike a downed PC; off by default"
+        ],
+        "needs_ruling": true,
+        "sheet": "A rider who passes a downed character strikes it with the lance as he passes"
+      },
+      {
+        "id": "r1-through",
+        "roles": [
+          "hunter"
+        ],
+        "priority": 50,
+        "move": {
+          "kind": "through",
+          "max_ft": 120,
+          "approach_ft": 10,
+          "end_min_ft": 60,
+          "dash": true,
+          "disengage": false,
+          "avoid": [],
+          "ring_side": "",
+          "note": "Ride 60 ft in, strike at 10 ft in passing, carry on 60 ft past the party"
+        },
+        "action": {
+          "kind": "attack",
+          "item": "Lance (charge)",
+          "advantage_when": [],
+          "disadvantage_when": [],
+          "tune_rule": "",
+          "extra": "DC 13 Strength or prone"
+        },
+        "target": {
+          "order": [
+            "not_targeted_by_group",
+            "nearest"
+          ],
+          "sticky": false,
+          "group_same_target": false,
+          "max_riders": null
+        },
+        "when": [],
+        "unless": [],
+        "rounds": [
+          1,
+          1
+        ],
+        "dm": [
+          "PCs roll their own saving throws; the agent asks in chat and waits",
+          "PCs within 5 ft of a hound's line take opportunity attacks; players declare them"
+        ],
+        "needs_ruling": false,
+        "sheet": "Every rider takes a different target, and the charge applies to all four"
+      },
+      {
+        "id": "r2-weakest-prone",
+        "roles": [
+          "hunter"
+        ],
+        "priority": 49,
+        "move": {
+          "kind": "standoff",
+          "max_ft": 60,
+          "approach_ft": 5,
+          "end_min_ft": 30,
+          "dash": false,
+          "disengage": true,
+          "avoid": [],
+          "ring_side": "",
+          "note": "Disengage instead of Dash; end 30 ft out"
+        },
+        "action": {
+          "kind": "attack",
+          "item": "Lance (charge)",
+          "advantage_when": [],
+          "disadvantage_when": [],
+          "tune_rule": "",
+          "extra": "Straight roll"
+        },
+        "target": {
+          "order": [
+            "prone",
+            "lowest_ac",
+            "lowest_hp_fraction",
+            "isolated"
+          ],
+          "sticky": true,
+          "group_same_target": true,
+          "max_riders": null
+        },
+        "when": [
+          "target_prone"
+        ],
+        "unless": [],
+        "rounds": [
+          2,
+          null
+        ],
+        "dm": [
+          "PCs roll their own saving throws; the agent asks in chat and waits"
+        ],
+        "needs_ruling": false,
+        "sheet": "against a prone character the hound comes to 5 feet instead"
+      },
+      {
+        "id": "r2-weakest",
+        "roles": [
+          "hunter"
+        ],
+        "priority": 50,
+        "move": {
+          "kind": "standoff",
+          "max_ft": 120,
+          "approach_ft": 10,
+          "end_min_ft": 70,
+          "dash": true,
+          "disengage": false,
+          "avoid": [
+            "spike growth"
+          ],
+          "ring_side": "",
+          "note": ""
+        },
+        "action": {
+          "kind": "attack",
+          "item": "Lance (charge)",
+          "advantage_when": [],
+          "disadvantage_when": [],
+          "tune_rule": "",
+          "extra": "DC 13 Strength or prone"
+        },
+        "target": {
+          "order": [
+            "prone",
+            "lowest_ac",
+            "lowest_hp_fraction",
+            "isolated"
+          ],
+          "sticky": true,
+          "group_same_target": true,
+          "max_riders": null
+        },
+        "when": [],
+        "unless": [],
+        "rounds": [
+          2,
+          null
+        ],
+        "dm": [
+          "PCs roll their own saving throws; the agent asks in chat and waits"
+        ],
+        "needs_ruling": false,
+        "sheet": "All four go at that one."
+      }
+    ],
+    "triggers": [
+      {
+        "id": "hound-shoved",
+        "event": "The hound is shoved, dragged or moved against its will",
+        "effect": "Rider falls off, prone within 5 ft of the hound, on a failed save",
+        "rolls": [
+          "Rider: DC 10 Dexterity save"
+        ],
+        "sets_flags": [
+          "on_foot"
+        ],
+        "automatic": true
+      },
+      {
+        "id": "hound-killed",
+        "event": "The hound drops to 0 HP",
+        "effect": "Rider uses its reaction to land on its feet if it has one; otherwise it falls prone within 5 ft of the hound. The rider is on foot from now on.",
+        "rolls": [],
+        "sets_flags": [
+          "on_foot"
+        ],
+        "automatic": true
+      },
+      {
+        "id": "rider-killed",
+        "event": "The rider drops to 0 HP",
+        "effect": "From the next round the hound is its own combatant: add it to the combat with its own initiative roll and run step hound-independent.",
+        "rolls": [],
+        "sets_flags": [
+          "rider_dead"
+        ],
+        "automatic": true
+      },
+      {
+        "id": "hound-speed-zero",
+        "event": "Entangle, a grapple, or a Sentinel hit sets the hound's speed to 0",
+        "effect": "The rider stays in the saddle where it is",
+        "rolls": [],
+        "sets_flags": [
+          "hound_speed_zero"
+        ],
+        "automatic": true
+      },
+      {
+        "id": "spike-growth",
+        "event": "Spike Growth is on the ground",
+        "effect": "The first hound through takes 2d4 for every 5 ft it crosses; every later hound paths round the area",
+        "rolls": [
+          "2d4 piercing per 5 ft moved in the area"
+        ],
+        "sets_flags": [],
+        "automatic": false
+      },
+      {
+        "id": "pc-readies",
+        "event": "A PC readies an attack for a rider coming into reach",
+        "effect": "The PC gets the attack. The hunters ride at a different PC.",
+        "rolls": [],
+        "sets_flags": [
+          "pc_readied"
+        ],
+        "automatic": false
+      }
+    ],
+    "ends": "They fight until they are dead.",
+    "open_questions": [
+      "Strike a downed PC (automatic critical), or ignore downed PCs?"
+    ],
+    "notes": [
+      "Charge: at least 20 ft straight at the target, +2d6 piercing, DC 13 Strength or prone.",
+      "Lance has disadvantage within 5 ft; advantage on a prone target cancels it."
+    ],
+    "flags": {
+      "hound_speed_zero": "This enemy's hound has speed 0: restrained, grappled, or hit by Sentinel",
+      "on_foot": "The rider is on foot: its hound is dead, or it fell or was thrown off",
+      "pc_down_on_path": "A PC at 0 HP lies on this rider's path",
+      "pc_readied": "Group: a PC has readied an attack against riders coming into range",
+      "pc_within_5ft": "A PC is within 5 feet of this enemy",
+      "rider_dead": "This hound's rider is dead; the hound acts on its own initiative",
+      "target_prone": "The chosen target is prone"
+    }
+  }
+]

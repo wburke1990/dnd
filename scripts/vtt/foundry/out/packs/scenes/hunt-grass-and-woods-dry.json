@@ -1,0 +1,694 @@
+{
+  "_id": "46fec3967cfc1593",
+  "_key": "!scenes!46fec3967cfc1593",
+  "name": "Hunt: grass and woods (dry)",
+  "width": 2048,
+  "height": 1536,
+  "padding": 0.5,
+  "backgroundColor": "#55602f",
+  "grid": {
+    "type": 1,
+    "size": 73,
+    "distance": 5,
+    "units": "ft"
+  },
+  "tokenVision": false,
+  "fog": {
+    "mode": 0
+  },
+  "environment": {
+    "globalLight": {
+      "enabled": true
+    },
+    "darknessLevel": 0
+  },
+  "levels": [
+    {
+      "_id": "7f1caba36b797450",
+      "name": "Ground",
+      "elevation": {
+        "bottom": 0,
+        "top": 20
+      },
+      "background": {
+        "src": "nila/maps/Hunt_Battlefield_I.webp"
+      }
+    }
+  ],
+  "initialLevel": "7f1caba36b797450",
+  "tokens": [
+    {
+      "_id": "3d0653ada3bd03ab",
+      "name": "Blackacre",
+      "actorId": "78ae28dbc2ec64f4",
+      "actorLink": true,
+      "x": 1900,
+      "y": 1462,
+      "width": 1,
+      "height": 1,
+      "texture": {
+        "src": "icons/svg/mystery-man.svg"
+      },
+      "disposition": 1,
+      "bar1": {
+        "attribute": "attributes.hp"
+      },
+      "displayBars": 40,
+      "sight": {
+        "enabled": true
+      },
+      "level": "7f1caba36b797450",
+      "hidden": false
+    },
+    {
+      "_id": "72b4307e33a84094",
+      "name": "Aniess",
+      "actorId": "0fc1964d35dd8e5d",
+      "actorLink": true,
+      "x": 1973,
+      "y": 1462,
+      "width": 1,
+      "height": 1,
+      "texture": {
+        "src": "icons/svg/mystery-man.svg"
+      },
+      "disposition": 1,
+      "bar1": {
+        "attribute": "attributes.hp"
+      },
+      "displayBars": 40,
+      "sight": {
+        "enabled": true
+      },
+      "level": "7f1caba36b797450",
+      "hidden": false
+    },
+    {
+      "_id": "5c74df6a5e560925",
+      "name": "Sarric",
+      "actorId": "0dcb71ada143e67a",
+      "actorLink": true,
+      "x": 2046,
+      "y": 1462,
+      "width": 1,
+      "height": 1,
+      "texture": {
+        "src": "icons/svg/mystery-man.svg"
+      },
+      "disposition": 1,
+      "bar1": {
+        "attribute": "attributes.hp"
+      },
+      "displayBars": 40,
+      "sight": {
+        "enabled": true
+      },
+      "level": "7f1caba36b797450",
+      "hidden": false
+    },
+    {
+      "_id": "fb9d0e397f470dee",
+      "name": "Jasper",
+      "actorId": "32fe8329bdea1d6e",
+      "actorLink": true,
+      "x": 2119,
+      "y": 1462,
+      "width": 1,
+      "height": 1,
+      "texture": {
+        "src": "icons/svg/mystery-man.svg"
+      },
+      "disposition": 1,
+      "bar1": {
+        "attribute": "attributes.hp"
+      },
+      "displayBars": 40,
+      "sight": {
+        "enabled": true
+      },
+      "level": "7f1caba36b797450",
+      "hidden": false
+    },
+    {
+      "_id": "b48415ccc71e2eb1",
+      "name": "Pax Verdant",
+      "actorId": "3ca7613d5a7552e8",
+      "actorLink": true,
+      "x": 1900,
+      "y": 1534,
+      "width": 1,
+      "height": 1,
+      "texture": {
+        "src": "nila/characters/portraits/pax-verdant.png"
+      },
+      "disposition": 1,
+      "bar1": {
+        "attribute": "attributes.hp"
+      },
+      "displayBars": 40,
+      "sight": {
+        "enabled": true
+      },
+      "level": "7f1caba36b797450",
+      "hidden": false
+    },
+    {
+      "_id": "dcc0938e8e378564",
+      "name": "Peach Boy",
+      "actorId": "53dd6a0b4ac78649",
+      "actorLink": true,
+      "x": 1973,
+      "y": 1534,
+      "width": 1,
+      "height": 1,
+      "texture": {
+        "src": "icons/svg/mystery-man.svg"
+      },
+      "disposition": 1,
+      "bar1": {
+        "attribute": "attributes.hp"
+      },
+      "displayBars": 40,
+      "sight": {
+        "enabled": true
+      },
+      "level": "7f1caba36b797450",
+      "hidden": false
+    },
+    {
+      "_id": "1f69d431cf798d54",
+      "name": "Batrick",
+      "actorId": "93cbb71d178b3f2b",
+      "actorLink": false,
+      "x": 2064,
+      "y": 1553,
+      "width": 0.5,
+      "height": 0.5,
+      "texture": {
+        "src": "icons/svg/mystery-man.svg"
+      },
+      "disposition": 1,
+      "bar1": {
+        "attribute": "attributes.hp"
+      },
+      "displayBars": 40,
+      "sight": {
+        "enabled": true
+      },
+      "level": "7f1caba36b797450",
+      "hidden": false
+    },
+    {
+      "_id": "c4ad1f6f2e74aadc",
+      "name": "Jasper's owl",
+      "actorId": "928ebef1e3e2cea7",
+      "actorLink": false,
+      "x": 2137,
+      "y": 1553,
+      "width": 0.5,
+      "height": 0.5,
+      "texture": {
+        "src": "icons/svg/mystery-man.svg"
+      },
+      "disposition": 1,
+      "bar1": {
+        "attribute": "attributes.hp"
+      },
+      "displayBars": 40,
+      "sight": {
+        "enabled": true
+      },
+      "level": "7f1caba36b797450",
+      "hidden": false
+    },
+    {
+      "_id": "42ee1bf562e8d556",
+      "name": "Captain Cassia Roan",
+      "actorId": "423fe70088d2a0de",
+      "actorLink": false,
+      "x": 1900,
+      "y": 1608,
+      "width": 1,
+      "height": 1,
+      "texture": {
+        "src": "icons/svg/mystery-man.svg"
+      },
+      "disposition": 1,
+      "bar1": {
+        "attribute": "attributes.hp"
+      },
+      "displayBars": 40,
+      "sight": {
+        "enabled": true
+      },
+      "level": "7f1caba36b797450",
+      "hidden": false
+    },
+    {
+      "_id": "b0d91348686b7309",
+      "name": "Halvard Stone",
+      "actorId": "fd186937de02ee7b",
+      "actorLink": false,
+      "x": 1973,
+      "y": 1608,
+      "width": 1,
+      "height": 1,
+      "texture": {
+        "src": "icons/svg/mystery-man.svg"
+      },
+      "disposition": 1,
+      "bar1": {
+        "attribute": "attributes.hp"
+      },
+      "displayBars": 40,
+      "sight": {
+        "enabled": true
+      },
+      "level": "7f1caba36b797450",
+      "hidden": false
+    },
+    {
+      "_id": "4fadc9f3fa3862ab",
+      "name": "Nuru",
+      "actorId": "8ac52fe48b36bdb1",
+      "actorLink": false,
+      "x": 2046,
+      "y": 1608,
+      "width": 1,
+      "height": 1,
+      "texture": {
+        "src": "icons/svg/mystery-man.svg"
+      },
+      "disposition": 1,
+      "bar1": {
+        "attribute": "attributes.hp"
+      },
+      "displayBars": 40,
+      "sight": {
+        "enabled": true
+      },
+      "level": "7f1caba36b797450",
+      "hidden": false
+    },
+    {
+      "_id": "002965688b047edc",
+      "name": "Corvin Lark",
+      "actorId": "9bdce9c330c612b3",
+      "actorLink": false,
+      "x": 2119,
+      "y": 1608,
+      "width": 1,
+      "height": 1,
+      "texture": {
+        "src": "icons/svg/mystery-man.svg"
+      },
+      "disposition": 1,
+      "bar1": {
+        "attribute": "attributes.hp"
+      },
+      "displayBars": 40,
+      "sight": {
+        "enabled": true
+      },
+      "level": "7f1caba36b797450",
+      "hidden": false
+    },
+    {
+      "_id": "bcc3943dcebe92cf",
+      "name": "Great hound 1",
+      "actorId": "4ac8e4499c9d3cbe",
+      "actorLink": false,
+      "x": 3287,
+      "y": 1498,
+      "width": 2,
+      "height": 2,
+      "texture": {
+        "src": "icons/svg/mystery-man.svg"
+      },
+      "disposition": -1,
+      "bar1": {
+        "attribute": "attributes.hp"
+      },
+      "displayBars": 40,
+      "sight": {
+        "enabled": false
+      },
+      "level": "7f1caba36b797450",
+      "hidden": false
+    },
+    {
+      "_id": "d711755eb0e27727",
+      "name": "Grove satyr 1",
+      "actorId": "e5a9b00c6b01c05f",
+      "actorLink": false,
+      "x": 3324,
+      "y": 1534,
+      "width": 1,
+      "height": 1,
+      "texture": {
+        "src": "icons/svg/mystery-man.svg"
+      },
+      "disposition": -1,
+      "bar1": {
+        "attribute": "attributes.hp"
+      },
+      "displayBars": 40,
+      "sight": {
+        "enabled": false
+      },
+      "level": "7f1caba36b797450",
+      "hidden": false
+    },
+    {
+      "_id": "d4d56da5ac7551c9",
+      "name": "Great hound 2",
+      "actorId": "4ac8e4499c9d3cbe",
+      "actorLink": false,
+      "x": 2902,
+      "y": 2427,
+      "width": 2,
+      "height": 2,
+      "texture": {
+        "src": "icons/svg/mystery-man.svg"
+      },
+      "disposition": -1,
+      "bar1": {
+        "attribute": "attributes.hp"
+      },
+      "displayBars": 40,
+      "sight": {
+        "enabled": false
+      },
+      "level": "7f1caba36b797450",
+      "hidden": false
+    },
+    {
+      "_id": "3293330b98aa8097",
+      "name": "Grove satyr 2",
+      "actorId": "e5a9b00c6b01c05f",
+      "actorLink": false,
+      "x": 2939,
+      "y": 2464,
+      "width": 1,
+      "height": 1,
+      "texture": {
+        "src": "icons/svg/mystery-man.svg"
+      },
+      "disposition": -1,
+      "bar1": {
+        "attribute": "attributes.hp"
+      },
+      "displayBars": 40,
+      "sight": {
+        "enabled": false
+      },
+      "level": "7f1caba36b797450",
+      "hidden": false
+    },
+    {
+      "_id": "0058ebe55c871708",
+      "name": "Great hound 3",
+      "actorId": "4ac8e4499c9d3cbe",
+      "actorLink": false,
+      "x": 1973,
+      "y": 2812,
+      "width": 2,
+      "height": 2,
+      "texture": {
+        "src": "icons/svg/mystery-man.svg"
+      },
+      "disposition": -1,
+      "bar1": {
+        "attribute": "attributes.hp"
+      },
+      "displayBars": 40,
+      "sight": {
+        "enabled": false
+      },
+      "level": "7f1caba36b797450",
+      "hidden": false
+    },
+    {
+      "_id": "ed8abdc03e6d06ab",
+      "name": "Grove satyr 3",
+      "actorId": "e5a9b00c6b01c05f",
+      "actorLink": false,
+      "x": 2010,
+      "y": 2848,
+      "width": 1,
+      "height": 1,
+      "texture": {
+        "src": "icons/svg/mystery-man.svg"
+      },
+      "disposition": -1,
+      "bar1": {
+        "attribute": "attributes.hp"
+      },
+      "displayBars": 40,
+      "sight": {
+        "enabled": false
+      },
+      "level": "7f1caba36b797450",
+      "hidden": false
+    },
+    {
+      "_id": "a760313d79cd3016",
+      "name": "Great hound 4",
+      "actorId": "4ac8e4499c9d3cbe",
+      "actorLink": false,
+      "x": 1044,
+      "y": 2427,
+      "width": 2,
+      "height": 2,
+      "texture": {
+        "src": "icons/svg/mystery-man.svg"
+      },
+      "disposition": -1,
+      "bar1": {
+        "attribute": "attributes.hp"
+      },
+      "displayBars": 40,
+      "sight": {
+        "enabled": false
+      },
+      "level": "7f1caba36b797450",
+      "hidden": false
+    },
+    {
+      "_id": "7d74aef93cb66409",
+      "name": "Grove satyr 4",
+      "actorId": "e5a9b00c6b01c05f",
+      "actorLink": false,
+      "x": 1080,
+      "y": 2464,
+      "width": 1,
+      "height": 1,
+      "texture": {
+        "src": "icons/svg/mystery-man.svg"
+      },
+      "disposition": -1,
+      "bar1": {
+        "attribute": "attributes.hp"
+      },
+      "displayBars": 40,
+      "sight": {
+        "enabled": false
+      },
+      "level": "7f1caba36b797450",
+      "hidden": false
+    },
+    {
+      "_id": "d4d943e048d6efcd",
+      "name": "Great hound 5",
+      "actorId": "4ac8e4499c9d3cbe",
+      "actorLink": false,
+      "x": 659,
+      "y": 1498,
+      "width": 2,
+      "height": 2,
+      "texture": {
+        "src": "icons/svg/mystery-man.svg"
+      },
+      "disposition": -1,
+      "bar1": {
+        "attribute": "attributes.hp"
+      },
+      "displayBars": 40,
+      "sight": {
+        "enabled": false
+      },
+      "level": "7f1caba36b797450",
+      "hidden": false
+    },
+    {
+      "_id": "f06d3abbb37c22bc",
+      "name": "Grove satyr 5",
+      "actorId": "e5a9b00c6b01c05f",
+      "actorLink": false,
+      "x": 696,
+      "y": 1535,
+      "width": 1,
+      "height": 1,
+      "texture": {
+        "src": "icons/svg/mystery-man.svg"
+      },
+      "disposition": -1,
+      "bar1": {
+        "attribute": "attributes.hp"
+      },
+      "displayBars": 40,
+      "sight": {
+        "enabled": false
+      },
+      "level": "7f1caba36b797450",
+      "hidden": false
+    },
+    {
+      "_id": "0d61a96bac9272c7",
+      "name": "Great hound 6",
+      "actorId": "4ac8e4499c9d3cbe",
+      "actorLink": false,
+      "x": 1044,
+      "y": 569,
+      "width": 2,
+      "height": 2,
+      "texture": {
+        "src": "icons/svg/mystery-man.svg"
+      },
+      "disposition": -1,
+      "bar1": {
+        "attribute": "attributes.hp"
+      },
+      "displayBars": 40,
+      "sight": {
+        "enabled": false
+      },
+      "level": "7f1caba36b797450",
+      "hidden": false
+    },
+    {
+      "_id": "cd43a8252d78bb6b",
+      "name": "Grove satyr 6",
+      "actorId": "e5a9b00c6b01c05f",
+      "actorLink": false,
+      "x": 1080,
+      "y": 605,
+      "width": 1,
+      "height": 1,
+      "texture": {
+        "src": "icons/svg/mystery-man.svg"
+      },
+      "disposition": -1,
+      "bar1": {
+        "attribute": "attributes.hp"
+      },
+      "displayBars": 40,
+      "sight": {
+        "enabled": false
+      },
+      "level": "7f1caba36b797450",
+      "hidden": false
+    },
+    {
+      "_id": "34039c8110f39b4f",
+      "name": "Great hound 7",
+      "actorId": "4ac8e4499c9d3cbe",
+      "actorLink": false,
+      "x": 1973,
+      "y": 184,
+      "width": 2,
+      "height": 2,
+      "texture": {
+        "src": "icons/svg/mystery-man.svg"
+      },
+      "disposition": -1,
+      "bar1": {
+        "attribute": "attributes.hp"
+      },
+      "displayBars": 40,
+      "sight": {
+        "enabled": false
+      },
+      "level": "7f1caba36b797450",
+      "hidden": false
+    },
+    {
+      "_id": "6bf3b3cf2da397b3",
+      "name": "Grove satyr 7",
+      "actorId": "e5a9b00c6b01c05f",
+      "actorLink": false,
+      "x": 2009,
+      "y": 220,
+      "width": 1,
+      "height": 1,
+      "texture": {
+        "src": "icons/svg/mystery-man.svg"
+      },
+      "disposition": -1,
+      "bar1": {
+        "attribute": "attributes.hp"
+      },
+      "displayBars": 40,
+      "sight": {
+        "enabled": false
+      },
+      "level": "7f1caba36b797450",
+      "hidden": false
+    },
+    {
+      "_id": "7e4bd4cb94f9f30a",
+      "name": "Great hound 8",
+      "actorId": "4ac8e4499c9d3cbe",
+      "actorLink": false,
+      "x": 2902,
+      "y": 569,
+      "width": 2,
+      "height": 2,
+      "texture": {
+        "src": "icons/svg/mystery-man.svg"
+      },
+      "disposition": -1,
+      "bar1": {
+        "attribute": "attributes.hp"
+      },
+      "displayBars": 40,
+      "sight": {
+        "enabled": false
+      },
+      "level": "7f1caba36b797450",
+      "hidden": false
+    },
+    {
+      "_id": "2a188582fbfdb5ca",
+      "name": "Grove satyr 8",
+      "actorId": "e5a9b00c6b01c05f",
+      "actorLink": false,
+      "x": 2939,
+      "y": 605,
+      "width": 1,
+      "height": 1,
+      "texture": {
+        "src": "icons/svg/mystery-man.svg"
+      },
+      "disposition": -1,
+      "bar1": {
+        "attribute": "attributes.hp"
+      },
+      "displayBars": 40,
+      "sight": {
+        "enabled": false
+      },
+      "level": "7f1caba36b797450",
+      "hidden": false
+    }
+  ],
+  "flags": {
+    "nila-pilot": {
+      "source": "maps/Hunt_Battlefield_I.webp",
+      "gridDrawn": false,
+      "gridIsEstimate": true,
+      "fight": "satyrs",
+      "note": "The driest of the set and the most open grass. Padding 0.5 gives 35 ft of off-image ground on each side for the riders' ring."
+    }
+  }
+}

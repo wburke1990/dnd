@@ -1,0 +1,46 @@
+{
+  "_id": "53dd6a0b4ac78649",
+  "_key": "!actors!53dd6a0b4ac78649",
+  "name": "Peach Boy",
+  "type": "character",
+  "img": "icons/svg/mystery-man.svg",
+  "system": {
+    "attributes": {
+      "movement": {
+        "units": "ft",
+        "speeds": {}
+      }
+    },
+    "traits": {
+      "size": "med"
+    },
+    "abilities": {}
+  },
+  "items": [],
+  "prototypeToken": {
+    "name": "Peach Boy",
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "icons/svg/mystery-man.svg"
+    },
+    "disposition": 1,
+    "actorLink": true,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "displayBars": 40,
+    "sight": {
+      "enabled": true
+    }
+  },
+  "flags": {
+    "nila-pilot": {
+      "source": "characters/peach-boy.md",
+      "notes": [
+        "Player: David. Class: Sorcerer (Wild Magic). Level 4."
+      ],
+      "group": "party"
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "_id": "3d6685637d9767e4",
+  "_key": "!scenes!3d6685637d9767e4",
+  "name": "Hunt: campground II",
+  "width": 2048,
+  "height": 1536,
+  "padding": 0.25,
+  "backgroundColor": "#55602f",
+  "grid": {
+    "type": 1,
+    "size": 73,
+    "distance": 5,
+    "units": "ft"
+  },
+  "tokenVision": false,
+  "fog": {
+    "mode": 0
+  },
+  "environment": {
+    "globalLight": {
+      "enabled": true
+    },
+    "darknessLevel": 0
+  },
+  "levels": [
+    {
+      "_id": "713dcb228e6c11ed",
+      "name": "Ground",
+      "elevation": {
+        "bottom": 0,
+        "top": 20
+      },
+      "background": {
+        "src": "nila/maps/Hunt_Campground_II.webp"
+      }
+    }
+  ],
+  "initialLevel": "713dcb228e6c11ed",
+  "tokens": [],
+  "flags": {
+    "nila-pilot": {
+      "source": "maps/Hunt_Campground_II.webp",
+      "gridDrawn": true,
+      "gridIsEstimate": false,
+      "fight": "camp",
+      "note": ""
+    }
+  }
+}

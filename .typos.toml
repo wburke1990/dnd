@@ -113,6 +113,8 @@ extend-exclude = [
     # Test fixtures contain the literal OneWorld "_OW_aBaG_..." prefix,
     # which typos parses as a/Ba/G and flags Ba as a typo of By/Be.
     "**/scripts/tests/test_import_ow_map.py",
+    # Generated VTT import data: random hex document ids (e.g. "...602dbe").
+    "**/scripts/vtt/*/out/**",
     "campaign/*.db",
     "*.db",
 ]

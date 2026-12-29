@@ -1,0 +1,476 @@
+{
+  "format": "nila-foundry-pilot/1",
+  "foundry": "14.371",
+  "dnd5e": "6.1.2",
+  "actors": [
+    {
+      "name": "Grove satyr",
+      "_id": "e5a9b00c6b01c05f",
+      "type": "npc"
+    },
+    {
+      "name": "Great hound",
+      "_id": "4ac8e4499c9d3cbe",
+      "type": "npc"
+    },
+    {
+      "name": "Maalm hunter",
+      "_id": "6613656162573670",
+      "type": "npc"
+    },
+    {
+      "name": "Blackacre",
+      "_id": "78ae28dbc2ec64f4",
+      "type": "character"
+    },
+    {
+      "name": "Aniess",
+      "_id": "0fc1964d35dd8e5d",
+      "type": "character"
+    },
+    {
+      "name": "Sarric",
+      "_id": "0dcb71ada143e67a",
+      "type": "character"
+    },
+    {
+      "name": "Jasper",
+      "_id": "32fe8329bdea1d6e",
+      "type": "character"
+    },
+    {
+      "name": "Pax Verdant",
+      "_id": "3ca7613d5a7552e8",
+      "type": "character"
+    },
+    {
+      "name": "Peach Boy",
+      "_id": "53dd6a0b4ac78649",
+      "type": "character"
+    },
+    {
+      "name": "Batrick",
+      "_id": "93cbb71d178b3f2b",
+      "type": "npc"
+    },
+    {
+      "name": "Jasper's owl",
+      "_id": "928ebef1e3e2cea7",
+      "type": "npc"
+    },
+    {
+      "name": "Jubjub",
+      "_id": "12b894697db59e99",
+      "type": "npc"
+    },
+    {
+      "name": "New Boat",
+      "_id": "d74814f6488daaeb",
+      "type": "npc"
+    },
+    {
+      "name": "Ivan",
+      "_id": "12aa7c1a4ee284b2",
+      "type": "npc"
+    },
+    {
+      "name": "Vespera",
+      "_id": "df72ee2e27ae3035",
+      "type": "npc"
+    },
+    {
+      "name": "Gretzky",
+      "_id": "abcedd57449ab8d0",
+      "type": "npc"
+    },
+    {
+      "name": "Captain Cassia Roan",
+      "_id": "423fe70088d2a0de",
+      "type": "npc"
+    },
+    {
+      "name": "Halvard Stone",
+      "_id": "fd186937de02ee7b",
+      "type": "npc"
+    },
+    {
+      "name": "Nuru",
+      "_id": "8ac52fe48b36bdb1",
+      "type": "npc"
+    },
+    {
+      "name": "Corvin Lark",
+      "_id": "9bdce9c330c612b3",
+      "type": "npc"
+    }
+  ],
+  "scenes": [
+    {
+      "name": "Hunt: grass and woods (dry)",
+      "_id": "46fec3967cfc1593",
+      "grid": {
+        "type": 1,
+        "size": 73,
+        "distance": 5,
+        "units": "ft"
+      },
+      "source": "maps/Hunt_Battlefield_I.webp",
+      "gridDrawn": false,
+      "gridIsEstimate": true,
+      "fight": "satyrs",
+      "note": "The driest of the set and the most open grass. Padding 0.5 gives 35 ft of off-image ground on each side for the riders' ring."
+    },
+    {
+      "name": "Hunt: grass and woods (flooded east)",
+      "_id": "445bcf6cf51b5434",
+      "grid": {
+        "type": 1,
+        "size": 73,
+        "distance": 5,
+        "units": "ft"
+      },
+      "source": "maps/Hunt_Battlefield_II.webp",
+      "gridDrawn": false,
+      "gridIsEstimate": true,
+      "fight": "mounted-hunters",
+      "note": ""
+    },
+    {
+      "name": "Hunt: river crossing",
+      "_id": "69867695bd76e81d",
+      "grid": {
+        "type": 1,
+        "size": 73,
+        "distance": 5,
+        "units": "ft"
+      },
+      "source": "maps/Hunt_Battlefield_III.webp",
+      "gridDrawn": false,
+      "gridIsEstimate": true,
+      "fight": "ford",
+      "note": "A single river across the map; fits the ford run sheet (played in sessions 18-19)."
+    },
+    {
+      "name": "Hunt: grass and woods (flooded)",
+      "_id": "10dda69901f732e5",
+      "grid": {
+        "type": 1,
+        "size": 73,
+        "distance": 5,
+        "units": "ft"
+      },
+      "source": "maps/Hunt_Battlefield_IV.webp",
+      "gridDrawn": false,
+      "gridIsEstimate": true,
+      "fight": "",
+      "note": ""
+    },
+    {
+      "name": "Hunt: campground",
+      "_id": "f0e0dcb0fa107313",
+      "grid": {
+        "type": 1,
+        "size": 73,
+        "distance": 5,
+        "units": "ft"
+      },
+      "source": "maps/Hunt_Campground_I.webp",
+      "gridDrawn": true,
+      "gridIsEstimate": false,
+      "fight": "camp",
+      "note": ""
+    },
+    {
+      "name": "Hunt: campground II",
+      "_id": "3d6685637d9767e4",
+      "grid": {
+        "type": 1,
+        "size": 73,
+        "distance": 5,
+        "units": "ft"
+      },
+      "source": "maps/Hunt_Campground_II.webp",
+      "gridDrawn": true,
+      "gridIsEstimate": false,
+      "fight": "camp",
+      "note": ""
+    },
+    {
+      "name": "Hunt battlemap I (flooded, jpg)",
+      "_id": "99867e5c96fad54d",
+      "grid": {
+        "type": 1,
+        "size": 73,
+        "distance": 5,
+        "units": "ft"
+      },
+      "source": "maps/The_Hunt_Battlemap_I.jpg",
+      "gridDrawn": false,
+      "gridIsEstimate": true,
+      "fight": "",
+      "note": "Looks the same as Hunt_Battlefield_IV, saved as jpg."
+    },
+    {
+      "name": "Hunt battlemap II (campground, jpg)",
+      "_id": "c6e18c2fce9dd0ff",
+      "grid": {
+        "type": 1,
+        "size": 73,
+        "distance": 5,
+        "units": "ft"
+      },
+      "source": "maps/The_Hunt_Battlemap_II.jpg",
+      "gridDrawn": true,
+      "gridIsEstimate": false,
+      "fight": "camp",
+      "note": "Looks the same as the campground maps, saved as jpg."
+    },
+    {
+      "name": "The hunt: overview",
+      "_id": "b8dd3f0b614de46c",
+      "grid": {
+        "type": 0,
+        "size": 100,
+        "distance": 5,
+        "units": "ft"
+      },
+      "source": "maps/the_hunt_map.png",
+      "gridDrawn": false,
+      "gridIsEstimate": false,
+      "fight": "",
+      "note": "A 437 x 448 overview of the preserve with a faint grid; gridless, not a battle map."
+    }
+  ],
+  "copyFiles": [
+    {
+      "from": "maps/Hunt_Battlefield_I.webp",
+      "to": "nila/maps/Hunt_Battlefield_I.webp"
+    },
+    {
+      "from": "maps/Hunt_Battlefield_II.webp",
+      "to": "nila/maps/Hunt_Battlefield_II.webp"
+    },
+    {
+      "from": "maps/Hunt_Battlefield_III.webp",
+      "to": "nila/maps/Hunt_Battlefield_III.webp"
+    },
+    {
+      "from": "maps/Hunt_Battlefield_IV.webp",
+      "to": "nila/maps/Hunt_Battlefield_IV.webp"
+    },
+    {
+      "from": "maps/Hunt_Campground_I.webp",
+      "to": "nila/maps/Hunt_Campground_I.webp"
+    },
+    {
+      "from": "maps/Hunt_Campground_II.webp",
+      "to": "nila/maps/Hunt_Campground_II.webp"
+    },
+    {
+      "from": "maps/The_Hunt_Battlemap_I.jpg",
+      "to": "nila/maps/The_Hunt_Battlemap_I.jpg"
+    },
+    {
+      "from": "maps/The_Hunt_Battlemap_II.jpg",
+      "to": "nila/maps/The_Hunt_Battlemap_II.jpg"
+    },
+    {
+      "from": "maps/the_hunt_map.png",
+      "to": "nila/maps/the_hunt_map.png"
+    },
+    {
+      "from": "characters/portraits/pax-verdant.png",
+      "to": "nila/characters/portraits/pax-verdant.png"
+    }
+  ],
+  "missing": [
+    {
+      "what": "token image",
+      "who": "Blackacre (Sam)"
+    },
+    {
+      "what": "HP",
+      "who": "Blackacre (Sam)"
+    },
+    {
+      "what": "AC",
+      "who": "Blackacre (Sam)"
+    },
+    {
+      "what": "initiative modifier",
+      "who": "Blackacre (Sam)"
+    },
+    {
+      "what": "speed",
+      "who": "Blackacre (Sam)"
+    },
+    {
+      "what": "ability scores",
+      "who": "Blackacre (Sam)"
+    },
+    {
+      "what": "attacks",
+      "who": "Blackacre (Sam)"
+    },
+    {
+      "what": "token image",
+      "who": "Aniess (Greg)"
+    },
+    {
+      "what": "HP",
+      "who": "Aniess (Greg)"
+    },
+    {
+      "what": "AC",
+      "who": "Aniess (Greg)"
+    },
+    {
+      "what": "initiative modifier",
+      "who": "Aniess (Greg)"
+    },
+    {
+      "what": "speed",
+      "who": "Aniess (Greg)"
+    },
+    {
+      "what": "ability scores",
+      "who": "Aniess (Greg)"
+    },
+    {
+      "what": "attacks",
+      "who": "Aniess (Greg)"
+    },
+    {
+      "what": "token image",
+      "who": "Sarric (Jeremy)"
+    },
+    {
+      "what": "HP",
+      "who": "Sarric (Jeremy)"
+    },
+    {
+      "what": "AC",
+      "who": "Sarric (Jeremy)"
+    },
+    {
+      "what": "initiative modifier",
+      "who": "Sarric (Jeremy)"
+    },
+    {
+      "what": "speed",
+      "who": "Sarric (Jeremy)"
+    },
+    {
+      "what": "ability scores",
+      "who": "Sarric (Jeremy)"
+    },
+    {
+      "what": "attacks",
+      "who": "Sarric (Jeremy)"
+    },
+    {
+      "what": "token image",
+      "who": "Jasper (Doug)"
+    },
+    {
+      "what": "HP",
+      "who": "Jasper (Doug)"
+    },
+    {
+      "what": "AC",
+      "who": "Jasper (Doug)"
+    },
+    {
+      "what": "initiative modifier",
+      "who": "Jasper (Doug)"
+    },
+    {
+      "what": "speed",
+      "who": "Jasper (Doug)"
+    },
+    {
+      "what": "ability scores",
+      "who": "Jasper (Doug)"
+    },
+    {
+      "what": "attacks",
+      "who": "Jasper (Doug)"
+    },
+    {
+      "what": "HP",
+      "who": "Pax Verdant (Andrew)"
+    },
+    {
+      "what": "AC",
+      "who": "Pax Verdant (Andrew)"
+    },
+    {
+      "what": "initiative modifier",
+      "who": "Pax Verdant (Andrew)"
+    },
+    {
+      "what": "speed",
+      "who": "Pax Verdant (Andrew)"
+    },
+    {
+      "what": "ability scores",
+      "who": "Pax Verdant (Andrew)"
+    },
+    {
+      "what": "attacks",
+      "who": "Pax Verdant (Andrew)"
+    },
+    {
+      "what": "token image",
+      "who": "Peach Boy (David)"
+    },
+    {
+      "what": "HP",
+      "who": "Peach Boy (David)"
+    },
+    {
+      "what": "AC",
+      "who": "Peach Boy (David)"
+    },
+    {
+      "what": "initiative modifier",
+      "who": "Peach Boy (David)"
+    },
+    {
+      "what": "speed",
+      "who": "Peach Boy (David)"
+    },
+    {
+      "what": "ability scores",
+      "who": "Peach Boy (David)"
+    },
+    {
+      "what": "attacks",
+      "who": "Peach Boy (David)"
+    },
+    {
+      "what": "AC, HP, attacks",
+      "who": "Batrick (quasit; run from the books)"
+    },
+    {
+      "what": "what it is, and its stats",
+      "who": "Jasper's owl (session 19)"
+    },
+    {
+      "what": "ability scores",
+      "who": "Captain Cassia Roan (the Second Hand)"
+    },
+    {
+      "what": "ability scores",
+      "who": "Halvard Stone (the Second Hand)"
+    },
+    {
+      "what": "ability scores",
+      "who": "Nuru (the Second Hand)"
+    },
+    {
+      "what": "ability scores",
+      "who": "Corvin Lark (the Second Hand)"
+    }
+  ]
+}

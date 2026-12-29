@@ -1,0 +1,46 @@
+{
+  "_id": "78ae28dbc2ec64f4",
+  "_key": "!actors!78ae28dbc2ec64f4",
+  "name": "Blackacre",
+  "type": "character",
+  "img": "icons/svg/mystery-man.svg",
+  "system": {
+    "attributes": {
+      "movement": {
+        "units": "ft",
+        "speeds": {}
+      }
+    },
+    "traits": {
+      "size": "med"
+    },
+    "abilities": {}
+  },
+  "items": [],
+  "prototypeToken": {
+    "name": "Blackacre",
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "icons/svg/mystery-man.svg"
+    },
+    "disposition": 1,
+    "actorLink": true,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "displayBars": 40,
+    "sight": {
+      "enabled": true
+    }
+  },
+  "flags": {
+    "nila-pilot": {
+      "source": "characters/blackacre.md",
+      "notes": [
+        "Player: Sam. Class: Druid. Level 4."
+      ],
+      "group": "party"
+    }
+  }
+}

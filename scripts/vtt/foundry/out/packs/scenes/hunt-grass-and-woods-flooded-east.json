@@ -1,0 +1,372 @@
+{
+  "_id": "445bcf6cf51b5434",
+  "_key": "!scenes!445bcf6cf51b5434",
+  "name": "Hunt: grass and woods (flooded east)",
+  "width": 2048,
+  "height": 1536,
+  "padding": 0.5,
+  "backgroundColor": "#55602f",
+  "grid": {
+    "type": 1,
+    "size": 73,
+    "distance": 5,
+    "units": "ft"
+  },
+  "tokenVision": false,
+  "fog": {
+    "mode": 0
+  },
+  "environment": {
+    "globalLight": {
+      "enabled": true
+    },
+    "darknessLevel": 0
+  },
+  "levels": [
+    {
+      "_id": "cd5efbab9fd53b3c",
+      "name": "Ground",
+      "elevation": {
+        "bottom": 0,
+        "top": 20
+      },
+      "background": {
+        "src": "nila/maps/Hunt_Battlefield_II.webp"
+      }
+    }
+  ],
+  "initialLevel": "cd5efbab9fd53b3c",
+  "tokens": [
+    {
+      "_id": "3d0653ada3bd03ab",
+      "name": "Blackacre",
+      "actorId": "78ae28dbc2ec64f4",
+      "actorLink": true,
+      "x": 1900,
+      "y": 1462,
+      "width": 1,
+      "height": 1,
+      "texture": {
+        "src": "icons/svg/mystery-man.svg"
+      },
+      "disposition": 1,
+      "bar1": {
+        "attribute": "attributes.hp"
+      },
+      "displayBars": 40,
+      "sight": {
+        "enabled": true
+      },
+      "level": "cd5efbab9fd53b3c",
+      "hidden": false
+    },
+    {
+      "_id": "72b4307e33a84094",
+      "name": "Aniess",
+      "actorId": "0fc1964d35dd8e5d",
+      "actorLink": true,
+      "x": 1973,
+      "y": 1462,
+      "width": 1,
+      "height": 1,
+      "texture": {
+        "src": "icons/svg/mystery-man.svg"
+      },
+      "disposition": 1,
+      "bar1": {
+        "attribute": "attributes.hp"
+      },
+      "displayBars": 40,
+      "sight": {
+        "enabled": true
+      },
+      "level": "cd5efbab9fd53b3c",
+      "hidden": false
+    },
+    {
+      "_id": "5c74df6a5e560925",
+      "name": "Sarric",
+      "actorId": "0dcb71ada143e67a",
+      "actorLink": true,
+      "x": 2046,
+      "y": 1462,
+      "width": 1,
+      "height": 1,
+      "texture": {
+        "src": "icons/svg/mystery-man.svg"
+      },
+      "disposition": 1,
+      "bar1": {
+        "attribute": "attributes.hp"
+      },
+      "displayBars": 40,
+      "sight": {
+        "enabled": true
+      },
+      "level": "cd5efbab9fd53b3c",
+      "hidden": false
+    },
+    {
+      "_id": "fb9d0e397f470dee",
+      "name": "Jasper",
+      "actorId": "32fe8329bdea1d6e",
+      "actorLink": true,
+      "x": 2119,
+      "y": 1462,
+      "width": 1,
+      "height": 1,
+      "texture": {
+        "src": "icons/svg/mystery-man.svg"
+      },
+      "disposition": 1,
+      "bar1": {
+        "attribute": "attributes.hp"
+      },
+      "displayBars": 40,
+      "sight": {
+        "enabled": true
+      },
+      "level": "cd5efbab9fd53b3c",
+      "hidden": false
+    },
+    {
+      "_id": "b48415ccc71e2eb1",
+      "name": "Pax Verdant",
+      "actorId": "3ca7613d5a7552e8",
+      "actorLink": true,
+      "x": 1900,
+      "y": 1534,
+      "width": 1,
+      "height": 1,
+      "texture": {
+        "src": "nila/characters/portraits/pax-verdant.png"
+      },
+      "disposition": 1,
+      "bar1": {
+        "attribute": "attributes.hp"
+      },
+      "displayBars": 40,
+      "sight": {
+        "enabled": true
+      },
+      "level": "cd5efbab9fd53b3c",
+      "hidden": false
+    },
+    {
+      "_id": "dcc0938e8e378564",
+      "name": "Peach Boy",
+      "actorId": "53dd6a0b4ac78649",
+      "actorLink": true,
+      "x": 1973,
+      "y": 1534,
+      "width": 1,
+      "height": 1,
+      "texture": {
+        "src": "icons/svg/mystery-man.svg"
+      },
+      "disposition": 1,
+      "bar1": {
+        "attribute": "attributes.hp"
+      },
+      "displayBars": 40,
+      "sight": {
+        "enabled": true
+      },
+      "level": "cd5efbab9fd53b3c",
+      "hidden": false
+    },
+    {
+      "_id": "bcc3943dcebe92cf",
+      "name": "Great hound 1",
+      "actorId": "4ac8e4499c9d3cbe",
+      "actorLink": false,
+      "x": 2995,
+      "y": 1498,
+      "width": 2,
+      "height": 2,
+      "texture": {
+        "src": "icons/svg/mystery-man.svg"
+      },
+      "disposition": -1,
+      "bar1": {
+        "attribute": "attributes.hp"
+      },
+      "displayBars": 40,
+      "sight": {
+        "enabled": false
+      },
+      "level": "cd5efbab9fd53b3c",
+      "hidden": false
+    },
+    {
+      "_id": "c1507e4e2d8621a5",
+      "name": "Maalm hunter 1",
+      "actorId": "6613656162573670",
+      "actorLink": false,
+      "x": 3032,
+      "y": 1534,
+      "width": 1,
+      "height": 1,
+      "texture": {
+        "src": "icons/svg/mystery-man.svg"
+      },
+      "disposition": -1,
+      "bar1": {
+        "attribute": "attributes.hp"
+      },
+      "displayBars": 40,
+      "sight": {
+        "enabled": false
+      },
+      "level": "cd5efbab9fd53b3c",
+      "hidden": false
+    },
+    {
+      "_id": "d4d56da5ac7551c9",
+      "name": "Great hound 2",
+      "actorId": "4ac8e4499c9d3cbe",
+      "actorLink": false,
+      "x": 1973,
+      "y": 2520,
+      "width": 2,
+      "height": 2,
+      "texture": {
+        "src": "icons/svg/mystery-man.svg"
+      },
+      "disposition": -1,
+      "bar1": {
+        "attribute": "attributes.hp"
+      },
+      "displayBars": 40,
+      "sight": {
+        "enabled": false
+      },
+      "level": "cd5efbab9fd53b3c",
+      "hidden": false
+    },
+    {
+      "_id": "93c89f5ba6ad6831",
+      "name": "Maalm hunter 2",
+      "actorId": "6613656162573670",
+      "actorLink": false,
+      "x": 2010,
+      "y": 2556,
+      "width": 1,
+      "height": 1,
+      "texture": {
+        "src": "icons/svg/mystery-man.svg"
+      },
+      "disposition": -1,
+      "bar1": {
+        "attribute": "attributes.hp"
+      },
+      "displayBars": 40,
+      "sight": {
+        "enabled": false
+      },
+      "level": "cd5efbab9fd53b3c",
+      "hidden": false
+    },
+    {
+      "_id": "0058ebe55c871708",
+      "name": "Great hound 3",
+      "actorId": "4ac8e4499c9d3cbe",
+      "actorLink": false,
+      "x": 951,
+      "y": 1498,
+      "width": 2,
+      "height": 2,
+      "texture": {
+        "src": "icons/svg/mystery-man.svg"
+      },
+      "disposition": -1,
+      "bar1": {
+        "attribute": "attributes.hp"
+      },
+      "displayBars": 40,
+      "sight": {
+        "enabled": false
+      },
+      "level": "cd5efbab9fd53b3c",
+      "hidden": false
+    },
+    {
+      "_id": "0ef2114151db3d81",
+      "name": "Maalm hunter 3",
+      "actorId": "6613656162573670",
+      "actorLink": false,
+      "x": 988,
+      "y": 1535,
+      "width": 1,
+      "height": 1,
+      "texture": {
+        "src": "icons/svg/mystery-man.svg"
+      },
+      "disposition": -1,
+      "bar1": {
+        "attribute": "attributes.hp"
+      },
+      "displayBars": 40,
+      "sight": {
+        "enabled": false
+      },
+      "level": "cd5efbab9fd53b3c",
+      "hidden": false
+    },
+    {
+      "_id": "a760313d79cd3016",
+      "name": "Great hound 4",
+      "actorId": "4ac8e4499c9d3cbe",
+      "actorLink": false,
+      "x": 1973,
+      "y": 476,
+      "width": 2,
+      "height": 2,
+      "texture": {
+        "src": "icons/svg/mystery-man.svg"
+      },
+      "disposition": -1,
+      "bar1": {
+        "attribute": "attributes.hp"
+      },
+      "displayBars": 40,
+      "sight": {
+        "enabled": false
+      },
+      "level": "cd5efbab9fd53b3c",
+      "hidden": false
+    },
+    {
+      "_id": "664d7c7981ae9a05",
+      "name": "Maalm hunter 4",
+      "actorId": "6613656162573670",
+      "actorLink": false,
+      "x": 2009,
+      "y": 512,
+      "width": 1,
+      "height": 1,
+      "texture": {
+        "src": "icons/svg/mystery-man.svg"
+      },
+      "disposition": -1,
+      "bar1": {
+        "attribute": "attributes.hp"
+      },
+      "displayBars": 40,
+      "sight": {
+        "enabled": false
+      },
+      "level": "cd5efbab9fd53b3c",
+      "hidden": false
+    }
+  ],
+  "flags": {
+    "nila-pilot": {
+      "source": "maps/Hunt_Battlefield_II.webp",
+      "gridDrawn": false,
+      "gridIsEstimate": true,
+      "fight": "mounted-hunters",
+      "note": ""
+    }
+  }
+}

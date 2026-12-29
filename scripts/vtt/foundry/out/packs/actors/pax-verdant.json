@@ -1,0 +1,46 @@
+{
+  "_id": "3ca7613d5a7552e8",
+  "_key": "!actors!3ca7613d5a7552e8",
+  "name": "Pax Verdant",
+  "type": "character",
+  "img": "nila/characters/portraits/pax-verdant.png",
+  "system": {
+    "attributes": {
+      "movement": {
+        "units": "ft",
+        "speeds": {}
+      }
+    },
+    "traits": {
+      "size": "med"
+    },
+    "abilities": {}
+  },
+  "items": [],
+  "prototypeToken": {
+    "name": "Pax Verdant",
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "nila/characters/portraits/pax-verdant.png"
+    },
+    "disposition": 1,
+    "actorLink": true,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "displayBars": 40,
+    "sight": {
+      "enabled": true
+    }
+  },
+  "flags": {
+    "nila-pilot": {
+      "source": "characters/pax.md",
+      "notes": [
+        "Player: Andrew. Class: Monk. Level 4."
+      ],
+      "group": "party"
+    }
+  }
+}

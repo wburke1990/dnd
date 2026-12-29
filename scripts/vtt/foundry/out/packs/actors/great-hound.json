@@ -1,0 +1,112 @@
+{
+  "_id": "4ac8e4499c9d3cbe",
+  "_key": "!actors!4ac8e4499c9d3cbe",
+  "name": "Great hound",
+  "type": "npc",
+  "img": "icons/svg/mystery-man.svg",
+  "system": {
+    "attributes": {
+      "movement": {
+        "units": "ft",
+        "speeds": {
+          "walk": "60"
+        }
+      },
+      "hp": {
+        "value": 37,
+        "max": 37,
+        "temp": 0
+      },
+      "ac": {
+        "calc": "flat",
+        "flat": 14
+      }
+    },
+    "traits": {
+      "size": "lg"
+    },
+    "abilities": {},
+    "details": {
+      "cr": 1
+    }
+  },
+  "items": [
+    {
+      "_id": "d82602f1679cd545",
+      "name": "Bite",
+      "type": "weapon",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "type": {
+          "value": "natural"
+        },
+        "equipped": true,
+        "proficient": 1,
+        "description": {
+          "value": "<p>DC 13 Strength save or prone. Advantage when another hound or rider is within 5 ft of the target. Only once its rider is dead.</p>"
+        },
+        "damage": {
+          "base": {
+            "number": 2,
+            "denomination": 6,
+            "bonus": "3",
+            "types": [
+              "piercing"
+            ]
+          }
+        },
+        "range": {
+          "reach": 5,
+          "value": null,
+          "long": null,
+          "units": "ft"
+        },
+        "activities": {
+          "d5f01fb64f3585dc": {
+            "_id": "d5f01fb64f3585dc",
+            "type": "attack",
+            "attack": {
+              "bonus": "5",
+              "flat": true,
+              "type": {
+                "value": "melee",
+                "classification": "weapon"
+              }
+            },
+            "damage": {
+              "includeBase": true,
+              "parts": []
+            }
+          }
+        }
+      }
+    }
+  ],
+  "prototypeToken": {
+    "name": "Great hound",
+    "width": 2,
+    "height": 2,
+    "texture": {
+      "src": "icons/svg/mystery-man.svg"
+    },
+    "disposition": -1,
+    "actorLink": false,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "displayBars": 40,
+    "sight": {
+      "enabled": false
+    }
+  },
+  "flags": {
+    "nila-pilot": {
+      "source": "world/suartleheim-eet/brauron/encounters/the-satyrs-run-sheet.md; world/suartleheim-eet/brauron/encounters/the-game-preserve.md",
+      "notes": [
+        "While ridden it can only Dash, Disengage or Dodge, on its rider's turn.",
+        "No initiative modifier in the repo for a riderless hound."
+      ],
+      "group": "hounds"
+    }
+  }
+}

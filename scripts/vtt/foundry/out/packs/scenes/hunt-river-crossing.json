@@ -1,0 +1,49 @@
+{
+  "_id": "69867695bd76e81d",
+  "_key": "!scenes!69867695bd76e81d",
+  "name": "Hunt: river crossing",
+  "width": 2048,
+  "height": 1536,
+  "padding": 0.25,
+  "backgroundColor": "#55602f",
+  "grid": {
+    "type": 1,
+    "size": 73,
+    "distance": 5,
+    "units": "ft"
+  },
+  "tokenVision": false,
+  "fog": {
+    "mode": 0
+  },
+  "environment": {
+    "globalLight": {
+      "enabled": true
+    },
+    "darknessLevel": 0
+  },
+  "levels": [
+    {
+      "_id": "fe78c2d40030ea5a",
+      "name": "Ground",
+      "elevation": {
+        "bottom": 0,
+        "top": 20
+      },
+      "background": {
+        "src": "nila/maps/Hunt_Battlefield_III.webp"
+      }
+    }
+  ],
+  "initialLevel": "fe78c2d40030ea5a",
+  "tokens": [],
+  "flags": {
+    "nila-pilot": {
+      "source": "maps/Hunt_Battlefield_III.webp",
+      "gridDrawn": false,
+      "gridIsEstimate": true,
+      "fight": "ford",
+      "note": "A single river across the map; fits the ford run sheet (played in sessions 18-19)."
+    }
+  }
+}

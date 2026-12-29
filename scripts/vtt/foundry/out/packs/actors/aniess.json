@@ -1,0 +1,46 @@
+{
+  "_id": "0fc1964d35dd8e5d",
+  "_key": "!actors!0fc1964d35dd8e5d",
+  "name": "Aniess",
+  "type": "character",
+  "img": "icons/svg/mystery-man.svg",
+  "system": {
+    "attributes": {
+      "movement": {
+        "units": "ft",
+        "speeds": {}
+      }
+    },
+    "traits": {
+      "size": "med"
+    },
+    "abilities": {}
+  },
+  "items": [],
+  "prototypeToken": {
+    "name": "Aniess",
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "icons/svg/mystery-man.svg"
+    },
+    "disposition": 1,
+    "actorLink": true,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "displayBars": 40,
+    "sight": {
+      "enabled": true
+    }
+  },
+  "flags": {
+    "nila-pilot": {
+      "source": "characters/aniess.md",
+      "notes": [
+        "Player: Greg. Class: Rogue 1 / Cleric. Level 4."
+      ],
+      "group": "party"
+    }
+  }
+}

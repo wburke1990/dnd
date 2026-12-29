@@ -1,0 +1,49 @@
+{
+  "_id": "c6e18c2fce9dd0ff",
+  "_key": "!scenes!c6e18c2fce9dd0ff",
+  "name": "Hunt battlemap II (campground, jpg)",
+  "width": 2048,
+  "height": 1536,
+  "padding": 0.25,
+  "backgroundColor": "#55602f",
+  "grid": {
+    "type": 1,
+    "size": 73,
+    "distance": 5,
+    "units": "ft"
+  },
+  "tokenVision": false,
+  "fog": {
+    "mode": 0
+  },
+  "environment": {
+    "globalLight": {
+      "enabled": true
+    },
+    "darknessLevel": 0
+  },
+  "levels": [
+    {
+      "_id": "08b21c341803d93d",
+      "name": "Ground",
+      "elevation": {
+        "bottom": 0,
+        "top": 20
+      },
+      "background": {
+        "src": "nila/maps/The_Hunt_Battlemap_II.jpg"
+      }
+    }
+  ],
+  "initialLevel": "08b21c341803d93d",
+  "tokens": [],
+  "flags": {
+    "nila-pilot": {
+      "source": "maps/The_Hunt_Battlemap_II.jpg",
+      "gridDrawn": true,
+      "gridIsEstimate": false,
+      "fight": "camp",
+      "note": "Looks the same as the campground maps, saved as jpg."
+    }
+  }
+}

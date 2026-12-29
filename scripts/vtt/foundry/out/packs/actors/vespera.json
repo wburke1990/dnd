@@ -1,0 +1,111 @@
+{
+  "_id": "df72ee2e27ae3035",
+  "_key": "!actors!df72ee2e27ae3035",
+  "name": "Vespera",
+  "type": "npc",
+  "img": "icons/svg/mystery-man.svg",
+  "system": {
+    "attributes": {
+      "movement": {
+        "units": "ft",
+        "speeds": {
+          "walk": "60"
+        }
+      },
+      "hp": {
+        "value": 37,
+        "max": 37,
+        "temp": 0
+      },
+      "ac": {
+        "calc": "flat",
+        "flat": 14
+      }
+    },
+    "traits": {
+      "size": "lg"
+    },
+    "abilities": {},
+    "details": {
+      "cr": 0
+    }
+  },
+  "items": [
+    {
+      "_id": "3ea1e6dfb8d23a52",
+      "name": "Bite",
+      "type": "weapon",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "type": {
+          "value": "natural"
+        },
+        "equipped": true,
+        "proficient": 1,
+        "description": {
+          "value": "<p>DC 13 Strength save or prone. Advantage when another hound or rider is within 5 ft of the target. Only once its rider is dead.</p>"
+        },
+        "damage": {
+          "base": {
+            "number": 2,
+            "denomination": 6,
+            "bonus": "3",
+            "types": [
+              "piercing"
+            ]
+          }
+        },
+        "range": {
+          "reach": 5,
+          "value": null,
+          "long": null,
+          "units": "ft"
+        },
+        "activities": {
+          "3bf3f3d329ee243c": {
+            "_id": "3bf3f3d329ee243c",
+            "type": "attack",
+            "attack": {
+              "bonus": "5",
+              "flat": true,
+              "type": {
+                "value": "melee",
+                "classification": "weapon"
+              }
+            },
+            "damage": {
+              "includeBase": true,
+              "parts": []
+            }
+          }
+        }
+      }
+    }
+  ],
+  "prototypeToken": {
+    "name": "Vespera",
+    "width": 2,
+    "height": 2,
+    "texture": {
+      "src": "icons/svg/mystery-man.svg"
+    },
+    "disposition": 1,
+    "actorLink": false,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "displayBars": 40,
+    "sight": {
+      "enabled": true
+    }
+  },
+  "flags": {
+    "nila-pilot": {
+      "source": "sessions/session-17.md",
+      "notes": [
+        "Aniess's hound. Charmed by Sarric's Animal Friendship for 24 hours (session 17); the party left the hounds at the shrines (session 19)."
+      ],
+      "group": "party hounds"
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "_id": "928ebef1e3e2cea7",
+  "_key": "!actors!928ebef1e3e2cea7",
+  "name": "Jasper's owl",
+  "type": "npc",
+  "img": "icons/svg/mystery-man.svg",
+  "system": {
+    "attributes": {
+      "movement": {
+        "units": "ft",
+        "speeds": {}
+      }
+    },
+    "traits": {
+      "size": "tiny"
+    },
+    "abilities": {},
+    "details": {
+      "cr": 0
+    }
+  },
+  "items": [],
+  "prototypeToken": {
+    "name": "Jasper's owl",
+    "width": 0.5,
+    "height": 0.5,
+    "texture": {
+      "src": "icons/svg/mystery-man.svg"
+    },
+    "disposition": 1,
+    "actorLink": false,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "displayBars": 40,
+    "sight": {
+      "enabled": true
+    }
+  },
+  "flags": {
+    "nila-pilot": {
+      "source": "sessions/session-19.md",
+      "notes": [
+        "Session 19: 'Batrick and Jasper's owl cut down a ripe peach.' No other file mentions the owl. A quasit cannot take owl shape, so this is a second creature or a slip in the notes."
+      ],
+      "group": "familiars"
+    }
+  }
+}

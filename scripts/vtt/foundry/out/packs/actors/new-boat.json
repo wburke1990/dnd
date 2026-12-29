@@ -1,0 +1,111 @@
+{
+  "_id": "d74814f6488daaeb",
+  "_key": "!actors!d74814f6488daaeb",
+  "name": "New Boat",
+  "type": "npc",
+  "img": "icons/svg/mystery-man.svg",
+  "system": {
+    "attributes": {
+      "movement": {
+        "units": "ft",
+        "speeds": {
+          "walk": "60"
+        }
+      },
+      "hp": {
+        "value": 37,
+        "max": 37,
+        "temp": 0
+      },
+      "ac": {
+        "calc": "flat",
+        "flat": 14
+      }
+    },
+    "traits": {
+      "size": "lg"
+    },
+    "abilities": {},
+    "details": {
+      "cr": 0
+    }
+  },
+  "items": [
+    {
+      "_id": "07a6718aeadce166",
+      "name": "Bite",
+      "type": "weapon",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "type": {
+          "value": "natural"
+        },
+        "equipped": true,
+        "proficient": 1,
+        "description": {
+          "value": "<p>DC 13 Strength save or prone. Advantage when another hound or rider is within 5 ft of the target. Only once its rider is dead.</p>"
+        },
+        "damage": {
+          "base": {
+            "number": 2,
+            "denomination": 6,
+            "bonus": "3",
+            "types": [
+              "piercing"
+            ]
+          }
+        },
+        "range": {
+          "reach": 5,
+          "value": null,
+          "long": null,
+          "units": "ft"
+        },
+        "activities": {
+          "460dd53a48ac196c": {
+            "_id": "460dd53a48ac196c",
+            "type": "attack",
+            "attack": {
+              "bonus": "5",
+              "flat": true,
+              "type": {
+                "value": "melee",
+                "classification": "weapon"
+              }
+            },
+            "damage": {
+              "includeBase": true,
+              "parts": []
+            }
+          }
+        }
+      }
+    }
+  ],
+  "prototypeToken": {
+    "name": "New Boat",
+    "width": 2,
+    "height": 2,
+    "texture": {
+      "src": "icons/svg/mystery-man.svg"
+    },
+    "disposition": 1,
+    "actorLink": false,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "displayBars": 40,
+    "sight": {
+      "enabled": true
+    }
+  },
+  "flags": {
+    "nila-pilot": {
+      "source": "sessions/session-17.md",
+      "notes": [
+        "Blackacre's hound. Charmed by Sarric's Animal Friendship for 24 hours (session 17); the party left the hounds at the shrines (session 19)."
+      ],
+      "group": "party hounds"
+    }
+  }
+}

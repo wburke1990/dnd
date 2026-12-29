@@ -1,0 +1,238 @@
+{
+  "_id": "e5a9b00c6b01c05f",
+  "_key": "!actors!e5a9b00c6b01c05f",
+  "name": "Grove satyr",
+  "type": "npc",
+  "img": "icons/svg/mystery-man.svg",
+  "system": {
+    "attributes": {
+      "movement": {
+        "units": "ft",
+        "speeds": {
+          "walk": "40"
+        }
+      },
+      "hp": {
+        "value": 31,
+        "max": 31,
+        "temp": 0
+      },
+      "ac": {
+        "calc": "flat",
+        "flat": 14
+      },
+      "init": {
+        "roll": {
+          "bonus": "3"
+        }
+      }
+    },
+    "traits": {
+      "size": "med"
+    },
+    "abilities": {},
+    "details": {
+      "cr": 0.5
+    }
+  },
+  "items": [
+    {
+      "_id": "0451821df286df0d",
+      "name": "Shortbow",
+      "type": "weapon",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "type": {
+          "value": "simpleM"
+        },
+        "equipped": true,
+        "proficient": 1,
+        "description": {
+          "value": "<p>Shot from the saddle at any point in the hound's move.</p>"
+        },
+        "damage": {
+          "base": {
+            "number": 1,
+            "denomination": 6,
+            "bonus": "3",
+            "types": [
+              "piercing"
+            ]
+          }
+        },
+        "range": {
+          "reach": null,
+          "value": 80,
+          "long": 320,
+          "units": "ft"
+        },
+        "activities": {
+          "342dedad5d6c3545": {
+            "_id": "342dedad5d6c3545",
+            "type": "attack",
+            "attack": {
+              "bonus": "5",
+              "flat": true,
+              "type": {
+                "value": "ranged",
+                "classification": "weapon"
+              }
+            },
+            "damage": {
+              "includeBase": true,
+              "parts": []
+            }
+          }
+        }
+      }
+    },
+    {
+      "_id": "77d395e4ae37a0b5",
+      "name": "Shortsword",
+      "type": "weapon",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "type": {
+          "value": "simpleM"
+        },
+        "equipped": true,
+        "proficient": 1,
+        "description": {
+          "value": ""
+        },
+        "damage": {
+          "base": {
+            "number": 1,
+            "denomination": 6,
+            "bonus": "3",
+            "types": [
+              "piercing"
+            ]
+          }
+        },
+        "range": {
+          "reach": 5,
+          "value": null,
+          "long": null,
+          "units": "ft"
+        },
+        "activities": {
+          "80debe837a310bb3": {
+            "_id": "80debe837a310bb3",
+            "type": "attack",
+            "attack": {
+              "bonus": "5",
+              "flat": true,
+              "type": {
+                "value": "melee",
+                "classification": "weapon"
+              }
+            },
+            "damage": {
+              "includeBase": true,
+              "parts": []
+            }
+          }
+        }
+      }
+    },
+    {
+      "_id": "a3f07d4f9f672f6e",
+      "name": "Ram",
+      "type": "weapon",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "type": {
+          "value": "simpleM"
+        },
+        "equipped": true,
+        "proficient": 1,
+        "description": {
+          "value": "<p>On foot.</p>"
+        },
+        "damage": {
+          "base": {
+            "number": 2,
+            "denomination": 4,
+            "bonus": "1",
+            "types": [
+              "bludgeoning"
+            ]
+          }
+        },
+        "range": {
+          "reach": 5,
+          "value": null,
+          "long": null,
+          "units": "ft"
+        },
+        "activities": {
+          "593ac773454ff7c5": {
+            "_id": "593ac773454ff7c5",
+            "type": "attack",
+            "attack": {
+              "bonus": "3",
+              "flat": true,
+              "type": {
+                "value": "melee",
+                "classification": "weapon"
+              }
+            },
+            "damage": {
+              "includeBase": true,
+              "parts": []
+            }
+          }
+        }
+      }
+    },
+    {
+      "_id": "281fcf700b877b5d",
+      "name": "Magic Resistance",
+      "type": "feat",
+      "img": "icons/svg/book.svg",
+      "system": {
+        "description": {
+          "value": "<p>Advantage on saves against spells.</p>"
+        }
+      }
+    },
+    {
+      "_id": "6e0ba694976b2bb6",
+      "name": "The pipes",
+      "type": "feat",
+      "img": "icons/svg/book.svg",
+      "system": {
+        "description": {
+          "value": "<p>One satyr carries them. Action: every creature within 60 ft that can hear makes a DC 13 Wisdom save. Tune: charmed, frightened or asleep for 1 minute. A creature that saves is immune to that tune for 24 hours.</p>"
+        }
+      }
+    }
+  ],
+  "prototypeToken": {
+    "name": "Grove satyr",
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "icons/svg/mystery-man.svg"
+    },
+    "disposition": -1,
+    "actorLink": false,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "displayBars": 40,
+    "sight": {
+      "enabled": false
+    }
+  },
+  "flags": {
+    "nila-pilot": {
+      "source": "world/suartleheim-eet/brauron/encounters/the-satyrs-run-sheet.md",
+      "notes": [
+        "Speed 60 mounted. Stealth +5, Perception +2."
+      ],
+      "group": "satyrs"
+    }
+  }
+}
