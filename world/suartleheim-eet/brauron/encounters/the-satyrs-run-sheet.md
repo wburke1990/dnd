@@ -84,7 +84,7 @@ range over several turns, and none of the party should die.
 | **The pipes** | One satyr carries them. As an action, every creature within 60 feet that can hear makes a **DC 14 Wisdom save**, and the piper picks the tune: **charmed** for 1 minute, **frightened** for 1 minute, or **asleep** for 1 minute (a sleeper wakes when hurt or shaken). A creature that saves is immune to that tune for 24 hours. |
 | **Hound** | AC 14, 37 HP, **Speed 60**. Advantage on Perception by smell; it finds a hidden or invisible creature within 60 feet. While ridden it can only Dash, Disengage or Dodge. Once its rider is dead it bites: +5, 10 (2d6 + 3), DC 13 Strength save or prone, with advantage when another hound or satyr is within 5 ft. of the target. |
 | **Initiative** | Roll once for all five, at +3. |
-| **The ground** | Open grass, waist-high. Difficult terrain for anyone on foot. The hounds cross it at full speed. |
+| **The ground** | Lanes of waist-high grass between stands of trees, with streams, low rock banks, two heaps of fallen stone and a log pile. The grass is difficult terrain for anyone on foot; the hounds cross it at full speed. Under the trees a hound moves at half speed. |
 
 Mounted rules: [the game preserve](the-game-preserve.md). Opportunity attacks and prone:
 [the mounted hunters run sheet](the-mounted-hunters-run-sheet.md).
@@ -131,7 +131,35 @@ side of the ring from the character who shot or cast it.
 the party follow, so when the satyrs or the party reach the edge of a map, move everyone
 onto the next map and keep the distances between them.
 
+**The start.** The satyrs start 150 feet from the party, past the edge of the first map. In
+Foundry their tokens stand in the margin round the map image. On a table, set them past
+the edge and count the distance.
+
 Peach Boy has no hound of his own. Whatever he rides is slower than a hound.
+
+## Cover and high ground `[proposed]`
+
+- **Cover.** A lone tree, a heap of fallen stone or the log pile gives half cover: +2 to AC
+  and Dexterity saves. A character behind a big trunk, or inside a stand of trees, has
+  three-quarters cover: +5. A character more than 10 feet inside a stand cannot be seen
+  from outside it.
+- **The party take cover in the trees.** The satyrs stay out of the trees, where their
+  hounds move at half speed. They ride round the stand 150 feet out and shoot anyone who
+  steps into the open. If the party stay under the trees for 10
+  turns, the satyrs ride ahead to the next stretch of open grass on the way to Brauron and
+  wait there. The fight starts again on that map.
+- **The satyrs take cover.** When a stand of trees is 150 feet from the party, a satyr ends
+  his turn at its edge, with half cover: AC 16. They stay mounted and keep to the grass and
+  the edges of the trees.
+- **High ground.** The rock banks along the streams and the heaps of fallen stone stand
+  above the grass. A ridden hound cannot climb the banks; it can step up onto the stone.
+  - **Range is the same.** A bank 10 feet high adds less than a foot to a 150-foot shot.
+  - **Sight.** From high ground a creature sees over the grass. A character lying prone in
+    the grass is in plain view, and the stone and the log pile give no cover against a
+    shot from above.
+  - **The party on high ground** can see every rider in the ring, and a rider on the stone
+    can see every character in the grass. A character on a bank is out of reach of the
+    hounds and the shortswords, but the satyrs can still shoot them.
 
 ## Exceptions
 
@@ -154,7 +182,8 @@ Peach Boy has no hound of his own. Whatever he rides is slower than a hound.
   range. When a character readies, the riders come in on the far side of the ring from
   that character.
 - **The party lie down in the grass.** A character lying prone in waist-high grass is
-  heavily obscured from a rider at 150 feet. The riders come in to 30 feet to shoot.
+  heavily obscured from a rider at 150 feet. The riders come in to 30 feet to shoot. A rider on high
+  ground sees them; see Cover and high ground.
 - **The leader or the druid takes damage.** They make a Constitution save to hold their
   spell, DC 10 or half the damage. The leader's mark ends when he loses it or dies. If the
   druid fails, *Pass without Trace* ends. After turn 1 the satyrs no longer need it.
@@ -168,8 +197,8 @@ turn by turn, the same as the fight.
 
 ## Loot
 
-`[Will, 12/29]` Gear and a little gold, the same kind of haul as the Maalm hunters. Each
-satyr carries a composite bow (150/600, 1d6), a quiver of 20 arrows, a shortsword and
-15 gp. The archers carry two bolas each. The hounds wear riding harness. The piper's
-pipes are an ordinary set of pipes: the tunes are the satyr's magic, so in anyone else's
-hands they play only music.
+`[Will, 12/29]` The satyrs carry gear and gold, as the Maalm hunters do. Each satyr carries
+a composite bow (150/600, 1d6), a quiver of 20 arrows, a shortsword and a purse of 40 gp.
+The archers carry two bolas each. The hounds wear riding harness. The piper's
+pipes are an ordinary set of pipes. The tunes are the piper's own magic, and anyone else
+who plays the pipes makes ordinary music.
