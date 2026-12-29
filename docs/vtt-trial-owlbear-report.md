@@ -75,12 +75,25 @@ Character sheets, tested as the GM in Brave:
   in the turn order. The agent then rolls only for the monsters and can read the
   players' rolls.
 - **The starting numbers come from the character sheets in the Tabletop Simulator save.** Those
-  sheets mix levels 1 to 4, so the numbers were recalculated for level 5. The sheets leave out the level 4 feats, so each player needs to add theirs. Peach Boy has no sheet, so all of his numbers
-  are guesses. Each player should check theirs.
-- **Players cannot open the sheet yet.** It is served from Will's Mac, and Chrome blocks
-  owlbear.rodeo from reaching the local network. The extension has to be hosted online first. Three
-  features are written but have not been tested with a player: rolling and editing, seeing
-  another player's roll, and taking control of a token by picking its character in the panel.
+  sheets mix levels 1 to 4, so the numbers were recalculated for level 5. The sheets leave out
+  the level 4 feats, so each player needs to add theirs. Peach Boy has no sheet, so all of
+  his numbers are guesses. Each player should check theirs.
+- **Players can open the sheet from a public address.** It was first served from Will's Mac, and
+  Chrome blocked it. It is now on GitHub Pages, at
+  `https://wburke1990.github.io/dnd/sheet-manifest.json`. The first extension, which
+  lets the agent run the room, still runs only on Will's Mac, so players see "Unable to load
+  extension: localhost" when Owlbear tries to load it.
+
+The public sheet, tested as a guest player in Chrome:
+
+- **Picking a character gives the player its token.** The player picked Sarric, whose token
+  they did not own, and could then drag him. The GM has to be in the room when the player
+  picks. After the agent reset the board, the player could still drag Sarric.
+- **The player rolled an attack and initiative, took 9 damage and raised Sarric's Dexterity.**
+  The agent read back the rolls, the initiative and the hit points. The edit and the choice
+  of character were still there after the page was reloaded.
+- **Rolls reach the other people in the room.** A roll by the GM appeared at the top of the
+  player's map and in the sheet's list of recent rolls.
 
 Fixed during the run:
 
