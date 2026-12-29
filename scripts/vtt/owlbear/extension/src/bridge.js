@@ -12,6 +12,8 @@
 //   {"op": "list"}
 //   {"op": "move", "id": "<id or name>", "dx": 150, "dy": 0}   or "x"/"y"
 //   {"op": "setHp", "id": "<id or name>", "hp": 25}          optional "maxHp"
+//   {"op": "players"}                                      everyone else in the room
+//   {"op": "assign", "id": "Jasper", "player": "<id or name>"}   set the token's owner
 //   {"op": "next"}
 //   {"op": "initiative"}
 //   {"op": "loadBundle", "scene": 1, "pick": false, "replace": false, "fitGrid": false}
@@ -46,6 +48,10 @@ async function run(cmd) {
       await ops.setHp(item.id, cmd.hp, cmd.maxHp);
       return { name: item.name, hp: cmd.hp };
     }
+    case "players":
+      return ops.players();
+    case "assign":
+      return ops.assign(cmd.id ?? cmd.name, cmd.player);
     case "next":
       return { turn: (await ops.nextTurn())?.name ?? null };
     case "initiative":

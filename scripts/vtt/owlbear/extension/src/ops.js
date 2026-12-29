@@ -235,6 +235,32 @@ export async function setHp(id, hp, maxHp) {
   }
 }
 
+// ---- Who controls a token -------------------------------------------------------
+// With the room's Character permission set to "Owner Only", a player can move
+// only the tokens whose createdUserId is their own user id.
+
+/** Everyone in the room except this GM session. */
+export async function players() {
+  const party = await OBR.party.getPlayers();
+  return party.map((p) => ({ id: p.id, name: p.name, role: p.role }));
+}
+
+/** Make a player, given by id or exact name, the owner of a token. */
+export async function assign(ref, player) {
+  const wanted = String(player ?? "").toLowerCase();
+  const found = (await players()).filter(
+    (p) => p.role === "PLAYER" && (p.id === player || p.name.toLowerCase() === wanted),
+  );
+  const ids = new Set(found.map((p) => p.id));
+  if (ids.size !== 1) throw new Error(`${ids.size} players called ${player} in the room`);
+  const item = await resolveItem(ref);
+  await sceneItems.updateItems([item.id], (drafts) => {
+    for (const d of drafts) d.createdUserId = found[0].id;
+  });
+  const [after] = await sceneItems.getItems([item.id]);
+  return { name: after.name, owner: found[0].name, applied: after.createdUserId === found[0].id };
+}
+
 // ---- Initiative ---------------------------------------------------------------
 
 const combatants = () =>
