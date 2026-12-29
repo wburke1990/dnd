@@ -1,8 +1,7 @@
 # Nila pilot loader (Owlbear Rodeo trial extension)
 
 The phase 2 extension for the Owlbear trial; see `docs/vtt-trial-owlbear-report.md`.
-It builds (`npm run build`) and its command service answers locally. It has not
-yet been loaded in a real Owlbear room.
+It loaded in Will's Owlbear room in Brave on 12/29, and the agent bridge connected.
 
 ## What it does
 
@@ -51,11 +50,11 @@ hounds have no images in the bundle, so they are circles.
    `npm run dev --prefix /Users/wcb/personal/dnd/scripts/vtt/owlbear/extension`
 2. In Chrome, open owlbear.rodeo, signed in. Go to your **Profile** page and
    choose **Add Custom Extension**. Paste
-   `http://127.0.0.1:5173/manifest.json` and confirm. (Menu names are from
-   Owlbear's developer tutorial and may have moved; the add button is on the
-   profile page, next to the extensions list.)
-3. Open the room **the tense swamp**. Open the room's **Extensions** menu (the
-   puzzle-piece button) and switch **Nila pilot loader** on.
+   `http://localhost:5173/manifest.json` and confirm. Use `localhost`:
+   Owlbear's content security policy blocks `127.0.0.1`. The add button is the
+   plus sign in the window that **Manage** opens, under Extensions.
+3. Open the room **the tense swamp**. Open the three-dot menu at the bottom
+   left, choose **Extensions**, and switch **Nila pilot loader** on.
 4. If Chrome asks whether owlbear.rodeo may **access other apps and services
    on this device** (local network access), choose **Allow**. If no prompt
    appears and the extension stays blank, open Chrome's site settings for
@@ -64,9 +63,9 @@ hounds have no images in the bundle, so they are circles.
    the toolbar; the log should say `agent bridge on`. The agent session can now
    check `state` and send commands.
 
-If the log never says the bridge is on, Owlbear or Chrome is blocking the
-iframe's connection to 127.0.0.1. That is the result the trial is testing:
-record it. The fallback is a hosted relay over `wss://`, which is
+If the log never says the bridge is on, check that the extension was added from
+the `localhost` address. If it was, Owlbear or the browser is blocking the
+iframe's connection to this Mac: record it. The fallback is a hosted relay over `wss://`, which is
 internet-facing and needs separate approval.
 
 ## Notes
