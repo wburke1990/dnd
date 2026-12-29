@@ -12,7 +12,8 @@ content security policy (`connect-src`) blocks `http://127.0.0.1:5173` and allow
 
 "Nila pilot loader" is switched on in the room, its log shows "agent bridge on", and
 `agent_cli state` returns the scene. The scene `Hunt_Battlefield_I` was created from
-the uploaded map and is open. Next step: load the satyr fight.
+the uploaded map and is open. The satyr fight is loaded and one round has been run; the
+results are in [the trial report](vtt-trial-owlbear-report.md).
 
 The fetch worked with Shields off and the `local-network-access-check` flag Disabled.
 Still to test: the fetch with Shields on and the flag set to Default.

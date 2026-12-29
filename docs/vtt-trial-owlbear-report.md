@@ -10,6 +10,41 @@ is [vtt-trial-owlbear.md](vtt-trial-owlbear.md).
 docs.owlbear.rodeo and owlbear.rodeo refused automated fetches, so SDK facts
 come from the SDK source on GitHub, and plan facts from third-party pages.
 
+## Phase 2 results, 29 Dec 2026
+
+The tests ran in Will's Owlbear room, in Brave on his Mac, with only the GM connected.
+
+- **An agent on the Mac can move tokens, set HP and advance initiative in the room.** The extension loads from
+  `http://localhost:5173/manifest.json`, and its page keeps a WebSocket open to the dev
+  server on the Mac. Owlbear blocks `127.0.0.1` and allows `localhost`.
+- **The agent ran one round of the satyr fight over that WebSocket:** initiative, 11 turns, 9 attacks
+  with damage, HP changes, and moves for the party, the satyrs and their hounds. It took 60
+  commands, with a median of 24 ms each. The HP and positions read back from Owlbear
+  matched the script's own tally. Each PC had a
+  placeholder HP of 38 and AC of 16, since removed.
+- **Owlbear limits the rate of commands.** The tenth command within a quarter of a second
+  was refused. The extension now waits and sends the refused call again. The longest wait
+  was 1.1 seconds.
+- **20 dice rolls took 1.5 seconds**, with 16 tokens on the map. The page drew 30 frames a second before,
+  during and after, and the slowest frame took 37 ms. The server rolls these dice and the
+  result shows as text.
+- **Roll notifications queue up.** After 20 quick rolls the notification at the top still
+  showed roll 1, while the label on the map showed roll 20.
+
+Fixed during the run:
+
+- `move` and `setHp` failed on every token, because the server replaced the token's name
+  with its own request number.
+- The bundle had eight satyrs in a ring. It now follows the run sheet: five satyrs,
+  each with its role, 150 feet from the party, and the six party tokens in the scene.
+- The battlemap was 32 squares wide. It is now 28, the size measured for Foundry.
+
+Still to test: a second computer joined as a player, load time, 30 tokens,
+20 rolls with Owlbear's 3D Dice extension, and moving the party's tokens from one scene to
+another.
+
+The sections below were written in phase 1.
+
 ## Cost and plan limits
 
 - Three tiers: Nestling (free), Fledgling ($3.99 a month, $3.33 billed
@@ -73,8 +108,7 @@ reach localhost ([Chrome blog](https://developer.chrome.com/blog/local-network-a
 and a cross-origin iframe also needs the embedding page to allow it
 ([Microsoft Edge docs](https://learn.microsoft.com/deployedge/ms-edge-local-network-access)).
 Phase 2 tests whether Owlbear's extension iframe allows it. If it does not, the
-fallback is a relay hosted on the internet over `wss://`. Testing this is
-**[phase 2]**.
+fallback is a relay hosted on the internet over `wss://`.
 
 The scripted round (move a token, set HP, advance initiative) is written;
 running it is **[phase 2]**.
