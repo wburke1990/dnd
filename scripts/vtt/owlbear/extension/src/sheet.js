@@ -22,6 +22,7 @@ const KIND_NAMES = {
   save: "They save",
   heal: "Healing",
   damage: "Extra damage",
+  other: "No roll",
 };
 
 let isGm = false;
@@ -347,7 +348,7 @@ function editView() {
     el("div", { class: "two" }, ...Object.keys(rules.SKILLS).map((s) => choice(s, draft.skills, s, { 0: "Not proficient", 1: "Proficient", 2: "Expertise" }))),
     el("h2", {}, "Attacks and spells"),
     ...draft.actions.map(actionEditor),
-    draft.actions.length < 14
+    draft.actions.length < rules.MAX_ACTIONS
       ? el(
           "button",
           {

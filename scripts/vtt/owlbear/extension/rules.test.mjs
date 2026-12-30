@@ -82,3 +82,8 @@ test("the six starting sheets are clean, and fit in Owlbear's 16 kB room store",
   const stored = JSON.stringify(sheets.map((s) => rules.cleanSheet(s)));
   assert.ok(Buffer.byteLength(stored) < 14_000, `${Buffer.byteLength(stored)} bytes`);
 });
+
+test("a spell with nothing to roll shows its name and note", () => {
+  const roll = rules.rollAction(sheets.at(-1), { name: "Catnap", kind: "other", ability: "cha", note: "Level 3" });
+  assert.deepEqual([roll.title, roll.note, roll.headline, roll.damageText], ["Catnap", "Level 3", "", undefined]);
+});

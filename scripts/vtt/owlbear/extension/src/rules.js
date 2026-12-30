@@ -102,6 +102,7 @@ export function rollD20(mod, mode = "normal", rand = randomDie) {
  *   attack - d20 to hit, with the damage rolled at the same time
  *   save   - the targets roll against a DC; only the damage is rolled here
  *   heal, damage - only the dice
+ *   other  - nothing to roll; the room sees the name and note
  * Returns what the room is shown.
  */
 export function rollAction(sheet, action, mode = "normal", rand = randomDie) {
@@ -145,7 +146,9 @@ const number = (value, fallback, low, high) => {
   return value === "" || value == null || !Number.isFinite(n) ? fallback : Math.min(high, Math.max(low, n));
 };
 const text = (value, max) => String(value ?? "").slice(0, max);
-const KINDS = ["attack", "save", "heal", "damage"];
+const KINDS = ["attack", "save", "heal", "damage", "other"];
+/** The most attacks and spells one sheet can hold. */
+export const MAX_ACTIONS = 30;
 
 /** A clean copy of a sheet: numbers in range, unknown keys gone, text cut short. */
 export function cleanSheet(raw, base = raw) {
@@ -169,7 +172,7 @@ export function cleanSheet(raw, base = raw) {
     abilities,
     saves: ABILITIES.filter((a) => raw.saves?.includes(a)),
     skills,
-    actions: (raw.actions ?? []).slice(0, 14).map((a) => ({
+    actions: (raw.actions ?? []).slice(0, MAX_ACTIONS).map((a) => ({
       name: text(a.name, 40) || "Attack",
       kind: KINDS.includes(a.kind) ? a.kind : "attack",
       ability: ABILITIES.includes(a.ability) ? a.ability : "str",

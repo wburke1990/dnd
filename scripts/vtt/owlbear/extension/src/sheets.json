@@ -502,13 +502,64 @@
         "note": "Pick the damage type. Range 120 ft"
       },
       {
+        "name": "Mind Sliver",
+        "kind": "save",
+        "ability": "cha",
+        "save": "int",
+        "damage": "2d6",
+        "type": "psychic",
+        "note": "Cantrip, 60 ft. On a fail, −1d4 on its next save before your next turn ends"
+      },
+      {
+        "name": "Friends",
+        "kind": "save",
+        "ability": "cha",
+        "save": "wis",
+        "damage": "",
+        "type": "",
+        "note": "Cantrip, 10 ft. Charmed for 1 minute. Concentration"
+      },
+      {
+        "name": "Gust",
+        "kind": "save",
+        "ability": "cha",
+        "save": "str",
+        "damage": "",
+        "type": "",
+        "note": "Cantrip, 30 ft. Medium or smaller: pushed 5 ft. Or push a loose object 10 ft"
+      },
+      {
+        "name": "Mold Earth",
+        "kind": "other",
+        "ability": "cha",
+        "damage": "",
+        "type": "",
+        "note": "Cantrip, 30 ft. Move or shape a 5 ft cube of loose earth"
+      },
+      {
+        "name": "Minor Illusion",
+        "kind": "other",
+        "ability": "cha",
+        "damage": "",
+        "type": "",
+        "note": "Cantrip, 30 ft. A sound, or an image up to a 5 ft cube, for 1 minute"
+      },
+      {
+        "name": "Dancing Lights",
+        "kind": "other",
+        "ability": "cha",
+        "damage": "",
+        "type": "",
+        "note": "Cantrip, 120 ft. Up to four lights for 1 minute. Concentration"
+      },
+      {
         "name": "Catapult",
         "kind": "save",
         "ability": "cha",
         "save": "dex",
         "damage": "3d8",
         "type": "bludgeoning",
-        "note": "No damage on a success"
+        "note": "Level 1. No damage on a success"
       },
       {
         "name": "Sleep",
@@ -517,7 +568,84 @@
         "save": "wis",
         "damage": "",
         "type": "",
-        "note": "Incapacitated, then asleep on a second failed save"
+        "note": "Level 1. Incapacitated, then asleep on a second failed save"
+      },
+      {
+        "name": "Charm Person",
+        "kind": "save",
+        "ability": "cha",
+        "save": "wis",
+        "damage": "",
+        "type": "",
+        "note": "Level 1, 30 ft. Charmed for 1 hour. It has advantage if you are fighting it"
+      },
+      {
+        "name": "Color Spray",
+        "kind": "save",
+        "ability": "cha",
+        "save": "con",
+        "damage": "",
+        "type": "",
+        "note": "Level 1, 15 ft cone. Blinded until the end of your next turn"
+      },
+      {
+        "name": "Disguise Self",
+        "kind": "other",
+        "ability": "cha",
+        "damage": "",
+        "type": "",
+        "note": "Level 1. Change how you look for 1 hour"
+      },
+      {
+        "name": "Suggestion",
+        "kind": "save",
+        "ability": "cha",
+        "save": "wis",
+        "damage": "",
+        "type": "",
+        "note": "Level 2, 30 ft. Follows your suggestion for up to 8 hours. Concentration"
+      },
+      {
+        "name": "Crown of Madness",
+        "kind": "save",
+        "ability": "cha",
+        "save": "wis",
+        "damage": "",
+        "type": "",
+        "note": "Level 2, 120 ft. Charmed for up to 1 minute. Concentration"
+      },
+      {
+        "name": "Mirror Image",
+        "kind": "other",
+        "ability": "cha",
+        "damage": "",
+        "type": "",
+        "note": "Level 2. Three copies of you for 1 minute"
+      },
+      {
+        "name": "Invisibility",
+        "kind": "other",
+        "ability": "cha",
+        "damage": "",
+        "type": "",
+        "note": "Level 2, touch. 1 hour, or until it attacks, deals damage or casts. Concentration"
+      },
+      {
+        "name": "Hypnotic Pattern",
+        "kind": "save",
+        "ability": "cha",
+        "save": "wis",
+        "damage": "",
+        "type": "",
+        "note": "Level 3, 120 ft, 30 ft cube. Charmed and incapacitated. Concentration"
+      },
+      {
+        "name": "Catnap",
+        "kind": "other",
+        "ability": "cha",
+        "damage": "",
+        "type": "",
+        "note": "Level 3, 30 ft. Up to three willing creatures sleep 10 minutes for a short rest"
       }
     ]
   }
