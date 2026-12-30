@@ -91,6 +91,7 @@ test("a spell with nothing to roll shows its name and note", () => {
 test("mergeActions keeps what a player has and adds only what is missing", () => {
   const mine = [{ name: "sleep ", damage: "9d9" }];
   assert.deepEqual(rules.mergeActions(mine, [{ name: "Sleep" }, { name: "Gust" }]), [mine[0], { name: "Gust" }]);
+  assert.deepEqual(rules.mergeActions(mine, [{ name: "Sleep" }], true), [{ name: "Sleep" }]);
   const many = Array.from({ length: 31 }, (_, i) => ({ name: String(i) }));
   assert.throws(() => rules.mergeActions([], many));
 });

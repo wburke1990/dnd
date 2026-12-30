@@ -19,7 +19,7 @@
 //   {"op": "loadBundle", "scene": 1, "pick": false, "replace": false, "fitGrid": false}
 //   {"op": "roll", "expr": "2d6+3", "label": "Satyr 1 shortbow", "near": "Satyr 1"}
 //   {"op": "sheet", "name": "Peach Boy"}                 the sheet as the player sees it
-//   {"op": "addActions", "name": "Peach Boy", "actions": [...]}   skips names already there
+//   {"op": "addActions", "name": "Peach Boy", "actions": [...]}   skips names already there, or "replace": true
 // The plugin fills in loadBundle's bundle and roll's dice before forwarding.
 //
 // Only one page runs commands: the plugin sends each command to the newest
@@ -67,7 +67,7 @@ async function run(cmd) {
     case "sheet":
       return getSheet(cmd.name);
     case "addActions":
-      return addActions(cmd.name, cmd.actions);
+      return addActions(cmd.name, cmd.actions, cmd.replace);
     case "roll": {
       const text = `${cmd.label ? `${cmd.label}: ` : ""}${cmd.expr} = ${cmd.total} [${cmd.detail}]`;
       await ops.postRoll(text, cmd.near);

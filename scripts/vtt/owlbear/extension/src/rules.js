@@ -187,10 +187,16 @@ export function cleanSheet(raw, base = raw) {
   };
 }
 
-/** The actions a sheet has, then each new one whose name it lacks. Throws rather than drop any. */
-export function mergeActions(have, extra) {
-  const names = new Set(have.map((a) => a.name.trim().toLowerCase()));
-  const merged = [...have, ...extra.filter((a) => !names.has(a.name.trim().toLowerCase()))];
+/**
+ * The actions a sheet has, then each new one whose name it lacks. With `replace`, a new
+ * one takes the place of the one with its name. Throws rather than drop any.
+ */
+export function mergeActions(have, extra, replace = false) {
+  const key = (a) => a.name.trim().toLowerCase();
+  const names = new Set(have.map(key));
+  const fresh = new Map(extra.map((a) => [key(a), a]));
+  const kept = replace ? have.map((a) => fresh.get(key(a)) ?? a) : have;
+  const merged = [...kept, ...extra.filter((a) => !names.has(key(a)))];
   if (merged.length > MAX_ACTIONS) throw new Error(`that makes ${merged.length}; a sheet holds ${MAX_ACTIONS}`);
   return merged;
 }

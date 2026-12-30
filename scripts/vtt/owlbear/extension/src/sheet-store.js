@@ -46,11 +46,11 @@ export async function saveSheet(sheet) {
   await copyToToken(body);
 }
 
-/** Add attacks and spells the sheet does not have yet, keeping everything else on it. */
-export async function addActions(name, actions) {
+/** Add attacks and spells the sheet lacks; `replace` also swaps those with the same name. */
+export async function addActions(name, actions, replace = false) {
   if (!CHARACTERS.includes(name)) throw new Error(`no character called ${name}`);
   const sheet = await getSheet(name);
-  const merged = mergeActions(sheet.actions, actions);
+  const merged = mergeActions(sheet.actions, actions, replace);
   await saveSheet({ ...sheet, actions: merged });
   return { before: sheet.actions.map((a) => a.name), after: (await getSheet(name)).actions.map((a) => a.name) };
 }
