@@ -454,25 +454,25 @@
     "className": "Sorcerer, Wild Magic (changeling)",
     "level": 5,
     "ac": 12,
-    "maxHp": 32,
+    "maxHp": 37,
     "speed": 30,
     "abilities": {
       "str": 10,
       "dex": 14,
-      "con": 14,
+      "con": 16,
       "int": 12,
       "wis": 8,
-      "cha": 18
+      "cha": 16
     },
     "saves": [
       "con",
       "cha"
     ],
     "skills": {
+      "Arcana": 1,
       "Deception": 1,
       "Intimidation": 1,
-      "Investigation": 1,
-      "Sleight of Hand": 1
+      "Persuasion": 1
     },
     "actions": [
       {
@@ -484,22 +484,12 @@
         "addMod": true
       },
       {
-        "name": "Magic Stone",
+        "name": "Dagger",
         "kind": "attack",
-        "ability": "cha",
-        "damage": "1d6",
-        "type": "bludgeoning",
-        "addMod": true,
-        "note": "Three pebbles. Range 60 ft"
-      },
-      {
-        "name": "Sorcerous Burst",
-        "kind": "attack",
-        "ability": "cha",
-        "damage": "2d8",
-        "type": "",
-        "addMod": false,
-        "note": "Pick the damage type. Range 120 ft"
+        "ability": "str",
+        "damage": "1d4",
+        "type": "piercing",
+        "addMod": true
       },
       {
         "name": "Mind Sliver",
@@ -646,6 +636,42 @@
         "damage": "",
         "type": "",
         "note": "Level 3, 30 ft. Up to three willing creatures sleep 10 minutes for a short rest"
+      },
+      {
+        "name": "Magic Resistance",
+        "kind": "other",
+        "ability": "cha",
+        "note": "Advantage on saving throws against spells. Press Advantage before the save"
+      },
+      {
+        "name": "Shapechanger",
+        "kind": "other",
+        "ability": "cha",
+        "note": "Action. Change your looks and voice, or change back. Your stats stay the same"
+      },
+      {
+        "name": "Font of Magic",
+        "kind": "other",
+        "ability": "cha",
+        "note": "5 sorcery points per long rest. Bonus action: 2, 3 or 5 points make a level 1, 2 or 3 slot"
+      },
+      {
+        "name": "Quickened Spell",
+        "kind": "other",
+        "ability": "cha",
+        "note": "2 sorcery points. Cast an action spell as a bonus action"
+      },
+      {
+        "name": "Extended Spell",
+        "kind": "other",
+        "ability": "cha",
+        "note": "1 sorcery point. Double a spell's duration, up to 24 hours"
+      },
+      {
+        "name": "Magical Guidance",
+        "kind": "other",
+        "ability": "cha",
+        "note": "1 sorcery point. Reroll the d20 on a failed ability check. Keep the new roll"
       }
     ]
   }

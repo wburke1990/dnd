@@ -293,13 +293,13 @@
           "locked": false,
           "metadata": {
             "nila.dnd.pilot/stats": {
-              "hp": 32,
-              "maxHp": 32,
+              "hp": 37,
+              "maxHp": 37,
               "ac": 12,
               "initiativeMod": 2,
               "source": "characters/peach-boy.md",
               "notes": [
-                "Guessed: hp, ac, initiative_mod."
+                "Guessed: initiative_mod."
               ],
               "player": "David",
               "kind": "pc"
@@ -1103,13 +1103,13 @@
           "locked": false,
           "metadata": {
             "nila.dnd.pilot/stats": {
-              "hp": 32,
-              "maxHp": 32,
+              "hp": 37,
+              "maxHp": 37,
               "ac": 12,
               "initiativeMod": 2,
               "source": "characters/peach-boy.md",
               "notes": [
-                "Guessed: hp, ac, initiative_mod."
+                "Guessed: initiative_mod."
               ],
               "player": "David",
               "kind": "pc"
@@ -1259,16 +1259,6 @@
     },
     {
       "what": "portrait",
-      "who": "Peach Boy",
-      "player": "David"
-    },
-    {
-      "what": "hp",
-      "who": "Peach Boy",
-      "player": "David"
-    },
-    {
-      "what": "ac",
       "who": "Peach Boy",
       "player": "David"
     },

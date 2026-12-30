@@ -21,6 +21,8 @@ It loaded in Will's Owlbear room in Brave on 12/29, and the agent bridge connect
 Commands: `list`, `move` (`dx`/`dy` or `x`/`y`), `setHp` (`hp`, and `maxHp` if it changes), `next`, `initiative`,
 `players` (who else is in the room), `assign` (`id` and `player`: makes that player the
 token's owner; it limits them only if the room's Character permission is Owner Only),
+`sheet` (`name`: one character's sheet as the player sees it), `addActions` (`name` and `actions`:
+adds the attacks and spells the sheet lacks; `"replace": true` also swaps those with the same name),
 `loadBundle` (places the satyr scene from the bundle; `"pick": true` opens
 Owlbear's image picker, `"replace": true` first clears every token the extension placed;
 `"fitGrid": true` resizes the map to the bundle's grid) and

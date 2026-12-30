@@ -4,6 +4,34 @@ Written 12/29 for a Claude session that can drive Will's browser. The job is to 
 the local Owlbear extension to load in Will's room, so the coding session can run the
 satyr fight in Owlbear with the extension.
 
+## Next session
+
+On 12/29 Sam, David and Greg joined the room. The satyr fight is still to
+come. The satyrs and hounds have full HP and stand at their starting spots. Peach Boy has an initiative of 5.
+
+To start again:
+
+1. Start the server:
+   `npm run dev --prefix /Users/wcb/personal/dnd/scripts/vtt/owlbear/extension`
+2. Will signs in to Owlbear in Brave and opens the room **The Tense Swamp**. If Brave asks about
+   local network access, he clicks Allow.
+3. Check the connection. `connected` should be `true`:
+   `uv --directory /Users/wcb/personal/dnd/scripts run python -m vtt.owlbear.agent_cli state`
+4. Copy each player's edits into the repo. `sheet '{"name": "Aniess"}'` prints one sheet, and the
+   starting numbers are in `scripts/vtt/owlbear/extension/src/sheets.json`. Peach Boy's were copied on
+   12/29. Any edits to the other five sheets are stored in the room.
+5. Players open the room link and pick their character on the **Character sheet** panel.
+6. To start the fight, roll for the monsters with `initiative '{"monstersOnly": true}'`. Each player
+   presses **Initiative** on their sheet.
+
+David's sheet:
+
+- Will is letting Peach Boy keep Magic Resistance.
+- The sheet has a blank attack called "Attack", which David can remove.
+- David reloads the page before he edits. The page he had open on 12/29 keeps only 14 attacks and
+  spells when it saves.
+- He tracks sorcery points and spell slots himself.
+
 ## Result, 12/29
 
 The extension loads in Brave from `http://localhost:5173/manifest.json`. Owlbear's
@@ -20,15 +48,15 @@ Still to test: the fetch with Shields on and the flag set to Default.
 
 The sections below were written before the extension loaded.
 
-## What is running
+## The server and the room
 
-- A Vite dev server on Will's Mac at `http://127.0.0.1:5173/`. It serves the extension
+- The extension needs a Vite dev server on Will's Mac at `http://127.0.0.1:5173/`. It serves the extension
   (`/manifest.json`, `/background.html`, `/index.html`) and an agent bridge at
   `/agent/cmd` and `/agent/state`. The code is in `scripts/vtt/owlbear/extension/`. See
   [its README](../scripts/vtt/owlbear/extension/README.md).
 - If the server is down, start it with
   `npm run dev --prefix /Users/wcb/personal/dnd/scripts/vtt/owlbear/extension`. It binds
-  to 127.0.0.1 only. Do not change that.
+  to 127.0.0.1 only. Keep that address.
 - The Owlbear room is called **"the tense swamp"**. The extension is named
   **"Nila pilot loader"**.
 
@@ -40,7 +68,7 @@ The sections below were written before the extension loaded.
 - Adding the extension from `http://127.0.0.1:5173/manifest.json` fails in Owlbear with
   "failed to fetch". A HAR recording shows no request to 127.0.0.1: the browser
   blocks it before it is sent.
-- **The browser is Brave**, not Chrome. Will has already:
+- **Will's browser is Brave.** Will has already:
   - set Local network access, and the second local-device entry, to Allow for
     owlbear.rodeo in Site settings;
   - set the `local-network-access-check` flag to Disabled and relaunched.
@@ -77,7 +105,7 @@ The sections below were written before the extension loaded.
 
 ## Undo after the test
 
-When the test is done, remind Will and put these back:
+When the test is done, remind Will and undo these changes:
 
 - `brave://flags/#local-network-access-check`: back to Default, then relaunch.
 - The local network entries in Site settings for owlbear.rodeo: back to Ask, unless
