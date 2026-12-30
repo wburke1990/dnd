@@ -28,7 +28,19 @@ from collections.abc import Sequence
 from typing import Any
 
 BASE_URL = "http://127.0.0.1:5173"
-OPS = ("list", "move", "setHp", "next", "initiative", "loadBundle", "roll", "players", "assign")
+OPS = (
+    "list",
+    "move",
+    "setHp",
+    "next",
+    "initiative",
+    "loadBundle",
+    "roll",
+    "players",
+    "assign",
+    "sheet",
+    "addActions",
+)
 # loadBundle with "pick": true waits for the GM to choose images (120 s on
 # the server), so the client waits a little longer than that.
 TIMEOUT_S = 130.0

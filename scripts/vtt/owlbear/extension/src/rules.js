@@ -186,3 +186,11 @@ export function cleanSheet(raw, base = raw) {
     })),
   };
 }
+
+/** The actions a sheet has, then each new one whose name it lacks. Throws rather than drop any. */
+export function mergeActions(have, extra) {
+  const names = new Set(have.map((a) => a.name.trim().toLowerCase()));
+  const merged = [...have, ...extra.filter((a) => !names.has(a.name.trim().toLowerCase()))];
+  if (merged.length > MAX_ACTIONS) throw new Error(`that makes ${merged.length}; a sheet holds ${MAX_ACTIONS}`);
+  return merged;
+}

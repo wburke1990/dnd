@@ -14,7 +14,7 @@ import OBR from "@owlbear-rodeo/sdk";
 import defaults from "./sheets.json";
 import { INIT, NS, STATS, sceneItems, setHp, setInitiative } from "./ops.js";
 import { patient } from "./patient.js";
-import { cleanSheet, initiativeMod, rollLine } from "./rules.js";
+import { cleanSheet, initiativeMod, mergeActions, rollLine } from "./rules.js";
 import { ROLL_CHANNEL } from "./channels.js";
 
 const room = patient(OBR.room);
@@ -44,6 +44,15 @@ export async function saveSheet(sheet) {
   const body = cleanSheet(sheet);
   await room.setMetadata({ [sheetKey(sheet.name)]: body });
   await copyToToken(body);
+}
+
+/** Add attacks and spells the sheet does not have yet, keeping everything else on it. */
+export async function addActions(name, actions) {
+  if (!CHARACTERS.includes(name)) throw new Error(`no character called ${name}`);
+  const sheet = await getSheet(name);
+  const merged = mergeActions(sheet.actions, actions);
+  await saveSheet({ ...sheet, actions: merged });
+  return { before: sheet.actions.map((a) => a.name), after: (await getSheet(name)).actions.map((a) => a.name) };
 }
 
 /** Throw away the edits and go back to sheets.json. */

@@ -87,3 +87,10 @@ test("a spell with nothing to roll shows its name and note", () => {
   const roll = rules.rollAction(sheets.at(-1), { name: "Catnap", kind: "other", ability: "cha", note: "Level 3" });
   assert.deepEqual([roll.title, roll.note, roll.headline, roll.damageText], ["Catnap", "Level 3", "", undefined]);
 });
+
+test("mergeActions keeps what a player has and adds only what is missing", () => {
+  const mine = [{ name: "sleep ", damage: "9d9" }];
+  assert.deepEqual(rules.mergeActions(mine, [{ name: "Sleep" }, { name: "Gust" }]), [mine[0], { name: "Gust" }]);
+  const many = Array.from({ length: 31 }, (_, i) => ({ name: String(i) }));
+  assert.throws(() => rules.mergeActions([], many));
+});
