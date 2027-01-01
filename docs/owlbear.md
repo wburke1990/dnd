@@ -17,23 +17,24 @@ As of 1/1:
 - Will is letting Peach Boy keep Magic Resistance. The sheet has a blank attack called "Attack",
   which David can remove.
 
-- The `setInitiative` command was added on 1/1 and still needs a try in the room.
-
 Update this section at the end of each session.
 
 ## Start
 
 1. Claude starts the server in the background:
    `npm run dev --prefix /Users/wcb/personal/dnd/scripts/vtt/owlbear/extension`
-2. Will signs in at `https://www.owlbear.rodeo/sign-in` in Brave on the Mac. Owlbear was signed out
-   each time he came back to it. Then he opens
-   [the room](https://www.owlbear.rodeo/room/aHRbfh51DNl5/The%20Tense%20Swamp), or reloads it if it
-   is already open, and keeps that tab open for the whole session.
-3. Claude checks the connection. `connected`, and `sceneReady` inside `state`, should both be `true`:
+2. Will signs in at `https://www.owlbear.rodeo/sign-in` in Brave on the Mac. Brave erases its
+   sign-ins and site settings each time it quits. Chrome on this Mac is set up the same
+   way.
+3. Will opens [the room](https://www.owlbear.rodeo/room/aHRbfh51DNl5/The%20Tense%20Swamp). If Brave
+   asks about the local network or apps on this device, he clicks **Allow** each time. He keeps the
+   tab open, and Brave running, for the whole session.
+4. Claude checks the connection. The output should show `connected` as `true`,
+   and `sceneReady` as `true` under `state`:
    `uv --directory /Users/wcb/personal/dnd/scripts run python -m vtt.owlbear.agent_cli state`
-4. The players open the same link, join, and click **Character sheet** at the top left to pick
+5. The players open the same link, join, and click **Character sheet** at the top left to pick
    their character. Will has to be in the room when they pick.
-5. Claude reads the run sheet before the first turn.
+6. Claude reads the run sheet before the first turn.
 
 ## Play
 
@@ -96,7 +97,8 @@ uv --directory /Users/wcb/personal/dnd/scripts run python -m vtt.owlbear.agent_c
 
 - **"Unable to load extension: localhost" on Will's screen.** Either the server is off or Brave is
   blocking it. Start the server and reload the room. If the message is still there, click the icon
-  to the left of the address, open Site settings, set local network access to Allow and reload.
+  to the left of the address and open Site settings. Set both the local network
+  entry and the apps on this device entry to Allow, then open the room in a new tab.
   Players always see this message, and the room still works for them.
 - **Will sees an "Ask to join" button.** He is signed out. He signs in at
   `https://www.owlbear.rodeo/sign-in` and opens the room again.
