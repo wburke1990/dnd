@@ -20,7 +20,7 @@ import { readFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 
 export const DEFAULT_BUNDLE = fileURLToPath(new URL("../out/pilot-bundle.json", import.meta.url));
-export const OPS = new Set(["list", "move", "setHp", "next", "initiative", "loadBundle", "roll", "players", "assign", "sheet", "addActions"]);
+export const OPS = new Set(["list", "move", "setHp", "next", "initiative", "loadBundle", "roll", "players", "assign", "sheet", "addActions", "setInitiative"]);
 const TIMEOUT_MS = 10_000;
 const PICK_TIMEOUT_MS = 120_000; // the GM has to choose images in the picker
 const MAX_BODY = 64 * 1024;

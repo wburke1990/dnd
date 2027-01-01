@@ -19,6 +19,7 @@ It loaded in Will's Owlbear room in Brave on 12/29, and the agent bridge connect
   beyond 127.0.0.1, and requests carrying a browser `Origin` header are refused.
 
 Commands: `list`, `move` (`dx`/`dy` or `x`/`y`), `setHp` (`hp`, and `maxHp` if it changes), `next`, `initiative`,
+`setInitiative` (`id` and `count`: puts a count rolled some other way on one token),
 `players` (who else is in the room), `assign` (`id` and `player`: makes that player the
 token's owner; it limits them only if the room's Character permission is Owner Only),
 `sheet` (`name`: one character's sheet as the player sees it), `addActions` (`name` and `actions`:

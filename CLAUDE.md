@@ -859,6 +859,11 @@ repeat:
 Detailed references for specific subsystems live under `docs/`. CLAUDE.md
 keeps only the must-know; load these on demand when the task touches them:
 
+- **`docs/owlbear.md`** — How to run a live session in Owlbear Rodeo: starting
+  the server, the commands that move monsters and track HP, and where the game
+  stands. **Read this first when Will says to start the session, open the room,
+  or start the fight.** Update its "Where the game stands" section at the end
+  of each session.
 - **`docs/oneworld.md`** — OneWorld (OW) Hub system. Stable GUIDs
   (Hub/aBag/mBag/wBase), the four Hub-fork edits diverging from upstream
   Borbold, the three-piece map-registration model (OWx bag in mBag + SBx

@@ -16,6 +16,7 @@
 //   {"op": "assign", "id": "Jasper", "player": "<id or name>"}   set the token's owner
 //   {"op": "next"}
 //   {"op": "initiative", "monstersOnly": true}          leaves the players' own rolls
+//   {"op": "setInitiative", "id": "Jasper", "count": 14}   a count rolled some other way
 //   {"op": "loadBundle", "scene": 1, "pick": false, "replace": false, "fitGrid": false}
 //   {"op": "roll", "expr": "2d6+3", "label": "Satyr 1 shortbow", "near": "Satyr 1"}
 //   {"op": "sheet", "name": "Peach Boy"}                 the sheet as the player sees it
@@ -62,6 +63,12 @@ async function run(cmd) {
       return { turn: (await ops.nextTurn())?.name ?? null };
     case "initiative":
       return { rolls: await ops.rollInitiative({ monstersOnly: cmd.monstersOnly }) };
+    case "setInitiative": {
+      const item = await ops.resolveItem(cmd.id ?? cmd.name);
+      if (typeof cmd.count !== "number") throw new Error("count must be a number");
+      await ops.setInitiative(item.id, cmd.count, item.metadata[ops.INIT]?.active ?? false);
+      return { name: item.name, count: cmd.count };
+    }
     case "loadBundle":
       return ops.loadScene(await withSheetNumbers(cmd.sceneSpec), cmd);
     case "sheet":

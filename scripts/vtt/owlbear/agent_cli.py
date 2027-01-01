@@ -40,6 +40,7 @@ OPS = (
     "assign",
     "sheet",
     "addActions",
+    "setInitiative",
 )
 # loadBundle with "pick": true waits for the GM to choose images (120 s on
 # the server), so the client waits a little longer than that.

@@ -4,35 +4,7 @@ Written 12/29 for a Claude session that can drive Will's browser. The job is to 
 the local Owlbear extension to load in Will's room, so the coding session can run the
 satyr fight in Owlbear with the extension.
 
-## Next session
-
-On 12/29 Sam, David and Greg joined the room. The satyr fight is still to
-come. The satyrs and hounds have full HP and stand at their starting spots. Peach Boy has an initiative of 5.
-
-To start again:
-
-1. Start the server:
-   `npm run dev --prefix /Users/wcb/personal/dnd/scripts/vtt/owlbear/extension`
-2. In Brave, Will opens Site settings for owlbear.rodeo and sets local network access to Allow. On
-   1/1 Brave blocked it, and the room showed "Unable to load extension: localhost". Then he signs in
-   at `https://www.owlbear.rodeo/sign-in` and opens the room **The Tense Swamp**. If he opens the
-   room before he signs in, Owlbear treats him as a guest.
-3. Check the connection. `connected` should be `true`:
-   `uv --directory /Users/wcb/personal/dnd/scripts run python -m vtt.owlbear.agent_cli state`
-4. Copy any new sheet edits into `scripts/vtt/owlbear/extension/src/sheets.json`.
-   `sheet '{"name": "Aniess"}'` prints one sheet, and `edited` is `true` if the player has changed
-   it. On 1/1 Peach Boy's was the only edited sheet, and it matched the repo.
-5. Players open the room link and pick their character on the **Character sheet** panel.
-6. To start the fight, roll for the monsters with `initiative '{"monstersOnly": true}'`. Each player
-   presses **Initiative** on their sheet.
-
-David's sheet:
-
-- Will is letting Peach Boy keep Magic Resistance.
-- The sheet has a blank attack called "Attack", which David can remove.
-- David reloads the page before he edits. The page he opened on 12/29 saves only 14 attacks and
-  spells.
-- He tracks sorcery points and spell slots himself.
+To run a session, use [the Owlbear guide](owlbear.md).
 
 ## Result, 12/29
 
@@ -48,7 +20,8 @@ results are in [the trial report](vtt-trial-owlbear-report.md).
 The fetch worked with Shields off and the `local-network-access-check` flag Disabled.
 Still to test: the fetch with Shields on and the flag set to Default.
 
-The sections below were written before the extension loaded.
+The sections below are the 12/29 instructions from before the extension loaded. Use the
+`localhost` address above in place of `127.0.0.1`.
 
 ## The server and the room
 
@@ -109,7 +82,7 @@ The sections below were written before the extension loaded.
 
 When the test is done, remind Will and undo these changes:
 
-- `brave://flags/#local-network-access-check`: back to Default, then relaunch.
+- Set `brave://flags/#local-network-access-check` to Default and relaunch.
 - The local network entries in Site settings for owlbear.rodeo: back to Ask, unless
   Will decides to keep using Owlbear.
 - The Nila character sheet and Nila pilot loader extensions: remove them from Will's Owlbear
