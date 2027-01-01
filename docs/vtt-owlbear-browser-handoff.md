@@ -13,13 +13,15 @@ To start again:
 
 1. Start the server:
    `npm run dev --prefix /Users/wcb/personal/dnd/scripts/vtt/owlbear/extension`
-2. Will signs in to Owlbear in Brave and opens the room **The Tense Swamp**. If Brave asks about
-   local network access, he clicks Allow.
+2. In Brave, Will opens Site settings for owlbear.rodeo and sets local network access to Allow. On
+   1/1 Brave blocked it, and the room showed "Unable to load extension: localhost". Then he signs in
+   at `https://www.owlbear.rodeo/sign-in` and opens the room **The Tense Swamp**. If he opens the
+   room before he signs in, Owlbear treats him as a guest.
 3. Check the connection. `connected` should be `true`:
    `uv --directory /Users/wcb/personal/dnd/scripts run python -m vtt.owlbear.agent_cli state`
-4. Copy each player's edits into the repo. `sheet '{"name": "Aniess"}'` prints one sheet, and the
-   starting numbers are in `scripts/vtt/owlbear/extension/src/sheets.json`. Peach Boy's were copied on
-   12/29. Any edits to the other five sheets are stored in the room.
+4. Copy any new sheet edits into `scripts/vtt/owlbear/extension/src/sheets.json`.
+   `sheet '{"name": "Aniess"}'` prints one sheet, and `edited` is `true` if the player has changed
+   it. On 1/1 Peach Boy's was the only edited sheet, and it matched the repo.
 5. Players open the room link and pick their character on the **Character sheet** panel.
 6. To start the fight, roll for the monsters with `initiative '{"monstersOnly": true}'`. Each player
    presses **Initiative** on their sheet.
@@ -28,8 +30,8 @@ David's sheet:
 
 - Will is letting Peach Boy keep Magic Resistance.
 - The sheet has a blank attack called "Attack", which David can remove.
-- David reloads the page before he edits. The page he had open on 12/29 keeps only 14 attacks and
-  spells when it saves.
+- David reloads the page before he edits. The page he opened on 12/29 saves only 14 attacks and
+  spells.
 - He tracks sorcery points and spell slots himself.
 
 ## Result, 12/29
